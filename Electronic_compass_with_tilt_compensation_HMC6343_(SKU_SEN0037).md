@@ -1,7 +1,3 @@
----
-title: Electronic compass with tilt compensation HMC6343 (SKU:SEN0037)
-permalink: /Electronic_compass_with_tilt_compensation_HMC6343_(SKU:SEN0037)/
----
 
 ![Electronic compass with tilt compensation HMC6343 (SKU:SEN0037)](image/SEN0037.jpg "wikilink")
 

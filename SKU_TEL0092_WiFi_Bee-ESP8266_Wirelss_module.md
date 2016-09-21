@@ -1,7 +1,3 @@
----
-title: SKU:TEL0092 WiFi Bee-ESP8266 Wirelss module
-permalink: /SKU:TEL0092_WiFi_Bee-ESP8266_Wirelss_module/
----
 
 ![WiFi Bee-ESP8266 SKU:TEL0092](image/TEL0092_frontpage.jpg "wikilink")
 

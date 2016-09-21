@@ -1,7 +1,3 @@
----
-title: Arduino Starter Kit Tutorial
-permalink: /Arduino_Starter_Kit_Tutorial/
----
 
 
 Introduction

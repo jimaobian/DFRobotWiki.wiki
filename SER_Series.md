@@ -1,7 +1,3 @@
----
-title: SER Series
-permalink: /SER_Series/
----
 
 -   [Hitec HS311 Standard Servo (SKU:SER0001)](Hitec_HS311_Standard_Servo_(SKU_SER0001) "wikilink")
 -   [Hitec HS422 Servo (SKU:SER0002)](Hitec_HS422_Servo_(SKU_SER0002) "wikilink")

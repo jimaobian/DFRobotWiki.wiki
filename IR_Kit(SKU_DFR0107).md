@@ -1,7 +1,3 @@
----
-title: IR Kit(SKU:DFR0107)
-permalink: /IR_Kit(SKU:DFR0107)/
----
 
 ![right](image/IRKit1.jpg "wikilink")
 

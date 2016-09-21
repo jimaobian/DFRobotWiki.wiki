@@ -1,7 +1,3 @@
----
-title: I2C TWI LCD1602 Module (SKU: DFR0063)
-permalink: /I2C/TWI_LCD1602_Module_(SKU:_DFR0063)/
----
 
 Introduction
 ------------

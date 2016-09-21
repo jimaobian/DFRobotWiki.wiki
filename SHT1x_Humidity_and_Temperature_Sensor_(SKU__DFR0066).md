@@ -1,7 +1,3 @@
----
-title: SHT1x Humidity and Temperature Sensor (SKU: DFR0066)
-permalink: /SHT1x_Humidity_and_Temperature_Sensor_(SKU:_DFR0066)/
----
 
 ![SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](image/SHT1x_Humidity_and_Temperature_Sensor.jpg "wikilink")
 

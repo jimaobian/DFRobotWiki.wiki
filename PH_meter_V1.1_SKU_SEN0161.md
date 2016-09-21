@@ -1,7 +1,3 @@
----
-title: PH meter V1.1 SKU:SEN0161
-permalink: /PH_meter_V1.1_SKU:SEN0161/
----
 
 ![Analog pH Meter Kit](image/DSC0018.JPG "wikilink")
 

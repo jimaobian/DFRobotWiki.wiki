@@ -1,7 +1,3 @@
----
-title: BLUETOOH BEE (SKU:TEL0023)
-permalink: /BLUETOOH_BEE_(SKU:TEL0023)/
----
 
 ![DFRduino Bluetooth Bee (SKU:TEL0023)](image/TEL0023_overallpic.png "wikilink")
 

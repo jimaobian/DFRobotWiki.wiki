@@ -1,7 +1,3 @@
----
-title: Tutorial
-permalink: /Tutorial/
----
 
 
 Robot

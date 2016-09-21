@@ -1,7 +1,3 @@
----
-title: MicroWave Sensor SKU: SEN0192
-permalink: /MicroWave_Sensor_SKU:_SEN0192/
----
 
 ![Microwave Sensor](image/SEN0192.jpg "wikilink")
 

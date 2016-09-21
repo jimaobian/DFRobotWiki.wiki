@@ -1,7 +1,3 @@
----
-title: Force Sensitive Resistor 0.5" (SKU:SEN0047)
-permalink: /Force_Sensitive_Resistor_0.5"_(SKU:SEN0047)/
----
 
 ![Force Sensitive Resistor 0.5" (SKU:SEN0047)](image/Force_Sensitive_Resistor.jpg "wikilink")
 

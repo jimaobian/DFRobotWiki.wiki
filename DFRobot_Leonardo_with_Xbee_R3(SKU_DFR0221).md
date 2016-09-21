@@ -1,7 +1,3 @@
----
-title: DFRobot Leonardo with Xbee R3(SKU:DFR0221)
-permalink: /DFRobot_Leonardo_with_Xbee_R3(SKU:DFR0221)/
----
 
 Introduction
 ------------

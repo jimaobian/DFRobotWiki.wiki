@@ -1,7 +1,3 @@
----
-title: Arduino Nano 328 (SKU: DFR0010)
-permalink: /Arduino_Nano_328_(SKU:_DFR0010)/
----
 
 
 Introduction

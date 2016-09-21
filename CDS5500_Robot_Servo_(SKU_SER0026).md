@@ -1,7 +1,3 @@
----
-title: CDS5500 Robot Servo (SKU:SER0026)
-permalink: /CDS5500_Robot_Servo_(SKU:SER0026)/
----
 
 ![CDS55xx Robot Servo](image/SER26-3_version.jpg "wikilink")
 

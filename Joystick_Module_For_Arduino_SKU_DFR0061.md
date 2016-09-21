@@ -1,7 +1,3 @@
----
-title: Joystick Module For Arduino SKU:DFR0061
-permalink: /Joystick_Module_For_Arduino_SKU:DFR0061/
----
 
 ![Joystick Module For Arduino](image/DFR0061_Pic.JPG "wikilink")
 

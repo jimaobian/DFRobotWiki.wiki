@@ -1,7 +1,3 @@
----
-title: DFRduino Player V2 (SKU: TOY0008)
-permalink: /DFRduino_Player_V2_(SKU:_TOY0008)/
----
 
 ![ DFRduino Player module](image/TOY0008_OVERVIEW45.png "wikilink")
 

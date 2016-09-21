@@ -1,7 +1,3 @@
----
-title: Analog Sound Sensor SKU: DFR0034
-permalink: /Analog_Sound_Sensor_SKU:_DFR0034/
----
 
 ![Analog Sound Sensor SKU:DFR0034](image/DFR0034.JPG "wikilink")
 

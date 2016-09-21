@@ -1,7 +1,3 @@
----
-title: DHT22 Temperature and humidity module SKU:SEN0137
-permalink: /DHT22_Temperature_and_humidity_module_SKU:SEN0137/
----
 
 ![DHT22 Temperature and humidity module SKU:SEN0137](image/DHT22_PIC.jpg "wikilink")
 

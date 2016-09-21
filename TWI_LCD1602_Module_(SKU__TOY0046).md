@@ -1,7 +1,3 @@
----
-title: I2C TWI LCD1602 Module (SKU: TOY0046)
-permalink: /I2C/TWI_LCD1602_Module_(SKU:_TOY0046)/
----
 
 Introduction
 ------------

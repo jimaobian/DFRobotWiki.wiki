@@ -1,7 +1,3 @@
----
-title: DFRobot Ambient Light Sensor SKU:DFR0026
-permalink: /DFRobot_Ambient_Light_Sensor_SKU:DFR0026/
----
 
 ![Ambient Light Sensor V2 SKU:DFR0026](image/DFR0026.JPG "wikilink")
 

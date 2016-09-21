@@ -1,7 +1,3 @@
----
-title: Bluno SKU:DFR0267
-permalink: /Bluno_SKU:DFR0267/
----
 
 ![ Bluno_DFR0267](image/BLUNO_side.JPG "wikilink")
 

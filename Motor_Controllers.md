@@ -1,7 +1,3 @@
----
-title: Motor Controllers
-permalink: /Motor_Controllers/
----
 
 -   [Arduino Motor Shield (L293) (SKU: DRI0001)](Arduino_Motor_Shield_(L293)_(SKU__DRI0001) "wikilink")
 -   [MD1.3 2A Dual Motor Controller (SKU: DRI0002)](MD1.3_2A_Dual_Motor_Controller_(SKU__DRI0002) "wikilink")

@@ -1,7 +1,3 @@
----
-title: SKU:TEL0089 SIM800H GPRS Shield V1.0 Module backUp
-permalink: /SKU:TEL0089_SIM800H_GPRS_Shield_V1.0_Module_backUp/
----
 
 ![SIM800H GPRS Shield](image/TEL0089_frontpage.jpg "wikilink")
 

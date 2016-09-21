@@ -1,7 +1,3 @@
----
-title: WiFi Bee V1.0 (SKU:TEL0067)
-permalink: /WiFi_Bee_V1.0_(SKU:TEL0067)/
----
 
 ![WiFi Bee V1.0 (SKU:TEL0067)](image/IGP9860.jpg "wikilink")
 

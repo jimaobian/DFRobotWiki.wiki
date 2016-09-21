@@ -1,7 +1,3 @@
----
-title: Veyron 2x25A Brush DC Motor Driver SKU: DRI0021
-permalink: /Veyron_2x25A_Brush_DC_Motor_Driver_SKU:_DRI0021/
----
 
 ![right](image/veyron_2x25a_brush_decelaration_motor_drive.jpg "wikilink")
 

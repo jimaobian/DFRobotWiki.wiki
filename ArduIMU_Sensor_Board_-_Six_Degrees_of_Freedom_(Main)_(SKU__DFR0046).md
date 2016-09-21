@@ -1,7 +1,3 @@
----
-title: ArduIMU Sensor Board - Six Degrees of Freedom (Main) (SKU: DFR0046)
-permalink: /ArduIMU_Sensor_Board_-_Six_Degrees_of_Freedom_(Main)_(SKU:_DFR0046)/
----
 
 
 Introduction

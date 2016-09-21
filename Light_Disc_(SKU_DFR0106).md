@@ -1,7 +1,3 @@
----
-title: Light Disc (SKU:DFR0106)
-permalink: /Light_Disc_(SKU:DFR0106)/
----
 
 ![](image/Light_disc_version_1.JPG "wikilink")
 

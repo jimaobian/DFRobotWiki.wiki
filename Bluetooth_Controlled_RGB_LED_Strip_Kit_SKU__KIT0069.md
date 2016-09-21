@@ -1,7 +1,3 @@
----
-title: Bluetooth Controlled RGB LED Strip Kit SKU: KIT0069
-permalink: /Bluetooth_Controlled_RGB_LED_Strip_Kit_SKU:_KIT0069/
----
 
 
 Introduction

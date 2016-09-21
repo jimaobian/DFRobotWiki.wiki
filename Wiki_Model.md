@@ -1,7 +1,3 @@
----
-title: Wiki Model
-permalink: /Wiki_Model/
----
 
 **Introduction**
 ----------------

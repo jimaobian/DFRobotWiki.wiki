@@ -1,7 +1,3 @@
----
-title: USB Host Shield for Arduino (SKU:DFR0138)
-permalink: /USB_Host_Shield_for_Arduino_(SKU:DFR0138)/
----
 
 ![](image/DFR0138.jpg "wikilink")
 

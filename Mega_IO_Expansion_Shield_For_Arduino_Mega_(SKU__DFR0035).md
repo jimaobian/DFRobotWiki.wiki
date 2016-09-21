@@ -1,7 +1,3 @@
----
-title: Mega IO Expansion Shield For Arduino Mega (SKU: DFR0035)
-permalink: /Mega_IO_Expansion_Shield_For_Arduino_Mega_(SKU:_DFR0035)/
----
 
 ***DISCONTINUED***
 ------------------

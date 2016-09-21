@@ -1,7 +1,3 @@
----
-title: LCD Keypad Shield V2.0 SKU: DFR0374
-permalink: /LCD_Keypad_Shield_V2.0_SKU:_DFR0374/
----
 
 ![](image/DFR0374.jpg "wikilink")
 

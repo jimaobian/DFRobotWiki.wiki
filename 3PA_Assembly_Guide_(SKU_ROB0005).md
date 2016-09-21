@@ -1,7 +1,3 @@
----
-title: 3PA Assembly Guide (SKU:ROB0005)
-permalink: /3PA_Assembly_Guide_(SKU:ROB0005)/
----
 
 
 Assembly guide

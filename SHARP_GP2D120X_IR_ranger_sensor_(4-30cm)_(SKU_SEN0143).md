@@ -1,7 +1,3 @@
----
-title: SHARP GP2D120X IR ranger sensor (4-30cm) (SKU:SEN0143)
-permalink: /SHARP_GP2D120X_IR_ranger_sensor_(4-30cm)_(SKU:SEN0143)/
----
 
 ![Sharp GP2D120X](image/sen0143.jpg "wikilink")
 

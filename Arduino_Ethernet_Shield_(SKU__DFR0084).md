@@ -1,7 +1,3 @@
----
-title: Arduino Ethernet Shield (SKU: DFR0084)
-permalink: /Arduino_Ethernet_Shield_(SKU:_DFR0084)/
----
 
 ![Arduino Ethernet Shield (SKU: DFR0084)](image/Arduino_Ethernet_Shield.jpg "wikilink")
 

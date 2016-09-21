@@ -1,7 +1,3 @@
----
-title: RLY-8-RS485 8 Relay Controller SKU:DFR0290
-permalink: /RLY-8-RS485_8_Relay_Controller_SKU:DFR0290/
----
 
 ![RLY-8-RS485 8 Relay Controller](image/DFR0290.jpg "wikilink")
 

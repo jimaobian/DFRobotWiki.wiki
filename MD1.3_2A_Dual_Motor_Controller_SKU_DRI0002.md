@@ -1,7 +1,3 @@
----
-title: MD1.3 2A Dual Motor Controller SKU DRI0002
-permalink: /MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002/
----
 
 ![MD1.3 2A Dual Motor Controller (SKU: DRI0002)](image/IGP59861_new.jpg "wikilink")
 

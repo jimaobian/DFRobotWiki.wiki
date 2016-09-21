@@ -1,7 +1,3 @@
----
-title: Analog ORP Meter(SKU:SEN0165)
-permalink: /Analog_ORP_Meter(SKU:SEN0165)/
----
 
 **Introduction**
 ----------------

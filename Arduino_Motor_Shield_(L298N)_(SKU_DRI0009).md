@@ -1,7 +1,3 @@
----
-title: Arduino Motor Shield (L298N) (SKU:DRI0009)
-permalink: /Arduino_Motor_Shield_(L298N)_(SKU:DRI0009)/
----
 
 
 Introduction

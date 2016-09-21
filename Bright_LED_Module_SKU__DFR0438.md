@@ -1,7 +1,3 @@
----
-title: Bright LED Module SKU: DFR0438
-permalink: /Bright_LED_Module_SKU:_DFR0438/
----
 
 ![Bright LED Module SKU: DFR0438](image/DFR0438.jpg "wikilink")
 

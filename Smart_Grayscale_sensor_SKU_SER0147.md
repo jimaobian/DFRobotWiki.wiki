@@ -1,7 +1,3 @@
----
-title: Smart Grayscale sensor SKU:SER0147
-permalink: /Smart_Grayscale_sensor_SKU:SER0147/
----
 
 ![WiFi Bee V1.0 (SKU:TEL0067)](image/Smar_frayscale_sensor.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFRduino Ethernet Shield
-permalink: /DFRduino_Ethernet_Shield/
----
 
 ![FRduino Ethernet Shield V1.0 SKU:DFR0272](image/DSCF6250.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFRobot Digital Vibration Sensor V2 SKU:DFR0027
-permalink: /DFRobot_Digital_Vibration_Sensor_V2_SKU:DFR0027/
----
 
 ![Digital Vibration Sensor V2](image/DFR0027.JPG "wikilink")
 

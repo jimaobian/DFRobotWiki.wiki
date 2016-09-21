@@ -1,7 +1,3 @@
----
-title: Cherokey 4WD Mobile Platform (SKU:ROB0102)
-permalink: /Cherokey_4WD_Mobile_Platform_(SKU:ROB0102)/
----
 
 ![Cherokey 4WD mobile platform](image/Rob0102hole.jpg "wikilink")
 

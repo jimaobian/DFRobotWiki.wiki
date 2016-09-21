@@ -1,7 +1,3 @@
----
-title: Fan Module DFR0332
-permalink: /Fan_Module_DFR0332/
----
 
 ![right](image/DFR0332.jpg "wikilink")
 

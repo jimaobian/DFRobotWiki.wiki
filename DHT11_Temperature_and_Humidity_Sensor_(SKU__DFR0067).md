@@ -1,7 +1,3 @@
----
-title: DHT11 Temperature and Humidity Sensor (SKU: DFR0067)
-permalink: /DHT11_Temperature_and_Humidity_Sensor_(SKU:_DFR0067)/
----
 
 ![DHT11 Temperature and Humidity Sensor](image/Temperature_and_Humidity_Sensor.jpg "wikilink")
 

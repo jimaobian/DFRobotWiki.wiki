@@ -1,7 +1,3 @@
----
-title: GMR Board(SKU:DFR0271)
-permalink: /GMR_Board(SKU:DFR0271)/
----
 
 
 Introduction

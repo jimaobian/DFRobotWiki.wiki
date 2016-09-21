@@ -1,7 +1,3 @@
----
-title: 2A Motor Shield For Arduino Twin) (SKU:DRI0017)
-permalink: /2A_Motor_Shield_For_Arduino_Twin)_(SKU:DRI0017)/
----
 
 ![2A Motor Shield For Arduino Twin](image/DSC1257.jpg "wikilink")
 

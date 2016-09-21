@@ -1,7 +1,3 @@
----
-title: RS485 Sensor Node V1.0 (SKU:DFR0233)
-permalink: /RS485_Sensor_Node_V1.0_(SKU:DFR0233)/
----
 
 ![RS485 Sensor Node V1.0](image/DFR0233_Pic.jpg "wikilink")
 

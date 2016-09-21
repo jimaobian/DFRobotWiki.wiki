@@ -1,7 +1,3 @@
----
-title: Gravity: Vibration Module SKU: DFR0440
-permalink: /Gravity:_Vibration_Module_SKU:_DFR0440/
----
 
 ![The Micro Vibration Module](image/Vibration_Module.jpg "wikilink")
 

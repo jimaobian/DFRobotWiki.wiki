@@ -1,7 +1,3 @@
----
-title: KIT Series
-permalink: /KIT_Series/
----
 
 -   [Sumo Robot Kit (SKU:KIT0045)](Sumo_Robot_Kit_(SKU_KIT0045) "wikilink")
 -   [Two Wheels Self-balance Robot Kit (SKU:KIT0040)](Two_Wheels_Self-balance_Robot_Kit_(SKU_KIT0040) "wikilink")

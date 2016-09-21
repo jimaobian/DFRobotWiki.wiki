@@ -1,7 +1,3 @@
----
-title: Freematics OBD-II Emulator MK2 SKU:TEL0099
-permalink: /Freematics_OBD-II_Emulator_MK2_SKU:TEL0099/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: HCR-Mobile robot platform (SKU:ROB00021)
-permalink: /HCR-Mobile_robot_platform_(SKU:ROB00021)/
----
 
 
 Introduction

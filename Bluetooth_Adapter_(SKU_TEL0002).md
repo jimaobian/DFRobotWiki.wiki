@@ -1,7 +1,3 @@
----
-title: Bluetooth Adapter (SKU:TEL0002)
-permalink: /Bluetooth_Adapter_(SKU:TEL0002)/
----
 
 ![Bluetooth Adapter (SKU:TEL0002)](image/Bluetooth_Adapter.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: MiniQ Discovery Kit SKU:KIT0071
-permalink: /MiniQ_Discovery_Kit_SKU:KIT0071/
----
 
 ![MiniQ Discovery Kit](image/KIT0071Pic.jpg "wikilink")
 

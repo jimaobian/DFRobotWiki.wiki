@@ -1,7 +1,3 @@
----
-title: MediaWiki:Sidebar
-permalink: /MediaWiki:Sidebar/
----
 
 -   navigation
 

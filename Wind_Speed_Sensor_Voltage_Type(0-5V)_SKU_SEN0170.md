@@ -1,7 +1,3 @@
----
-title: Wind Speed Sensor Voltage Type(0-5V) SKU:SEN0170
-permalink: /Wind_Speed_Sensor_Voltage_Type(0-5V)_SKU:SEN0170/
----
 
 ![right](image/SEN0170_windspeedmeter_800x800.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFR15 Metal Gear Servo (15kg) (SKU:SER0019)
-permalink: /DFR15_Metal_Gear_Servo_(15kg)_(SKU:SER0019)/
----
 
 Introduction
 ------------

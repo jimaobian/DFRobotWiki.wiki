@@ -1,7 +1,3 @@
----
-title: Multi USB RS232 RS485 TTL Converter (SKU:TEL0070)
-permalink: /Multi_USB/RS232/RS485/TTL_Converter_(SKU:TEL0070)/
----
 
 ![Multiplexer (SKU:TEL0070)](image/DSC1047.jpg "wikilink")
 

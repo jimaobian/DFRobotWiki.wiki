@@ -1,7 +1,3 @@
----
-title: 8*8 Matrix SKU:DFR0240
-permalink: /8*8_Matrix_SKU:DFR0240/
----
 
 ![8\*8 Matrix](image/DFR0240pic.jpg "wikilink") ![Displays a volution](image/8x8led_circle.gif "wikilink")
 

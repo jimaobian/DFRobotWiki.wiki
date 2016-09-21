@@ -1,7 +1,3 @@
----
-title: APC220 Radio Data Module(SKU:TEL0005)
-permalink: /APC220_Radio_Data_Module(SKU:TEL0005)/
----
 
 ![ APC220 Radio Data Module(SKU:TEL0005)](image/APC220_thumb.png "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Heart Rate Monitor Sensor SKU: SEN0213
-permalink: /Heart_Rate_Monitor_Sensor_SKU:_SEN0213/
----
 
 ![Heart Rate Monitor Sensor SKU: SEN0213](image/heart_rate_SEN0213.JPG "wikilink")
 

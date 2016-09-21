@@ -1,7 +1,3 @@
----
-title: Audio Analyzer v2 SKU:DFR0126
-permalink: /Audio_Analyzer_v2_SKU:DFR0126/
----
 
 ![300px|thumb|right|Audio Analyzer](image/ "wikilink")
 

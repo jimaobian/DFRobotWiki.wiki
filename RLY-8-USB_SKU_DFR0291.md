@@ -1,7 +1,3 @@
----
-title: RLY-8-USB SKU:DFR0291
-permalink: /RLY-8-USB_SKU:DFR0291/
----
 
 Introduction
 ============

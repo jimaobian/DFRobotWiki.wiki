@@ -1,7 +1,3 @@
----
-title: Flame sensor SKU: DFR0076
-permalink: /Flame_sensor_SKU:_DFR0076/
----
 
 ![Flame sensor V2](image/Flame_sensor_v2.jpg "wikilink")
 

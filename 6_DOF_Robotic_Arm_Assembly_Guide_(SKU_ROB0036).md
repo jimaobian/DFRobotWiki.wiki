@@ -1,7 +1,3 @@
----
-title: 6 DOF Robotic Arm Assembly Guide (SKU:ROB0036)
-permalink: /6_DOF_Robotic_Arm_Assembly_Guide_(SKU:ROB0036)/
----
 
 ![center](image/ROB0036_PIC01.jpg "wikilink")
 ![center](image/ROB0036_PIC02.jpg "wikilink")

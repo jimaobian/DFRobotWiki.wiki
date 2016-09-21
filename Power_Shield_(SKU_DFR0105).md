@@ -1,7 +1,3 @@
----
-title: Power Shield (SKU:DFR0105)
-permalink: /Power_Shield_(SKU:DFR0105)/
----
 
 ![right](image/1.jpg "wikilink")
 

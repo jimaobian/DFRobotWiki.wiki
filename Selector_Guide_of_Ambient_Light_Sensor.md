@@ -1,7 +1,3 @@
----
-title: Selector Guide of Ambient Light Sensor
-permalink: /Selector_Guide_of_Ambient_Light_Sensor/
----
 
 
 Selector Guide

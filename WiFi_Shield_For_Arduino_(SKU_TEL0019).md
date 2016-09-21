@@ -1,7 +1,3 @@
----
-title: WiFi Shield For Arduino (SKU:TEL0019)
-permalink: /WiFi_Shield_For_Arduino_(SKU:TEL0019)/
----
 
 ![](image/TEL0019.jpg "wikilink")
 

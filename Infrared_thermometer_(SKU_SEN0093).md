@@ -1,7 +1,3 @@
----
-title: Infrared thermometer (SKU:SEN0093)
-permalink: /Infrared_thermometer_(SKU:SEN0093)/
----
 
 ![](image/DSCF6456.JPG "wikilink")
 Introduction

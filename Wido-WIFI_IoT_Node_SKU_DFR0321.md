@@ -1,7 +1,3 @@
----
-title: Wido-WIFI IoT Node SKU:DFR0321
-permalink: /Wido-WIFI_IoT_Node_SKU:DFR0321/
----
 
 ![right](image/DFR0321.jpg "wikilink")
 

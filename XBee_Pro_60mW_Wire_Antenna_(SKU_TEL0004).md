@@ -1,7 +1,3 @@
----
-title: XBee Pro 60mW Wire Antenna (SKU:TEL0004)
-permalink: /XBee_Pro_60mW_Wire_Antenna_(SKU:TEL0004)/
----
 
 ![XBee Pro 60mW Wire Antenna (SKU:TEL0004)](image/XBee_Pro_60mW_Wire_Antenna.jpg "wikilink")
 

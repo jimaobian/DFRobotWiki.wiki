@@ -1,7 +1,3 @@
----
-title: Wireless Power (SKU:DFR0362)
-permalink: /Wireless_Power_(SKU:DFR0362)/
----
 
 ![Wireless Power (SKU:DFR0362)](image/EN_DSC5306.JPG "wikilink")
 

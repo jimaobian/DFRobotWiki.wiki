@@ -1,7 +1,3 @@
----
-title: Micro DC Motor with Encoder-SJ02 SKU: FIT0458
-permalink: /Micro_DC_Motor_with_Encoder-SJ02_SKU:_FIT0458/
----
 
 ![Editing Micro DC Motor with Encoder-SJ02 SKU: FIT0458](image/W4A9921.JPG "wikilink")
 

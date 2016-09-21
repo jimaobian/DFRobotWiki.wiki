@@ -1,7 +1,3 @@
----
-title: Sharp GP2Y1010AU
-permalink: /Sharp_GP2Y1010AU/
----
 
 ### Introduction
 

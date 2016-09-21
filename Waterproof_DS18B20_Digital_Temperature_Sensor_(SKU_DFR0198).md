@@ -1,7 +1,3 @@
----
-title: Waterproof DS18B20 Digital Temperature Sensor (SKU:DFR0198)
-permalink: /Waterproof_DS18B20_Digital_Temperature_Sensor_(SKU:DFR0198)/
----
 
 Introduction
 ------------

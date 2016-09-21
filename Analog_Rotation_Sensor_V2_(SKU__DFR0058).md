@@ -1,7 +1,3 @@
----
-title: Analog Rotation Sensor V2 (SKU: DFR0058)
-permalink: /Analog_Rotation_Sensor_V2_(SKU:_DFR0058)/
----
 
 ![Analog Rotation Sensor V2 (SKU: DFR0058)](image/DFR0058.jpg "wikilink")
 

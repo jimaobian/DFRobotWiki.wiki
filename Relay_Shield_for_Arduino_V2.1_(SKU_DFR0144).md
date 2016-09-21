@@ -1,7 +1,3 @@
----
-title: Relay Shield for Arduino V2.1 (SKU:DFR0144)
-permalink: /Relay_Shield_for_Arduino_V2.1_(SKU:DFR0144)/
----
 
 ![Relay Shield for Arduino V2.1](image/DFR0144_pic.jpg "wikilink")
 

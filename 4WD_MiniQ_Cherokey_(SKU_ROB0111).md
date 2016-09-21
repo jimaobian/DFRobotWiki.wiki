@@ -1,7 +1,3 @@
----
-title: 4WD MiniQ Cherokey (SKU:ROB0111)
-permalink: /4WD_MiniQ_Cherokey_(SKU:ROB0111)/
----
 
 ![4WD MiniQ Cherokey (SKU:ROB0111)](image/ROB0111.jpg "wikilink")
 

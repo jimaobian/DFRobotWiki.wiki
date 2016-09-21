@@ -1,7 +1,3 @@
----
-title: LED Lesson
-permalink: /LED_Lesson/
----
 
 Introduction
 ------------

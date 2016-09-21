@@ -1,7 +1,3 @@
----
-title: RS-232 to RS-485 Converter (SKU:TEL0038)
-permalink: /RS-232_to_RS-485_Converter_(SKU:TEL0038)/
----
 
 ![](image/TElL0038.jpg "wikilink")
 

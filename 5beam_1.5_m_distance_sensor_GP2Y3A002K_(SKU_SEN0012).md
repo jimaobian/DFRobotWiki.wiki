@@ -1,7 +1,3 @@
----
-title: 5beam 1.5 m distance sensor GP2Y3A002K (SKU:SEN0012)
-permalink: /5beam_1.5_m_distance_sensor_GP2Y3A002K_(SKU:SEN0012)/
----
 
 ![5beam 1.5 m distance sensor GP2Y3A002K (SKU:SEN0012)](image/SEN0012.jpg "wikilink")
 

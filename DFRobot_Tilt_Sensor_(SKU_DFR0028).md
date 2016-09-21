@@ -1,7 +1,3 @@
----
-title: DFRobot Tilt Sensor (SKU:DFR0028)
-permalink: /DFRobot_Tilt_Sensor_(SKU:DFR0028)/
----
 
 Introduction
 ------------

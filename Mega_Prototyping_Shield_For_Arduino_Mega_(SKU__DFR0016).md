@@ -1,7 +1,3 @@
----
-title: Mega Prototyping Shield For Arduino Mega (SKU: DFR0016)
-permalink: /Mega_Prototyping_Shield_For_Arduino_Mega_(SKU:_DFR0016)/
----
 
 
 Introduction

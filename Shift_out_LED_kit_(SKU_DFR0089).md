@@ -1,7 +1,3 @@
----
-title: Shift out LED kit (SKU:DFR0089)
-permalink: /Shift_out_LED_kit_(SKU:DFR0089)/
----
 
 Introduction
 ------------

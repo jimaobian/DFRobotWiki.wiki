@@ -1,7 +1,3 @@
----
-title: RS485 Shield
-permalink: /RS485_Shield/
----
 
 ![RS485 Shield V1.0](image/DSC1058.JPG "wikilink")
 

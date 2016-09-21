@@ -1,7 +1,3 @@
----
-title: DFrduino FIO (SKU: DFR0069)
-permalink: /DFrduino_FIO_(SKU:_DFR0069)/
----
 
 ![DFrduino FIO (SKU: DFR0069)](image/DFrduino_FIO.jpg "wikilink")
 

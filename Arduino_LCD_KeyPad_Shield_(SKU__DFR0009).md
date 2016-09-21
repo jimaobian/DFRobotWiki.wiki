@@ -1,7 +1,3 @@
----
-title: Arduino LCD KeyPad Shield (SKU: DFR0009)
-permalink: /Arduino_LCD_KeyPad_Shield_(SKU:_DFR0009)/
----
 
 Introduction
 ------------

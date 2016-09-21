@@ -1,7 +1,3 @@
----
-title: Metal ball casters (SKU:FIT0007)
-permalink: /Metal_ball_casters_(SKU:FIT0007)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: Sharp GP2Y0A21 Distance Sensor (10-80cm) (SKU:SEN0014)
-permalink: /Sharp_GP2Y0A21_Distance_Sensor_(10-80cm)_(SKU:SEN0014)/
----
 
 ![Sharp GP2y0a21 IR Ranger Sensor (SKU:SEN0014)](image/Sharp_GP2D12_IR_Ranger_Sensor_1.png "wikilink")
 

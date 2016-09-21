@@ -1,7 +1,3 @@
----
-title: PH meter temperature compensation
-permalink: /PH_meter_temperature_compensation/
----
 
 Since there is no temperature sensor in the PH meter KIT, this temperature compensation is just a **theoretical formula**.
 It hasn't been verified by the specialized equipment.

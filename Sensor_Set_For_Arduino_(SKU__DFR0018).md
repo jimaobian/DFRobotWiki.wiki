@@ -1,7 +1,3 @@
----
-title: Sensor Set For Arduino (SKU: DFR0018)
-permalink: /Sensor_Set_For_Arduino_(SKU:_DFR0018)/
----
 
 Overview
 --------

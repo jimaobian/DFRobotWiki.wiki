@@ -1,7 +1,3 @@
----
-title: Analog Rotation Sensor V1 (SKU: DFR0054)
-permalink: /Analog_Rotation_Sensor_V1_(SKU:_DFR0054)/
----
 
 Introduction
 ------------

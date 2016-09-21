@@ -1,7 +1,3 @@
----
-title: Sealed Membrane 4*4 button pad with sticker (SKU:FIT0129)
-permalink: /Sealed_Membrane_4*4_button_pad_with_sticker_(SKU:FIT0129)/
----
 
 ![](image/FIT0129.jpg "wikilink")
 

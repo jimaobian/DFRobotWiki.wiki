@@ -1,7 +1,3 @@
----
-title: NFC Module for Arduino (SKU:DFR0231)
-permalink: /NFC_Module_for_Arduino_(SKU:DFR0231)/
----
 
 ![NFC Module for Arduino](image/IGP9864.jpg "wikilink")
 

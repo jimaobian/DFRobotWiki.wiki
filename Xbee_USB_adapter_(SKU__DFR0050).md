@@ -1,7 +1,3 @@
----
-title: Xbee USB adapter (SKU: DFR0050)
-permalink: /Xbee_USB_adapter_(SKU:_DFR0050)/
----
 
 Introduction
 ------------

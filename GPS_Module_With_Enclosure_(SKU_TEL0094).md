@@ -1,7 +1,3 @@
----
-title: GPS Module With Enclosure (SKU:TEL0094)
-permalink: /GPS_Module_With_Enclosure_(SKU:TEL0094)/
----
 
 ![](image/TEL0094_GPS_front.png "wikilink")
 

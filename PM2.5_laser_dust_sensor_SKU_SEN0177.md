@@ -1,7 +1,3 @@
----
-title: PM2.5 laser dust sensor SKU:SEN0177
-permalink: /PM2.5_laser_dust_sensor_SKU:SEN0177/
----
 
 ![ pm2.5 laser dust Sensor](image/SEN0177_pic.jpg "wikilink")
 

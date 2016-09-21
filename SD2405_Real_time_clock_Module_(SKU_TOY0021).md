@@ -1,7 +1,3 @@
----
-title: SD2405 Real time clock Module (SKU:TOY0021)
-permalink: /SD2405_Real_time_clock_Module_(SKU:TOY0021)/
----
 
 ![](image/RTC_SD2405_Picture.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: CAN-BUS Shield V1.0 (SKU:DFR0269)
-permalink: /CAN-BUS_Shield_V1.0_(SKU:DFR0269)/
----
 
 
 Module is introduced

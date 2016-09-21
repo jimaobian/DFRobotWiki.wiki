@@ -1,7 +1,3 @@
----
-title: Bluno Nano SKU:DFR0296
-permalink: /Bluno_Nano_SKU:DFR0296/
----
 
 ![ Bluno Nano_DFR0296](image/BLUNO_Nano_side.JPG "wikilink")
 

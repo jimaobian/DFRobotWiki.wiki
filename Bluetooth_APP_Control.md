@@ -1,7 +1,3 @@
----
-title: Bluetooth APP Control
-permalink: /Bluetooth_APP_Control/
----
 
 As the robot has been enabled to perform the basic tasks, we now upgrade it with one more feature, namely, control the robot from your cellphone via Bluetooth. Also, you can add more cool lighting effects to your robot. Combined with our new APP, I believe you will love it so much. At the same time, we also have been optimized code for Bluetooth control, that will more convenient for you to use it.
 == '''Preparation ''' ==

@@ -1,7 +1,3 @@
----
-title: 6 Dof Shield (DFR0209)
-permalink: /6_Dof_Shield_(DFR0209)/
----
 
 Introduction
 ------------

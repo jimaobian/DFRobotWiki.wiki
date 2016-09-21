@@ -1,7 +1,3 @@
----
-title: GPS GPRS GSM Module V2.0 (SKU:TEL0051)
-permalink: /GPS/GPRS/GSM_Module_V2.0_(SKU:TEL0051)/
----
 
 Introduction
 ------------

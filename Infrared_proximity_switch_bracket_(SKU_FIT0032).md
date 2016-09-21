@@ -1,7 +1,3 @@
----
-title: Infrared proximity switch bracket (SKU:FIT0032)
-permalink: /Infrared_proximity_switch_bracket_(SKU:FIT0032)/
----
 
 Introduction
 ------------

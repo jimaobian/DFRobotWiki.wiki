@@ -1,7 +1,3 @@
----
-title: DFRduino Player module(.NET Gadgeteer Compatible) (SKU:TOY0008)
-permalink: /DFRduino_Player_module(.NET_Gadgeteer_Compatible)_(SKU:TOY0008)/
----
 
 ![ DFRduino Player module](image/TOY0018pic.jpg "wikilink")
 

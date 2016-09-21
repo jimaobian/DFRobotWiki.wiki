@@ -1,7 +1,3 @@
----
-title: A short U-bracket (SKU:FIT0039)
-permalink: /A_short_U-bracket_(SKU:FIT0039)/
----
 
 ![A short U-bracket (SKU:FIT0039)](image/short_U-bracket.jpg "wikilink")
 

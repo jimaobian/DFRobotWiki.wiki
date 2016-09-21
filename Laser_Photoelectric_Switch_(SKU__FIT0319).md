@@ -1,7 +1,3 @@
----
-title: Laser Photoelectric Switch (SKU: FIT0319)
-permalink: /Laser_Photoelectric_Switch_(SKU:_FIT0319)/
----
 
 ![Laser Photoelectric Switch (SKU:FIT0319)](image/Laser_Photoelectric_Switch.jpg "wikilink")
 

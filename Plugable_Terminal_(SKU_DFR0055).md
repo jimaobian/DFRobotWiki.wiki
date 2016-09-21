@@ -1,7 +1,3 @@
----
-title: Plugable Terminal (SKU:DFR0055)
-permalink: /Plugable_Terminal_(SKU:DFR0055)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: WiiChuck Adapter (SKU: DFR0062)
-permalink: /WiiChuck_Adapter_(SKU:_DFR0062)/
----
 
 
 Introduction

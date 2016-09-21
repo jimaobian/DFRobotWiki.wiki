@@ -1,7 +1,3 @@
----
-title: Digital RGB LED SKU: FIT0401
-permalink: /Digital_RGB_LED_SKU:_FIT0401/
----
 
 ![Digital RGB LED(SKU: FIT0401)](image/FIT0401_Digitial_RGB_LED.jpg "wikilink")
 

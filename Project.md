@@ -1,7 +1,3 @@
----
-title: Project
-permalink: /Project/
----
 
 -   [Scott's A4WD Mobile Robot Project](http://www.scottmetoyer.com/archives/dfrobot-4wd-arduino-mobile-platform)
 -   [Jose's A4WD Mobile Robot using Wii and Arduino](http://www.eletronlivre.com.br/2010/08/robo-explorador-4x4-com-program-me.html)

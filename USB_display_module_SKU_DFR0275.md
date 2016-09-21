@@ -1,7 +1,3 @@
----
-title: USB display module SKU:DFR0275
-permalink: /USB_display_module_SKU:DFR0275/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: Wireless Charging Module（SKU:0363）
-permalink: /Wireless_Charging_Module（SKU:0363）/
----
 
 Introduction
 ------------

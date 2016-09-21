@@ -1,7 +1,3 @@
----
-title: DIGITAL IR Transmitter Module (SKU:DFR0095)
-permalink: /DIGITAL_IR_Transmitter_Module_(SKU:DFR0095)/
----
 
 
 Introduction

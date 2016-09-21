@@ -1,7 +1,3 @@
----
-title: Non-contact Liquid Level Sensor XKC-Y25-T12V SKU: SEN0204
-permalink: /Non-contact_Liquid_Level_Sensor_XKC-Y25-T12V_SKU:_SEN0204/
----
 
 ![Non-contact Liquid Level Sensor SKU: SEN0204](image/SEN0204.jpg "wikilink")
 

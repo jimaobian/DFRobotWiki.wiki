@@ -1,7 +1,3 @@
----
-title: WIFI Shield V3 PCB Antenna SKU:TEL0078
-permalink: /WIFI_Shield_V3_PCB_Antenna_SKU:TEL0078/
----
 
 ![](image/TEL0078_WIFI_SHIELD_V3_PHOTO.jpg "wikilink")
 

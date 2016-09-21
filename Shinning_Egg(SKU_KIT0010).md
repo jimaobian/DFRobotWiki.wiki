@@ -1,7 +1,3 @@
----
-title: Shinning Egg(SKU:KIT0010)
-permalink: /Shinning_Egg(SKU:KIT0010)/
----
 
 ![The Egg Family](image/EggFam.jpg "wikilink")
 

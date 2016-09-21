@@ -1,7 +1,3 @@
----
-title: DFRduino Duemilanove 328 (SKU:DFR0001)
-permalink: /DFRduino_Duemilanove_328_(SKU:DFR0001)/
----
 
 ***DISCONTINUED***
 ------------------

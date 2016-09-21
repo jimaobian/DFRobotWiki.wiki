@@ -1,7 +1,3 @@
----
-title: IR Remote Control Lesson
-permalink: /IR_Remote_Control_Lesson/
----
 
 
 Introduction

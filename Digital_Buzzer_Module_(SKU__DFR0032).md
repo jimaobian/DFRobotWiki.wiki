@@ -1,7 +1,3 @@
----
-title: Digital Buzzer Module (SKU: DFR0032)
-permalink: /Digital_Buzzer_Module_(SKU:_DFR0032)/
----
 
 ![Digital Buzzer Module V2](image/DFR0032_new.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: SI7021 Temperature and humidity sensor SKU:TOY0054
-permalink: /SI7021_Temperature_and_humidity_sensor_SKU:TOY0054/
----
 
 ![right](image/Si702.jpg "wikilink")
 

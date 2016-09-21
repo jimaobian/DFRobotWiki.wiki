@@ -1,7 +1,3 @@
----
-title: Beetle SKU:DFR0282
-permalink: /Beetle_SKU:DFR0282/
----
 
 ![Beetle](image/Beetle_face45_pic.png "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: RLY-8-POE Relay Controller DFR0289
-permalink: /RLY-8-POE_Relay_Controller_DFR0289/
----
 
 ![RLY-8-POE Relay Controller](image/Relay-8-POE.jpg "wikilink")
 

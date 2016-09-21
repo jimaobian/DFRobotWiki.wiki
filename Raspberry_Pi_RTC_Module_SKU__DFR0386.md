@@ -1,7 +1,3 @@
----
-title: Raspberry Pi RTC Module SKU: DFR0386
-permalink: /Raspberry_Pi_RTC_Module_SKU:_DFR0386/
----
 
 Introduction
 ------------

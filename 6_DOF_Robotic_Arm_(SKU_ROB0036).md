@@ -1,7 +1,3 @@
----
-title: 6 DOF Robotic Arm (SKU:ROB0036)
-permalink: /6_DOF_Robotic_Arm_(SKU:ROB0036)/
----
 
 Introduction
 ------------

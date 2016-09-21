@@ -1,7 +1,3 @@
----
-title: Shields
-permalink: /Shields/
----
 
 -   [Ethernet Shield For Arudino (SKU:DFR0006)](Ethernet_Shield_For_Arudino_(SKU_DFR0006) "wikilink")
 -   [Arduino Input Shield (SKU: DFR0008)](Arduino_Input_Shield_(SKU__DFR0008) "wikilink")

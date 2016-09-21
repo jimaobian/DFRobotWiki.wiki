@@ -1,7 +1,3 @@
----
-title: XBee 1mW Wire Antenna (SKU:TEL0014)
-permalink: /XBee_1mW_Wire_Antenna_(SKU:TEL0014)/
----
 
 
 Introduction

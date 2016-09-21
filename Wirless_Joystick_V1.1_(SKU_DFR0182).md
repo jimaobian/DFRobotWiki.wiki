@@ -1,7 +1,3 @@
----
-title: Wirless Joystick V1.1 (SKU:DFR0182)
-permalink: /Wirless_Joystick_V1.1_(SKU:DFR0182)/
----
 
 ![Wireless Joystick V1.1](image/ArduJoy.jpg "wikilink")
 

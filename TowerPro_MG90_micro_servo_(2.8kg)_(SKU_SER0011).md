@@ -1,7 +1,3 @@
----
-title: TowerPro MG90 micro servo (2.8kg) (SKU:SER0011)
-permalink: /TowerPro_MG90_micro_servo_(2.8kg)_(SKU:SER0011)/
----
 
 Introduction
 ------------

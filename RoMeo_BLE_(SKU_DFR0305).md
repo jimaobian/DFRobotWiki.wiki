@@ -1,7 +1,3 @@
----
-title: RoMeo BLE (SKU:DFR0305)
-permalink: /RoMeo_BLE_(SKU:DFR0305)/
----
 
 ![RoMeo BLE (SKU:DFR0305)](image/RoMeo_BLE_sample_(SKU-DFR0305).jpg "wikilink")
 

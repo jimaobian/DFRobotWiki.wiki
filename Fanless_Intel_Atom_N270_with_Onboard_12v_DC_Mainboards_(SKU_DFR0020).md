@@ -1,7 +1,3 @@
----
-title: Fanless Intel Atom N270 with Onboard 12v DC Mainboards (SKU:DFR0020)
-permalink: /Fanless_Intel_Atom_N270_with_Onboard_12v_DC_Mainboards_(SKU:DFR0020)/
----
 
 
 Introduction

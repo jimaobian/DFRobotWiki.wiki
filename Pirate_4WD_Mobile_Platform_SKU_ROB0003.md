@@ -1,7 +1,3 @@
----
-title: Pirate 4WD Mobile Platform SKU:ROB0003
-permalink: /Pirate_4WD_Mobile_Platform_SKU:ROB0003/
----
 
 Function Introduction
 ---------------------

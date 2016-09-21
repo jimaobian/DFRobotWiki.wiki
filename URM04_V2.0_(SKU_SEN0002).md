@@ -1,7 +1,3 @@
----
-title: URM04 V2.0 (SKU:SEN0002)
-permalink: /URM04_V2.0_(SKU:SEN0002)/
----
 
 ![URM04 V2.0](image/URM04_V2.0.png "wikilink") ![Figure 1: URM04 Beam Width 60 degree](image/URM04_V2.0_1.png "wikilink")
 

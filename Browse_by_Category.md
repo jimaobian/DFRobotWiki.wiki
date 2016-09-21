@@ -1,7 +1,3 @@
----
-title: Browse by Category
-permalink: /Browse_by_Category/
----
 
 <!--Landingpage's Table-->
 {|border="0" cellspacing="0" align="left" cellpadding="5" width="100%"

@@ -1,7 +1,3 @@
----
-title: Conductive Thread - 234 34 4ply (SKU:SEN0058)
-permalink: /Conductive_Thread_-_234/34_4ply_(SKU:SEN0058)/
----
 
 ![Conductive Thread - 234/34 4ply (SKU:SEN0058)](image/Conductive_Thread_SEN0058.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFR0057 flash uploader
-permalink: /DFR0057_flash_uploader/
----
 
 Introduction
 ------------

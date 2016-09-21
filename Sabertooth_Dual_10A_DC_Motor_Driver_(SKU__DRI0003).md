@@ -1,7 +1,3 @@
----
-title: Sabertooth Dual 10A DC Motor Driver (SKU: DRI0003)
-permalink: /Sabertooth_Dual_10A_DC_Motor_Driver_(SKU:_DRI0003)/
----
 
 
 Introduction

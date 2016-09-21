@@ -1,7 +1,3 @@
----
-title: PB00003-DFRobot UART protocol V1.0
-permalink: /PB00003-DFRobot_UART_protocol_V1.0/
----
 
 
 DFRobot ultrasonic module UART communication protocol

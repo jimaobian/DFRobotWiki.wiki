@@ -1,7 +1,3 @@
----
-title: 4WD Mobile Platform SKU:ROB0022
-permalink: /4WD_Mobile_Platform_SKU:ROB0022/
----
 
 
 Function Introduction

@@ -1,7 +1,3 @@
----
-title: Adjustable Infrared Sensor Switch SKU:SEN0164
-permalink: /Adjustable_Infrared_Sensor_Switch_SKU:SEN0164/
----
 
 ![Adjustable Infrared Sensor Switch](image/Sen0164.JPG "wikilink")
 

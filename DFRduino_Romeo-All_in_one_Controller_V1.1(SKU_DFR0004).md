@@ -1,7 +1,3 @@
----
-title: DFRduino Romeo-All in one Controller V1.1(SKU:DFR0004)
-permalink: /DFRduino_Romeo-All_in_one_Controller_V1.1(SKU:DFR0004)/
----
 
 ![DFRduino RoMeo V1.1](image/RomeoV1-1.jpg "wikilink")
 

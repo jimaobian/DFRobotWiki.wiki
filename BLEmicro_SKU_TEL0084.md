@@ -1,7 +1,3 @@
----
-title: BLEmicro SKU:TEL0084
-permalink: /BLEmicro_SKU:TEL0084/
----
 
 ![BLEmicro SKU:TEL0084](image/BLEmicro1_n.jpg "wikilink")
 

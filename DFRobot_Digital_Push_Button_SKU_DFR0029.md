@@ -1,7 +1,3 @@
----
-title: DFRobot Digital Push Button SKU:DFR0029
-permalink: /DFRobot_Digital_Push_Button_SKU:DFR0029/
----
 
 ![Digital Push Button](image/DFR0029.JPG "wikilink")
 

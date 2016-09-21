@@ -1,7 +1,3 @@
----
-title: CMPS03 - Magnetic Compass (SKU:SEN0036)
-permalink: /CMPS03_-_Magnetic_Compass_(SKU:SEN0036)/
----
 
 ![CMPS03 - Magnetic Compass (SKU:SEN0036)](image/SEN0036.jpg "wikilink")
 

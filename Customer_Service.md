@@ -1,7 +1,3 @@
----
-title: Customer Service
-permalink: /Customer_Service/
----
 
 
 DFRobot contact details

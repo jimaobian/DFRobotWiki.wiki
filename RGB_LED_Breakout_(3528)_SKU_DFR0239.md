@@ -1,7 +1,3 @@
----
-title: RGB LED Breakout (3528) SKU:DFR0239
-permalink: /RGB_LED_Breakout_(3528)_SKU:DFR0239/
----
 
 ![RGB LED Breakout (3528)](image/DFR0239.JPG "wikilink")
 Introduction

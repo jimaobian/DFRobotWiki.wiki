@@ -1,7 +1,3 @@
----
-title: DF05BB Standard Servo (SKU:SER0020)
-permalink: /DF05BB_Standard_Servo_(SKU:SER0020)/
----
 
 Introduction
 ------------

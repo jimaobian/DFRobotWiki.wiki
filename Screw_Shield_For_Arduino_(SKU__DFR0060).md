@@ -1,7 +1,3 @@
----
-title: Screw Shield For Arduino (SKU: DFR0060)
-permalink: /Screw_Shield_For_Arduino_(SKU:_DFR0060)/
----
 
 
 Introduction

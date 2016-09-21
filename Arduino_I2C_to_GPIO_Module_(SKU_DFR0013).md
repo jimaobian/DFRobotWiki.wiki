@@ -1,7 +1,3 @@
----
-title: Arduino I2C to GPIO Module (SKU:DFR0013)
-permalink: /Arduino_I2C_to_GPIO_Module_(SKU:DFR0013)/
----
 
 Introduction
 ------------

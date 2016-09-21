@@ -1,7 +1,3 @@
----
-title: Clover Light (SKU:DFR0190)
-permalink: /Clover_Light_(SKU:DFR0190)/
----
 
 Introduction
 ------------

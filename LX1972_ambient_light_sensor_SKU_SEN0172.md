@@ -1,7 +1,3 @@
----
-title: LX1972 ambient light sensor SKU:SEN0172
-permalink: /LX1972_ambient_light_sensor_SKU:SEN0172/
----
 
 
 Introduction

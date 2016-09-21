@@ -1,7 +1,3 @@
----
-title: 9g micro servo (1.6kg) (SKU:SER0006)
-permalink: /9g_micro_servo_(1.6kg)_(SKU:SER0006)/
----
 
 Introducation
 -------------

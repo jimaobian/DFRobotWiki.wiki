@@ -1,7 +1,3 @@
----
-title: Tutorial: DFR0017 V2 Relay
-permalink: /Tutorial:_DFR0017_V2_Relay/
----
 
 ### Introduction: DFR0017 V2 Relay
 

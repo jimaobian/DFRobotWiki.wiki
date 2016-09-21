@@ -1,7 +1,3 @@
----
-title: Wheel Encoders for DFRobot 3PA and 4WD Rovers (SKU:SEN0038)
-permalink: /Wheel_Encoders_for_DFRobot_3PA_and_4WD_Rovers_(SKU:SEN0038)/
----
 
 ![Wheel Encoders for DFRobot 3PA and 4WD Rovers SKU:SEN0038](image/FIT0029_AS_04.jpg "wikilink")
 

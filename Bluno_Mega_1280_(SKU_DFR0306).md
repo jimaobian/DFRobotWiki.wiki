@@ -1,7 +1,3 @@
----
-title: Bluno Mega 1280 (SKU:DFR0306)
-permalink: /Bluno_Mega_1280_(SKU:DFR0306)/
----
 
 ![ Bluno Mega1280](image/Bluno_Mega.JPG "wikilink")
 

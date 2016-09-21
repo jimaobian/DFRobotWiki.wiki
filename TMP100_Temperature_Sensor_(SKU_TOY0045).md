@@ -1,7 +1,3 @@
----
-title: TMP100 Temperature Sensor (SKU:TOY0045)
-permalink: /TMP100_Temperature_Sensor_(SKU:TOY0045)/
----
 
 ![](image/TOY004501.jpg "wikilink")
 

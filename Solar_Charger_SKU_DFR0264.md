@@ -1,7 +1,3 @@
----
-title: Solar Charger SKU:DFR0264
-permalink: /Solar_Charger_SKU:DFR0264/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: 386AMP audio amplifier Module (SKU: DFR0064)
-permalink: /386AMP_audio_amplifier_Module_(SKU:_DFR0064)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: LCDs
-permalink: /LCDs/
----
 
 -   [Arduino LCD KeyPad Shield (SKU: DFR0009)](Arduino_LCD_KeyPad_Shield_(SKU__DFR0009) "wikilink")
 -   [LCD4884 Shield Fro Arduino (SKU:DFR0092)](LCD4884_Shield_Fro_Arduino_(SKU_DFR0092) "wikilink")

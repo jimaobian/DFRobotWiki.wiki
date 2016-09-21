@@ -1,7 +1,3 @@
----
-title: SHR-8S Special Training Hominine Robot (SKU:ROB0033)
-permalink: /SHR-8S_Special_Training_Hominine_Robot_(SKU:ROB0033)/
----
 
 ![SHR-8S Special Training Hominine Robot (SKU:ROB0033)](image/SHR-8S_ROB0033_1.png "wikilink")
 

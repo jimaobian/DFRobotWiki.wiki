@@ -1,7 +1,3 @@
----
-title: HCR Mobile Platform with Omni Wheels SKU: ROB0124
-permalink: /HCR_Mobile_Platform_with_Omni_Wheels_SKU:_ROB0124/
----
 
 ![HCR Mobile Platform with Omni Wheels](image/ROB0124.jpg "wikilink")
 

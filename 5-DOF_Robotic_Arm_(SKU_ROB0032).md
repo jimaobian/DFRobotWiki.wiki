@@ -1,7 +1,3 @@
----
-title: 5-DOF Robotic Arm (SKU:ROB0032)
-permalink: /5-DOF_Robotic_Arm_(SKU:ROB0032)/
----
 
 
 Introduction

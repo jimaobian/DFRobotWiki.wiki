@@ -1,7 +1,3 @@
----
-title: TELEMATICS 3.5" TFT Touch LCD Shield SKU: DFR0387
-permalink: /TELEMATICS_3.5"_TFT_Touch_LCD_Shield_SKU:_DFR0387/
----
 
 ![TELEMATICS 3.5" TFT Touch LCD Shield](image/Name_DFR0387.jpg "wikilink")
 

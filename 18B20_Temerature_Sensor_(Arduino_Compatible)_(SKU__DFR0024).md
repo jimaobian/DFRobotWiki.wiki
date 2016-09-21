@@ -1,7 +1,3 @@
----
-title: 18B20 Temerature Sensor (Arduino Compatible) (SKU: DFR0024)
-permalink: /18B20_Temerature_Sensor_(Arduino_Compatible)_(SKU:_DFR0024)/
----
 
 ![18B20 Temperature Sensor](image/18B20_Temperature_Sensor.jpg "wikilink")
 

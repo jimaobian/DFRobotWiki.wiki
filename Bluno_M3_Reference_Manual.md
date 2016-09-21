@@ -1,7 +1,3 @@
----
-title: Bluno M3 Reference Manual
-permalink: /Bluno_M3_Reference_Manual/
----
 
 
 **Bluno M3 Interface**

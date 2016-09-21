@@ -1,7 +1,3 @@
----
-title: Tank Platform Kit for Arduino (SKU:ROB0041)
-permalink: /Tank_Platform_Kit_for_Arduino_(SKU:ROB0041)/
----
 
 Introduction
 ------------

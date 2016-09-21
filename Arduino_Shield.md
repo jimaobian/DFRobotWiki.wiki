@@ -1,7 +1,3 @@
----
-title: Arduino Shield
-permalink: /Arduino_Shield/
----
 
 ==Arduino  I/O Expansion Shield==
 ### Introduction

@@ -1,7 +1,3 @@
----
-title: Voice Recorder-ISD1820 SKU: SEN0197
-permalink: /Voice_Recorder-ISD1820_SKU:_SEN0197/
----
 
 ![Voice Recorder-ISD1820](image/Name_SEN0197.jpg "wikilink")
 

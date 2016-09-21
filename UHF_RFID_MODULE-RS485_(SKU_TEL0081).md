@@ -1,7 +1,3 @@
----
-title: UHF RFID MODULE-RS485 (SKU:TEL0081)
-permalink: /UHF_RFID_MODULE-RS485_(SKU:TEL0081)/
----
 
 ![UHF RFI Module (SKU:TEL0081)](image/500px-UHF_RFID_MODULE.jpg "wikilink")
 

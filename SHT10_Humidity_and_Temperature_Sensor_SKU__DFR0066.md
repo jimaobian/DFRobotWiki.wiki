@@ -1,7 +1,3 @@
----
-title: SHT10 Humidity and Temperature Sensor SKU: DFR0066
-permalink: /SHT10_Humidity_and_Temperature_Sensor_SKU:_DFR0066/
----
 
 updating....
 

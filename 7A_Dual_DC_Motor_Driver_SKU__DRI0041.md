@@ -1,7 +1,3 @@
----
-title: 7A Dual DC Motor Driver SKU: DRI0041
-permalink: /7A_Dual_DC_Motor_Driver_SKU:_DRI0041/
----
 
 ![7A Dual DC Motor Driver SKU: DRI0041](image/DFR0041_sample.JPG "wikilink")
 

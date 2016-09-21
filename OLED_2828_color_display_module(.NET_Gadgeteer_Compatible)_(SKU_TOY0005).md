@@ -1,7 +1,3 @@
----
-title: OLED 2828 color display module(.NET Gadgeteer Compatible) (SKU:TOY0005)
-permalink: /OLED_2828_color_display_module(.NET_Gadgeteer_Compatible)_(SKU:TOY0005)/
----
 
 ![OLED 2828 color display module(.NET Gadgeteer Compatible) (SKU:TOY0005)](image/300px-OLED2828-1.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Prototyping Shield For Arduino (SKU: DFR0019)
-permalink: /Prototyping_Shield_For_Arduino_(SKU:_DFR0019)/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: Capacitive Touch Kit For Arduino(SKU:DFR0129)
-permalink: /Capacitive_Touch_Kit_For_Arduino(SKU:DFR0129)/
----
 
 
 Introduction

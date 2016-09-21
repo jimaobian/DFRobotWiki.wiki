@@ -1,7 +1,3 @@
----
-title: Romeo for Edison Controller SKU: DFR0331
-permalink: /Romeo_for_Edison_Controller_SKU:_DFR0331/
----
 
 ![Romeo for Edison Controller](image/DFR0331_PD.JPG "wikilink")
 

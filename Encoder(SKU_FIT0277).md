@@ -1,7 +1,3 @@
----
-title: 12V DC Motor 146rpm w Encoder(SKU:FIT0277)
-permalink: /12V_DC_Motor_146rpm_w/Encoder(SKU:FIT0277)/
----
 
 Introduction
 ------------

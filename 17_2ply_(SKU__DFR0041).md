@@ -1,7 +1,3 @@
----
-title: Conductive Thread - 117 17 2ply (SKU: DFR0041)
-permalink: /Conductive_Thread_-_117/17_2ply_(SKU:_DFR0041)/
----
 
 
 Introduction

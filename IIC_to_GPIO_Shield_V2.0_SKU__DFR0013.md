@@ -1,7 +1,3 @@
----
-title: IIC to GPIO Shield V2.0 SKU: DFR0013
-permalink: /IIC_to_GPIO_Shield_V2.0_SKU:_DFR0013/
----
 
 ![IIC to GPIO Shield V2.0](image/DFR0013_V2.jpg "wikilink")
 

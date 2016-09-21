@@ -1,7 +1,3 @@
----
-title: DFRobot Magnetic Induction Sensor (SKU:DFR0025)
-permalink: /DFRobot_Magnetic_Induction_Sensor_(SKU:DFR0025)/
----
 
 ***DISCONTINUED***
 ------------------

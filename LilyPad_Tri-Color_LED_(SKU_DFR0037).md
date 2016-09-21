@@ -1,7 +1,3 @@
----
-title: LilyPad Tri-Color LED (SKU:DFR0037)
-permalink: /LilyPad_Tri-Color_LED_(SKU:DFR0037)/
----
 
 
 Introduction

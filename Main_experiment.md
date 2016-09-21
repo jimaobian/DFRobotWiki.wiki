@@ -1,7 +1,3 @@
----
-title: Main experiment
-permalink: /Main_experiment/
----
 
 <multilang>
 @de|"Das ist ein deutscher Text."

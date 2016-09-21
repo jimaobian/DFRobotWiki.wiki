@@ -1,7 +1,3 @@
----
-title: LCD12864 Shield SKU:DFR0287
-permalink: /LCD12864_Shield_SKU:DFR0287/
----
 
 ![18B20 Temperature Sensor V2 SKU:DFR0024](image/DFR0287_pic.JPG "wikilink")
 

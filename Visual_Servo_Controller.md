@@ -1,7 +1,3 @@
----
-title: Visual Servo Controller
-permalink: /Visual_Servo_Controller/
----
 
 Visual Servo Controller tutorial
 Visual Servo Controller is a software which control the Veyron Servo Driver 24-Channel which designed by DFRobot which can control robot.

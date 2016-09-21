@@ -1,7 +1,3 @@
----
-title: Sabertooth Dual 25A DC Motor Driver (SKU: DRI0004)
-permalink: /Sabertooth_Dual_25A_DC_Motor_Driver_(SKU:_DRI0004)/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: ADKeyboard Module (SKU: DFR0075)
-permalink: /ADKeyboard_Module_(SKU:_DFR0075)/
----
 
 ![ADKeyboard Module (SKU: DFR0075)](image/ADKeyboard_Module.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: CMPS09 - Tilt Compensated Magnetic Compass (SKU:SEN0072)
-permalink: /CMPS09_-_Tilt_Compensated_Magnetic_Compass_(SKU:SEN0072)/
----
 
 ![CMPS09 - Tilt Compensated Magnetic Compass (SKU:SEN0072)](image/CMPS09_Tilt_Compensated_Magnetic_Compass.jpg "wikilink")
 

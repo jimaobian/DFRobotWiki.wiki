@@ -1,7 +1,3 @@
----
-title: Xbee Shield For Arduino (no Xbee) (SKU:DFR0015)
-permalink: /Xbee_Shield_For_Arduino_(no_Xbee)_(SKU:DFR0015)/
----
 
 ![Xbee Shield For Arduino (no Xbee) (SKU:DFR0015)](image/Xbee_Shield_v_1_1_DFR0015.jpg "wikilink")
 

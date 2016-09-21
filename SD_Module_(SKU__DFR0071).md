@@ -1,7 +1,3 @@
----
-title: SD Module (SKU: DFR0071)
-permalink: /SD_Module_(SKU:_DFR0071)/
----
 
 ![SD Module (SKU: DFR0071)](image/SD_module.jpg "wikilink")
 

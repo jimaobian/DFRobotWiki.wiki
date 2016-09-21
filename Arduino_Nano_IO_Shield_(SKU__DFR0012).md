@@ -1,7 +1,3 @@
----
-title: Arduino Nano IO Shield (SKU: DFR0012)
-permalink: /Arduino_Nano_IO_Shield_(SKU:_DFR0012)/
----
 
 ![DFRduino Nano IO Shield (SKU: DFR0012)](image/DFR0012_Arduino_Nano_IO_Shield.jpg "wikilink")
 Introduction

@@ -1,7 +1,3 @@
----
-title: Modules
-permalink: /Modules/
----
 
 -   [Xbee USB adapter (SKU: DFR0050)](Xbee_USB_adapter_(SKU__DFR0050) "wikilink")
 -   [WiiChuck Adapter (SKU: DFR0062)](WiiChuck_Adapter_(SKU__DFR0062) "wikilink")

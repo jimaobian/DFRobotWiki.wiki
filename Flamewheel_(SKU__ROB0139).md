@@ -1,7 +1,3 @@
----
-title: Flamewheel (SKU: ROB0139)
-permalink: /Flamewheel_(SKU:_ROB0139)/
----
 
 
 Introduction

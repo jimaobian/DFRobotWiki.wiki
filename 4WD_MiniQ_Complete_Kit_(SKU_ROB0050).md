@@ -1,7 +1,3 @@
----
-title: 4WD MiniQ Complete Kit (SKU:ROB0050)
-permalink: /4WD_MiniQ_Complete_Kit_(SKU:ROB0050)/
----
 
 ![4WD MiniQ Complete Kit V2 (SKU:ROB0050)](image/ROB0050V2oVER.jpg "wikilink") ![4WD MiniQ Complete Kit V1 (SKU:ROB0050)](image/ROB0050.jpg "wikilink")
 

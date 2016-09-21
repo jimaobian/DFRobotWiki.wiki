@@ -1,7 +1,3 @@
----
-title: RS232-TTL Converter (SKU: DFR0077)
-permalink: /RS232-TTL_Converter_(SKU:_DFR0077)/
----
 
 ![RS232-TTL Converter (SKU: DFR0077)](image/RS232-TTL_Converter.jpg "wikilink")
 

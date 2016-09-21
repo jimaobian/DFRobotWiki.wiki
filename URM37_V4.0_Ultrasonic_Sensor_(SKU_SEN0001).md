@@ -1,7 +1,3 @@
----
-title: URM37 V4.0 Ultrasonic Sensor (SKU:SEN0001)
-permalink: /URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)/
----
 
 ![URM37 V4.0 Ultrasonic Sensor](image/URM37_V4.0_Ultrasonic_Sensor1.png "wikilink")
 

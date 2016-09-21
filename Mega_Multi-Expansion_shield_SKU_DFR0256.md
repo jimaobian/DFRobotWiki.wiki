@@ -1,7 +1,3 @@
----
-title: Mega Multi-Expansion shield SKU:DFR0256
-permalink: /Mega_Multi-Expansion_shield_SKU:DFR0256/
----
 
 ![Mega Multi - Expansion shield](image/DFR0256_1.JPG "wikilink")
 

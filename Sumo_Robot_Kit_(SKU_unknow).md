@@ -1,7 +1,3 @@
----
-title: Sumo Robot Kit (SKU:unknow)
-permalink: /Sumo_Robot_Kit_(SKU:unknow)/
----
 
 
 Introduction

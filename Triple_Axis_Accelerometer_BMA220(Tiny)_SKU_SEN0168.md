@@ -1,7 +1,3 @@
----
-title: Triple Axis Accelerometer BMA220(Tiny) SKU:SEN0168
-permalink: /Triple_Axis_Accelerometer_BMA220(Tiny)_SKU:SEN0168/
----
 
 ![Analog Gas Sensor(MQ2) SKU：SEN0127](image/SEN0168_PIC.JPG "wikilink")
 

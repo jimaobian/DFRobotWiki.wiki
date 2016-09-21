@@ -1,7 +1,3 @@
----
-title: WIKI Template
-permalink: /WIKI_Template/
----
 
 \[\[/File:DFRXXXXXX_1.jpg|thumb|300px|right|Product Name
 

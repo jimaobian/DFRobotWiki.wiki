@@ -1,7 +1,3 @@
----
-title: Temperature Sensor Lesson
-permalink: /Temperature_Sensor_Lesson/
----
 
 Introduction
 ------------

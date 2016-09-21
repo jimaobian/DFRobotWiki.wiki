@@ -1,7 +1,3 @@
----
-title: UHF RFID MODULE-UART (SKU:TEL0082)
-permalink: /UHF_RFID_MODULE-UART_(SKU:TEL0082)/
----
 
 ![UHF RFI Module (SKU:TEL0082)](image/500px-UHF_RFID_MODULE.jpg "wikilink")
 

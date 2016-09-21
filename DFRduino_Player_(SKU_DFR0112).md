@@ -1,7 +1,3 @@
----
-title: DFRduino Player (SKU:DFR0112)
-permalink: /DFRduino_Player_(SKU:DFR0112)/
----
 
 Introduction
 ------------

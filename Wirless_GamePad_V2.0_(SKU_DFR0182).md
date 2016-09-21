@@ -1,7 +1,3 @@
----
-title: Wirless GamePad V2.0 (SKU:DFR0182)
-permalink: /Wirless_GamePad_V2.0_(SKU:DFR0182)/
----
 
 ![right](image/wireless_gamepad_v2.0_top_picture.jpg "wikilink")
 

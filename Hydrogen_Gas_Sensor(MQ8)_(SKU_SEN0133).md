@@ -1,7 +1,3 @@
----
-title: Hydrogen Gas Sensor(MQ8) (SKU:SEN0133)
-permalink: /Hydrogen_Gas_Sensor(MQ8)_(SKU:SEN0133)/
----
 
 Introduction
 ------------

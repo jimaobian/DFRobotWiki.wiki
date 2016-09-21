@@ -1,7 +1,3 @@
----
-title: InkScape vector graphics class
-permalink: /InkScape_vector_graphics_class/
----
 
 ![center](image/Inkscape_Logo.png "wikilink")
 

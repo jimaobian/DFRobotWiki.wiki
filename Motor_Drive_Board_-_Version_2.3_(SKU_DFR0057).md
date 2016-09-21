@@ -1,7 +1,3 @@
----
-title: Sensor Motor Drive Board - Version 2.3 (SKU:DFR0057)
-permalink: /Sensor/Motor_Drive_Board_-_Version_2.3_(SKU:DFR0057)/
----
 
 Introduction
 ------------

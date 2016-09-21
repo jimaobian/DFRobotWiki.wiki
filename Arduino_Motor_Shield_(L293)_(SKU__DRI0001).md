@@ -1,7 +1,3 @@
----
-title: Arduino Motor Shield (L293) (SKU: DRI0001)
-permalink: /Arduino_Motor_Shield_(L293)_(SKU:_DRI0001)/
----
 
 
 ![Arduino Motor Shield (L293) V2 DRI0001](image/Arduino_Motor_Shield_DRI0001_overall.jpg "wikilink")

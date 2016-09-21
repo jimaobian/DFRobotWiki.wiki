@@ -1,7 +1,3 @@
----
-title: Tilt Sensor Lesson
-permalink: /Tilt_Sensor_Lesson/
----
 
 
 Introduction

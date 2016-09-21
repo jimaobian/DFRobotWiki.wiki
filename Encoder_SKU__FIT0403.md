@@ -1,7 +1,3 @@
----
-title: 12V DC Motor 122 rpm w Encoder SKU: FIT0403
-permalink: /12V_DC_Motor_122_rpm_w/Encoder_SKU:_FIT0403/
----
 
 ![12V DC Motor 122rpm w/Encoder (SKU: FIT00403)](image/Motor.jpg "wikilink")
 

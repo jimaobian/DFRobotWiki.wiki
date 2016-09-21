@@ -1,7 +1,3 @@
----
-title: LED Keypad Shield V1.0 SKU:DFR0382
-permalink: /LED_Keypad_Shield_V1.0_SKU:DFR0382/
----
 
 ![LED Keypad Shield V1.0 SKU:DFR0382](image/DFR0382.jpg "wikilink")
 

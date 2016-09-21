@@ -1,7 +1,3 @@
----
-title: Accessory Shield for Arduino SKU:DFR0270
-permalink: /Accessory_Shield_for_Arduino_SKU:DFR0270/
----
 
 ![Accessory Shield for Arduino SKU:DFR0270](image/DFRO270-1.jpg "wikilink")
 

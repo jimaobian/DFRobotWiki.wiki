@@ -1,7 +1,3 @@
----
-title: Speech Synthesis Shield SKU:DFR0273
-permalink: /Speech_Synthesis_Shield_SKU:DFR0273/
----
 
 ![Speech Synthesis Shield](image/DFR0273_001.png "wikilink")
 

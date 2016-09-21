@@ -1,7 +1,3 @@
----
-title: Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)
-permalink: /Sharp_GP2D12_IR_Ranger_Sensor_(SKU:SEN0010)/
----
 
 ![Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](image/Sharp_GP2D12_IR_Ranger_Sensor_1.png "wikilink")
 

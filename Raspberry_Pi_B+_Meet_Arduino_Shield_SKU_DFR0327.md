@@ -1,7 +1,3 @@
----
-title: Raspberry Pi B+ Meet Arduino Shield SKU:DFR0327
-permalink: /Raspberry_Pi_B+_Meet_Arduino_Shield_SKU:DFR0327/
----
 
 ![right](image/DFR0327_Product.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Upper Deck for MiniQ SKU:DFR0310
-permalink: /Upper_Deck_for_MiniQ_SKU:DFR0310/
----
 
 Introduction
 ------------

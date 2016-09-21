@@ -1,7 +1,3 @@
----
-title: PH meter self-checking
-permalink: /PH_meter_self-checking/
----
 
 This part will tell you how to check whether you get a fault ph meter. note: it is only suitable for V1.
 

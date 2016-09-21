@@ -1,7 +1,3 @@
----
-title: Wireless Programming Module For Arduino (SKU:TEL0037)
-permalink: /Wireless_Programming_Module_For_Arduino_(SKU:TEL0037)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: 3-Wire LED Module (SKU:DFR0090)
-permalink: /3-Wire_LED_Module_(SKU:DFR0090)/
----
 
 ![](image/DFR0090.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Barcode Reader Scanner Module-CCD Camera SKU:DFR0314
-permalink: /Barcode_Reader/Scanner_Module-CCD_Camera_SKU:DFR0314/
----
 
 ![Connection](image/DFR0314_CCD_product.png "wikilink")
 

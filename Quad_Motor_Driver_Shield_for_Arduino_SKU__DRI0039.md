@@ -1,7 +1,3 @@
----
-title: Quad Motor Driver Shield for Arduino SKU: DRI0039
-permalink: /Quad_Motor_Driver_Shield_for_Arduino_SKU:_DRI0039/
----
 
 ![Quad Motor Driver Shield](image/DRI0039.jpg "wikilink")
 

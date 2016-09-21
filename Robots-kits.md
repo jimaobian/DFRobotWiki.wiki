@@ -1,7 +1,3 @@
----
-title: Robots-kits
-permalink: /Robots-kits/
----
 
 -   [DFRduino Start Kit (SKU: DFR0059)](DFRduino_Start_Kit_(SKU__DFR0059) "wikilink")
 -   [4WD Outdoor Mobile Platform (SKU:ROB0001)](4WD_Outdoor_Mobile_Platform_(SKU_ROB0001) "wikilink")

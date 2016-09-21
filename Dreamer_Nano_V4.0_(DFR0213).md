@@ -1,7 +1,3 @@
----
-title: Dreamer Nano V4.0 (DFR0213)
-permalink: /Dreamer_Nano_V4.0_(DFR0213)/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: ( SKU:TEL0089 ) SIM800H GPRS Shield V1.0 Communication Module
-permalink: /(_SKU:TEL0089_)_SIM800H_GPRS_Shield_V1.0_Communication_Module/
----
 
 ![SIM800H GPRS Shield](image/TEL0089_frontpage.jpg "wikilink")
 

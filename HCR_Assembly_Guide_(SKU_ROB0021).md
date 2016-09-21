@@ -1,7 +1,3 @@
----
-title: HCR Assembly Guide (SKU:ROB0021)
-permalink: /HCR_Assembly_Guide_(SKU:ROB0021)/
----
 
 ![center](image/HCR_Assembly_Guides1.png "wikilink")
 ![center](image/HCR_Assembly_Guides2.png "wikilink")

@@ -1,7 +1,3 @@
----
-title: DFRobot Speaker v1.0 SKU: FIT0449
-permalink: /DFRobot_Speaker_v1.0_SKU:_FIT0449/
----
 
 ![DFRobot Speaker](image/FIT0449.jpg "wikilink")
 

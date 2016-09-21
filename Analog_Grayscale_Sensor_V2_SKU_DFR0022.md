@@ -1,7 +1,3 @@
----
-title: Analog Grayscale Sensor V2 SKU:DFR0022
-permalink: /Analog_Grayscale_Sensor_V2_SKU:DFR0022/
----
 
 ![Analog Grayscale Sensor V2](image/DFR0022_pic.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: AT command tester
-permalink: /AT_command_tester/
----
 
 
 Introduction

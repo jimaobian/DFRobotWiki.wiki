@@ -1,7 +1,3 @@
----
-title: OBDII TTL Adapter
-permalink: /OBDII_TTL_Adapter/
----
 
 
 Introduction

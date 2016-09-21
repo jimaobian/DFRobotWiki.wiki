@@ -1,7 +1,3 @@
----
-title: Arduino I O Expansion Shield (SKU: DFR0014)
-permalink: /Arduino_I/O_Expansion_Shield_(SKU:_DFR0014)/
----
 
 ***DISCONTINUED***
 ------------------

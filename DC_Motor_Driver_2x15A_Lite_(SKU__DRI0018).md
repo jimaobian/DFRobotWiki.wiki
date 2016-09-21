@@ -1,7 +1,3 @@
----
-title: DC Motor Driver 2x15A Lite (SKU: DRI0018)
-permalink: /DC_Motor_Driver_2x15A_Lite_(SKU:_DRI0018)/
----
 
 ![](image/DRI0018_new.jpg "wikilink")
 

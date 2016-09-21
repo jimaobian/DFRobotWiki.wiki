@@ -1,7 +1,3 @@
----
-title: DTMF
-permalink: /DTMF/
----
 
 
 Introduction

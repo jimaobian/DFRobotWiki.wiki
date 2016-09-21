@@ -1,7 +1,3 @@
----
-title: 50A Current Sensor(SKU:SEN0098)
-permalink: /50A_Current_Sensor(SKU:SEN0098)/
----
 
 ![50A Current Sensor](image/IMGP4611.png "wikilink")
 

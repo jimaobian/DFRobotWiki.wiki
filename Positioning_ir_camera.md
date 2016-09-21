@@ -1,7 +1,3 @@
----
-title: Positioning ir camera
-permalink: /Positioning_ir_camera/
----
 
 ![Positioning IR Camera](image/Positioning_ir_camera_435.JPG "wikilink")
 

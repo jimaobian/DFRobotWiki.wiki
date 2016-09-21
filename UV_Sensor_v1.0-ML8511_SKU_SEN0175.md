@@ -1,7 +1,3 @@
----
-title: UV Sensor v1.0-ML8511 SKU:SEN0175
-permalink: /UV_Sensor_v1.0-ML8511_SKU:SEN0175/
----
 
 ![ UV Sensor v1.0-ML8511](image/SEN0175_pic.jpg "wikilink")
 

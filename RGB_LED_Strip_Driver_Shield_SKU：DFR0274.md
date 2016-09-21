@@ -1,7 +1,3 @@
----
-title: RGB LED Strip Driver Shield SKU：DFR0274
-permalink: /RGB_LED_Strip_Driver_Shield_SKU：DFR0274/
----
 
 ![RGB LED Strip Driver Shield(SKU:DFR0274)](image/DFR0274_pic.JPG "wikilink")
 

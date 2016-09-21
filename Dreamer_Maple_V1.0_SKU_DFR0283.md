@@ -1,7 +1,3 @@
----
-title: Dreamer Maple V1.0 SKU:DFR0283
-permalink: /Dreamer_Maple_V1.0_SKU:DFR0283/
----
 
 ![Dreamer maple V1.0 SKU: DFR0283](image/0284.jpg "wikilink")
 

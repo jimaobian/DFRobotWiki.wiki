@@ -1,7 +1,3 @@
----
-title: 18B20 Temperature Sensor V2 SKU: DFR0024
-permalink: /18B20_Temperature_Sensor_V2_SKU:_DFR0024/
----
 
 ![18B20 Temperature Sensor V2 SKU:DFR0024](image/DFR0024_PIC.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Basic Kit for Cherokey 4WD SKU:ROB0117
-permalink: /Basic_Kit_for_Cherokey_4WD_SKU:ROB0117/
----
 
 
 Introduction

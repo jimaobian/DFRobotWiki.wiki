@@ -1,7 +1,3 @@
----
-title: IO Expansion Shield for Arduino V7 SKU:DFR0265
-permalink: /IO_Expansion_Shield_for_Arduino_V7_SKU:DFR0265/
----
 
 ![IO Expansion Shield for Arduino V7](image/DFR0265.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFRobot on the web
-permalink: /DFRobot_on_the_web/
----
 
 This Wiki page tracks Blog posts, videos, projects, tools, guides, tutorials, etc... in which DFRobot products appear. If you have any DFRobot associated posts on the web, please contact techsupport \[aT\] DFRobot \[DoT\] com with a brief description of your post and the URL.
 

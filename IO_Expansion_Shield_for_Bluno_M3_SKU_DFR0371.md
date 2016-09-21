@@ -1,7 +1,3 @@
----
-title: IO Expansion Shield for Bluno M3 SKU:DFR0371
-permalink: /IO_Expansion_Shield_for_Bluno_M3_SKU:DFR0371/
----
 
 ![IO Expansion Shield for Bluno M3](image/DFR0371.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Wireless Charging Module SKU:DFR0363
-permalink: /Wireless_Charging_Module_SKU:DFR0363/
----
 
 ![Wireless Charging Module（SKU:DFR0363）](image/EN_DSC5298.jpg "wikilink")
 

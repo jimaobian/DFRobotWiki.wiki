@@ -1,7 +1,3 @@
----
-title: OBD-II Adapter for Arduino SKU:TEL0066
-permalink: /OBD-II_Adapter_for_Arduino_SKU:TEL0066/
----
 
 
 Getting Started

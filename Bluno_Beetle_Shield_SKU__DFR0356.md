@@ -1,7 +1,3 @@
----
-title: Bluno Beetle Shield SKU: DFR0356
-permalink: /Bluno_Beetle_Shield_SKU:_DFR0356/
----
 
 ![ Bluno Beetle Shield V2.0](image/DFR0356_Bluno_Beetle_Shield.jpg "wikilink")
 

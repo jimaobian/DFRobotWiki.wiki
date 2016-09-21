@@ -1,7 +1,3 @@
----
-title: LED Current Meter 10A(SKU:DFR0244)
-permalink: /LED_Current_Meter_10A(SKU:DFR0244)/
----
 
 
 Introduction

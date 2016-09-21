@@ -1,7 +1,3 @@
----
-title: Metal Remote Wireless Controller 315MHz(FIT0355)
-permalink: /Metal_Remote_Wireless_Controller_315MHz(FIT0355)/
----
 
 ![right](image/DSC0100.JPG "wikilink")
 

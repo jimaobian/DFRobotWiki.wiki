@@ -1,7 +1,3 @@
----
-title: Segment Display Lesson
-permalink: /Segment_Display_Lesson/
----
 
 Introduction
 ------------

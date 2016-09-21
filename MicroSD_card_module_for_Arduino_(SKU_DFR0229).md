@@ -1,7 +1,3 @@
----
-title: MicroSD card module for Arduino (SKU:DFR0229)
-permalink: /MicroSD_card_module_for_Arduino_(SKU:DFR0229)/
----
 
 ![MicroSD](image/DFR0299_new.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Digital Sensor Cable For Arduino (SKU:FIT0011)
-permalink: /Digital_Sensor_Cable_For_Arduino_(SKU:FIT0011)/
----
 
 Introduction
 ------------

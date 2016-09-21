@@ -1,7 +1,3 @@
----
-title: PIR Motion Sensor V1.0 SKU:SEN0171
-permalink: /PIR_Motion_Sensor_V1.0_SKU:SEN0171/
----
 
 ![PIR Motion Sensor V1.0](image/DSC0691.jpg "wikilink")
 

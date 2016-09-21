@@ -1,7 +1,3 @@
----
-title: FTDI Basic Breakout 3.3 5V (SKU: DFR0065)
-permalink: /FTDI_Basic_Breakout_3.3/5V_(SKU:_DFR0065)/
----
 
 Introduction
 ------------

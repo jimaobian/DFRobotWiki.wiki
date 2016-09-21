@@ -1,7 +1,3 @@
----
-title: USB to TTL Converter (SKU:TEL0010)
-permalink: /USB_to_TTL_Converter_(SKU:TEL0010)/
----
 
 Introduction
 ------------

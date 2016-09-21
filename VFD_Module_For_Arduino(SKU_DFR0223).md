@@ -1,7 +1,3 @@
----
-title: VFD Module For Arduino(SKU:DFR0223)
-permalink: /VFD_Module_For_Arduino(SKU:DFR0223)/
----
 
 
 Introduction

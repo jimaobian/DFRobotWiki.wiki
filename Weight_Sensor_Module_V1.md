@@ -1,7 +1,3 @@
----
-title: Weight Sensor Module V1
-permalink: /Weight_Sensor_Module_V1/
----
 
 Introduction
 ------------

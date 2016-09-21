@@ -1,7 +1,3 @@
----
-title: SIM808 with Leonardo mainboard SKU:DFR0355
-permalink: /SIM808_with_Leonardo_mainboard_SKU:DFR0355/
----
 
 ![SIM808 with Leonardo mainboard SKU:DFR0355](image/DFR0355_overall.jpg "wikilink")
 

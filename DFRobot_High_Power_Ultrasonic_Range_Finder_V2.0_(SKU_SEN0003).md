@@ -1,7 +1,3 @@
----
-title: DFRobot High Power Ultrasonic Range Finder V2.0 (SKU:SEN0003)
-permalink: /DFRobot_High_Power_Ultrasonic_Range_Finder_V2.0_(SKU:SEN0003)/
----
 
 ![](image/IMGP4272.JPG "wikilink")
 

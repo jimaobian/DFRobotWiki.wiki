@@ -1,7 +1,3 @@
----
-title: Micro DC Motor with Encoder-SJ02 SKU: FIT0450
-permalink: /Micro_DC_Motor_with_Encoder-SJ02_SKU:_FIT0450/
----
 
 ![Micro DC Geared Motor w/Encoder-SJ01 SKU: FIT0450](image/W4A9932.JPG "wikilink")
 

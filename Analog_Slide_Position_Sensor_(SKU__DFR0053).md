@@ -1,7 +1,3 @@
----
-title: Analog Slide Position Sensor (SKU: DFR0053)
-permalink: /Analog_Slide_Position_Sensor_(SKU:_DFR0053)/
----
 
 Introduction
 ------------

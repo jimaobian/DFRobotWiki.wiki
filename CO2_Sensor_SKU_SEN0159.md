@@ -1,7 +1,3 @@
----
-title: CO2 Sensor SKU:SEN0159
-permalink: /CO2_Sensor_SKU:SEN0159/
----
 
 ![CO2 Sensor (Arduino compatiable) SKU:SEN0159](image/SEN0159.JPG "wikilink")
 

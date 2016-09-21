@@ -1,7 +1,3 @@
----
-title: DFRobot Examples Programming standard
-permalink: /DFRobot_Examples_Programming_standard/
----
 
 Example with SHT1x Library
 ==========================

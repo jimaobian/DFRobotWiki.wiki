@@ -1,7 +1,3 @@
----
-title: Power Module (SKU:DFR0205)
-permalink: /Power_Module_(SKU:DFR0205)/
----
 
 ![Power Module (SKU:DFR0205)](image/DFR0205_new.jpg "wikilink")
 

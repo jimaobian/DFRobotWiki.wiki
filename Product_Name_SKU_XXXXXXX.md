@@ -1,7 +1,3 @@
----
-title: Product Name SKU:XXXXXXX
-permalink: /Product_Name_SKU:XXXXXXX/
----
 
 [[/image:Name_DFRxxxx_sample1.png|thumb|300px|right|Product Name <p style="color: red"> Update/modify/delete Forbidden, 禁止更改本图</p>]]
 Introduction

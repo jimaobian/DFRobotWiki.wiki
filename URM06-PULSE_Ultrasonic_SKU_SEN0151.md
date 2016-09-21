@@ -1,7 +1,3 @@
----
-title: URM06-PULSE Ultrasonic SKU:SEN0151
-permalink: /URM06-PULSE_Ultrasonic_SKU:SEN0151/
----
 
 ![URM06-PULSE Ultrasonic](image/URM06-Analog.JPG "wikilink")
 

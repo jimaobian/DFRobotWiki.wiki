@@ -1,7 +1,3 @@
----
-title: Midi shield (SKU:DFR0157)
-permalink: /Midi_shield_(SKU:DFR0157)/
----
 
 
 Introduction

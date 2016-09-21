@@ -1,7 +1,3 @@
----
-title: Encoder Adapter FIT0324
-permalink: /Encoder_Adapter_FIT0324/
----
 
 ![Encoder Adapter(SKU:FIT0324)](image/FIT0324.JPG "wikilink")
 

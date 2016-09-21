@@ -1,7 +1,3 @@
----
-title: Throbbing Heart(For markfairwhale) SKU:DFR0286
-permalink: /Throbbing_Heart(For_markfairwhale)_SKU:DFR0286/
----
 
 
 Introduction

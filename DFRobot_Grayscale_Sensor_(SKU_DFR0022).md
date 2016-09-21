@@ -1,7 +1,3 @@
----
-title: DFRobot Grayscale Sensor (SKU:DFR0022)
-permalink: /DFRobot_Grayscale_Sensor_(SKU:DFR0022)/
----
 
 Introduction
 ------------

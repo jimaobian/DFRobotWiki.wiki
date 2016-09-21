@@ -1,7 +1,3 @@
----
-title: LED Current Meter 50A(SKU:DFR0245)
-permalink: /LED_Current_Meter_50A(SKU:DFR0245)/
----
 
 
 Introduction

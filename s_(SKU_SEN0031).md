@@ -1,7 +1,3 @@
----
-title: Gyro Breakout Board - IDG500 Dual 500° s (SKU:SEN0031)
-permalink: /Gyro_Breakout_Board_-_IDG500_Dual_500°/s_(SKU:SEN0031)/
----
 
 
 Overview

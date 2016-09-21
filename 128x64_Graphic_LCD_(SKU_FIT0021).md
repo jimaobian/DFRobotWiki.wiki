@@ -1,7 +1,3 @@
----
-title: 128x64 Graphic LCD (SKU:FIT0021)
-permalink: /128x64_Graphic_LCD_(SKU:FIT0021)/
----
 
 Introdaction
 ------------

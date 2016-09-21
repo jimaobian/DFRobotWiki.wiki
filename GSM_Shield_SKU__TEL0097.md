@@ -1,7 +1,3 @@
----
-title: SIM808 GPS GPRS GSM Shield SKU: TEL0097
-permalink: /SIM808_GPS/GPRS/GSM_Shield_SKU:_TEL0097/
----
 
 ![SIM808 GPS/GPRS/GSM Shield](image/TEL0097_SIM808.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: LS20031 GPS 5Hz GPS Receiver (SKU:TEL0015)
-permalink: /LS20031_GPS_5Hz_GPS_Receiver_(SKU:TEL0015)/
----
 
 
 Introduction

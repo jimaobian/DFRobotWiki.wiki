@@ -1,7 +1,3 @@
----
-title: Digital IR Transmitter Module(SKU:DFR0095)
-permalink: /Digital_IR_Transmitter_Module(SKU:DFR0095)/
----
 
 ![](image/DFR0095.jpg "wikilink")
 

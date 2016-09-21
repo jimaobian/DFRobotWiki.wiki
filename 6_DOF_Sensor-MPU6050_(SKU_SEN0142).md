@@ -1,7 +1,3 @@
----
-title: 6 DOF Sensor-MPU6050 (SKU:SEN0142)
-permalink: /6_DOF_Sensor-MPU6050_(SKU:SEN0142)/
----
 
 ![MPU6050(SKU:DFR0001)](image/MPU6050.jpg "wikilink")
 

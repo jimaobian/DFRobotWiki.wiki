@@ -1,7 +1,3 @@
----
-title: DF05BB Tilt Pan Kit (SKU:FIT0045)
-permalink: /DF05BB_Tilt/Pan_Kit_(SKU:FIT0045)/
----
 
 Introduction
 ------------

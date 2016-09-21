@@ -1,7 +1,3 @@
----
-title: Digital piranha LED light module (SKU: DFR0031)
-permalink: /Digital_piranha_LED_light_module_(SKU:_DFR0031)/
----
 
 Introduction
 ------------

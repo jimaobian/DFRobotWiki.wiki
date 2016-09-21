@@ -1,7 +1,3 @@
----
-title: Laser Keyboard Kit (SKU:KIT0030)
-permalink: /Laser_Keyboard_Kit_(SKU:KIT0030)/
----
 
 Instruction
 -----------

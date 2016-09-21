@@ -1,7 +1,3 @@
----
-title: URM37 V3.2 Ultrasonic Sensor (SKU:SEN0001)
-permalink: /URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)/
----
 
 Introduction
 ------------

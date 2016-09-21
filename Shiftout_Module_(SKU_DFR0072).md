@@ -1,7 +1,3 @@
----
-title: Shiftout Module (SKU:DFR0072)
-permalink: /Shiftout_Module_(SKU:DFR0072)/
----
 
 ![](image/DFR0072.jpg "wikilink")
 

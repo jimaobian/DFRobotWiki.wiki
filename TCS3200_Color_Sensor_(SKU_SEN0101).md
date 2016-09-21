@@ -1,7 +1,3 @@
----
-title: TCS3200 Color Sensor (SKU:SEN0101)
-permalink: /TCS3200_Color_Sensor_(SKU:SEN0101)/
----
 
 ![The TCS3200 Color Sensor](image/DSC_0211.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Digital magnetic sensor (SKU: DFR0033)
-permalink: /Digital_magnetic_sensor_(SKU:_DFR0033)/
----
 
 ![Digital magnetic sensor (SKU: DFR0033)](image/Digital_magnetic_sensor.jpg "wikilink")
 

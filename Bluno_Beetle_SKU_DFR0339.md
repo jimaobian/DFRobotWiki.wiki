@@ -1,7 +1,3 @@
----
-title: Bluno Beetle SKU:DFR0339
-permalink: /Bluno_Beetle_SKU:DFR0339/
----
 
 ![Bluno Beetle (SKU:DFR0339)](image/DFR0339_front.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Nova Kit (Nova controller with IO shield) SKU:KIT0042
-permalink: /Nova_Kit_(Nova_controller_with_IO_shield)_SKU:KIT0042/
----
 
 Introduction
 ------------

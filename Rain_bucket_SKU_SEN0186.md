@@ -1,7 +1,3 @@
----
-title: Weather Station with Anemometer Wind vane Rain bucket SKU:SEN0186
-permalink: /Weather_Station_with_Anemometer/Wind_vane/Rain_bucket_SKU:SEN0186/
----
 
 ![Weather Station](image/SEN0186.jpg "wikilink")
 

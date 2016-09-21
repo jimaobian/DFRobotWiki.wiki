@@ -1,7 +1,3 @@
----
-title: DFRduino Duemilanove 168 (SKU:DFR0002)
-permalink: /DFRduino_Duemilanove_168_(SKU:DFR0002)/
----
 
 
 ***DISCONTINUED***

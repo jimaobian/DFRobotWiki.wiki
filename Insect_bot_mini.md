@@ -1,7 +1,3 @@
----
-title: Insect bot mini
-permalink: /Insect_bot_mini/
----
 
 Introduction
 ------------

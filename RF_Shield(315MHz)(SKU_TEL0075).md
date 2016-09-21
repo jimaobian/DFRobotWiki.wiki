@@ -1,7 +1,3 @@
----
-title: RF Shield(315MHz)(SKU:TEL0075)
-permalink: /RF_Shield(315MHz)(SKU:TEL0075)/
----
 
 ![right](image/DSC0584.JPG "wikilink")
 

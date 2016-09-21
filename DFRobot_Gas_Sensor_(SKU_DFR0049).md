@@ -1,7 +1,3 @@
----
-title: DFRobot Gas Sensor (SKU:DFR0049)
-permalink: /DFRobot_Gas_Sensor_(SKU:DFR0049)/
----
 
 ![DFRobot Gas Sensor (SKU:DFR0049)](image/DFRobot_Gas_Sensor.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Flymaple V1.1(SKU:DFR0188)
-permalink: /Flymaple_V1.1(SKU:DFR0188)/
----
 
 Introduction
 ------------

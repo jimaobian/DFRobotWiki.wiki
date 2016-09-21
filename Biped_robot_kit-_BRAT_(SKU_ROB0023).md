@@ -1,7 +1,3 @@
----
-title: Biped robot kit- BRAT (SKU:ROB0023)
-permalink: /Biped_robot_kit-_BRAT_(SKU:ROB0023)/
----
 
 Introduction
 ------------

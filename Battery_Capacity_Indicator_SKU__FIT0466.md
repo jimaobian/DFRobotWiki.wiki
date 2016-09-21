@@ -1,7 +1,3 @@
----
-title: Battery Capacity Indicator SKU: FIT0466
-permalink: /Battery_Capacity_Indicator_SKU:_FIT0466/
----
 
 ![right](image/FIT0466.jpg "wikilink")
 

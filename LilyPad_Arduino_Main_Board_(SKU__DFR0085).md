@@ -1,7 +1,3 @@
----
-title: LilyPad Arduino Main Board (SKU: DFR0085)
-permalink: /LilyPad_Arduino_Main_Board_(SKU:_DFR0085)/
----
 
 ![LilyPad Arduino Main Board (SKU: DFR0085)](image/LilyPad_Arduino_Main_Board.jpg "wikilink")
 

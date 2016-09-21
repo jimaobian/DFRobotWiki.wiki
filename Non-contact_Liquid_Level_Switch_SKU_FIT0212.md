@@ -1,7 +1,3 @@
----
-title: Non-contact Liquid Level Switch SKU:FIT0212
-permalink: /Non-contact_Liquid_Level_Switch_SKU:FIT0212/
----
 
 ![right](image/FIT0212.jpg "wikilink")
 

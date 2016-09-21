@@ -1,7 +1,3 @@
----
-title: DFRobot Christmas competition
-permalink: /DFRobot_Christmas_competition/
----
 
 ![](image/Christmas_rover.jpg "wikilink")
 

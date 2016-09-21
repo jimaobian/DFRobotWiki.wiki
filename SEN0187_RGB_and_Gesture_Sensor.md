@@ -1,7 +1,3 @@
----
-title: SEN0187 RGB and Gesture Sensor
-permalink: /SEN0187_RGB_and_Gesture_Sensor/
----
 
 ![](image/SEN0187.jpg "wikilink")
 

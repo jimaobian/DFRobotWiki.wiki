@@ -1,7 +1,3 @@
----
-title: Carbon Monoxide Gas Sensor(MQ7) (SKU:SEN0132)
-permalink: /Carbon_Monoxide_Gas_Sensor(MQ7)_(SKU:SEN0132)/
----
 
 Introduction
 ------------

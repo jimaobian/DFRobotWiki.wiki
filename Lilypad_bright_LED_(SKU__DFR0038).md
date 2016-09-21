@@ -1,7 +1,3 @@
----
-title: Lilypad bright LED (SKU: DFR0038)
-permalink: /Lilypad_bright_LED_(SKU:_DFR0038)/
----
 
 
 Introduction

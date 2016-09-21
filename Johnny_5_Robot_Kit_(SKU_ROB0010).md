@@ -1,7 +1,3 @@
----
-title: Johnny 5 Robot Kit (SKU:ROB0010)
-permalink: /Johnny_5_Robot_Kit_(SKU:ROB0010)/
----
 
 Introduction
 ------------

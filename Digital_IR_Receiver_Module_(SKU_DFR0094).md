@@ -1,7 +1,3 @@
----
-title: Digital IR Receiver Module (SKU:DFR0094)
-permalink: /Digital_IR_Receiver_Module_(SKU:DFR0094)/
----
 
 Introduction
 ------------

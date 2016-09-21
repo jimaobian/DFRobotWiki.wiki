@@ -1,7 +1,3 @@
----
-title: LPG Gas Sensor(MQ6) (SKU:SEN0131)
-permalink: /LPG_Gas_Sensor(MQ6)_(SKU:SEN0131)/
----
 
 Introduction
 ------------

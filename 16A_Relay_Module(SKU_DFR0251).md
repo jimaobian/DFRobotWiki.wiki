@@ -1,7 +1,3 @@
----
-title: 16A Relay Module(SKU:DFR0251)
-permalink: /16A_Relay_Module(SKU:DFR0251)/
----
 
 Introduction
 ------------

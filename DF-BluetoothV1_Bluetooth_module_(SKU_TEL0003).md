@@ -1,7 +1,3 @@
----
-title: DF-BluetoothV1 Bluetooth module (SKU:TEL0003)
-permalink: /DF-BluetoothV1_Bluetooth_module_(SKU:TEL0003)/
----
 
 Introduction
 ------------

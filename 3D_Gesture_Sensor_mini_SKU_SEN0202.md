@@ -1,7 +1,3 @@
----
-title: 3D Gesture Sensor mini SKU:SEN0202
-permalink: /3D_Gesture_Sensor_mini_SKU:SEN0202/
----
 
 ![3D Gesture Sensor mini](image/3D_Gesture_Sensor_mini.jpg "wikilink")
 

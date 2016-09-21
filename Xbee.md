@@ -1,7 +1,3 @@
----
-title: Xbee
-permalink: /Xbee/
----
 
 Introduction
 ------------

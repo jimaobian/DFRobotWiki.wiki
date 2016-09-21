@@ -1,7 +1,3 @@
----
-title: Sharp GP2Y0A02YK IR ranger sensor (150cm) (SKU:SEN0013)
-permalink: /Sharp_GP2Y0A02YK_IR_ranger_sensor_(150cm)_(SKU:SEN0013)/
----
 
 ![Sharp GP2Y0A02YK IR ranger sensor (150cm) (SKU:SEN0013) ](image/SEN0013.jpg "wikilink")
 

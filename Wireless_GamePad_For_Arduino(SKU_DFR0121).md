@@ -1,7 +1,3 @@
----
-title: Wireless GamePad For Arduino(SKU:DFR0121)
-permalink: /Wireless_GamePad_For_Arduino(SKU:DFR0121)/
----
 
 
 Introduction

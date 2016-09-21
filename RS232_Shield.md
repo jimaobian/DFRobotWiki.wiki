@@ -1,7 +1,3 @@
----
-title: RS232 Shield
-permalink: /RS232_Shield/
----
 
 ![RS232 Shield V1.0](image/DSC0040.JPG "wikilink")
 

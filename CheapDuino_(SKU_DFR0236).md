@@ -1,7 +1,3 @@
----
-title: CheapDuino (SKU:DFR0236)
-permalink: /CheapDuino_(SKU:DFR0236)/
----
 
 Introduction
 ------------

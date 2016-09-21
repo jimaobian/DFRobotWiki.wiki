@@ -1,7 +1,3 @@
----
-title: Real Time Clock Module (DS1307) V1.1 (SKU:DFR0151)
-permalink: /Real_Time_Clock_Module_(DS1307)_V1.1_(SKU:DFR0151)/
----
 
 ![right](image/IMGP9616.jpg "wikilink")
 

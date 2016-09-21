@@ -1,7 +1,3 @@
----
-title: Custom PCB Services
-permalink: /Custom_PCB_Services/
----
 
 
 Gerber output instructions for EAGLE

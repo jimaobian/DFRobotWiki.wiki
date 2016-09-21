@@ -1,7 +1,3 @@
----
-title: Tank RP5 Chassis (SKU:ROB0007)
-permalink: /Tank_RP5_Chassis_(SKU:ROB0007)/
----
 
 ![Tank RP5 Chassis](image/Tank_RP5_Chassis_1.png "wikilink")
 

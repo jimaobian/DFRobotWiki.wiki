@@ -1,7 +1,3 @@
----
-title: Devastator Tank Mobile Platform with Edison SKU:ROB0125
-permalink: /Devastator_Tank_Mobile_Platform_with_Edison_SKU:ROB0125/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: IO Expansion Shield For Arduino(V5) (SKU: DFR0088)
-permalink: /IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088)/
----
 
 ![IO Expansion Shield For Arduino(V5) SKU: DFR0088](image/DFR0088.jpg "wikilink") ![IO Expansion Shield For Arduino(V6) SKU:DFR0219](image/DFR0219oVERALL.jpg "wikilink")
 

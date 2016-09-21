@@ -1,7 +1,3 @@
----
-title: Arduino Mega (SKU: DFR0083)
-permalink: /Arduino_Mega_(SKU:_DFR0083)/
----
 
 ![Arduino Mega (SKU: DFR0083)](image/Arduino_Mega.jpg "wikilink")
 

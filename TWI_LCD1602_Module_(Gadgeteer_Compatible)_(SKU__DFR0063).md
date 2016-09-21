@@ -1,7 +1,3 @@
----
-title: I2C TWI LCD1602 Module (Gadgeteer Compatible) (SKU: DFR0063)
-permalink: /I2C/TWI_LCD1602_Module_(Gadgeteer_Compatible)_(SKU:_DFR0063)/
----
 
 ![I2C/TWI LCD1602 Module(Gadgeteer Compatible) (SKU: DFR0063)](image/I2C_LCD1602_TOY0046.jpg "wikilink")
 

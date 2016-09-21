@@ -1,7 +1,3 @@
----
-title: UV Sensor (SKU:TOY0044)
-permalink: /UV_Sensor_(SKU:TOY0044)/
----
 
 ![](image/TOY004401.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: AX12 CDS55xx Driver Board(SKU:DRI0016)
-permalink: /AX12_CDS55xx_Driver_Board(SKU:DRI0016)/
----
 
 
 Introduction

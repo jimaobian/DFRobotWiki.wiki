@@ -1,7 +1,3 @@
----
-title: SKU Main Page
-permalink: /SKU_Main_Page/
----
 
 <multilang>
 @de|"Das ist ein deutscher Text."

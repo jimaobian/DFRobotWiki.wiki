@@ -1,7 +1,3 @@
----
-title: Rpi analog sensors
-permalink: /Rpi_analog_sensors/
----
 
 
 Introduction

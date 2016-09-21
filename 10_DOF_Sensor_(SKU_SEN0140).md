@@ -1,7 +1,3 @@
----
-title: 10 DOF Sensor (SKU:SEN0140)
-permalink: /10_DOF_Sensor_(SKU:SEN0140)/
----
 
 Introduction
 ------------

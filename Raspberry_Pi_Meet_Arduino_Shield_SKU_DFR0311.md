@@ -1,7 +1,3 @@
----
-title: Raspberry Pi Meet Arduino Shield SKU:DFR0311
-permalink: /Raspberry_Pi_Meet_Arduino_Shield_SKU:DFR0311/
----
 
 Introduction
 ------------

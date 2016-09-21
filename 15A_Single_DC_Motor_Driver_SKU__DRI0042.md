@@ -1,7 +1,3 @@
----
-title: 15A Single DC Motor Driver SKU: DRI0042
-permalink: /15A_Single_DC_Motor_Driver_SKU:_DRI0042/
----
 
 ![15A Single DC Motor Driver SKU: DRI0042](image/DRI0042_sample.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Virtual Servo Controller
-permalink: /Virtual_Servo_Controller/
----
 
 Virtual Servo Controller tutorial v0.1
 Virtual Servo Controller is a software which control the Veyron Servo Driver 24-Channel which designed by DFRobot which can control robot.

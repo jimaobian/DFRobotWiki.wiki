@@ -1,7 +1,3 @@
----
-title: Gravity:Analog AC Current Sensor (SKU:SEN0211)
-permalink: /Gravity:Analog_AC_Current_Sensor_(SKU:SEN0211)/
----
 
 ![right](image/DFR0198.jpg "wikilink")
 

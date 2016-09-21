@@ -1,7 +1,3 @@
----
-title: Stepper Motor Shield For Arduino (SKU:DRI0023)
-permalink: /Stepper_Motor_Shield_For_Arduino_(SKU:DRI0023)/
----
 
 ![Stepper Motor Shield For Arduino](image/DRI0023_pic.jpg "wikilink")
 

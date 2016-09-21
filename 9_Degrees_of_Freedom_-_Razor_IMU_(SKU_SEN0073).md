@@ -1,7 +1,3 @@
----
-title: 9 Degrees of Freedom - Razor IMU (SKU:SEN0073)
-permalink: /9_Degrees_of_Freedom_-_Razor_IMU_(SKU:SEN0073)/
----
 
 
 Introduction

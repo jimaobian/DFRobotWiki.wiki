@@ -1,7 +1,3 @@
----
-title: PH meter(SKU: SEN0161)
-permalink: /PH_meter(SKU:_SEN0161)/
----
 
 ![Analog pH Meter Kit SKU: SEN0161](image/DFR0161_picture.JPG "wikilink") ![Analog pH Meter Kit SKU: SEN0169](image/DFR0169_picture.JPG "wikilink")
 

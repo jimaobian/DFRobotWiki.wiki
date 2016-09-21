@@ -1,7 +1,3 @@
----
-title: DF-BluetoothV3 Bluetooth module (SKU:TEL0026)
-permalink: /DF-BluetoothV3_Bluetooth_module_(SKU:TEL0026)/
----
 
 ![DF-Bluetooth Module - Version 3](image/TEL0026.jpg "wikilink")
 

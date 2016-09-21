@@ -1,7 +1,3 @@
----
-title: SEN Series
-permalink: /SEN_Series/
----
 
 -   [URM37 V3.2 Ultrasonic Sensor (SKU:SEN0001)](URM37_V3.2_Ultrasonic_Sensor_(SKU_SEN0001) "wikilink")
 -   [URM04 V2.0 (SKU:SEN0002)](URM04_V2.0_(SKU_SEN0002) "wikilink")

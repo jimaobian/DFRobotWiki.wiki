@@ -1,7 +1,3 @@
----
-title: Triple Axis Accelerometer FXLN83XX Series
-permalink: /Triple_Axis_Accelerometer_FXLN83XX_Series/
----
 
 ![Product Name](image/SEN0178_icon.JPG "wikilink")
 

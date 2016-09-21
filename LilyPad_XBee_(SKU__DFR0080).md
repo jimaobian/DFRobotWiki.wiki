@@ -1,7 +1,3 @@
----
-title: LilyPad XBee (SKU: DFR0080)
-permalink: /LilyPad_XBee_(SKU:_DFR0080)/
----
 
 ![LilyPad XBee (SKU: DFR0080)](image/LilypadXbee.jpg "wikilink")
 

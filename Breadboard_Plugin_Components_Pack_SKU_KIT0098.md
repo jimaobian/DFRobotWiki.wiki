@@ -1,7 +1,3 @@
----
-title: Breadboard Plugin Components Pack SKU:KIT0098
-permalink: /Breadboard_Plugin_Components_Pack_SKU:KIT0098/
----
 
 ![Breadboard Plugin Components Pack](image/KIT0098.jpg "wikilink")
 

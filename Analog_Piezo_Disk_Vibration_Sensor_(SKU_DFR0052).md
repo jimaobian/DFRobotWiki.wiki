@@ -1,7 +1,3 @@
----
-title: Analog Piezo Disk Vibration Sensor (SKU:DFR0052)
-permalink: /Analog_Piezo_Disk_Vibration_Sensor_(SKU:DFR0052)/
----
 
 ![Analog Piezo Disk Vibration Sensor (SKU:DFR0052)](image/DFR0052_xiu.jpg "wikilink")
 

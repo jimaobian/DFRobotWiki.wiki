@@ -1,7 +1,3 @@
----
-title: Hitec HS311 Standard Servo (SKU:SER0001)
-permalink: /Hitec_HS311_Standard_Servo_(SKU:SER0001)/
----
 
 Introduction
 ------------

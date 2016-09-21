@@ -1,7 +1,3 @@
----
-title: Cookie I O Expansion Shield V2 SKU: DFR0375
-permalink: /Cookie_I/O_Expansion_Shield_V2_SKU:_DFR0375/
----
 
 ![IO Expansion Shield V2 SKU:DFR0375](image/DFRXXXXXX.JPG "wikilink")
 

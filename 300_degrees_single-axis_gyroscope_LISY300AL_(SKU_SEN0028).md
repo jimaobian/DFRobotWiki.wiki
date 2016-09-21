@@ -1,7 +1,3 @@
----
-title: 300 degrees single-axis gyroscope LISY300AL (SKU:SEN0028)
-permalink: /300_degrees_single-axis_gyroscope_LISY300AL_(SKU:SEN0028)/
----
 
 ![300 degrees single-axis gyroscope LISY300AL (SKU:SEN0028)](image/Sen0028_2.png "wikilink")
 

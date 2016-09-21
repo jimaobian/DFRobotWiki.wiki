@@ -1,7 +1,3 @@
----
-title: Interface Shield For Arduino (SKU: DFR0074)
-permalink: /Interface_Shield_For_Arduino_(SKU:_DFR0074)/
----
 
 ![Interface Shield For Arduino (SKU: DFR0074)](image/Interface_Shield_For_Arduino.jpg "wikilink")
 

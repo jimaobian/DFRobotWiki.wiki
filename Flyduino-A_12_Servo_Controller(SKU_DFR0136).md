@@ -1,7 +1,3 @@
----
-title: Flyduino-A 12 Servo Controller(SKU:DFR0136)
-permalink: /Flyduino-A_12_Servo_Controller(SKU:DFR0136)/
----
 
 ![center](image/DFR0136.jpg "wikilink")
 

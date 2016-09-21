@@ -1,7 +1,3 @@
----
-title: GPIO Shield for Arduino V1.0 SKU: DFR0334
-permalink: /GPIO_Shield_for_Arduino_V1.0_SKU:_DFR0334/
----
 
 ![GPIO Shield for Arduino V1.0](image/Name_DFR0334.jpg "wikilink")
 

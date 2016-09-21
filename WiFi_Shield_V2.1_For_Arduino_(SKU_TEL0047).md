@@ -1,7 +1,3 @@
----
-title: WiFi Shield V2.1 For Arduino (SKU:TEL0047)
-permalink: /WiFi_Shield_V2.1_For_Arduino_(SKU:TEL0047)/
----
 
 ![](image/Tel0047.JPG "wikilink")
 

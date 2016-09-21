@@ -1,7 +1,3 @@
----
-title: 5DOF Inertia measuring module (SKU:SEN0023)
-permalink: /5DOF_Inertia_measuring_module_(SKU:SEN0023)/
----
 
 ![5DOF Inertia measuring module (SKU:SEN0023)](image/2.jpg "wikilink")
 

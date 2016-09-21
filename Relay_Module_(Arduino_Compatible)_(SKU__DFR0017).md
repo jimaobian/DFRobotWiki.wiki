@@ -1,7 +1,3 @@
----
-title: Relay Module (Arduino Compatible) (SKU: DFR0017)
-permalink: /Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)/
----
 
 ![Relay Module (Arduino Compatible) (SKU: DFR0017)](image/Relay_Module_DFR0017.jpg "wikilink")
 

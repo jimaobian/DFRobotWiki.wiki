@@ -1,7 +1,3 @@
----
-title: Barometric Pressure Sensor(SKU:TOY0058)
-permalink: /Barometric_Pressure_Sensor(SKU:TOY0058)/
----
 
 ![Barometric Pressure Sensor (SKU:TOY0058)](image/Toy0058-front.JPG "wikilink")
 

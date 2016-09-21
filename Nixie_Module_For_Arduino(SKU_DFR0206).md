@@ -1,7 +1,3 @@
----
-title: Nixie Module For Arduino(SKU:DFR0206)
-permalink: /Nixie_Module_For_Arduino(SKU:DFR0206)/
----
 
 ![](image/Dfr0206.jpg "wikilink")
 

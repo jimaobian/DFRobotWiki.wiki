@@ -1,7 +1,3 @@
----
-title: TEMT6000 ambient light sensor SKU:SEN0043
-permalink: /TEMT6000_ambient_light_sensor_SKU:SEN0043/
----
 
 
 Introduction

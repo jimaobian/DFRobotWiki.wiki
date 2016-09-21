@@ -1,7 +1,3 @@
----
-title: Product Manual
-permalink: /Product_Manual/
----
 
 
 [DFR Series](DFR_Series "wikilink"$5)

@@ -1,7 +1,3 @@
----
-title: Digital Servo Shield for Arduino SKU:DRI0027
-permalink: /Digital_Servo_Shield_for_Arduino_SKU:DRI0027/
----
 
 ![Digital Servo Shield for Ardhuino_DRI0027](image/DRI0027.jpg "wikilink")
 

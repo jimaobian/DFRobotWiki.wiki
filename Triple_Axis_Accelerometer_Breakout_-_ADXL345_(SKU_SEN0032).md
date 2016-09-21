@@ -1,7 +1,3 @@
----
-title: Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)
-permalink: /Triple_Axis_Accelerometer_Breakout_-_ADXL345_(SKU:SEN0032)/
----
 
 ![Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)](image/Triple_Axis_Accelerometer_Breakout_ADXL3452.jpg "wikilink")
 

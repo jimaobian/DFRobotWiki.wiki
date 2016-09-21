@@ -1,7 +1,3 @@
----
-title: Moisture Sensor (SKU:SEN0114)
-permalink: /Moisture_Sensor_(SKU:SEN0114)/
----
 
 ![right](image/IMGP5217.jpg "wikilink")
 

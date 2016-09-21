@@ -1,7 +1,3 @@
----
-title: GPS Receiver for Arduino (Model A) (SKU:TEL0083-A)
-permalink: /GPS_Receiver_for_Arduino_(Model_A)_(SKU:TEL0083-A)/
----
 
 ![](image/Tel0083.JPG "wikilink")
 

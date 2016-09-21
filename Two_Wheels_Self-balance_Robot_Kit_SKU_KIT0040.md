@@ -1,7 +1,3 @@
----
-title: Two Wheels Self-balance Robot Kit SKU:KIT0040
-permalink: /Two_Wheels_Self-balance_Robot_Kit_SKU:KIT0040/
----
 
 
 Introduction

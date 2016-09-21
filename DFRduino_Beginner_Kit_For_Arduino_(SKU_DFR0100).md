@@ -1,7 +1,3 @@
----
-title: DFRduino Beginner Kit For Arduino (SKU:DFR0100)
-permalink: /DFRduino_Beginner_Kit_For_Arduino_(SKU:DFR0100)/
----
 
 
 Introduction

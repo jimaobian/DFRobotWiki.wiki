@@ -1,7 +1,3 @@
----
-title: ATmega328 chip with Arduino Bootloader (SKU: DFR0081)
-permalink: /ATmega328_chip_with_Arduino_Bootloader_(SKU:_DFR0081)/
----
 
 
 Introduction

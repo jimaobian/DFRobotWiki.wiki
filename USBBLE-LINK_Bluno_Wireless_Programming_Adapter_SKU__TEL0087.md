@@ -1,7 +1,3 @@
----
-title: USBBLE-LINK Bluno Wireless Programming Adapter SKU: TEL0087
-permalink: /USBBLE-LINK_Bluno_Wireless_Programming_Adapter_SKU:_TEL0087/
----
 
 ![USBBLE-LINK](image/USBBLE-Link.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: X-Board Relay(SKU:DFR0222)
-permalink: /X-Board_Relay(SKU:DFR0222)/
----
 
 Introduction
 ------------

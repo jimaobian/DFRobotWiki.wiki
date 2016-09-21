@@ -1,7 +1,3 @@
----
-title: Arduino Jumper Cables (SKU:FIT0010)
-permalink: /Arduino_Jumper_Cables_(SKU:FIT0010)/
----
 
 Introduction
 ------------

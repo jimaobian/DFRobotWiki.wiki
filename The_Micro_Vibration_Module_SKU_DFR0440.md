@@ -1,7 +1,3 @@
----
-title: The Micro Vibration Module SKU:DFR0440
-permalink: /The_Micro_Vibration_Module_SKU:DFR0440/
----
 
 ![The Micro Vibration Module](image/Vibration_Module.jpg "wikilink")
 

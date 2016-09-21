@@ -1,7 +1,3 @@
----
-title: Triple Axis Accelerometer MMA7361 SKU:DFR0143
-permalink: /Triple_Axis_Accelerometer_MMA7361_SKU:DFR0143/
----
 
 ![Triple Axis Accelerometer MMA7361](image/DFR0413_pic.JPG "wikilink")
 

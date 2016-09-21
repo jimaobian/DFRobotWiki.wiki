@@ -1,7 +1,3 @@
----
-title: MiniQ 2WD Plus SKU:DFR0302
-permalink: /MiniQ_2WD_Plus_SKU:DFR0302/
----
 
 ![MiniQ 2WD Plus](image/DFR0302.jpg "wikilink")
 

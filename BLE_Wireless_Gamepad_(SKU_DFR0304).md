@@ -1,7 +1,3 @@
----
-title: BLE Wireless Gamepad (SKU:DFR0304)
-permalink: /BLE_Wireless_Gamepad_(SKU:DFR0304)/
----
 
 Introduction
 ------------

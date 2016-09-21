@@ -1,7 +1,3 @@
----
-title: Triple Output LED RGB (SKU:FIT0095)
-permalink: /Triple_Output_LED_RGB_(SKU:FIT0095)/
----
 
 
 Introduction

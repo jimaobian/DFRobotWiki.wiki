@@ -1,7 +1,3 @@
----
-title: Digital RGB LED Weatherproof Strip 60LED m*3m SKU: FIT0352
-permalink: /Digital_RGB_LED_Weatherproof_Strip_60LED/m*3m_SKU:_FIT0352/
----
 
 
 Introduction

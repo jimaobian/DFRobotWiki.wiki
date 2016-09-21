@@ -1,7 +1,3 @@
----
-title: Devastator Tank Mobile Platform (Metal DC Gear Motor) SKU:ROB0128
-permalink: /Devastator_Tank_Mobile_Platform_(Metal_DC_Gear_Motor)_SKU:ROB0128/
----
 
 ![Devastator Tank Mobile Platform](image/Rob0112.jpg "wikilink")
 

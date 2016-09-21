@@ -1,7 +1,3 @@
----
-title: UHex Low-power Controller SKU: DFR0343
-permalink: /UHex_Low-power_Controller_SKU:_DFR0343/
----
 
 ![μHex](image/DFR0343_F90.png "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Hitec HS422 Servo (SKU:SER0002)
-permalink: /Hitec_HS422_Servo_(SKU:SER0002)/
----
 
 Introduction
 ------------

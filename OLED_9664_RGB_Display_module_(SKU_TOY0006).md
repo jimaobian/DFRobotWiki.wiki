@@ -1,7 +1,3 @@
----
-title: OLED 9664 RGB Display module (SKU:TOY0006)
-permalink: /OLED_9664_RGB_Display_module_(SKU:TOY0006)/
----
 
 ![OLED 9664 RGB Display module](image/Toy0006_pic.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: DFRduino Player MP3 SKU: TOY0008
-permalink: /DFRduino_Player_MP3_SKU:_TOY0008/
----
 
 ![right](image/TOY000.jpg "wikilink")
 

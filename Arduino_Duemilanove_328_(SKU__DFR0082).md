@@ -1,7 +1,3 @@
----
-title: Arduino Duemilanove 328 (SKU: DFR0082)
-permalink: /Arduino_Duemilanove_328_(SKU:_DFR0082)/
----
 
 ![Arduino Duemilanove 328 (SKU: DFR0082)](image/Arduino_Duemilanove_328.jpg "wikilink")
 

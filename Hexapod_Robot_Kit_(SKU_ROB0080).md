@@ -1,7 +1,3 @@
----
-title: Hexapod Robot Kit (SKU:ROB0080)
-permalink: /Hexapod_Robot_Kit_(SKU:ROB0080)/
----
 
 ![](image/DSC_0145.JPG "wikilink")
 

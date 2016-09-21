@@ -1,7 +1,3 @@
----
-title: DFRduino GPS Shield-LEA-5H (SKU:TEL0044)
-permalink: /DFRduino_GPS_Shield-LEA-5H_(SKU:TEL0044)/
----
 
 
 Introduction

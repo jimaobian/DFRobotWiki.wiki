@@ -1,7 +1,3 @@
----
-title: FIT0421 3-Phase Brushless Motor(12V 150RPM)
-permalink: /FIT0421_3-Phase_Brushless_Motor(12V_150RPM)/
----
 
 ![3-Phase Brushless Motor](image/FIT0421.JPG "wikilink")
 

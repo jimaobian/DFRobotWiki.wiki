@@ -1,7 +1,3 @@
----
-title: W5500 Ethernet with POE Mainboard SKU: DFR0342
-permalink: /W5500_Ethernet_with_POE_Mainboard_SKU:_DFR0342/
----
 
 ![W5500 Ethernet with POE Mainboard](image/DFR0342.jpg "wikilink")
 

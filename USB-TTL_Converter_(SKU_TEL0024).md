@@ -1,7 +1,3 @@
----
-title: USB-TTL Converter (SKU:TEL0024)
-permalink: /USB-TTL_Converter_(SKU:TEL0024)/
----
 
 Introduction
 ------------

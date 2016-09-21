@@ -1,7 +1,3 @@
----
-title: Analog Sound Sensor (SKU: DFR0034)
-permalink: /Analog_Sound_Sensor_(SKU:_DFR0034)/
----
 
 Introduction
 ------------

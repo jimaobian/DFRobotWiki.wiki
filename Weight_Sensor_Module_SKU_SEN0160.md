@@ -1,7 +1,3 @@
----
-title: Weight Sensor Module SKU:SEN0160
-permalink: /Weight_Sensor_Module_SKU:SEN0160/
----
 
 ![Weight Sensor Module(SKU:SEN0160)](image/DSC1120.jpg "wikilink")
 

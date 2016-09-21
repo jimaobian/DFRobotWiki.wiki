@@ -1,7 +1,3 @@
----
-title: Buzzer Lesson
-permalink: /Buzzer_Lesson/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: Capacitive Soil Moisture Sensor SKU:SEN0193
-permalink: /Capacitive_Soil_Moisture_Sensor_SKU:SEN0193/
----
 
 ![Capacitive Soil Moisture Sensor](image/SEN0193.jpg "wikilink")
 

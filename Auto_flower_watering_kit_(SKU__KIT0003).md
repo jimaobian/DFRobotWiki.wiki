@@ -1,7 +1,3 @@
----
-title: Auto flower watering kit (SKU: KIT0003)
-permalink: /Auto_flower_watering_kit_(SKU:_KIT0003)/
----
 
 ![Free Life V1.0](image/KIT0003_P1.jpg "wikilink")
 

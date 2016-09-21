@@ -1,7 +1,3 @@
----
-title: UV sensor SKU: SEN0162
-permalink: /UV_sensor_SKU:_SEN0162/
----
 
 ![](image/SEN0162.jpg "wikilink")
 

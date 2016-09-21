@@ -1,7 +1,3 @@
----
-title: Bluetooth Audio Receiver Module SKU: TEL0108
-permalink: /Bluetooth_Audio_Receiver_Module_SKU:_TEL0108/
----
 
 ![Bluetooth Audio Receiver Module](image/TEL0108.jpg "wikilink")
 

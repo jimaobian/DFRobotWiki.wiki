@@ -1,7 +1,3 @@
----
-title: Mini Robot chassis Encoder (SKU:SEN0116)
-permalink: /Mini_Robot_chassis_Encoder_(SKU:SEN0116)/
----
 
 ![Editing Mini Robot chassis Encoder (SKU:SEN0116)](image/mini_robot_encoder_v2.jpg "wikilink")
 

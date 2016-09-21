@@ -1,7 +1,3 @@
----
-title: Raspberry Pi GPIO Extension Board SKU:DFR0312
-permalink: /Raspberry_Pi_GPIO_Extension_Board_SKU:DFR0312/
----
 
 ![300px](image/raspberrypi_gpio_board.jpg "wikilink")
 

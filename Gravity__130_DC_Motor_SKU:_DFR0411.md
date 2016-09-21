@@ -1,7 +1,3 @@
----
-title: Gravity: 130 DC Motor SKU: DFR0411
-permalink: /Gravity:_130_DC_Motor_SKU:_DFR0411/
----
 
 ![Gravity: 130 DC Motor](image/DFR0411.JPG "wikilink")
 

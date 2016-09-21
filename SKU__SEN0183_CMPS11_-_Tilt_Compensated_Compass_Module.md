@@ -1,7 +1,3 @@
----
-title: SKU: SEN0183 CMPS11 - Tilt Compensated Compass Module
-permalink: /SKU:_SEN0183_CMPS11_-_Tilt_Compensated_Compass_Module/
----
 
 ![350px SEN0183 CMPS11 - Tilt Compensated Compass Module](image/SEN0183_CMPS11_product.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: IO expansion board for Edison SKU:DFR338
-permalink: /IO_expansion_board_for_Edison_SKU:DFR338/
----
 
 ![IO expansion board for Edison](image/DFR0338.JPG "wikilink")
 

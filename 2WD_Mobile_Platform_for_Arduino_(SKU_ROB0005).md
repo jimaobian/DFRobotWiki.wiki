@@ -1,7 +1,3 @@
----
-title: 2WD Mobile Platform for Arduino (SKU:ROB0005)
-permalink: /2WD_Mobile_Platform_for_Arduino_(SKU:ROB0005)/
----
 
 
 Introduction

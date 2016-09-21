@@ -1,7 +1,3 @@
----
-title: URM05 High Power Ultrasonic Range Finder (SKU:SEN0003)
-permalink: /URM05_High_Power_Ultrasonic_Range_Finder_(SKU:SEN0003)/
----
 
 ***DISCONTINUED***
 ------------------

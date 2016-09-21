@@ -1,7 +1,3 @@
----
-title: FIT0441 Brushless DC Motor with Encoder 12V 159RPM
-permalink: /FIT0441_Brushless_DC_Motor_with_Encoder_12V_159RPM/
----
 
 ![Product Name](image/FIT0441.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: BLE-Link (SKU:TEL0073)
-permalink: /BLE-Link_(SKU:TEL0073)/
----
 
 Introduction
 ------------

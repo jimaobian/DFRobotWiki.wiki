@@ -1,7 +1,3 @@
----
-title: Dual 1.5A Motor Driver - HR8833 SKU: DRI0040
-permalink: /Dual_1.5A_Motor_Driver_-_HR8833_SKU:_DRI0040/
----
 
 ![HR8833 Dual DC Motor Driver](image/DRI0040_Motor_Driver.jpg "wikilink")
 

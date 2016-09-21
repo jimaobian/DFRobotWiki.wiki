@@ -1,7 +1,3 @@
----
-title: Industrial pH electrode(SKU:FIT0348)
-permalink: /Industrial_pH_electrode(SKU:FIT0348)/
----
 
 ![right](image/DSC0424.JPG "wikilink")
 

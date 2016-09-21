@@ -1,7 +1,3 @@
----
-title: CAN-BUS Shield V2 (SKU: DFR0370)
-permalink: /CAN-BUS_Shield_V2_(SKU:_DFR0370)/
----
 
 ![right](image/DFR0370-EN.jpg "wikilink")
 

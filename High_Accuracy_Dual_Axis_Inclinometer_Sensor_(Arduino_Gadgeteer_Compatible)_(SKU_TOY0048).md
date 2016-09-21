@@ -1,7 +1,3 @@
----
-title: High Accuracy Dual Axis Inclinometer Sensor (Arduino Gadgeteer Compatible) (SKU:TOY0048)
-permalink: /High_Accuracy_Dual_Axis_Inclinometer_Sensor_(Arduino_Gadgeteer_Compatible)_(SKU:TOY0048)/
----
 
 ![ Dual Axis Inclinometer Sensor](image/TOY0048pic.jpg "wikilink")
 

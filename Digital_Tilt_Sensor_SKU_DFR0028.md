@@ -1,7 +1,3 @@
----
-title: Digital Tilt Sensor SKU:DFR0028
-permalink: /Digital_Tilt_Sensor_SKU:DFR0028/
----
 
 ![Digital Tilt Sensor](image/DFR0028_pic.JPG "wikilink")
 

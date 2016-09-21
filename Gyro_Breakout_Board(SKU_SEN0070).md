@@ -1,7 +1,3 @@
----
-title: Gyro Breakout Board(SKU:SEN0070)
-permalink: /Gyro_Breakout_Board(SKU:SEN0070)/
----
 
 ![Gyro Breakout Board -ADXRS610](image/SEN0070.jpg "wikilink")
 

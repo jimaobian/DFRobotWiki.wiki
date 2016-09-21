@@ -1,7 +1,3 @@
----
-title: Mega IO Expansion Shield V2(SKU:DFR0165)
-permalink: /Mega_IO_Expansion_Shield_V2(SKU:DFR0165)/
----
 
 Introduction
 ------------

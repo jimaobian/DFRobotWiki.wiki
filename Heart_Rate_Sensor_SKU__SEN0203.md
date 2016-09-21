@@ -1,7 +1,3 @@
----
-title: Heart Rate Sensor SKU: SEN0203
-permalink: /Heart_Rate_Sensor_SKU:_SEN0203/
----
 
 ![Heart Rate Sensor SKU: SEN0203](image/SEN0203_view_whole.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: SHARP GP2Y0A41SK0F IR ranger sensor (4-30cm) SKU:SEN0143
-permalink: /SHARP_GP2Y0A41SK0F_IR_ranger_sensor_(4-30cm)_SKU:SEN0143/
----
 
 Specifications
 --------------

@@ -1,7 +1,3 @@
----
-title: Micro Metal DC Geared Motor w Driver 75:1 SKU: DFR0399
-permalink: /Micro_Metal_DC_Geared_Motor_w/Driver_75:1_SKU:_DFR0399/
----
 
 ![Micro Metal DC Geared Motor w/Driver](image/DFR0399.jpg "wikilink")
 

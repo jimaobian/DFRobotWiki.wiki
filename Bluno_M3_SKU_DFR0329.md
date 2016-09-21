@@ -1,7 +1,3 @@
----
-title: Bluno M3 SKU:DFR0329
-permalink: /Bluno_M3_SKU:DFR0329/
----
 
 ![Bluno M3](image/DFR0329_Bluno_M3.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: ArduPilot Main board (SKU: DFR0044)
-permalink: /ArduPilot_Main_board_(SKU:_DFR0044)/
----
 
 
 Introduction

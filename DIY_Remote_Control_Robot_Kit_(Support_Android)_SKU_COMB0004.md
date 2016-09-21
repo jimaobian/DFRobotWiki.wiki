@@ -1,7 +1,3 @@
----
-title: DIY Remote Control Robot Kit (Support Android) SKU:COMB0004
-permalink: /DIY_Remote_Control_Robot_Kit_(Support_Android)_SKU:COMB0004/
----
 
 Overall
 =======

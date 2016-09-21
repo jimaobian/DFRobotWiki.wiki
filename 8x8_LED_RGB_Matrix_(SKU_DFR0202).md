@@ -1,7 +1,3 @@
----
-title: 8x8 LED RGB Matrix (SKU:DFR0202)
-permalink: /8x8_LED_RGB_Matrix_(SKU:DFR0202)/
----
 
 ![8x8 LED RGB Matrix (SKU:DFR0202)](image/DFR0202.jpg "wikilink")
 

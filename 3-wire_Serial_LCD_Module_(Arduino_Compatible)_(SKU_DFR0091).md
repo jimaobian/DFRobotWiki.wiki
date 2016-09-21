@@ -1,7 +1,3 @@
----
-title: 3-wire Serial LCD Module (Arduino Compatible) (SKU:DFR0091)
-permalink: /3-wire_Serial_LCD_Module_(Arduino_Compatible)_(SKU:DFR0091)/
----
 
 ![](image/DFR0091.jpg "wikilink")
 

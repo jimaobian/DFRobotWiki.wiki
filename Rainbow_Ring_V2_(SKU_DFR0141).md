@@ -1,7 +1,3 @@
----
-title: Rainbow Ring V2 (SKU:DFR0141)
-permalink: /Rainbow_Ring_V2_(SKU:DFR0141)/
----
 
 ![](image/IMGP4358.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Steam Sensor (SKU:SEN0121)
-permalink: /Steam_Sensor_(SKU:SEN0121)/
----
 
 
 Introduction

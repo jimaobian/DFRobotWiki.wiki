@@ -1,7 +1,3 @@
----
-title: HCR-Mobile robot platform V2.0 (SKU:Unknow)
-permalink: /HCR-Mobile_robot_platform_V2.0_(SKU:Unknow)/
----
 
 Introduction
 ============

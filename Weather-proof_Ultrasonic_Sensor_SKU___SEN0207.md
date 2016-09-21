@@ -1,7 +1,3 @@
----
-title: Weather-proof Ultrasonic Sensor SKU : SEN0207
-permalink: /Weather-proof_Ultrasonic_Sensor_SKU_:_SEN0207/
----
 
 ![right](image/SEN0207_EN.jpg "wikilink")
 

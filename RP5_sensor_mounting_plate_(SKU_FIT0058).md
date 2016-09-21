@@ -1,7 +1,3 @@
----
-title: RP5 sensor mounting plate (SKU:FIT0058)
-permalink: /RP5_sensor_mounting_plate_(SKU:FIT0058)/
----
 
 
 Introduction

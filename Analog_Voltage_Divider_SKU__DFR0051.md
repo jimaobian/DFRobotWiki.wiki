@@ -1,7 +1,3 @@
----
-title: Analog Voltage Divider SKU: DFR0051
-permalink: /Analog_Voltage_Divider_SKU:_DFR0051/
----
 
 ![Analog Voltage Divider V2](image/DFR0051_pic.JPG "wikilink")
 

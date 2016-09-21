@@ -1,7 +1,3 @@
----
-title: 4WD Outdoor Mobile Platform (SKU:ROB0001)
-permalink: /4WD_Outdoor_Mobile_Platform_(SKU:ROB0001)/
----
 
 
 Introduction

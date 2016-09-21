@@ -1,7 +1,3 @@
----
-title: Basic Kit for Turtle 2WD SKU:ROB0118
-permalink: /Basic_Kit_for_Turtle_2WD_SKU:ROB0118/
----
 
 
 Function Introduction

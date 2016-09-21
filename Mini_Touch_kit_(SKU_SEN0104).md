@@ -1,7 +1,3 @@
----
-title: Mini Touch kit (SKU:SEN0104)
-permalink: /Mini_Touch_kit_(SKU:SEN0104)/
----
 
 ![Editing Mini Touch kit](image/IMGP5175.jpg "wikilink")
 

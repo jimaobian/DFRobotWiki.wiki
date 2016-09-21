@@ -1,7 +1,3 @@
----
-title: DFRobot LM35 Linear Temperature Sensor (SKU:DFR0023)
-permalink: /DFRobot_LM35_Linear_Temperature_Sensor_(SKU:DFR0023)/
----
 
 ![DFRobot LM35 Linear Temperature Sensor](image/sensors_for_DFR0023.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Hardware-Mechanical
-permalink: /Hardware-Mechanical/
----
 
 -   [Conductive Thread - 117/17 2ply (SKU: DFR0041)](Conductive_Thread_-_117/17_2ply_(SKU__DFR0041) "wikilink")
 -   [Conductive Thread - 234/34 4ply (SKU:SEN0058)](Conductive_Thread_-_234/34_4ply_(SKU_SEN0058) "wikilink")

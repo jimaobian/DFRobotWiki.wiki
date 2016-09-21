@@ -1,7 +1,3 @@
----
-title: DFPlayer Mini SKU:DFR0299
-permalink: /DFPlayer_Mini_SKU:DFR0299/
----
 
 ![DFPlayer Mini](image/DFR0299-600x600.jpg "wikilink")
 

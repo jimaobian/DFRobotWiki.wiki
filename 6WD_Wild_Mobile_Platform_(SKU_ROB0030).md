@@ -1,7 +1,3 @@
----
-title: 6WD Wild Mobile Platform (SKU:ROB0030)
-permalink: /6WD_Wild_Mobile_Platform_(SKU:ROB0030)/
----
 
 Introduction
 ------------

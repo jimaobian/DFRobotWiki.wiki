@@ -1,7 +1,3 @@
----
-title: Digital Infrared motion sensor (SKU:SEN0018)
-permalink: /Digital_Infrared_motion_sensor_(SKU:SEN0018)/
----
 
 ![Digital Infrared motion sensor (SKU:SEN0018)](image/DSC4819-600x600.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Crash Sensor (SKU: SEN0138)
-permalink: /Crash_Sensor_(SKU:_SEN0138)/
----
 
 ![Crash Sensor (SKU: SEN0138)](image/SEN0138_CRASH.jpg "wikilink")
 

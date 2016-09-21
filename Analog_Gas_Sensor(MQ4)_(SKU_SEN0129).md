@@ -1,7 +1,3 @@
----
-title: Analog Gas Sensor(MQ4) (SKU:SEN0129)
-permalink: /Analog_Gas_Sensor(MQ4)_(SKU:SEN0129)/
----
 
 Introduction
 ------------

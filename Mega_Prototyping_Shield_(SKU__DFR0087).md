@@ -1,7 +1,3 @@
----
-title: Mega Prototyping Shield (SKU: DFR0087)
-permalink: /Mega_Prototyping_Shield_(SKU:_DFR0087)/
----
 
 ![Mega Prototyping Shield (SKU: DFR0087)](image/Mega_Prototyping_Shield.jpg "wikilink")
 

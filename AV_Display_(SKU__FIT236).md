@@ -1,7 +1,3 @@
----
-title: 7" Diagonal-1280x800IPS HDMI CGA AV Display (SKU: FIT236)
-permalink: /7"_Diagonal-1280x800IPS_HDMI/CGA/AV_Display_(SKU:_FIT236)/
----
 
 
 Introduction

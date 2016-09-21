@@ -1,7 +1,3 @@
----
-title: TEL Series
-permalink: /TEL_Series/
----
 
 -   [Bluetooth Adapter (SKU:TEL0002)](Bluetooth_Adapter_(SKU_TEL0002) "wikilink")\]\]
 -   [XBee Pro 60mW Wire Antenna (SKU:TEL0004)](XBee_Pro_60mW_Wire_Antenna_(SKU_TEL0004) "wikilink")

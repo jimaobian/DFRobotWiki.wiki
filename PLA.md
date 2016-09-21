@@ -1,7 +1,3 @@
----
-title: PLA
-permalink: /PLA/
----
 
 Polylactic acid.
 

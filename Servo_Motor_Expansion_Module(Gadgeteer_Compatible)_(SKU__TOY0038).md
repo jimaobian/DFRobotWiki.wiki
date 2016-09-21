@@ -1,7 +1,3 @@
----
-title: Servo Motor Expansion Module(Gadgeteer Compatible) (SKU: TOY0038)
-permalink: /Servo_Motor_Expansion_Module(Gadgeteer_Compatible)_(SKU:_TOY0038)/
----
 
 ![](image/DSC024.jpg "wikilink")
 

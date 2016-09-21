@@ -1,7 +1,3 @@
----
-title: Analog Gas Sensor(MQ9) SKU:SEN0134
-permalink: /Analog_Gas_Sensor(MQ9)_SKU:SEN0134/
----
 
 ![Analog Gas Sensor(MQ9) SKU：SEN0134](image/SEN0134_PIC.JPG "wikilink")
 

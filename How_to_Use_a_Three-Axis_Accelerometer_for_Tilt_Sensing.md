@@ -1,7 +1,3 @@
----
-title: How to Use a Three-Axis Accelerometer for Tilt Sensing
-permalink: /How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing/
----
 
 
 Introduction

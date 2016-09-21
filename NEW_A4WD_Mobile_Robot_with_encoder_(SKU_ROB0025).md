@@ -1,7 +1,3 @@
----
-title: NEW A4WD Mobile Robot with encoder (SKU:ROB0025)
-permalink: /NEW_A4WD_Mobile_Robot_with_encoder_(SKU:ROB0025)/
----
 
 
 Introduction

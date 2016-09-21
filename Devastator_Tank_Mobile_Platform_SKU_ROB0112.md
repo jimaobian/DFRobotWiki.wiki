@@ -1,7 +1,3 @@
----
-title: Devastator Tank Mobile Platform SKU:ROB0112
-permalink: /Devastator_Tank_Mobile_Platform_SKU:ROB0112/
----
 
 ![Devastator Tank Mobile Platform](image/Rob0112.jpg "wikilink")
 

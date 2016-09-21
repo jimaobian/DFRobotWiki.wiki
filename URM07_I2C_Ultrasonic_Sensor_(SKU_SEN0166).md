@@ -1,7 +1,3 @@
----
-title: URM07 I2C Ultrasonic Sensor (SKU:SEN0166)
-permalink: /URM07_I2C_Ultrasonic_Sensor_(SKU:SEN0166)/
----
 
 Introduction
 ============

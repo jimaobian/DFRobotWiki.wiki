@@ -1,7 +1,3 @@
----
-title: FIT Series
-permalink: /FIT_Series/
----
 
 -   [Micro DC Geared Motor with Back Shaft (SKU:FIT00016)](Micro_DC_Geared_Motor_with_Back_Shaft_(SKU_FIT00016) "wikilink")
 

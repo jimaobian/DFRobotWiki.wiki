@@ -1,7 +1,3 @@
----
-title: DF-BluetoothV2 Bluetooth module
-permalink: /DF-BluetoothV2_Bluetooth_module/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: SRF02 Ultrasonic sensor (SKU:SEN0005)
-permalink: /SRF02_Ultrasonic_sensor_(SKU:SEN0005)/
----
 
 ![SRF02 Ultrasonic range finder (SKU:SEN0005)](image/SRF02_Ultrasonic_sensor_2.png "wikilink")
 

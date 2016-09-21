@@ -1,7 +1,3 @@
----
-title: Light Sensor (SKU:SEN0097)
-permalink: /Light_Sensor_(SKU:SEN0097)/
----
 
 ![Editing Light Sensor](image/sen0097.JPG "wikilink")
 

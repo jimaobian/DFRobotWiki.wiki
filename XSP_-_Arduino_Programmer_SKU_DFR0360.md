@@ -1,7 +1,3 @@
----
-title: XSP - Arduino Programmer SKU:DFR0360
-permalink: /XSP_-_Arduino_Programmer_SKU:DFR0360/
----
 
 ![XSP](image/DFR0360_overview.png "wikilink")
 

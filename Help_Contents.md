@@ -1,7 +1,3 @@
----
-title: Help:Contents
-permalink: /Help:Contents/
----
 
 The Smalldog Project at DFRobot
 

@@ -1,7 +1,3 @@
----
-title: Romeo V2-All in one Controller (R3) (SKU:DFR0225)
-permalink: /Romeo_V2-All_in_one_Controller_(R3)_(SKU:DFR0225)/
----
 
 ![DFRduino RoMeo V2 (R3)](image/RomeoV2.png "wikilink")
 

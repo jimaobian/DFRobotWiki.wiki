@@ -1,7 +1,3 @@
----
-title: URM06-RS485 Ultrasonic SKU:SEN0149
-permalink: /URM06-RS485_Ultrasonic_SKU:SEN0149/
----
 
 ![URM06-RS485 Ultrasonic](image/URM06-Analog.JPG "wikilink")
 

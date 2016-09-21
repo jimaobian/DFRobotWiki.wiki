@@ -1,7 +1,3 @@
----
-title: MiniQ 2WD Complete Kit SKU:ROB0081
-permalink: /MiniQ_2WD_Complete_Kit_SKU:ROB0081/
----
 
 
 Introduction

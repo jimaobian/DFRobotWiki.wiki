@@ -1,7 +1,3 @@
----
-title: XBee USB Adapter (SKU:DFR0174)
-permalink: /XBee_USB_Adapter_(SKU:DFR0174)/
----
 
 ![right](image/DFR0174_V2.1.jpg "wikilink")
 

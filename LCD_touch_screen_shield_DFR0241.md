@@ -1,7 +1,3 @@
----
-title: LCD touch screen shield DFR0241
-permalink: /LCD_touch_screen_shield_DFR0241/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: SD2403 Real time clock Module (SKU:TOY0020)
-permalink: /SD2403_Real_time_clock_Module_(SKU:TOY0020)/
----
 
 Introduction
 ------------

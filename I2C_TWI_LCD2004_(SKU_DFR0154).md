@@ -1,7 +1,3 @@
----
-title: I2C TWI LCD2004 (SKU:DFR0154)
-permalink: /I2C_TWI_LCD2004_(SKU:DFR0154)/
----
 
 ![center](image/IMGP4650.jpg "wikilink")
 

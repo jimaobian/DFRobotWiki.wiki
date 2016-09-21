@@ -1,7 +1,3 @@
----
-title: MCP3424 18-Bit ADC-4 Channel with Programmable Gain Amplifier (SKU:DFR0316)
-permalink: /MCP3424_18-Bit_ADC-4_Channel_with_Programmable_Gain_Amplifier_(SKU:DFR0316)/
----
 
 ![](image/DFR0316_45.png "wikilink")
 

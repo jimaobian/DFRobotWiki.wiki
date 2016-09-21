@@ -1,7 +1,3 @@
----
-title: Arduino Input Shield (SKU: DFR0008)
-permalink: /Arduino_Input_Shield_(SKU:_DFR0008)/
----
 
 Introduction
 ------------

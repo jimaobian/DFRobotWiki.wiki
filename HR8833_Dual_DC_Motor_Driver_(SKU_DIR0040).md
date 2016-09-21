@@ -1,7 +1,3 @@
----
-title: HR8833 Dual DC Motor Driver (SKU:DIR0040)
-permalink: /HR8833_Dual_DC_Motor_Driver_(SKU:DIR0040)/
----
 
 ![HR8833 Dual DC Motor Driver](image/DRI0040_Motor_Driver.jpg "wikilink")
 

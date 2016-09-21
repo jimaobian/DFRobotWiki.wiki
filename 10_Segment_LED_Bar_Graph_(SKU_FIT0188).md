@@ -1,7 +1,3 @@
----
-title: 10 Segment LED Bar Graph (SKU:FIT0188)
-permalink: /10_Segment_LED_Bar_Graph_(SKU:FIT0188)/
----
 
 ![ 10 Segment LED Bar Graph](image/10LEDBarGraph.jpg "wikilink")
 

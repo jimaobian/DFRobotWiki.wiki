@@ -1,7 +1,3 @@
----
-title: Tri-Axis Gyro Breakout-SD740 (SKU: SEN0095)
-permalink: /Tri-Axis_Gyro_Breakout-SD740_(SKU:_SEN0095)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: Pan and Tilt Kit (SKU:FIT0004)
-permalink: /Pan_and_Tilt_Kit_(SKU:FIT0004)/
----
 
 
 Introduction

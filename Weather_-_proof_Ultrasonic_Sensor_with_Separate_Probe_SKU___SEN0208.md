@@ -1,7 +1,3 @@
----
-title: Weather - proof Ultrasonic Sensor with Separate Probe SKU : SEN0208
-permalink: /Weather_-_proof_Ultrasonic_Sensor_with_Separate_Probe_SKU_:_SEN0208/
----
 
 ![right](image/SEN0208_EN.jpg "wikilink")
 

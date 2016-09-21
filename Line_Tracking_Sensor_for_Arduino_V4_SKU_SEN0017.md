@@ -1,7 +1,3 @@
----
-title: Line Tracking Sensor for Arduino V4 SKU:SEN0017
-permalink: /Line_Tracking_Sensor_for_Arduino_V4_SKU:SEN0017/
----
 
 ![Line Tracking Sensor for Arduino (SKU:SEN0017)](image/Sen0017.JPG "wikilink")
 

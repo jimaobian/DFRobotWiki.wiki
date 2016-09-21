@@ -1,7 +1,3 @@
----
-title: URM07 UART Ultrasonic Sensor (SKU:SEN0153)
-permalink: /URM07_UART_Ultrasonic_Sensor_(SKU:SEN0153)/
----
 
 Introduction
 ============

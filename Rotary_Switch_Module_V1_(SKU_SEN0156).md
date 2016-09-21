@@ -1,7 +1,3 @@
----
-title: Rotary Switch Module V1 (SKU:SEN0156)
-permalink: /Rotary_Switch_Module_V1_(SKU:SEN0156)/
----
 
 ![Rotary Switch Module (SKU: DFR0156)](image/Rotary_Switch_Module.jpg "wikilink")
 

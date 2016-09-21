@@ -1,7 +1,3 @@
----
-title: Herkulex DRS-0201 SKU:SER0033
-permalink: /Herkulex_DRS-0201_SKU:SER0033/
----
 
 ![Herkulex DRS-0201_SER0033](image/SER0033.JPG "wikilink")
 

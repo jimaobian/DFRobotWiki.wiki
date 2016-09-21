@@ -1,7 +1,3 @@
----
-title: Long U-bracket (SKU:FIT0040)
-permalink: /Long_U-bracket_(SKU:FIT0040)/
----
 
 
 Introduction

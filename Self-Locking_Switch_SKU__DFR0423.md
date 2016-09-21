@@ -1,7 +1,3 @@
----
-title: Self-Locking Switch SKU: DFR0423
-permalink: /Self-Locking_Switch_SKU:_DFR0423/
----
 
 ![Self-Locking Switch](image/Name_DFR0423.jpg "wikilink")
 

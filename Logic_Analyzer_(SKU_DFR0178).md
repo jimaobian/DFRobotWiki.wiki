@@ -1,7 +1,3 @@
----
-title: Logic Analyzer (SKU:DFR0178)
-permalink: /Logic_Analyzer_(SKU:DFR0178)/
----
 
 ![](image/IMGP4753.jpg "wikilink")
 

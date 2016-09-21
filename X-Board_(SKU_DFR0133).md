@@ -1,7 +1,3 @@
----
-title: X-Board (SKU:DFR0133)
-permalink: /X-Board_(SKU:DFR0133)/
----
 
 ![center](image/XboardV1.jpg "wikilink")
 

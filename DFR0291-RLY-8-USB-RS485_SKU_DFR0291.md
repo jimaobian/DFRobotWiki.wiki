@@ -1,7 +1,3 @@
----
-title: DFR0291-RLY-8-USB-RS485 SKU:DFR0291
-permalink: /DFR0291-RLY-8-USB-RS485_SKU:DFR0291/
----
 
 Introduction
 ------------

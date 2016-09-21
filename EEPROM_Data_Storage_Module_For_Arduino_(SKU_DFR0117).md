@@ -1,7 +1,3 @@
----
-title: EEPROM Data Storage Module For Arduino (SKU:DFR0117)
-permalink: /EEPROM_Data_Storage_Module_For_Arduino_(SKU:DFR0117)/
----
 
 Introduction
 ------------

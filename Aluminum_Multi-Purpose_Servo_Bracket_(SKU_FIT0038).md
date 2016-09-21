@@ -1,7 +1,3 @@
----
-title: Aluminum Multi-Purpose Servo Bracket (SKU:FIT0038)
-permalink: /Aluminum_Multi-Purpose_Servo_Bracket_(SKU:FIT0038)/
----
 
 
 Introduction

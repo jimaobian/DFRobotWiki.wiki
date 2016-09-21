@@ -1,7 +1,3 @@
----
-title: Curie Nano SKU : DFR0453
-permalink: /Curie_Nano_SKU_:_DFR0453/
----
 
 ![right](image/DFR0453.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Category:Overlord
-permalink: /Category:Overlord/
----
 
 
 Materials

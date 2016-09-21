@@ -1,7 +1,3 @@
----
-title: 3W mini audio stereo amplifier (SKU:DFR0119)
-permalink: /3W_mini_audio_stereo_amplifier_(SKU:DFR0119)/
----
 
 ![](image/DFR0119new.JPG "wikilink")
 

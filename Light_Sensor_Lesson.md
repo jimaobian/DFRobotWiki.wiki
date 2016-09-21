@@ -1,7 +1,3 @@
----
-title: Light Sensor Lesson
-permalink: /Light_Sensor_Lesson/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: Romeo BLE mini SKU:DFR0351
-permalink: /Romeo_BLE_mini_SKU:DFR0351/
----
 
 ![Romeo BLE mini SKU:DFR0351](image/Romeo_BLE_mini_SKU-DFR0351.jpg "wikilink")
 

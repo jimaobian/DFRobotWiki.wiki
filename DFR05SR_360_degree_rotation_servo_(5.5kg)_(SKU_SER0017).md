@@ -1,7 +1,3 @@
----
-title: DFR05SR 360 degree rotation servo (5.5kg) (SKU:SER0017)
-permalink: /DFR05SR_360_degree_rotation_servo_(5.5kg)_(SKU:SER0017)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: RGB LED Module (SKU:DFR0124)
-permalink: /RGB_LED_Module_(SKU:DFR0124)/
----
 
 ![](image/DFR0124.jpg "wikilink")
 

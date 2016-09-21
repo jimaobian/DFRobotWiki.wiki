@@ -1,7 +1,3 @@
----
-title: DFR Series
-permalink: /DFR_Series/
----
 
 -   [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
 -   [DFRduino Duemilanove 168 (SKU:DFR0002)](DFRduino_Duemilanove_168_(SKU_DFR0002) "wikilink")

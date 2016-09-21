@@ -1,7 +1,3 @@
----
-title: Auto flower watering kit(SKU:KIT0003)
-permalink: /Auto_flower_watering_kit(SKU:KIT0003)/
----
 
 ![EcoDuino](image/Ecoduino.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: LSM303 Tilt Compensated Compass(SEN0079)
-permalink: /LSM303_Tilt_Compensated_Compass(SEN0079)/
----
 
 ![LSM303 Tilt Compensated Compass](image/SEN0079.jpg "wikilink")
 

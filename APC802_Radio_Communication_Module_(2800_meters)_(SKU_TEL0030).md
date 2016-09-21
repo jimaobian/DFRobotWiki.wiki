@@ -1,7 +1,3 @@
----
-title: APC802 Radio Communication Module (2800 meters) (SKU:TEL0030)
-permalink: /APC802_Radio_Communication_Module_(2800_meters)_(SKU:TEL0030)/
----
 
 ![](image/TEL0030_wiki.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: ROB Series
-permalink: /ROB_Series/
----
 
 -   [4WD Outdoor Mobile Platform (SKU:ROB0001)](4WD_Outdoor_Mobile_Platform_(SKU_ROB0001) "wikilink")
 

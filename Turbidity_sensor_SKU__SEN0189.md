@@ -1,7 +1,3 @@
----
-title: Turbidity sensor SKU: SEN0189
-permalink: /Turbidity_sensor_SKU:_SEN0189/
----
 
 ![Turbidity sensor](image/SEN0189.jpg "wikilink")
 

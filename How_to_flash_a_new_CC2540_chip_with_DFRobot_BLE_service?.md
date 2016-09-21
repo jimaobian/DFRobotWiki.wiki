@@ -1,7 +1,3 @@
----
-title: How to flash a new CC2540 chip with DFRobot BLE service?
-permalink: /How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service?/
----
 
 ![Flash DFRobot BLE device by CC Debugger(TI)](image/DFRobot_BLE.png "wikilink")
 

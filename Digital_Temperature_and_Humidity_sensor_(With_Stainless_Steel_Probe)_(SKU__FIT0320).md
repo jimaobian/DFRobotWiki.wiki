@@ -1,7 +1,3 @@
----
-title: Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: FIT0320)
-permalink: /Digital_Temperature_and_Humidity_sensor_(With_Stainless_Steel_Probe)_(SKU:_FIT0320)/
----
 
 ![Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: FIT0320)](image/IGP0526.jpg "wikilink")
 

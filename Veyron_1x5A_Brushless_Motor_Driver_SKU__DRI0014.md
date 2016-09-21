@@ -1,7 +1,3 @@
----
-title: Veyron 1x5A Brushless Motor Driver SKU: DRI0014
-permalink: /Veyron_1x5A_Brushless_Motor_Driver_SKU:_DRI0014/
----
 
 ![right](image/Bruchless_motor_Driver_icon.jpg "wikilink")
 

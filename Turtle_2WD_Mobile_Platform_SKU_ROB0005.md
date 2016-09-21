@@ -1,7 +1,3 @@
----
-title: Turtle 2WD Mobile Platform SKU:ROB0005
-permalink: /Turtle_2WD_Mobile_Platform_SKU:ROB0005/
----
 
 
 Function Introduction

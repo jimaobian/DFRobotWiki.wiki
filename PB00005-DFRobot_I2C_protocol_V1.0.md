@@ -1,7 +1,3 @@
----
-title: PB00005-DFRobot I2C protocol V1.0
-permalink: /PB00005-DFRobot_I2C_protocol_V1.0/
----
 
 
 Introduction

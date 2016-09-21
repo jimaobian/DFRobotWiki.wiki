@@ -1,7 +1,3 @@
----
-title: 50 Channel GS407 Helical GPS Receiver (SKU:TEL0007)
-permalink: /50_Channel_GS407_Helical_GPS_Receiver_(SKU:TEL0007)/
----
 
 ![50 Channel GS407 Helical GPS Receiver (SKU:TEL0007)](image/50_Channel_GS407_Helical_GPS_Receiver.png "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Liquid Level Sensor-FS-IR02 SKU: SEN0205
-permalink: /Liquid_Level_Sensor-FS-IR02_SKU:_SEN0205/
----
 
 ![Liquid Level Sensor-FS-IR02](image/Name_SEN0205.jpg "wikilink")
 

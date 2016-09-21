@@ -1,7 +1,3 @@
----
-title: Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU:SEN0148)
-permalink: /Digital_Temperature_and_Humidity_sensor_(With_Stainless_Steel_Probe)_(SKU:SEN0148)/
----
 
 ![Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: SEN0148)](image/IGP0526.jpg "wikilink")
 

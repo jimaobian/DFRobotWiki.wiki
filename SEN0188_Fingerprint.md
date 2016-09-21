@@ -1,7 +1,3 @@
----
-title: SEN0188 Fingerprint
-permalink: /SEN0188_Fingerprint/
----
 
 ![Adjustable Infrared Sensor Switch (SKU:SEN0019)](image/SEN0188.jpg "wikilink")
 

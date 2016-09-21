@@ -1,7 +1,3 @@
----
-title: Digital White LED Light Module (SKU: DFR0021)
-permalink: /Digital_White_LED_Light_Module_(SKU:_DFR0021)/
----
 
 ![Digital White LED Light Module (SKU: DFR0021)](image/Digital_White_LED_Light_Module_DFR0021.jpg "wikilink")
 

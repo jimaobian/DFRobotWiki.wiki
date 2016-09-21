@@ -1,7 +1,3 @@
----
-title: Beetle shield
-permalink: /Beetle_shield/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: Button Control Lesson
-permalink: /Button_Control_Lesson/
----
 
 Introduction
 ------------

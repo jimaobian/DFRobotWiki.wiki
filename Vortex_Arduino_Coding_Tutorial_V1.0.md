@@ -1,7 +1,3 @@
----
-title: Vortex Arduino Coding Tutorial V1.0
-permalink: /Vortex_Arduino_Coding_Tutorial_V1.0/
----
 
 ![Vortex Robot](image/Vortex.jpg "wikilink")
 

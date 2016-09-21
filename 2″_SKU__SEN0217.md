@@ -1,7 +1,3 @@
----
-title: Water Flow Sensor - 1 2″ SKU: SEN0217
-permalink: /Water_Flow_Sensor_-_1/2″_SKU:_SEN0217/
----
 
 ![Water Flow Sensor - 1/2"](image/Name_SEN0217.jpg "wikilink")
 

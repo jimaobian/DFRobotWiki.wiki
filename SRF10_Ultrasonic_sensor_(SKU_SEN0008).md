@@ -1,7 +1,3 @@
----
-title: SRF10 Ultrasonic sensor (SKU:SEN0008)
-permalink: /SRF10_Ultrasonic_sensor_(SKU:SEN0008)/
----
 
 ![SRF10 Ultrasonic sensor (SKU:SEN0008)](image/SRF10_Ultrasonic_sensor_1.png "wikilink")
 

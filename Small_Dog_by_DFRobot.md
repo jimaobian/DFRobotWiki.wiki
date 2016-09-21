@@ -1,7 +1,3 @@
----
-title: Small Dog by DFRobot
-permalink: /Small_Dog_by_DFRobot/
----
 
 The Smalldog Project at DFRobot
 

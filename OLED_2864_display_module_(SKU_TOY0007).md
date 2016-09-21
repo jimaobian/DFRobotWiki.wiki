@@ -1,7 +1,3 @@
----
-title: OLED 2864 Display module (SKU:TOY0007)
-permalink: /OLED_2864_Display_module_(SKU:TOY0007)/
----
 
 Introduction
 ------------

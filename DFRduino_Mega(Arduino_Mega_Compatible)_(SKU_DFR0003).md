@@ -1,7 +1,3 @@
----
-title: DFRduino Mega(Arduino Mega Compatible) (SKU:DFR0003)
-permalink: /DFRduino_Mega(Arduino_Mega_Compatible)_(SKU:DFR0003)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: DFRduino MEGA ADK (SKU:DFR0156)
-permalink: /DFRduino_MEGA_ADK_(SKU:DFR0156)/
----
 
 ![](image/DFR0156.JPG "wikilink")
 

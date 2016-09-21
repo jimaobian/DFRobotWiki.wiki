@@ -1,7 +1,3 @@
----
-title: Ethernet Shield For Arudino (SKU:DFR0006)
-permalink: /Ethernet_Shield_For_Arudino_(SKU:DFR0006)/
----
 
 ![center](image/DSCF6252.JPG "wikilink")
 

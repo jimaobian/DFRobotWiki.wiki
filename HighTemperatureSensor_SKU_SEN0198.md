@@ -1,7 +1,3 @@
----
-title: HighTemperatureSensor SKU:SEN0198
-permalink: /HighTemperatureSensor_SKU:SEN0198/
----
 
 ![right](image/SEN0198.jpg "wikilink")
 

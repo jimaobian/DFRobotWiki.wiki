@@ -1,7 +1,3 @@
----
-title: Sharp GP2Y0A710K Distance Sensor (100-550cm) (SKU:sen0085)
-permalink: /Sharp_GP2Y0A710K_Distance_Sensor_(100-550cm)_(SKU:sen0085)/
----
 
 ![](image/SEN0085.jpg "wikilink")
 

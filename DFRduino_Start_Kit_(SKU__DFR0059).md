@@ -1,7 +1,3 @@
----
-title: DFRduino Start Kit (SKU: DFR0059)
-permalink: /DFRduino_Start_Kit_(SKU:_DFR0059)/
----
 
 ***DISCONTINUED***
 ------------------

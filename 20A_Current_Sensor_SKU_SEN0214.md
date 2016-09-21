@@ -1,7 +1,3 @@
----
-title: 20A Current Sensor SKU:SEN0214
-permalink: /20A_Current_Sensor_SKU:SEN0214/
----
 
 \[\[/image:Name_DFRxxxx_sample1.png|thumb|300px|right|Product Name
 

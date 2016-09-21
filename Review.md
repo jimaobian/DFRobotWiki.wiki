@@ -1,7 +1,3 @@
----
-title: Review
-permalink: /Review/
----
 
 -   [DFRduino MEGA Review](http://www.rugcommunity.org/page/dfrobot-dfrduino-atmega1280)
 -   [DFRduino Romeo Review](http://www.rugcommunity.org/page/dfrobot-romeo-allinone)

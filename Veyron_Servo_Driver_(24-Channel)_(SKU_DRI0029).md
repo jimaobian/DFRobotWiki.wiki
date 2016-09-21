@@ -1,7 +1,3 @@
----
-title: Veyron Servo Driver (24-Channel) (SKU:DRI0029)
-permalink: /Veyron_Servo_Driver_(24-Channel)_(SKU:DRI0029)/
----
 
 ![](image/Veyron_Servo_Driver.png "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Bees Shield SKU:DFR0210
-permalink: /Bees_Shield_SKU:DFR0210/
----
 
 ![Product Name](image/DFR0210.jpg "wikilink")
 

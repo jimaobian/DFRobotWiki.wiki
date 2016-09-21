@@ -1,7 +1,3 @@
----
-title: DFRobot Capacitive Touch Sensor SKU:DFR0030
-permalink: /DFRobot_Capacitive_Touch_Sensor_SKU:DFR0030/
----
 
 ![DFRobot Capacitive Touch Sensor](image/Capacitive_Touch_Sensor.jpg "wikilink")
 

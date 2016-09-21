@@ -1,7 +1,3 @@
----
-title: I2C TWI LCD2004 Module (Arduino Gadgeteer Compatible) (SKU:DFR0154)
-permalink: /I2C_TWI_LCD2004_Module_(Arduino/Gadgeteer_Compatible)_(SKU:DFR0154)/
----
 
 ![I2C TWI LCD2004 Module](image/DFR0154_Ge_Pic.jpg "wikilink")
 

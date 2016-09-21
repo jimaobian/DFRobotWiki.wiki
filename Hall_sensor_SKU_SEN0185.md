@@ -1,7 +1,3 @@
----
-title: Hall sensor SKU:SEN0185
-permalink: /Hall_sensor_SKU:SEN0185/
----
 
 ![Digital Hall sensor SKU: SEN0185](image/Hall_sensor.jpg "wikilink")
 

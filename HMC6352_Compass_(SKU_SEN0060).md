@@ -1,7 +1,3 @@
----
-title: HMC6352 Compass (SKU:SEN0060)
-permalink: /HMC6352_Compass_(SKU:SEN0060)/
----
 
 ![HMC6352 Compass (SKU:SEN0060)](image/HMC6352_Compass.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: 12V DC Motor 251rpm w Encoder (SKU: FIT0186)
-permalink: /12V_DC_Motor_251rpm_w/Encoder_(SKU:_FIT0186)/
----
 
 ![12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](image/Motor.jpg "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Analog Sensor Cable For Arduino (SKU:FIT0031)
-permalink: /Analog_Sensor_Cable_For_Arduino_(SKU:FIT0031)/
----
 
 
 Introduction

@@ -1,7 +1,3 @@
----
-title: Terminal sensor adapter V2.0 (SKU:DFR0055)
-permalink: /Terminal_sensor_adapter_V2.0_(SKU:DFR0055)/
----
 
 Introduction
 ------------

@@ -1,7 +1,3 @@
----
-title: Sensors
-permalink: /Sensors/
----
 
 -   [DFRobot LM35 Linear Temperature Sensor (SKU:DFR0023)](DFRobot_LM35_Linear_Temperature_Sensor_(SKU_DFR0023) "wikilink")
 -   [18B20 Temperature Sensor (SKU: DFR0024)](18B20_Temperature_Sensor_(SKU__DFR0024) "wikilink")

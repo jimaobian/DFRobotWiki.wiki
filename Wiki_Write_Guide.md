@@ -1,7 +1,3 @@
----
-title: Wiki Write Guide
-permalink: /Wiki_Write_Guide/
----
 
 
 Introduction

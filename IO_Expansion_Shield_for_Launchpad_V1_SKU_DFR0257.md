@@ -1,7 +1,3 @@
----
-title: IO Expansion Shield for Launchpad V1 SKU:DFR0257
-permalink: /IO_Expansion_Shield_for_Launchpad_V1_SKU:DFR0257/
----
 
 ![I/O Expansion Shield fot LaunchPad](image/DFR0257.JPG "wikilink")
 

@@ -1,7 +1,3 @@
----
-title: Micro DC Geared Motor with Back Shaft (SKU:FIT00016)
-permalink: /Micro_DC_Geared_Motor_with_Back_Shaft_(SKU:FIT00016)/
----
 
 Introduction
 ------------

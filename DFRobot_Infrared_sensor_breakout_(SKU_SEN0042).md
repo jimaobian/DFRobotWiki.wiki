@@ -1,7 +1,3 @@
----
-title: DFRobot Infrared sensor breakout (SKU:SEN0042)
-permalink: /DFRobot_Infrared_sensor_breakout_(SKU:SEN0042)/
----
 
 
 Introduction

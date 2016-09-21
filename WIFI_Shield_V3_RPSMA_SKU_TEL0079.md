@@ -1,7 +1,3 @@
----
-title: WIFI Shield V3 RPSMA SKU:TEL0079
-permalink: /WIFI_Shield_V3_RPSMA_SKU:TEL0079/
----
 
 :{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 

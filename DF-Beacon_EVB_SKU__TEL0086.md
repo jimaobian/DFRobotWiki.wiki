@@ -1,7 +1,3 @@
----
-title: DF-Beacon EVB SKU: TEL0086
-permalink: /DF-Beacon_EVB_SKU:_TEL0086/
----
 
 ![DF-Beacon EVB](image/TEL0086_DF-Beacon_EVB.jpg "wikilink")
 
