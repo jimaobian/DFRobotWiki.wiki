@@ -1,1 +1,1 @@
-[Product_Manual](/DFRduino_Duemilanove_328_(SKU:DFR0001) "wikilink")
+[Product_Manual](Product_Manual)
