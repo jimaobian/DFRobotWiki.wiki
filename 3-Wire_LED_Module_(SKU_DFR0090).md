@@ -8,7 +8,7 @@ permalink: /3-Wire_LED_Module_(SKU:DFR0090)/
 Introduction
 ------------
 
-This is 8 digital bits serial LED display. It features a flick free display and 3-Wire interface which allows more than 2 modules can be serial linked. With [Interface Shield For Arduino (SKU: DFR0074)](/Interface_Shield_For_Arduino_(SKU:_DFR0074) "wikilink"), this module can be plug and play.
+This is 8 digital bits serial LED display. It features a flick free display and 3-Wire interface which allows more than 2 modules can be serial linked. With [Interface Shield For Arduino (SKU: DFR0074)](Interface_Shield_For_Arduino_(SKU__DFR0074) "wikilink"), this module can be plug and play.
 
 Connection
 ----------

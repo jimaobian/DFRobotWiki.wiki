@@ -8,7 +8,7 @@ permalink: /Bluno_M3_Reference_Manual/
 ======================
 
 In this section, we will introduce some functions about Bluno.
-Click here to go back <u><big><big>[Bluno M3 SKU:DFR0329](/Bluno_M3_SKU:DFR0329 "wikilink")</big></big></u>
+Click here to go back <u><big><big>[Bluno M3 SKU:DFR0329](Bluno_M3_SKU_DFR0329 "wikilink")</big></big></u>
 
 
 **GPIO**

@@ -26,7 +26,7 @@ Dimensions: 40 x 20.5 x 42 mm
 ### Requierments
 
 You need a [Ax-12 CDS55xx Driver Board](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=579) to drive these servos.
-Please see [AX12 CDS55xx Driver Board(SKU:DRI0016)](/AX12_CDS55xx_Driver_Board(SKU:DRI0016) "wikilink") wiki for a wiring diagram.
+Please see [AX12 CDS55xx Driver Board(SKU:DRI0016)](AX12_CDS55xx_Driver_Board(SKU_DRI0016) "wikilink") wiki for a wiring diagram.
 
 Arduino Sample Code
 -------------------

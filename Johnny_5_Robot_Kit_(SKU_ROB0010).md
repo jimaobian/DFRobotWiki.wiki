@@ -16,7 +16,7 @@ The robot is made from Servo Erector Set aluminum brackets, custom injection mol
 Controlling the Robot
 ---------------------
 
-The combo kit includes the powerful Lynxmotion Sequencer Program for PC. You can control the robot from a PC with the included DB9 cable, or use our DFRobot [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](/DF-BluetoothV3_Bluetooth_module_(SKU:TEL0026) "wikilink")/[APC220 Radio Data Module(SKU:TEL0005)](/APC220_Radio_Data_Module(SKU:TEL0005) "wikilink")/[XBee Pro 60mW Wire Antenna (SKU:TEL0004)](/XBee_Pro_60mW_Wire_Antenna_(SKU:TEL0004) "wikilink") modules for wireless PC control.
+The combo kit includes the powerful Lynxmotion Sequencer Program for PC. You can control the robot from a PC with the included DB9 cable, or use our DFRobot [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](DF-BluetoothV3_Bluetooth_module_(SKU_TEL0026) "wikilink")/[APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink")/[XBee Pro 60mW Wire Antenna (SKU:TEL0004)](XBee_Pro_60mW_Wire_Antenna_(SKU_TEL0004) "wikilink") modules for wireless PC control.
 
 Documents
 ---------

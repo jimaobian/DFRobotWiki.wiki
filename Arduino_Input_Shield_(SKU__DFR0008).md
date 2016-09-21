@@ -6,7 +6,7 @@ permalink: /Arduino_Input_Shield_(SKU:_DFR0008)/
 Introduction
 ------------
 
-![Arduino Input Shield](image/Arduino_Shield10.png "wikilink") The *Arduino Input Shield* includes a two axis mini joystick (with moment switch) as well as two colored push buttons. The reserved [APC220 Radio Data Module(SKU:TEL0005)](/APC220_Radio_Data_Module(SKU:TEL0005) "wikilink") interface is to facilitate the realization of wireless rocker button controller. The shield can be easily stacked on top of your Arduino.
+![Arduino Input Shield](image/Arduino_Shield10.png "wikilink") The *Arduino Input Shield* includes a two axis mini joystick (with moment switch) as well as two colored push buttons. The reserved [APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink") interface is to facilitate the realization of wireless rocker button controller. The shield can be easily stacked on top of your Arduino.
 
 Pin Allocation
 --------------

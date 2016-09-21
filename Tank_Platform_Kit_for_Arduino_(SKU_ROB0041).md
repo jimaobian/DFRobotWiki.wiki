@@ -11,9 +11,9 @@ Introduction
 What is included
 ----------------
 
--   [Tank RP5 Chassis (SKU:ROB0007)](/Tank_RP5_Chassis_(SKU:ROB0007) "wikilink")
--   [DFRduino Duemilanove 328 (SKU:DFR0001)](/DFRduino_Duemilanove_328_(SKU:DFR0001) "wikilink")
--   [Arduino Motor Shield (L293) (SKU: DRI0001)](/Arduino_Motor_Shield_(L293)_(SKU:_DRI0001) "wikilink")
+-   [Tank RP5 Chassis (SKU:ROB0007)](Tank_RP5_Chassis_(SKU_ROB0007) "wikilink")
+-   [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
+-   [Arduino Motor Shield (L293) (SKU: DRI0001)](Arduino_Motor_Shield_(L293)_(SKU__DRI0001) "wikilink")
 -   1 6xAA Battery holder
 
 ![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Tank Platform Kit for Arduino (SKU:ROB0041)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0041&category_id=0&description=1&model=1&product_id=168)

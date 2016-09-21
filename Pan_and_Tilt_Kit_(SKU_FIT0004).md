@@ -11,10 +11,10 @@ Introduction
 
 It supports
 
--   [Hitec HS311 Standard Servo (SKU:SER0001)](/Hitec_HS311_Standard_Servo_(SKU:SER0001) "wikilink")
--   [Hitec HS422 Servo (SKU:SER0002)](/Hitec_HS422_Servo_(SKU:SER0002) "wikilink")
--   [DFR15 Metal Gear Servo (SKU:SER0019)](/DFR15_Metal_Gear_Servo_(SKU:SER0019) "wikilink")
--   [DF05BB Standard Servo (SKU:SER0020)](/DF05BB_Standard_Servo_(SKU:SER0020) "wikilink")
+-   [Hitec HS311 Standard Servo (SKU:SER0001)](Hitec_HS311_Standard_Servo_(SKU_SER0001) "wikilink")
+-   [Hitec HS422 Servo (SKU:SER0002)](Hitec_HS422_Servo_(SKU_SER0002) "wikilink")
+-   [DFR15 Metal Gear Servo (SKU:SER0019)](DFR15_Metal_Gear_Servo_(SKU_SER0019) "wikilink")
+-   [DF05BB Standard Servo (SKU:SER0020)](DF05BB_Standard_Servo_(SKU_SER0020) "wikilink")
 -   DF13MG
 
 

@@ -10,7 +10,7 @@ Introduction
 
 This USB to TTL converter combine the USB-232-1 (USB to Single RS232 Adapter) and TTL-232-1 (Port-powered RS232/TTL converter) allows you to convert USB to TTL/CMOS compatible levels and vice versa.
 
-It can be used to set up [APC220 Radio Data Module(SKU:TEL0005)](/APC220_Radio_Data_Module(SKU:TEL0005) "wikilink") wireless module.
+It can be used to set up [APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink") wireless module.
 
 It can be used as STC microcontroller program downloader.
 

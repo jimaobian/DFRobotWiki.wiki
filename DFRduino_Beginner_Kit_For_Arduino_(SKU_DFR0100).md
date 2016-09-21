@@ -10,22 +10,22 @@ Introduction
 ![DFRduino Beginner Kit For Arduino (SKU:DFR0100)](image/DFRduino_Beginner_Kit_For_Arduino.jpg "wikilink") This *beginner kit* is just designed for newbie in Arduino. It gives you a basic introduction to the Arduino world. Starts from basic LED control to more advanced IR remote control. You can enjoy lots of fun from it.
 ==What is included?== ![600px](image/DFRduino_Beginner_Kit_For_Arduino1.jpg "wikilink")
 
--   1x [DFRduino Duemilanove 328 (SKU:DFR0001)](/DFRduino_Duemilanove_328_(SKU:DFR0001) "wikilink")
--   1x [Prototyping Shield For Arduino (SKU: DFR0019)](/Prototyping_Shield_For_Arduino_(SKU:_DFR0019) "wikilink")
+-   1x [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
+-   1x [Prototyping Shield For Arduino (SKU: DFR0019)](Prototyping_Shield_For_Arduino_(SKU__DFR0019) "wikilink")
 -   1x USB Cable
 -   1x Mini breadbord
--   20x M/M [Arduino Jumper Cables (SKU:FIT0010)](/Arduino_Jumper_Cables_(SKU:FIT0010) "wikilink")
+-   20x M/M [Arduino Jumper Cables (SKU:FIT0010)](Arduino_Jumper_Cables_(SKU_FIT0010) "wikilink")
 -   1x 6xAA Battery holder with power jack
 -   2x Red LED 5mm
 -   2x Green LED 5mm
 -   2x Yellow LED 5mm
 -   1x Buzzer
--   1x [DFRobot Ambient Light Sensor (SKU:DFR0026 )](/DFRobot_Ambient_Light_Sensor_(SKU:DFR0026_) "wikilink")
+-   1x [DFRobot Ambient Light Sensor (SKU:DFR0026 )](DFRobot_Ambient_Light_Sensor_(SKU_DFR0026_) "wikilink")
 -   1x Infrared Receiver
--   1x [DFRobot LM35 Linear Temperature Sensor (SKU:DFR0023)](/DFRobot_LM35_Linear_Temperature_Sensor_(SKU:DFR0023) "wikilink")
+-   1x [DFRobot LM35 Linear Temperature Sensor (SKU:DFR0023)](DFRobot_LM35_Linear_Temperature_Sensor_(SKU_DFR0023) "wikilink")
 -   1x IR Remote Control
 -   1x 7-Segment Red LED
--   1x [DFRobot Tilt Sensor (SKU:DFR0028)](/DFRobot_Tilt_Sensor_(SKU:DFR0028) "wikilink")
+-   1x [DFRobot Tilt Sensor (SKU:DFR0028)](DFRobot_Tilt_Sensor_(SKU_DFR0028) "wikilink")
 -   4x Mini Pushbutton switcher
 -   10x Resistor 220R
 -   10x Resistor 1K

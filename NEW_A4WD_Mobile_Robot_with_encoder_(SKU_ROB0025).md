@@ -15,12 +15,12 @@ It is very useful for robot competitions and other research projects. It's car m
 Features
 --------
 
--   Compatible with [Hitec HS311 Standard Servo (SKU:SER0001)](/Hitec_HS311_Standard_Servo_(SKU:SER0001) "wikilink"),[Hitec HS422 Servo (SKU:SER0002)](/Hitec_HS422_Servo_(SKU:SER0002) "wikilink") and [Pan and Tilt Kit (SKU:FIT0004)](/Pan_and_Tilt_Kit_(SKU:FIT0004) "wikilink")
--   Compatible [Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](/Sharp_GP2D12_IR_Ranger_Sensor_(SKU:SEN0010) "wikilink") installation
+-   Compatible with [Hitec HS311 Standard Servo (SKU:SER0001)](Hitec_HS311_Standard_Servo_(SKU_SER0001) "wikilink"),[Hitec HS422 Servo (SKU:SER0002)](Hitec_HS422_Servo_(SKU_SER0002) "wikilink") and [Pan and Tilt Kit (SKU:FIT0004)](Pan_and_Tilt_Kit_(SKU_FIT0004) "wikilink")
+-   Compatible [Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](Sharp_GP2D12_IR_Ranger_Sensor_(SKU_SEN0010) "wikilink") installation
 -   Infrared sensors switch installed
 -   Look for line sensor installation
--   [URM37 V3.2 Ultrasonic Sensor (SKU:SEN0001)](/URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001) "wikilink")
--   Compatible with standard sensor bracket on the [HCR-Mobile robot platform (SKU:ROB00021)](/HCR-Mobile_robot_platform_(SKU:ROB00021) "wikilink") and standard head bracket.
+-   [URM37 V3.2 Ultrasonic Sensor (SKU:SEN0001)](URM37_V3.2_Ultrasonic_Sensor_(SKU_SEN0001) "wikilink")
+-   Compatible with standard sensor bracket on the [HCR-Mobile robot platform (SKU:ROB00021)](HCR-Mobile_robot_platform_(SKU_ROB00021) "wikilink") and standard head bracket.
 
 
 Specifications

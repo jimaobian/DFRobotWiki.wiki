@@ -740,7 +740,7 @@ Document History
 Version History
 ---------------
 
-[Sensor/Motor Drive Board - Version 2.2 (SKU:DFR0057)](/Sensor/Motor_Drive_Board_-_Version_2.2_(SKU:DFR0057) "wikilink")
+[Sensor/Motor Drive Board - Version 2.2 (SKU:DFR0057)](Sensor/Motor_Drive_Board_-_Version_2.2_(SKU_DFR0057) "wikilink")
 
 ![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sensor/Motor Drive Board - Version 2.2 (SKU:DFR0057)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0057&category_id=0&description=1&model=1&product_id=99)
 

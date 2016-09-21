@@ -271,7 +271,7 @@ Setting up HTTP parameters..
 [AT+HTTPPARA](http://m2msupport.net/m2msupport/athttppara-set-paramaters-for-http-connection/)="URL","<http://www.m2msupport.net/m2msupport/http_get_test.php>"
 
 OK
-[AT+HTTPPARA](http://m2msupport.net/m2msupport/athttppara-set-paramaters-for-http-connection/)="CID",1[||](/ "wikilink")
+[AT+HTTPPARA](http://m2msupport.net/m2msupport/athttppara-set-paramaters-for-http-connection/)="CID",1[||]( "wikilink"$5)
 
 OK
 [AT+HTTPACTION](http://m2msupport.net/m2msupport/athttpaction-perform-getposthead-http-action/)=0

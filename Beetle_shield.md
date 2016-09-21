@@ -51,7 +51,7 @@ Projects and products using the Beetle shield
 
 ![Insect Bot mini](image/Insect_bot_mini.jpg "wikilink")
 
--   [Insect Bot mini Wiki](/Insect_bot_mini "wikilink")
+-   [Insect Bot mini Wiki](Insect_bot_mini "wikilink"$5)
 -   \[<http://letsmakerobots.com/node/38869>| Insect Bot mini English\]
 -   \[<http://wirmachenroboter.com/node/36092>| Insect Bot mini German\]
 

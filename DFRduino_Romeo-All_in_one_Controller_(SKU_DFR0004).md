@@ -3,7 +3,7 @@ title: DFRduino Romeo-All in one Controller (SKU:DFR0004)
 permalink: /DFRduino_Romeo-All_in_one_Controller_(SKU:DFR0004)/
 ---
 
-***This wiki is for Romeo V1, please see the following link for Romeo V1.1:***[DFRduino Romeo-All in one Controller V1.1(SKU:DFR0004)](/DFRduino_Romeo-All_in_one_Controller_V1.1(SKU:DFR0004) "wikilink")
+***This wiki is for Romeo V1, please see the following link for Romeo V1.1:***[DFRduino Romeo-All in one Controller V1.1(SKU:DFR0004)](DFRduino_Romeo-All_in_one_Controller_V1.1(SKU_DFR0004) "wikilink")
 
 A. Please read this manual carefully before applying power on the device.
 B. Do not use this device for military or medical purpose as they are not designed to.
@@ -348,7 +348,7 @@ void loop(void)
 
 ### PLL Control Mode
 
-The Romeo also support PLL[Phase locked loop](/Phase_locked_loop "wikilink") control mode.
+The Romeo also support PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) control mode.
 
 ![Pll Mode Jumper Configuration](image/Romeo_pll.jpg "wikilink")
 

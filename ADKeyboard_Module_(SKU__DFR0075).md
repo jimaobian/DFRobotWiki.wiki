@@ -8,7 +8,7 @@ permalink: /ADKeyboard_Module_(SKU:_DFR0075)/
 Introduction
 ------------
 
-This keyboard uses an analog input to read the five key state which saves IO resource for the Arduino. It can be used together with our [IO Expansion Shield_For Arduino(V5)_(SKU:_DFR0088)](/IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088) "wikilink") to make amazing interactive project.
+This keyboard uses an analog input to read the five key state which saves IO resource for the Arduino. It can be used together with our [IO Expansion Shield_For Arduino(V5)_(SKU:_DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink") to make amazing interactive project.
 
 Specifications
 --------------

@@ -67,36 +67,36 @@ Here is an "example" to illustrate how to build up a wiki page of a product:
 
 ### 2)How to develop each part of the "Skeleton"
 
-1.  Introduction Section [\#Introduction](/#Introduction "wikilink")
+1.  Introduction Section [\#Introduction](#Introduction "wikilink"$5)
     -   This part aims to give a brief introduction of the product and it is always possible to obtain this information from the product's webpage for sale.
 
-2.  Specification Section [\#Specification](/#Specification "wikilink")
+2.  Specification Section [\#Specification](#Specification "wikilink"$5)
     -   Specifiacation information is also elaborated on the webpage of the product.
 
-3.  PinOut Section [\#PinOut](/#PinOut "wikilink")
+3.  PinOut Section [\#PinOut](#PinOut "wikilink"$5)
     -   You can use Inkscape to mark some important pins of a board and tell the clients what functions these pins have or which pins are occupied for special use. (Also, you can make the marks on a photo in-kind.)
 
-4.  Application & UserGuide Section [\#How to use the Module/Shield](/#How_to_use_the_Module/Shield "wikilink")
+4.  Application & UserGuide Section [\#How to use the Module/Shield](#How_to_use_the_Module/Shield "wikilink"$5)
     -   It is important to give the users a clear and concise guide to get start with the products.You can write a simple user guide and display some screenshots to tell the users which steps they should take and it will be nice to tell the users which extra software or shields they need to use if they want to fullfill some functions of the products.
 
-5.  Necessary Documents/Related Products Section [\#Necessary Documents/Related Products](/#Necessary_Documents/Related_Products "wikilink")
+5.  Necessary Documents/Related Products Section [\#Necessary Documents/Related Products](#Necessary_Documents/Related_Products "wikilink"$5)
     -   Related links and utility materials will be provided to the users in this part.
     -   You can take a reference to this website: <http://www.mediawiki.org/wiki/Help:Links>
     -   This website can help you add links in a wiki page.
 
-6.  Connection Section [\#Connection](/#Connection "wikilink")
+6.  Connection Section [\#Connection](#Connection "wikilink"$5)
     -   Inkscape is a necessary tool to draw the connection diagram and the connection diagram can help the users to complete the connection of the physical circuit.
 
-7.  Sample Code Section [\#Sample Code](/#Sample_Code "wikilink")
+7.  Sample Code Section [\#Sample Code](#Sample_Code "wikilink"$5)
     -   Please provide some interesting but simple sample programs to the users and they can download the sample code directly in the Arduino IDE and make fun with the products.
 
-8.  Projects Section [\#Projects](/#Projects "wikilink")
+8.  Projects Section [\#Projects](#Projects "wikilink"$5)
     -   If you know some interesting projects which have the application with the related products, you can provide the link here and share them with the users.
 
-9.  Go Shopping Section [\#Go Shopping](/#Go_Shopping "wikilink")
+9.  Go Shopping Section [\#Go Shopping](#Go_Shopping "wikilink"$5)
     -   This part usually has a standard format and more detail information is cited in the "Go Shopping" section.
 
-10. Category Section [\#Category](/#Category "wikilink")
+10. Category Section [\#Category](#Category "wikilink"$5)
     -   This part usually has a standard format and more detail information is cited in the "Category" section.
 
 **Necessary Documents/Related Products**

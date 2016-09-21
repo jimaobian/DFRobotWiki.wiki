@@ -6,7 +6,7 @@ permalink: /Mega_IO_Expansion_Shield_For_Arduino_Mega_(SKU:_DFR0035)/
 ***DISCONTINUED***
 ------------------
 
-This product has been discontinued and replaced by: [Mega IO Expansion Shield For Arduino Mega V1.1 (SKU: DFR0093)](/Mega_IO_Expansion_Shield_For_Arduino_Mega_V1.1_(SKU:_DFR0093) "wikilink")
+This product has been discontinued and replaced by: [Mega IO Expansion Shield For Arduino Mega V1.1 (SKU: DFR0093)](Mega_IO_Expansion_Shield_For_Arduino_Mega_V1.1_(SKU__DFR0093) "wikilink")
 
 Introduction
 ------------

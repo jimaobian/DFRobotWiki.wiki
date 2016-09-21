@@ -8,7 +8,7 @@ permalink: /X-Board_(SKU:DFR0133)/
 XBoard(Arduino Compatible)
 --------------------------
 
-***(Discontinued)*** Replaced by [X-Board V2 (SKU:DFR0162)](/X-Board_V2_(SKU:DFR0162) "wikilink")
+***(Discontinued)*** Replaced by [X-Board V2 (SKU:DFR0162)](X-Board_V2_(SKU_DFR0162) "wikilink")
 
 Introduction
 ------------

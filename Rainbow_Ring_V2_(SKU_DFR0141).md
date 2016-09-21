@@ -8,7 +8,7 @@ permalink: /Rainbow_Ring_V2_(SKU:DFR0141)/
 Rainbow Ring V2 Guide (SKU:DFR0141)
 -----------------------------------
 
-NOTE: Please go to the new Wiki for [Rainbow Ring V3](/Rainbow_Ring_V3_(SKU:DFR0141) "wikilink")
+NOTE: Please go to the new Wiki for [Rainbow Ring V3](Rainbow_Ring_V3_(SKU_DFR0141) "wikilink")
 
 This guide will walk you through the process of connecting, and testing the Rainbow Ring V2.
 

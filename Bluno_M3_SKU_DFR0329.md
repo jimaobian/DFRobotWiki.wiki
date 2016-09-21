@@ -76,7 +76,7 @@ The Bluno M3 is different to previous Bluno boards as it is based on a 32bit ARM
 \*UART: There are 5 UARTs on the board. UART1 is corresponds to the Board RX1 and TX1, and it is also connected with the Bluetooth communicating port.
 
 **4. Bluno M3 Reference**
-This section introduces basic information, methods of application, function interfaces and uses. e.g. GPIO, PWM, UART, SPI, I2C, etc. For the further information, please check <u><big><big>[Bluno M3 Reference Manual](/Bluno_M3_Reference_Manual "wikilink")</big></big></u>
+This section introduces basic information, methods of application, function interfaces and uses. e.g. GPIO, PWM, UART, SPI, I2C, etc. For the further information, please check <u><big><big>[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink"$5)</big></big></u>
 
 QuickStart
 ----------
@@ -174,7 +174,7 @@ FAQ
 | '''Q2. '''Can I use Bluno M3 on a MAC or Linux platform? |
 
 
-**A.** Currently we have only developed a Windows version - it doesn't support MAC OS and Linux.--[Intern](/User:Intern "wikilink") ([talk](/User_talk:Intern "wikilink")) 12:23, 16 May 2016 (CST)
+**A.** Currently we have only developed a Windows version - it doesn't support MAC OS and Linux.--[Intern](User_Intern "wikilink") ([talk](User_talk_Intern "wikilink")) 12:23, 16 May 2016 (CST)
 
 |                                                    |
 |----------------------------------------------------|
@@ -202,14 +202,14 @@ FAQ
 | '''Q6. '''How to use CC debugger to flash the CC2540? |
 
 
-'''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](/How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
+'''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5)
 
 {|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
 
 More
 ----
 
-[Bluno M3 Reference Manual](/Bluno_M3_Reference_Manual "wikilink")
+[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink"$5)
 \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Bluno M3 Resource\] (OneDriver)
 
 ![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1369&search=DFR0329&description=true#.VsK2IvmF6Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

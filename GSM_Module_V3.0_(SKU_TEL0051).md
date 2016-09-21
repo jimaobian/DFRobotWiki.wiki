@@ -654,7 +654,7 @@ To reboot the module (light up the State&Net LED), you can hit the button_Reset 
 | '''Q8. '''I used Leonardo with the sample codes in this section "How to drive the module via Arduino board", also I changed the Serial.xxx() to Serial1.xxx() to adapt to Leonardo, and it worked. But in this section "Drive the module via USB port (AT command)", what should I do? |
 
 
-**A.** Hi, you are right that to modify the Serial into Serial1 for Leonardo using the sample sketches. But for to AT mode, it is very similar to this board, [SIM808 with Leonardo mainboard SKU:DFR0355](/SIM808_with_Leonardo_mainboard_SKU:DFR0355 "wikilink"), i.e. you have to use the code below (For GPS debug) for AT command debugging, also the switches should be set as: S1: Comm; S2: Arduino; S3 should set as the same as above tutorial. One more note is the external power should be added as Leonardo costs more power even in GPS feature test.
+**A.** Hi, you are right that to modify the Serial into Serial1 for Leonardo using the sample sketches. But for to AT mode, it is very similar to this board, [SIM808 with Leonardo mainboard SKU:DFR0355](SIM808_with_Leonardo_mainboard_SKU_DFR0355 "wikilink"), i.e. you have to use the code below (For GPS debug) for AT command debugging, also the switches should be set as: S1: Comm; S2: Arduino; S3 should set as the same as above tutorial. One more note is the external power should be added as Leonardo costs more power even in GPS feature test.
 
 :{|style="400px;" |style="padding: 20px;"|
 

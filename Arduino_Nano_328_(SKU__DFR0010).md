@@ -40,7 +40,7 @@ The FTDI FT232RL chip on the Nano is only powered if the board is being powered 
 Memory
 ------
 
-The [DFRduino Duemilanove 168 (SKU:DFR0002)](/DFRduino_Duemilanove_168_(SKU:DFR0002) "wikilink") has 16 KB of flash memory for storing code (of which 2 KB is used for the bootloader); the ATmega328 has 32 KB, (also with 2 KB used for the bootloader). The ATmega168 has 1 KB of SRAM and 512 bytes of EEPROM (which can be read and written with the EEPROM library); the ATmega328 has 2 KB of SRAM and 1 KB of EEPROM.
+The [DFRduino Duemilanove 168 (SKU:DFR0002)](DFRduino_Duemilanove_168_(SKU_DFR0002) "wikilink") has 16 KB of flash memory for storing code (of which 2 KB is used for the bootloader); the ATmega328 has 32 KB, (also with 2 KB used for the bootloader). The ATmega168 has 1 KB of SRAM and 512 bytes of EEPROM (which can be read and written with the EEPROM library); the ATmega328 has 2 KB of SRAM and 1 KB of EEPROM.
 
 
 Input and Output
@@ -84,7 +84,7 @@ Programming
 
 The *DFRduino Nano* can be programmed with the DFRduino software (download). Select "DFRduino Diecimila, Duemilanove, or Nano w/ ATmega168" or "DFRduino Duemilanove or Nano w/ ATmega328" from the Tools &gt; Board menu (according to the microcontroller on your board). For details, see the reference and tutorials.
 
-The [DFRduino Duemilanove 168 (SKU:DFR0002)](/DFRduino_Duemilanove_168_(SKU:DFR0002) "wikilink") or [DFRduino Duemilanove 328 (SKU:DFR0001)](/DFRduino_Duemilanove_328_(SKU:DFR0001) "wikilink") on the DFRduino Nano comes preburned with a bootloader that allows you to upload new code to it without the use of an external hardware programmer. It communicates using the original STK500 protocol (reference, C header files).
+The [DFRduino Duemilanove 168 (SKU:DFR0002)](DFRduino_Duemilanove_168_(SKU_DFR0002) "wikilink") or [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink") on the DFRduino Nano comes preburned with a bootloader that allows you to upload new code to it without the use of an external hardware programmer. It communicates using the original STK500 protocol (reference, C header files).
 
 You can also bypass the bootloader and program the microcontroller through the ICSP (In-Circuit Serial Programming) header; see these instructions for details.
 

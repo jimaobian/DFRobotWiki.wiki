@@ -6,13 +6,13 @@ permalink: /Arduino_I/O_Expansion_Shield_(SKU:_DFR0014)/
 ***DISCONTINUED***
 ------------------
 
-REPLACED BY: [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](/IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088) "wikilink")
+REPLACED BY: [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink")
 
 ### Introduction
 
-![Arduino I/O Expansion Shield (SKU: DFR0014)](image/Arduino_IO_Expansion_Shield.jpg "wikilink") The *Arduino I/O Expansion Shield* provides an easy way to connect sensors, servos and RS485 device to Arduino board. It expands Arduino’s Digital I/O and Analog Input Pins with Power and GND. It also provides separate PWM Pins which are compatible with standard servo connector. Another unique feature is that the I/O shield has a build-in RS485 converter which allows Arduino communicating with RS485 devices. The communication socket provides an extremely easy way to plug a wireless module such as [APC220 Radio Data Module(SKU:TEL0005)](/APC220_Radio_Data_Module(SKU:TEL0005) "wikilink") and [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](/DF-BluetoothV3_Bluetooth_module_(SKU:TEL0026) "wikilink"). It has an individual power input for Servos. A servo power jumper allows user to select using external power or internal power to drive the Servos.
+![Arduino I/O Expansion Shield (SKU: DFR0014)](image/Arduino_IO_Expansion_Shield.jpg "wikilink") The *Arduino I/O Expansion Shield* provides an easy way to connect sensors, servos and RS485 device to Arduino board. It expands Arduino’s Digital I/O and Analog Input Pins with Power and GND. It also provides separate PWM Pins which are compatible with standard servo connector. Another unique feature is that the I/O shield has a build-in RS485 converter which allows Arduino communicating with RS485 devices. The communication socket provides an extremely easy way to plug a wireless module such as [APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink") and [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](DF-BluetoothV3_Bluetooth_module_(SKU_TEL0026) "wikilink"). It has an individual power input for Servos. A servo power jumper allows user to select using external power or internal power to drive the Servos.
 
-*It was replaced by* [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](/IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088) "wikilink")
+*It was replaced by* [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink")
 
 Diagram
 -------

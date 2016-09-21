@@ -30,7 +30,7 @@ Specification
 -   Infrared center frequency:850nm-940nm
 -   Infrared emission angle: about 20degree
 -   Infrared emission distance: about 1.3m (5V 38Khz)
--   Interface socket:[JST PH2.0](/JST_PH2.0 "wikilink")
+-   Interface socket:[JST PH2.0](JST_PH2.0 "wikilink"$5)
 -   Size:30x22mm
 -   Mounting hole: inner diameter is 3.2mm,spacing is 15mm
 

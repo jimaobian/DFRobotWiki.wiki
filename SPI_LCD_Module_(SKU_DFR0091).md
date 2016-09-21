@@ -3,7 +3,7 @@ title: SPI LCD Module (SKU:DFR0091)
 permalink: /SPI_LCD_Module_(SKU:DFR0091)/
 ---
 
-1.  REDIRECT [3-wire Serial LCD Module (Arduino Compatible) (SKU:DFR0091)](/3-wire_Serial_LCD_Module_(Arduino_Compatible)_(SKU:DFR0091) "wikilink")
+1.  REDIRECT [3-wire Serial LCD Module (Arduino Compatible) (SKU:DFR0091)](3-wire_Serial_LCD_Module_(Arduino_Compatible)_(SKU_DFR0091) "wikilink")
 
 ![](image/DFR0091.jpg "wikilink")
 

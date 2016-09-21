@@ -88,7 +88,7 @@ RS485 Mode
 
 ### Connection Diagram
 
-![](image/SEN0003_URM05_CD.png "wikilink") NOTE: You may also use [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](/IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088) "wikilink") to simplify the connection.
+![](image/SEN0003_URM05_CD.png "wikilink") NOTE: You may also use [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink") to simplify the connection.
 
 ### Technical Notes
 

@@ -29,8 +29,8 @@ Wiring Diagram
 
 The diagram consist of the following items:
 
--   [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](/IO_Expansion_Shield_For_Arduino(V5)_(SKU:_DFR0088) "wikilink")
--   [Analog Sensor Cable For Arduino (SKU:FIT0031)](/Analog_Sensor_Cable_For_Arduino_(SKU:FIT0031) "wikilink")
+-   [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink")
+-   [Analog Sensor Cable For Arduino (SKU:FIT0031)](Analog_Sensor_Cable_For_Arduino_(SKU_FIT0031) "wikilink")
 
 User Guides
 ------------

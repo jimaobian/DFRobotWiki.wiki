@@ -11,7 +11,7 @@ The Insect Bot mini is an easy to assemble robot for young engineers from 6 to 1
 Important note
 --------------
 
-Please make sure that your sensor cable complies with the pin arrangement on the **[Beetle_shield](/Beetle_shield "wikilink")**. The pins are (starting from the microcontroller board to the outside). Please check the **[Beetle shield Wiki](/Beetle_shield "wikilink")** for more details.
+Please make sure that your sensor cable complies with the pin arrangement on the **[Beetle_shield](Beetle_shield "wikilink"$5)**. The pins are (starting from the microcontroller board to the outside). Please check the **[Beetle shield Wiki](Beetle_shield "wikilink"$5)** for more details.
 
 -   Signal
 -   VCC

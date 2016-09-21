@@ -6,7 +6,7 @@ permalink: /URM05_High_Power_Ultrasonic_Range_Finder_(SKU:SEN0003)/
 ***DISCONTINUED***
 ------------------
 
-REPLACED BY: [DFRobot High Power Ultrasonic Range Finder V2.0 (SKU:SEN0003)](/DFRobot_High_Power_Ultrasonic_Range_Finder_V2.0_(SKU:SEN0003) "wikilink") ![URM05 High Power Ultrasonic Range Finder (SKU:SEN0003)](image/59-122.jpg "wikilink")
+REPLACED BY: [DFRobot High Power Ultrasonic Range Finder V2.0 (SKU:SEN0003)](DFRobot_High_Power_Ultrasonic_Range_Finder_V2.0_(SKU_SEN0003) "wikilink") ![URM05 High Power Ultrasonic Range Finder (SKU:SEN0003)](image/59-122.jpg "wikilink")
 
 Overview
 --------

@@ -118,11 +118,11 @@ void loop()
 Compatibility
 -------------
 
--   [DFRduino Duemilanove 328 (SKU:DFR0001)](/DFRduino_Duemilanove_328_(SKU:DFR0001) "wikilink")
--   [DFRduino Mega (SKU:DFR0003)](/DFRduino_Mega_(SKU:DFR0003) "wikilink")
--   [Arduino Nano 328 (SKU: DFR0010)](/Arduino_Nano_328_(SKU:_DFR0010) "wikilink")
--   [DFrduino FIO (SKU: DFR0069)](/DFrduino_FIO_(SKU:_DFR0069) "wikilink")
--   [DFRduino Romeo-All in one Controller (SKU:DFR0004)](/DFRduino_Romeo-All_in_one_Controller_(SKU:DFR0004) "wikilink")
+-   [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
+-   [DFRduino Mega (SKU:DFR0003)](DFRduino_Mega_(SKU_DFR0003) "wikilink")
+-   [Arduino Nano 328 (SKU: DFR0010)](Arduino_Nano_328_(SKU__DFR0010) "wikilink")
+-   [DFrduino FIO (SKU: DFR0069)](DFrduino_FIO_(SKU__DFR0069) "wikilink")
+-   [DFRduino Romeo-All in one Controller (SKU:DFR0004)](DFRduino_Romeo-All_in_one_Controller_(SKU_DFR0004) "wikilink")
 -   Arduino Uno
 -   Arduino Duemilanove or Nano w/ ATmeg328
 -   Arduino Diecimila,Duemilanove,or Nano w/ ATmega168
