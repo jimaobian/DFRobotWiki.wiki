@@ -1,1 +1,1 @@
-[Product_Manual](\Product_Manual "wiki")
+[Product_Manual](\Product_Manual "midiawiki")
