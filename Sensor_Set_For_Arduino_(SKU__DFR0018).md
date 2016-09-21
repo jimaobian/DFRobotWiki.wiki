@@ -2,7 +2,7 @@
 Overview
 --------
 
-DFRobot sensors are designed ![Figure 1 Digital Sensor Connection Diagram](image/sensors_for_arduino1.png "wikilink") ![Figure 2 Analog Sensor Connection Diagram](image/sensors_for_arduino2.png "wikilink")
+DFRobot sensors are designed ![Figure 1 Digital Sensor Connection Diagram](image/sensors_for_arduino1.png "wikilink") ![figure 2 analog sensor connection diagram](image/sensors_for_arduino2.png "wikilink")
 
 DFRobot Ambient Light Sensor
 ----------------------------
@@ -201,6 +201,6 @@ delay(100);
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sensor Set For Arduino (SKU: DFR0018)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0018&category_id=0&description=1&model=1&product_id=110)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sensor set for arduino (sku: dfr0018)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0018&category_id=0&description=1&model=1&product_id=110)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -24,7 +24,7 @@ For Reference Only
 Connection Diagram
 ------------------
 
-![center](image/Lesson_10_B.png "wikilink")
+![center](image/lesson_10_b.png "wikilink")
 
 
 Code Sample

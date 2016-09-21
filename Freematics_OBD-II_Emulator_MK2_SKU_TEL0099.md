@@ -43,7 +43,7 @@ Hardware Features
 PinOut
 ------
 
-![center](image/Freematics_OBD-II_Emulator_MK2_Socket.jpg "wikilink") The emulator has following interfaces on its enclosure:
+![center](image/freematics_obd-ii_emulator_mk2_socket.jpg "wikilink") The emulator has following interfaces on its enclosure:
 
 -   16-pin female OBD-II port
 -   DC 12V input
@@ -78,25 +78,25 @@ To start using the emulator, following these steps:
 
 1. Connect DC 12V power adapter to the emulator
 
-![center](image/TEL0099_T_1.JPG "wikilink")
+![center](image/tel0099_t_1.jpg "wikilink")
 
 The emulator requires DC 12V power supply. Any DC 12V (minimum 1A) power adapter with 5.5/2.1mm connector can be used. The DC input socket is located beside the USB port.
 
 2. Plug in USB cable and connect to PC
 
-![center](image/TEL0099_T_2.JPG "wikilink")
+![center](image/tel0099_t_2.jpg "wikilink")
 
 Driver is automatically installed on Windows 7/8. For Windows XP, please download the driver from [here](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx).
 
 3. Open Freematics OBD-II Emulator GUI software and connect with the emulator
 
-![center](image/TEL0099_T_3.JPG "wikilink")
+![center](image/tel0099_t_3.jpg "wikilink")
 
 Plug in the emulator and run FreematicsEmulator.exe to launch the GUI software. Click Connect button and the software will attempt to connect with the emulator. Once connected, the Connect button will turn into Disconnect.
 
 4. Plug in your OBD-II device (with OBD-II male connector) into emulator’s OBD-II female port
 
-![center](image/TEL0099_T_4.JPG "wikilink")
+![center](image/tel0099_t_4.jpg "wikilink")
 
 Your OBD-II device should then work as if plugged in the OBD-II port of a real car. You can use the GUI to change the value of OBD-II PIDs, set diagnostic trouble code (DTC) and VIN.
 
@@ -104,25 +104,25 @@ To start using the emulator (with BLE option) with [Freematics Emulator App](htt
 
 1. Connect DC 12V power adapter to the emulator
 
-![center](image/TEL0099_T_1.JPG "wikilink")
+![center](image/tel0099_t_1.jpg "wikilink")
 
 The emulator requires DC 12V power supply. The DC input socket is located beside the USB port.
 
 2. Install Freematics Emulator App
 
-![center](image/TEL0099_T_6.png "wikilink")
+![center](image/tel0099_t_6.png "wikilink")
 
 Search “Freematics Emulator” from App Store and install it on your iPad. Yes it’s free.
 
 3. Search and connect the emulator
 
-![center](image/TEL0099_T_7.png "wikilink")
+![center](image/tel0099_t_7.png "wikilink")
 
 Click the search icon on top-right and the App will search for nearby Freematics OBD-II Emulator through BLE. The found emulators will be listed. Tap on one (or the only one) to connect.
 
 4. Plug in your OBD-II device
 
-![center](image/TEL0099_T_8.png "wikilink")
+![center](image/tel0099_t_8.png "wikilink")
 
 Once connected, you will be able to use your iPad’s touch screen to adjust the value of PIDs and configure the emulator. The custom tab allows you to add any supported OBD-II PIDs to the screen as a knob. This is done by tapping the top-left icon and choose the PIDs from the list.
 
@@ -141,4 +141,4 @@ More
 -   [OBD-II PID Codes & Descriptions](http://en.wikipedia.org/wiki/OBD-II_PIDs#Mode_01)
 -   [OBD-II Diagnostic Trouble Codes](http://www.obd-codes.com/trouble_codes/)
 
-:![image:shopping_car.png](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1345&search=TEL0099&description=true#.VqdNHxWF6Uk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+:![image:shopping_car.png](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1345&search=tel0099&description=true#.vqdnhxwf6uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

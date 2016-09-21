@@ -1,5 +1,5 @@
 
-![SD Module (SKU: DFR0071)](image/SD_module.jpg "wikilink")
+![SD Module (SKU: DFR0071)](image/sd_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -7,7 +7,7 @@ Introduction
 The DFRobot SD Card Shield is a simple solution for transferring data to and from a standard SD card. The pinout is directly compatible with Arduino, but can also be used with other microcontrollers. It allows you to add mass storage and data logging to your project. It sits directly on a Arduino and contains a switch to select the flash card slot.
 Connection Diagram
 ------------
- Insert arduino expansion shield V7 onto UNO. Insert SD Module on the arduino expansion shield V7 SD(SPI) socket: ![500px](image/DFR0071_Connection_Diagram_V7.png "wikilink")
+ Insert arduino expansion shield V7 onto UNO. Insert SD Module on the arduino expansion shield V7 SD(SPI) socket: ![500px](image/dfr0071_connection_diagram_v7.png "wikilink")
 
 Features
 --------
@@ -141,7 +141,7 @@ void loop(void) {
 }
 ```
 
-![500px](image/DFR0071_result.png "wikilink")
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SD Module (SKU: DFR0071)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0071&category_id=0&description=1&model=1&product_id=163)
+![500px](image/dfr0071_result.png "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sd module (sku: dfr0071)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0071&category_id=0&description=1&model=1&product_id=163)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

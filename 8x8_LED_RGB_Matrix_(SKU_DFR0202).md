@@ -1,5 +1,5 @@
 
-![8x8 LED RGB Matrix (SKU:DFR0202)](image/DFR0202.jpg "wikilink")
+![8x8 LED RGB Matrix (SKU:DFR0202)](image/dfr0202.jpg "wikilink")
 
 Introduction
 ------------
@@ -12,7 +12,7 @@ Unit comes with a Red/Green/Blue full color LED Matrix assembled with a RGB Matr
 Specification
 -------------
 
-![](image/DFR0202_Front_Back.png "wikilink")
+![](image/dfr0202_front_back.png "wikilink")
 
 -   Power supply: 5v
 -   Max current comsuption: 300mA
@@ -31,18 +31,18 @@ Connection
 
 ### Connection with Arduino UNO
 
-![](image/DFR0202_Connection.jpg "wikilink")
+![](image/dfr0202_connection.jpg "wikilink")
 
 Connection with interface shield
 --------------------------------
 
-![](image/678px.LEDrgb.jpg "wikilink")
+![](image/678px.ledrgb.jpg "wikilink")
 
 ### Multiple modules connected
 
 ![](image/208px.jpg "wikilink")
-![](image/led_Rgb.jpg "wikilink")
-![](image/led_RGB_matrix_6.jpg "wikilink")
+![](image/led_rgb.jpg "wikilink")
+![](image/led_rgb_matrix_6.jpg "wikilink")
 
 AT Command
 ----------
@@ -341,5 +341,5 @@ Documents
 -   [Zip file with all of the above](http://www.dfrobot.com/image/data/DFR0202/DFRobot%20DFR0202.zip)
 -   [Simple spectrum display sample](http://www.dfrobot.com/community/2012/10/interactive-sound-light/)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [8x8 LED RGB Matrix (SKU:DFR0202)](http://www.dfrobot.com/index.php?route=product/product&product_id=780)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [8x8 led rgb matrix (sku:dfr0202)](http://www.dfrobot.com/index.php?route=product/product&product_id=780)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

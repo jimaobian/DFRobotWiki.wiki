@@ -21,12 +21,12 @@ Specification
 Pinout Diagram
 --------------
 
-![center](image/CheapDuino1.png "wikilink")
+![center](image/cheapduino1.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![ Fig1: cheapDuino Pin Out](image/CheapDuino_CD_v0.1.jpg "wikilink")
+![ Fig1: cheapDuino Pin Out](image/cheapduino_cd_v0.1.jpg "wikilink")
 
 **Note:**
 
@@ -84,7 +84,7 @@ void loop()
 FAQ
 ---
 
-![For A1. Right method to upload](image/DFR0236_cheapDuino_upload_1.png "wikilink") ![For A1. Wrong method to upload](image/DFR0236_cheapDuino_upload_2.png "wikilink")
+![For A1. Right method to upload](image/dfr0236_cheapduino_upload_1.png "wikilink") ![for a1. wrong method to upload](image/dfr0236_cheapduino_upload_2.png "wikilink")
 
 |                                                                                                                                                                                                                                                                                                                                    |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -104,5 +104,5 @@ More
     -   [Schematic](http://www.dfrobot.com/image/data/DFR0236/cheapDuino%20v1.0%20Sch.pdf)
     -   [Layout](http://www.dfrobot.com/image/data/DFR0236/cheapDuino%20v1.0%20top%20layout.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=899#.UWVMy5MqAZ4) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=899#.uwvmy5mqaz4) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

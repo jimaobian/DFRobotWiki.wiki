@@ -19,12 +19,12 @@ Setting
 -   Default Address:0x50
 -   Adjustable from 0x50-0x57 via the swither
 
-![center](image/DFR0117_Diagram.jpg‎ "wikilink")
+![center](image/dfr0117_diagram.jpg‎ "wikilink")
 
 Address Truth Table
 -------------------
 
-![Address Configuration Truth Table‎](image/DFR0117_Add_Tb.png "wikilink")
+![Address Configuration Truth Table‎](image/dfr0117_add_tb.png "wikilink")
 
 Sample Code
 -----------
@@ -121,6 +121,6 @@ Sample Code
   }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [EEPROM Data Storage Module For Arduino (SKU:DFR0117)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0117&product_id=429)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [eeprom data storage module for arduino (sku:dfr0117)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0117&product_id=429)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink")

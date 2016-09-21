@@ -25,7 +25,7 @@ Specification
 Connection Diagram
 ------------------
 
-![ Fig: Arduino Uno and Oled 2864](image/Arduino_TOY0007_CD.png "wikilink")
+![ Fig: Arduino Uno and Oled 2864](image/arduino_toy0007_cd.png "wikilink")
 
 Example Code
 ------------
@@ -352,5 +352,5 @@ Documents
 -   [SSD1306 datasheet](http://www.dfrobot.com/image/data/TOY0007/SSD1306.pdf)
 -   [Schematic](http://www.dfrobot.com/image/data/TOY0007/UG2864%20Schematic%20V0.1.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Oled 2864 display module](http://www.dfrobot.com/index.php?route=product/product&filter_name=TOY0007&product_id=802#.UL7TTU09ha1)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [oled 2864 display module](http://www.dfrobot.com/index.php?route=product/product&filter_name=toy0007&product_id=802#.ul7TTU09ha1)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

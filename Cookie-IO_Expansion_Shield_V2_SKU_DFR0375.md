@@ -1,5 +1,5 @@
 
-![IO Expansion Shield V2 SKU:DFR0375](image/DFRXXXXXX.JPG "wikilink")
+![IO Expansion Shield V2 SKU:DFR0375](image/dfrxxxxxx.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,14 +18,14 @@ Features
 Pin Definition
 --------------
 
-![850px](image/DFR0375注释图形.png "wikilink")
+![850px](image/dfr0375注释图形.png "wikilink")
 
 Details Description
 -------------------
 
 ### D&A
 
-Expansion shield with the words "D" and "A" ![650px](image/DFR0375整个图形.png "wikilink")
+Expansion shield with the words "D" and "A" ![650px](image/dfr0375整个图形.png "wikilink")
 
 **"D": represents a Digital Signal. Which is connected to the corresponding control board digital pins.**
 **"A": represents a Analog Signal. Which is connected to the corresponding control board analog pins.**
@@ -46,7 +46,7 @@ One of the biggest benefits of the IO expansion shield is that respecting to sev
 
 The shield is designed to be compatible with 3.3V and 5V microcontroller. You only need to change the position of the jumper cap.
 
-![450px](image/DFR0375电源切换.png "wikilink")
+![450px](image/dfr0375电源切换.png "wikilink")
 
 Cookie IO Expansion Shield Application
 --------------------------------------
@@ -61,7 +61,7 @@ Cookie IO Expansion Shield Application
 -   **software**
     -   Arduino IDE V1.6.5 [click to download Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-When the ambient light is dark, the LED will be turned ON. ![500px](image/DFR0375.png "wikilink")
+When the ambient light is dark, the LED will be turned ON. ![500px](image/dfr0375.png "wikilink")
 
 -   Sample Code
 
@@ -100,5 +100,5 @@ More
 [Layout](https://github.com/Arduinolibrary/DFRobot_Cookie_IO_expansion_shield/raw/master/Cookie%20IO%20Expansion%20shield%20V2.0%20Layout.pdf)
 [SVG file](https://github.com/Arduinolibrary/DFRobot_Cookie_IO_expansion_shield/raw/master/DFR0375.svg)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from \[StoreLink **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from \[storelink **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

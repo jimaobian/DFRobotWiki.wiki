@@ -1,5 +1,5 @@
 
-![Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)](image/Triple_Axis_Accelerometer_Breakout_ADXL3452.jpg "wikilink")
+![Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)](image/triple_axis_accelerometer_breakout_adxl3452.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Connection Diagram
 ------------------
 
 This diagram is an IIC connection method suitable with Arduino UNO. It would be differen if you use other Arduino Controllers which the SCL & SDA pin might be different. And if you want to use SPI interface, please refer to [ADXL345 datasheet](http://www.dfrobot.com/image/data/SEN0032/ADXL345_SEN0032_datasheet_EN.pdf) for more info.
-![ Connection Diagram](image/SEN0032_Connection_DiagramUpdated.png "wikilink")
+![ Connection Diagram](image/sen0032_connection_diagramupdated.png "wikilink")
 
 Sample Code
 -----------
@@ -123,7 +123,7 @@ By the way, we have collected some useful 3-axis data processing methods: [How t
 Result
 ------
 
-Open the Serial monitor to see the 3-axis acceleration data and [Roll-Pitch](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Yaw-Pitch-Roll) angle. See changs as you sway the Accelerometer. ![ Result in Arduino IDE serial monitor](image/SEN0032_adxl345Res.png "wikilink")
+Open the Serial monitor to see the 3-axis acceleration data and [Roll-Pitch](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Yaw-Pitch-Roll) angle. See changs as you sway the Accelerometer. ![ Result in Arduino IDE serial monitor](image/sen0032_adxl345res.png "wikilink")
 
 Documents
 ---------
@@ -134,5 +134,5 @@ Documents
 
 -   [Datasheet](http://www.sparkfun.com/datasheets/Sensors/Accelerometer/ADXL345.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [triple axis accelerometer breakout - adxl345 (sku:sen0032)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

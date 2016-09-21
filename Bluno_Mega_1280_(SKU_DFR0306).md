@@ -1,5 +1,5 @@
 
-![ Bluno Mega1280](image/Bluno_Mega.JPG "wikilink")
+![ Bluno Mega1280](image/bluno_mega.jpg "wikilink")
 
 Introduction
 ------------
@@ -39,7 +39,7 @@ Specification
 Pin Out
 -------
 
-![ Fig1: Bluno Mega1280 Pin Out](image/Bluno_Mega_pinout.png "wikilink")
+![ Fig1: Bluno Mega1280 Pin Out](image/bluno_mega_pinout.png "wikilink")
 
 The figure above shows Bluno Mega1280 controller with all the ports, which includes:
 

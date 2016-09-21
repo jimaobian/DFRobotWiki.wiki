@@ -1,5 +1,5 @@
 
-![](image/RTC_SD2405_Picture.jpg "wikilink")
+![](image/rtc_sd2405_picture.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Specification
 Connection Diagram
 ------------------
 
-![center](image/RTC_SD2405_CD_UNO.png "wikilink")
+![center](image/rtc_sd2405_cd_uno.png "wikilink")
 
 Example Code
 ------------
@@ -158,7 +158,7 @@ void Data_process(void)
 DataSheet
 ---------
 
-![Table of the RTC registers](image/Table_of_the_RTC_registers.png "wikilink")
+![Table of the RTC registers](image/table_of_the_rtc_registers.png "wikilink")
 
 These RTC (Real time clock) registers are stored as binary-coded decimal BCD format.
 

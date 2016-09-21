@@ -2,7 +2,7 @@
 Introdaction
 ------------
 
-![128x64 Graphic LCD (SKU:FIT0021)](image/128x64_Graphic_LCD.jpg "wikilink") This is a 128x64 liquid crystal display that support Chinese character , English characters and even graphics, very suitable for interactive work with Arduino.
+![128x64 Graphic LCD (SKU:FIT0021)](image/128x64_graphic_lcd.jpg "wikilink") This is a 128x64 liquid crystal display that support Chinese character , English characters and even graphics, very suitable for interactive work with Arduino.
 
 Specifications
 --------------
@@ -34,6 +34,6 @@ Projects
 
 -   [Graphic Mode of 128x64 LCD](http://mikenz.geek.nz/blog/1006/mindkits-128x64-graphic-lcd-and-arduino)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [128x64 Graphic LCD (SKU:FIT0021)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit0021&category_id=48&description=1&model=1&product_id=240)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [128x64 graphic lcd (sku:fit0021)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit0021&category_id=48&description=1&model=1&product_id=240)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink")

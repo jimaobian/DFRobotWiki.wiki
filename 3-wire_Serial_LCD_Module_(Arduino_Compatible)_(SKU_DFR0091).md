@@ -1,12 +1,12 @@
 
-![](image/DFR0091.jpg "wikilink")
+![](image/dfr0091.jpg "wikilink")
 
 Introduction
 ------------
 
 This LCD module uses a 128x64 liquid crystal display that support Chinese character , English characters and even graphics. It can exhibit 4 lines and 12 English characters/6 Chinese characters per line. It is suitable for interactive work with Arduino.
 
-It features a backlit control, pallerlel or serial control, contrast adjust. It can be connect to our interface shield via IDC6 socket and cables. ![connection diagram for LCD Module](image/DFR0091_CD.jpg "wikilink")
+It features a backlit control, pallerlel or serial control, contrast adjust. It can be connect to our interface shield via IDC6 socket and cables. ![connection diagram for LCD Module](image/dfr0091_cd.jpg "wikilink")
 
 Mode Selection
 --------------
@@ -18,7 +18,7 @@ Code
 
 This sample is working under Parallel mode. You will need Arduino library which can be download [here](http://www.dfrobot.com/image/data/DFR0091/LCD12864R%20v1.0.zip).
 
-Connection in Parallel mode: ![ Fig1: Parallel_Mode](image/CD_Parallel_Mode.png "wikilink")
+Connection in Parallel mode: ![ Fig1: Parallel_Mode](image/cd_parallel_mode.png "wikilink")
 
 ``` cpp
 /*
@@ -68,11 +68,11 @@ Connection in 3-Wire mode:(2 Methods)
 
 Method1:
 
-![ Fig2: 3-Wire Mode_1](image/CD_3-Wire_Mode_Method1.png "wikilink")
+![ Fig2: 3-Wire Mode_1](image/cd_3-wire_mode_method1.png "wikilink")
 
 Method2:
 
-![ Fig2: 3-Wire Mode_2](image/CD_3-Wire_Mode_Method2.png "wikilink")
+![ Fig2: 3-Wire Mode_2](image/cd_3-wire_mode_method2.png "wikilink")
 
 ``` cpp
 /*
@@ -250,5 +250,5 @@ Documents
 2.  [Arduiono Library(Parallel)](http://www.dfrobot.com/image/data/DFR0091/LCD12864R.rar)
 3.  The Chinese character is encoded using GBK code. [GBK code chart](http://ff.163.com/newflyff/gbk-list/)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [3-Wire LCD Module (SKU:DFR0091)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0091&product_id=372)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [3-wire lcd module (sku:dfr0091)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0091&product_id=372)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink")

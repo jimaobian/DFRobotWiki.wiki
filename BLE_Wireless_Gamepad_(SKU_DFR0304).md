@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![BLE Wireless Gamepad (SKU:DFR0304)](image/BLE_Wireless_Gamepad.jpg "wikilink")
+![BLE Wireless Gamepad (SKU:DFR0304)](image/ble_wireless_gamepad.jpg "wikilink")
 
 The newly launched BLE Wireless Gamepad by DFRobot is based on BLE chip CC2540 from TI for DIYers. It supports the master-salve machine switch, Bluetooth HID and transparent communication through serial. It allows you to custom your own wireless communication for controlling your robots, mobile platforms, UAVs and etc. It's Pecfect for your projects what need a remote controller.
 
@@ -28,7 +28,7 @@ Specification
 PinOut
 ------
 
-![ Figure 1 BLE Wireless Gamepad Key Out](image/BLE_Wireless_Gamepad_Pin_Out.jpg "wikilink")
+![ Figure 1 BLE Wireless Gamepad Key Out](image/ble_wireless_gamepad_pin_out.jpg "wikilink")
 
 The figure above shows all the buttons and their key values of the gamepad, including:
 
@@ -71,11 +71,11 @@ When there is only one digital key is pressed, such as key "a", and no analog ke
 
 When the analog and the digital key are pressed, such as key "a" and "y", output data format is: 55 11 01 08 04 00 00 00 AA 5 e 7 b. Among them "55 AA 11" represents frame head and address, "01" refers to the number digital key pressed, "08" means that the 4th analog key changes, such as "5e". This analog values will change, with the extent of the joystick being pushed (as shown in the following figure). It supports outputing simutaneouly multiple digital and analog values and obtaining the specific analog value changes by identifying the relative position.
 
-![BLE Wereless Gamepad： 01](image/01.jpg "wikilink") ![BLE Wereless Gamepad： 02](image/02.jpg "wikilink") ![BLE Wereless Gamepad： 04](image/04.jpg "wikilink") ![BLE Wereless Gamepad： 08](image/08.jpg "wikilink")
+![BLE Wereless Gamepad： 01](image/01.jpg "wikilink") ![ble wereless gamepad： 02](image/02.jpg "wikilink") ![ble wereless gamepad： 04](image/04.jpg "wikilink") ![ble wereless gamepad： 08](image/08.jpg "wikilink")
 
 When multiple analog keys are pressed, such as key 01 and 02, the output is 03. The algorithm is a bitwise OR on "01" and "02".
 
-![BLE Wireless Gamepad and other BLE Devices](image/other_devices.JPG "wikilink")
+![BLE Wireless Gamepad and other BLE Devices](image/other_devices.jpg "wikilink")
 
 Sample Code
 -----------

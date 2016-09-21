@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Arduino Input Shield](image/Arduino_Shield10.png "wikilink") The *Arduino Input Shield* includes a two axis mini joystick (with moment switch) as well as two colored push buttons. The reserved [APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink") interface is to facilitate the realization of wireless rocker button controller. The shield can be easily stacked on top of your Arduino.
+![Arduino Input Shield](image/arduino_shield10.png "wikilink") the *arduino input shield* includes a two axis mini joystick (with moment switch) as well as two colored push buttons. the reserved [apc220 radio data module(sku:tel0005)](apc220_radio_data_module(sku_tel0005) "wikilink") interface is to facilitate the realization of wireless rocker button controller. the shield can be easily stacked on top of your Arduino.
 
 Pin Allocation
 --------------
@@ -76,6 +76,6 @@ Documents
 -   [Input Shield Schematics](http://www.dfrobot.com/wiki/images/5/5a/Input_Shield_Sch.png)
 -   [Shield diagram](http://www.shieldlist.org/dfrobot/input)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Input Shield (SKU:DFR0008)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0008&category_id=0&description=1&model=1&product_id=62)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino input shield (sku:dfr0008)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0008&category_id=0&description=1&model=1&product_id=62)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: source](/category:_source "wikilink")

@@ -20,5 +20,5 @@ Schematic
 
 [IMU 5DOF Schematic](http://www.dfrobot.com/wiki/images/1/10/5DOF_Inertia_measuring_module.png)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0023&category_id=0&description=1&model=1&product_id=140)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sharp gp2d12 ir ranger sensor (sku:sen0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0023&category_id=0&description=1&model=1&product_id=140)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

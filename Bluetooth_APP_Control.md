@@ -6,12 +6,12 @@ As the robot has been enabled to perform the basic tasks, we now upgrade it with
 -   [**GoBLE APP**](https://itunes.apple.com/app/goble-bluetooth-4.0-controller/id950937437?l=en&mt=8) × 1
 
 
-![80px](image/Goble_ico.png "wikilink")
+![80px](image/goble_ico.png "wikilink")
 
 <font color="##FF0000">`Note: You should at least have iOS 8.1 installed on your phone. Since optimized, you can easily enjoy the app on iPhone 5, iPhone 6 or iPhone 6 Plus. `
 `       Currently, we have only developed the APP for iOS, but it is not available for Android. `</font>
 `For iPhone users: please download GoBLE from the App Store. If the screen is shown as the photo below, Congratulations! You’ve got the right APP!`
-![center`](image/GobleScreen1.png "wikilink")
+![center`](image/goblescreen1.png "wikilink")
 
 **Upload the Testing Code**
 ---------------------------
@@ -22,25 +22,25 @@ As the robot has been enabled to perform the basic tasks, we now upgrade it with
 
 <font color="##FF0000">Don’t forget to load [**GoBLE library**](https://github.com/CainZ/GoBle/) before you download the testing code.</font> Once downloaded, the “Done uploading” notice would pop up.
 
-![center`](image/Goble_IDE1.png "wikilink")
+![center`](image/goble_ide1.png "wikilink")
 
 **Bluetooth Test**
 ------------------
 
-If you have finished upload the testing code, now let’s start the Bluetooth linking in order to connect your robot to iPhone. Firstly, remember to turn on the mobile Bluetooth, and then open the GoBLE app. Now, your screen maybe look like this! ![center](image/GobleScreen2.png "wikilink")
+If you have finished upload the testing code, now let’s start the Bluetooth linking in order to connect your robot to iPhone. Firstly, remember to turn on the mobile Bluetooth, and then open the GoBLE app. Now, your screen maybe look like this! ![center](image/goblescreen2.png "wikilink")
 Click the Bluetooth search key(it looks like the red magnifying glass).Now, it will show you all the Bluetooth devices listed on the screen. Then, you only need to choose one of them that corresponds to the name of Romeo BLE board. Click the UUID and they will start linking.
-![center](image/GobleScreen3.png "wikilink")
+![center](image/goblescreen3.png "wikilink")
 <font color="##FF0000">Once connected, the color of Bluetooth search key will change from red to green just as it is shown in the picture below. </font>
-![center](image/GobleScreen4.png "wikilink")
+![center](image/goblescreen4.png "wikilink")
 At the same time, the LINK led on the board will turn on, that means your iPhone have been connected to the Romeo BLE controller.
-![center](image/Goble_board1.png "wikilink")
+![center](image/goble_board1.png "wikilink")
 Now let’s test if the controller can successfully receive signal from your iPhone.
 :Go back to the Arduino IDE interface and click the **Serial Monitor** on the upper right-hand corner.
-![center](image/Goble_IDE2.png "wikilink")
+![center](image/goble_ide2.png "wikilink")
 :A dialogue as it is shown in the picture below would pop up. Firstly, the baud rate of serial port shall be set to be **115200** as it is shown in the red circle below.
-![center](image/Goble_IDE3.png "wikilink")
+![center](image/goble_ide3.png "wikilink")
 :Now you can take out your iPhone, and randomly swipe the virtual joystick or click the button on the screen. If nothing else, you will see the corresponding value on the Serial Monitor. And joystick value on the Serial Monitor will be changed when you swipe the virtual joystick on the screen. You will find that the value increase when joystick swipe up, or the value decrease when the joystick swipe down. Did you find that? Button ID means which button you are clicking.
-{|border="0" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center"|![left](image/GobleScreen5.png "wikilink") |align="center"|![right](image/Goble_IDE4.png "wikilink") |- |align="center"|![left](image/GobleScreen6.png "wikilink") |align="center"|![right](image/Goble_IDE6.png "wikilink") |}
+{|border="0" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center"|![left](image/goblescreen5.png "wikilink") |align="center"|![right](image/goble_ide4.png "wikilink") |- |align="center"|![left](image/goblescreen6.png "wikilink") |align="center"|![right](image/goble_ide6.png "wikilink") |}
 
 '''Upload the Code for Remote Control '''
 -----------------------------------------
@@ -50,10 +50,10 @@ If everything is ok, let’s continue and upload the code for remote controlling
 <font color="##FF0000">However, you are unable to upload the code to Romeo BLE board when the Bluetooth has been established between the your phone and the board. Thus, you should be **BREAK OFF** the Bluetooth pairing first. In addition, you could upload the code again if the board has been disconnected from the phone. **THIS POINT IS VERY IMPORTANT!** You need to remember that. </font>
 :**There are two methods to interrupt the connection.One way is that you can simply turn off the Remeo BLE power and then turn it on again. The other way is that just turn off the Bluetooth on your phone.**
 :After disconnected, you can upload the example code again. The code is named as **GoBLE_APP.ino** in the code package.
-![center](image/Goble_IDE7.png "wikilink")
+![center](image/goble_ide7.png "wikilink")
 :Once uploaded successfully, you may follow the red arrow in the picture below and swipe the Joystick to control your robot. Also, you may click the red button to turn on or turn off LED on the board which is connected with PIN13.
-![center](image/GobleScreen7.png "wikilink")
-![center](image/Goble_board2.png "wikilink")
+![center](image/goblescreen7.png "wikilink")
+![center](image/goble_board2.png "wikilink")
 
 **Code Synopsis**
 -----------------
@@ -71,7 +71,7 @@ There’s no need to discuss the basic code – let’s just take a look at the 
 The map below shows the layout of all buttons. You may probably know the meanings of +X,-X,+Y, and –Y if you have analyzed the change of the state values.
 X & Y are the Joystick’s directions of movement.”+,-“ show the trends of the value. “+”means the state value is increasing. And “-”means the state value is decreasing.
 
-![center](image/GobleScreen8.png "wikilink")
+![center](image/goblescreen8.png "wikilink")
 Initial setting shall be written in the function of **Setup()**.
 Goble.begin();
 This line is used for initiating the bluetooth setup. And it cannot be missed whenever you use the Bluetooth code on your board.
@@ -117,7 +117,7 @@ SWITCH_DOWN -- 3
 SWITCH_LEFT -- 4
 SWITCH_SELECT -- 5
 SWITCH_START -- 6
-|align="center"|![400px](image/GobleScreen8.png "wikilink")
+|align="center"|![400px](image/goblescreen8.png "wikilink")
 |}
 We need to process all the data read before we starting using them.
 The value read on the Joystick shall be mapped to the rotational speed of the wheels of our robot. Thus, rotational speed of the wheels turns out to be between -255 and 255. 。

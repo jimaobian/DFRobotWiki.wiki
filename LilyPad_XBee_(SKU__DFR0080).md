@@ -1,5 +1,5 @@
 
-![LilyPad XBee (SKU: DFR0080)](image/LilypadXbee.jpg "wikilink")
+![LilyPad XBee (SKU: DFR0080)](image/lilypadxbee.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,6 +21,6 @@ Documents
 -   [LilyPad XBee Sticker Sheet](http://www.sparkfun.com/marcomm/SFE03-0010-Packaging-LilyPad-XBee-08937.pdf)
 -   [All LilyPad Product Sticker Sheet](http://www.sparkfun.com/marcomm/SFE03-0010-Packaging-LilyPadFPO-Stickers-MASTER.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LilyPad XBee (SKU: DFR0080)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0080&category_id=0&description=1&model=1&product_id=182)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [lilypad xbee (sku: dfr0080)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0080&category_id=0&description=1&model=1&product_id=182)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")

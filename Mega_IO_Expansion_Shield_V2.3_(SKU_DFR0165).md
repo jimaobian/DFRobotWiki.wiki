@@ -1,5 +1,5 @@
 
-![Mega IO Expansion Shield V2.3](image/V2.3DFR0165.jpg "wikilink")
+![Mega IO Expansion Shield V2.3](image/v2.3dfr0165.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ PinOut
 
 |                                                          |                                                    |
 |----------------------------------------------------------|:--------------------------------------------------:|
-| ![center](image/Mega_PinOutDiag_en.png "wikilink") | |                                                |
+| ![center](image/mega_pinoutdiag_en.png "wikilink") | |                                                |
                                                              |:----------------------------------------------:|
                                                              | **Instruction for Digital Pins of the Shield** |
                                                              |                     **Pin**                    |
@@ -56,8 +56,8 @@ More
 -   [Schematic](http://www.dfrobot.com/image/data/DFR0165/V2.3/Mega%20sensor%20shield%20V2.2%20SCH.pdf)
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega&page=2&product_id=560)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega&page=2&product_id=560)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shield](/category:_Shield "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

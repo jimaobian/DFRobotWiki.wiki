@@ -1,5 +1,5 @@
 
-![XBee Pro 60mW Wire Antenna (SKU:TEL0004)](image/XBee_Pro_60mW_Wire_Antenna.jpg "wikilink")
+![XBee Pro 60mW Wire Antenna (SKU:TEL0004)](image/xbee_pro_60mw_wire_antenna.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,6 +30,6 @@ Documents
 -   [Dimensional Drawings](http://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Dimensional.pdf)
 -   [SFE Eagle Library](http://www.opencircuits.com/SFE_Footprint_Library_Eagle) has this part!
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [XBee Pro 60mW Wire Antenna (SKU:TEL0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0004&category_id=0&description=1&model=1&product_id=145)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [xbee pro 60mw wire antenna (sku:tel0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0004&category_id=0&description=1&model=1&product_id=145)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Modules](/category:_Modules "wikilink")

@@ -1,5 +1,5 @@
 
-![W5500 Ethernet with POE Mainboard](image/DFR0342.jpg "wikilink")
+![W5500 Ethernet with POE Mainboard](image/dfr0342.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Specification
 Pinout Diagram
 --------------
 
-<font color="#FF0000">**We recommend that you remove the jumper caps if you don't need to use the W5500 reset and interrupt functions, or pins 7, 8, 11 or 12 may not function properly.**</font> ![W5500 Ethernet with POE Mainboard](image/DFR0342_pinout.png "wikilink")
+<font color="#FF0000">**We recommend that you remove the jumper caps if you don't need to use the W5500 reset and interrupt functions, or pins 7, 8, 11 or 12 may not function properly.**</font> ![W5500 Ethernet with POE Mainboard](image/dfr0342_pinout.png "wikilink")
 
 Tutorial
 --------
@@ -43,14 +43,14 @@ You will need:
 
 ### Step 1: Connections
 
-Connect W5500 Reset pins: Connect A-RST pin to D11. (Default: Connected) ![center](image/DFR0342_A-Rst.jpg "wikilink")
+Connect W5500 Reset pins: Connect A-RST pin to D11. (Default: Connected) ![center](image/dfr0342_a-rst.jpg "wikilink")
 
 ### Step 2: Library
 
 1.  Download the W5500 Ethernet library [here](https://github.com/Wiznet/WIZ_Ethernet_Library)
 2.  Replace the existing Ethernet library according to your Arduino IDE version:
 
-![Arduino IDE 1.0.X](image/DFR0342_IDE_1.0.x.png "wikilink") ![Arduino IDE 1.5.X](image/DFR0342_IDE_1.5.x.png "wikilink")
+![Arduino IDE 1.0.X](image/dfr0342_ide_1.0.x.png "wikilink") ![arduino ide 1.5.x](image/dfr0342_ide_1.5.x.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Good news! You can use arduino IDE v1.7 from [Arduino.org](http://www.arduino.org/downloads) which has "Ethernet 2" library, which works with this board. It means you don't have to download any modded libraries. Thank for the Vladimir Akopyan comments. Welcome share your projects and comments on the Disqus. |}
 
@@ -231,7 +231,7 @@ FAQ
 <!-- -->
 
 
-![center](image/DFR0342_Gateway.png "wikilink")
+![center](image/dfr0342_gateway.png "wikilink")
 
 |                                     |
 |-------------------------------------|
@@ -252,4 +252,4 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [The DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1286&search=DFR0342&description=true#.VqC7nBWF6Uk) or a [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [the dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1286&search=dfr0342&description=true#.vqc7nbwf6uk) or a [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).

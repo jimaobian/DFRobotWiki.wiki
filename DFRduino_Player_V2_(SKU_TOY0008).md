@@ -1,5 +1,5 @@
 
-![ DFRduino Player module](image/TOY0008_OVERVIEW45.png "wikilink")
+![ DFRduino Player module](image/toy0008_overview45.png "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Specification
 Pinout
 ------
 
-![ DFRduino Player module](image/TOY0008_PINOUT_EN.png "wikilink")
+![ DFRduino Player module](image/toy0008_pinout_en.png "wikilink")
 
 -   PIN Header:
     -   1.+5V - Positive power
@@ -87,7 +87,7 @@ c) Software List
 
 -   [Arduino IDE](http://arduino.cc/en/Main/Software)
 
-d) Connect Diagram ![center](image/TOY0008_CONNECT1.png "wikilink")
+d) Connect Diagram ![center](image/toy0008_connect1.png "wikilink")
 
 e) Step by Step
 
@@ -181,6 +181,6 @@ int get_key(unsigned int input)
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRduino Player module(.NET Gadgeteer Compatible) (SKU:TOY0008)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mp3&product_id=853)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrduino player module(.net gadgeteer compatible) (sku:toy0008)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mp3&product_id=853)
 
 [category: TOY Series](/category:_TOY_Series "wikilink")

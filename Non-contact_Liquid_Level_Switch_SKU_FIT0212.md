@@ -1,5 +1,5 @@
 
-![right](image/FIT0212.jpg "wikilink")
+![right](image/fit0212.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,9 +27,9 @@ Tutorial
 
 ### Connection Diagram
 
-![The sponge should be attached with the container](image/FIT0212_installation_about_the_sensor_right1.JPG "wikilink") ![Or you can **remove** the sponge](image/FIT0212_installation_about_the_sensor_right2.JPG "wikilink") ![Do NOT have the sponge projected outwards](image/FIT0212_installation_about_the_sensor_wrong.JPG "wikilink")
+![The sponge should be attached with the container](image/fit0212_installation_about_the_sensor_right1.jpg "wikilink") ![or you can **remove** the sponge](image/fit0212_installation_about_the_sensor_right2.jpg "wikilink") ![do not have the sponge projected outwards](image/fit0212_installation_about_the_sensor_wrong.jpg "wikilink")
 
-:![border](image/FIT0212_Connection.png "wikilink")
+:![border](image/fit0212_connection.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
 
@@ -41,7 +41,7 @@ This sensor has a power-on zero calibration. It will detect liquid level Zero po
 
 ### Sample Code
 
-![Check the detection result](image/FIT0212_serial_check.png "wikilink")
+![Check the detection result](image/fit0212_serial_check.png "wikilink")
 
 |                                             |
 |---------------------------------------------|
@@ -68,7 +68,7 @@ This sensor has a power-on zero calibration. It will detect liquid level Zero po
  }
  ```                                          |
 
-:![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=690&search=fit0212&description=true) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+:![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=690&search=fit0212&description=true) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink")
 

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFR15 Metal Gear Servo (15kg) (SKU:SER0019)](image/DFR15_Metal_Gear_Servo.jpg "wikilink") The DF15MG is a double bearing, high torque 180 degree rotation servo.
+![DFR15 Metal Gear Servo (15kg) (SKU:SER0019)](image/dfr15_metal_gear_servo.jpg "wikilink") The DF15MG is a double bearing, high torque 180 degree rotation servo.
 
 Specifications
 --------------
@@ -15,6 +15,6 @@ Specifications
 -   Size：40.2 x 20.2 x 43.2mm
 -   Weight：48g
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFR15 Metal Gear Servo (15kg) (SKU:SER0019)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0019&category_id=0&description=1&model=1&product_id=120)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfr15 metal gear servo (15kg) (sku:ser0019)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0019&category_id=0&description=1&model=1&product_id=120)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

@@ -1,5 +1,5 @@
 
-![](image/DFR0151.jpg "wikilink")
+![](image/dfr0151.jpg "wikilink")
 
 Introduction
 ------------
@@ -240,5 +240,5 @@ Documentation
 
 [Arduino Library (compatible with IDE version 1.0 and lower)](http://www.dfrobot.com/image/data/DFR0151/DS1307%20library%20v1.0(DFRobot).rar)
 [Sample code, library, and wiring diagram](http://www.dfrobot.com/image/data/DFR0151/DFR0151.rar)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Real Time Clock Module (DS1307) (SKU:DFR0151)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0151&product_id=511)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [real time clock module (ds1307) (sku:dfr0151)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0151&product_id=511)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

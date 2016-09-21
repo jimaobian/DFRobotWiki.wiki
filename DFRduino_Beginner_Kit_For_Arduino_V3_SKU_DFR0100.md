@@ -1,5 +1,5 @@
 
-![DFRduino Beginner Kit For Arduino (SKU:DFR0100)](image/DFRduino_Beginner_Kit_For_Arduino_V3_1.jpg "wikilink")
+![DFRduino Beginner Kit For Arduino (SKU:DFR0100)](image/dfrduino_beginner_kit_for_arduino_v3_1.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Tutorial
 
 ### Blinking a LED
 
-![Blinking a LED](image/1_Blinking_a_LED.png "wikilink")
+![Blinking a LED](image/1_blinking_a_led.png "wikilink")
 
 ``` cpp
 /*
@@ -89,7 +89,7 @@ void loop() {
 
 ### Traffic Light
 
-![Traffic Light](image/3_Traffic_Light.png "wikilink")
+![Traffic Light](image/3_traffic_light.png "wikilink")
 
 ``` cpp
 /*
@@ -207,7 +207,7 @@ void fadeOff(unsigned int time,int decreament){
 
 ### RGB LED
 
-![RGB LED](image/5_RGB_LED.png "wikilink")
+![RGB LED](image/5_rgb_led.png "wikilink")
 
 ``` cpp
 /*
@@ -238,7 +238,7 @@ void colorRGB(int red, int green, int blue){
 
 ### Alarm
 
-![Alarm](image/6_Alarm.png "wikilink")
+![Alarm](image/6_alarm.png "wikilink")
 
 ``` cpp
 /*
@@ -265,7 +265,7 @@ void loop(){
 
 ### Temperature Alarm
 
-![Temperature Alarm](image/7_Temperature_Alarm.png "wikilink")
+![Temperature Alarm](image/7_temperature_alarm.png "wikilink")
 
 ``` cpp
 /*
@@ -307,7 +307,7 @@ void loop(){
 ```
 
 ## Detecting vibration
- ![Detecting vibration](image/8_Detecting_vibration.png "wikilink")
+ ![Detecting vibration](image/8_detecting_vibration.png "wikilink")
 
 ``` cpp
 /*
@@ -343,7 +343,7 @@ void blink(){               //Interrupts function
 
 ### Ambient Light controlled LED
 
-![Ambient Light controlled LED](image/9_Ambient_Light_controlled_LED.png "wikilink")
+![Ambient Light controlled LED](image/9_ambient_light_controlled_led.png "wikilink")
 
 ``` cpp
 /*
@@ -370,7 +370,7 @@ void loop(){
 ```
 
 ## Moving a Servo
- ![Moving a Servo](image/10_Moving_a_Servo.png "wikilink")
+ ![Moving a Servo](image/10_moving_a_servo.png "wikilink")
 
 ``` cpp
 // Moving a Servo
@@ -401,7 +401,7 @@ void loop() {
 ```
 
 ## Interact with Servo
- ![Interact with Servo](image/11_Interact_with_Servo.png "wikilink")
+ ![Interact with Servo](image/11_interact_with_servo.png "wikilink")
 
 ``` cpp
 /*
@@ -429,7 +429,7 @@ void loop() {
 ```
 
 ## RGB Light Dimmer
- ![RGB Light Dimmer](image/12_RGB_Light_Dimmer.png "wikilink")
+ ![RGB Light Dimmer](image/12_rgb_light_dimmer.png "wikilink")
 
 ``` cpp
 /*
@@ -476,7 +476,7 @@ void colorRGB(int red, int green, int blue){
 ```
 
 ## Motor Fan
- ![Motor Fan](image/13_Motor_Fan.png "wikilink")
+ ![Motor Fan](image/13_motor_fan.png "wikilink")
 
 ``` cpp
 /*
@@ -535,9 +535,9 @@ void loop() {
 ```
 
 ## Infrared controlled Light
- ![Infrared controlled Light](image/14_Infrared_controlled_Light.png "wikilink")
+ ![Infrared controlled Light](image/14_infrared_controlled_light.png "wikilink")
 
-![Infrared controlled Light](image/14_Infrared_controlled_Light_1.png "wikilink")
+![Infrared controlled Light](image/14_infrared_controlled_light_1.png "wikilink")
 
 ``` cpp
 /*
@@ -571,9 +571,9 @@ void loop() {
 
 ### Infrared controlled LED Matrix
 
-![Intrared controlled LED Matrix](image/15_Intrared_controlled_LED_Matrix.png "wikilink")
+![Intrared controlled LED Matrix](image/15_intrared_controlled_led_matrix.png "wikilink")
 
-![Infrared controlled Light](image/14_Infrared_controlled_Light_2.png "wikilink")
+![Infrared controlled Light](image/14_infrared_controlled_light_2.png "wikilink")
 
 ``` cpp
 #include <IRremote.h>
@@ -665,7 +665,7 @@ FAQ
  | '''Q. '''I have to say that I am loving the kit. I just wanted to let you know of an issue that I have encountered. In projects 11 and 12 of the kit, it requires the use of the 3 potentiometers. The problem is that the terminals of the potentiometers do not fit across into the sockets on the Prototyping Shield nor the provided breadboard. They are to wide. |
 
 
- '''A. ''' Hello, your feedback is very precious to us. Just as you said, the potentiometer couldn't be inserted to the hole easily, but with some strength to push it downward, it could be done. I've attached a picture about it. Btw, we will consider to upgrade it.                                                                                                    | ![250px](image/DFR0100_potioBread.png "wikilink") |
+ '''A. ''' Hello, your feedback is very precious to us. Just as you said, the potentiometer couldn't be inserted to the hole easily, but with some strength to push it downward, it could be done. I've attached a picture about it. Btw, we will consider to upgrade it.                                                                                                    | ![250px](image/dfr0100_potiobread.png "wikilink") |
 
 More
 ----
@@ -674,7 +674,7 @@ More
     -   [V2 wiki](http://www.dfrobot.com/wiki/index.php?title=DFRduino_Beginner_Kit_For_Arduino_(SKU:DFR0100))
     -   [V2 tutorial](http://www.dfrobot.com/wiki/index.php?title=Tutorial)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0100&product_id=345#.U7EqtfmSw8o) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0100&product_id=345#.u7eqtfmsw8o) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

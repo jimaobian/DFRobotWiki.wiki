@@ -1,5 +1,5 @@
 
-![Digital Push Button](image/DFR0029.JPG "wikilink")
+![Digital Push Button](image/dfr0029.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Specification
 Connection Diagram
 ------------------
 
-![connection diagram](image/DFR0029_Diagram.png "wikilink")
+![connection diagram](image/dfr0029_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -62,6 +62,6 @@ Version History
 
 [Digital Push Button V1](http://www.dfrobot.com/wiki/index.php?title=DFRobot_Digital_Push_Button_(SKU:DFR0029))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Digital Push Button (SKU:DFR0029)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0029&category_id=0&description=1&model=1&product_id=73)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot digital push button (sku:dfr0029)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0029&category_id=0&description=1&model=1&product_id=73)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

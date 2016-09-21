@@ -1,5 +1,5 @@
 
-![SHR-8S Special Training Hominine Robot (SKU:ROB0033)](image/SHR-8S_ROB0033_1.png "wikilink")
+![SHR-8S Special Training Hominine Robot (SKU:ROB0033)](image/shr-8s_rob0033_1.png "wikilink")
 
 Peculiarity of robot
 --------------------
@@ -48,27 +48,27 @@ Parameters
 Description
 -----------
 
-![left: front view, right: rear view](image/SHR-8S_ROB0033_2.png "wikilink") ![400px](image/SHR-8S_ROB0033_3.png "wikilink")
+![left: front view, right: rear view](image/shr-8s_rob0033_2.png "wikilink") ![400px](image/shr-8s_rob0033_3.png "wikilink")
 A: In all humanoid robots, the unique design of tilting the shoulder makes the shoulder has a larger and flexible rotation rate.
 B: Latest design of hip joint, extra wide hip bone spacing, makes walk more smooth.
-![400px](image/SHR-8S_ROB0033_4.png "wikilink")
+![400px](image/shr-8s_rob0033_4.png "wikilink")
 A: Latest design of foot, extra wide foot, walk speed can be more fast.
-![400px](image/SHR-8S_ROB0033_5.png "wikilink")
+![400px](image/shr-8s_rob0033_5.png "wikilink")
 A: Fashionable design of butterfly head, be more close to users.
 B: Butterfly stuctural parts.
-![400px](image/SHR-8S_ROB0033_6.png "wikilink")
+![400px](image/shr-8s_rob0033_6.png "wikilink")
 A: Butterfly shape chest, more internal volume, can accommodate a variety of sensors such as 3-axis gyro, 3-axis accelerometer, inertial measurement unit, temperature sensor, humidity sensor, etc.
-![400px](image/SHR-8S_ROB0033_7.png "wikilink")
+![400px](image/shr-8s_rob0033_7.png "wikilink")
 A: Butterfly shape back, more internal volume, can accommodate a variety of user-made PCB, secondary development of user-friendly.
-![400px](image/SHR-8S_ROB0033_8.png "wikilink")
+![400px](image/shr-8s_rob0033_8.png "wikilink")
 A: Bring back popular brands damping design, makes a solid structure of robot, the robot never fears of falling, will help beginners learn humanoid robot.
-![400px](image/SHR-8S_ROB0033_9.png "wikilink")
+![400px](image/shr-8s_rob0033_9.png "wikilink")
 A: Rocker power switch, ergonomic design, switching frequency over 10 000, easy disassembly, with good feel.
 
 Remote control introduce
 ------------------------
 
-![400px](image/SHR-8S_ROB0033_10.png "wikilink") Which remote control for the SHR-8S specifically supporting the use of humanoid robots. Standard civilian infrared, serial code form, key clear, simple, body composition by the 39 independent button. Various control modes can be switched, and has strong anti-collision damping effect.
+![400px](image/shr-8s_rob0033_10.png "wikilink") which remote control for the shr-8s specifically supporting the use of humanoid robots. standard civilian infrared, serial code form, key clear, simple, body composition by the 39 independent button. various control modes can be switched, and has strong anti-collision damping effect.
 Which remote control can be programmed to control one or more robots, the button used mainly in digital buttons 0,1,2,3,4,5,6,7,8,9, they correspond to the same machine people more actions. Can help users to quickly operate the robot, reduce the difficulty of the operation of the robot.
 Which remote control with two size 5 battery, battery low-cost, long-lived and maintenance-free. Can control the humanoid robot to complete various actions such as push-ups, forward roll, backward roll, handstand and so on. Installation of special equipment to complete the stairs, visual tracking difficult move.
 

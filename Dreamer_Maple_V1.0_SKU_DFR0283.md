@@ -27,7 +27,7 @@ Specification
 
 PIN introduction
 ------------
- ![ Dreamer maple](image/DFR453.png "wikilink")
+ ![ Dreamer maple](image/dfr453.png "wikilink")
 
 -   GPIO Information
 
@@ -48,7 +48,7 @@ source download
 -   [Maple IDE install](http://leaflabs.com/docs/maple-ide-install.html#maple-ide-install)
 -   [Maple Quickstart Guide](http://leaflabs.com/docs/ide.html)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital magnetic sensor SKU: DFR0033](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0033&product_id=233#.UiBMaRunpfQ)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital magnetic sensor sku: dfr0033](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0033&product_id=233#.uibMaRunpfQ)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

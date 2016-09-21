@@ -1,5 +1,5 @@
 
-![MD1.3 2A Dual Motor Controller (SKU: DRI0002)](image/IGP59861_new.jpg "wikilink")
+![MD1.3 2A Dual Motor Controller (SKU: DRI0002)](image/igp59861_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Specifications
 Pin Out
 -------
 
-![DRI0002 Pinout](image/DRI0002_pinout.png "wikilink")
+![DRI0002 Pinout](image/dri0002_pinout.png "wikilink")
 
 Detailed Descriptions
 ---------------------
@@ -41,7 +41,7 @@ Motor Status LED: Motors work normally, thus the lED will light up.
 
 ### Power
 
-![left](image/DRI0002_2.png "wikilink")
+![left](image/dri0002_2.png "wikilink")
 
 VD: Power Supply 6.5V~12V;
 VS: Motor Power Supply 4.8～46V;
@@ -49,7 +49,7 @@ GND: The common ground of Logic Power Supply and Motor Supply
 
 ### Supply Switching Jumper
 
-![left](image/DRI0002_3.png "wikilink")
+![left](image/dri0002_3.png "wikilink")
 
 When jumper is shorted, logic power supply voltage is the same as the motor power supply.
 If motor power supply is less than 12V，you can set jumper shorted.
@@ -76,7 +76,7 @@ This tutorial shows you how to use l298N motor drive shield to drive two DC moto
 
 ### Connection Diagram
 
-![ Connection Diagram](image/DRI0002_6.png "wikilink")
+![ Connection Diagram](image/dri0002_6.png "wikilink")
 
 ### Sample Code
 
@@ -132,7 +132,7 @@ void loop()
 PWM Principle
 -------------
 
-![image:DF-MD V1.3_8.jpg](image/DF-MD_V1.3_8.jpg "wikilink")
+![image:DF-MD V1.3_8.jpg](image/df-md_v1.3_8.jpg "wikilink")
 
 Trouble shooting
 ----------------
@@ -146,7 +146,7 @@ More
 
 [wiki page](http://www.dfrobot.com/wiki/index.php/MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
 [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

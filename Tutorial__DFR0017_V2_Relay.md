@@ -26,7 +26,7 @@ On the appliance side there is:
 
 So, using Out1 a "1" will turn on the device and a "0" will turn off the device.
 
-![Figure 1: Relay diagram](image/DFR0017V2-DIAG.png "wikilink")
+![Figure 1: Relay diagram](image/dfr0017v2-diag.png "wikilink")
 
 WARNING: Please be vary carful not to play with live circuits! 120V or 220V should not be taken lightly. Make sure the appliance to be tinckered with is unplugged from mains. (DO NOT CONNECT IT TO THE WALL WHILE MESSING WITH THE CABLE!)
 
@@ -46,4 +46,4 @@ The relay should have the positive wire of the device being used connected to "I
 
 Sending a digital high or a "1" will trigger the relay. Sending a digital low or "0" will disable the relay.
 
-![Figure 2: Lamp Demo](image/DFR0017Demo.png "wikilink")
+![Figure 2: Lamp Demo](image/dfr0017demo.png "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFR05SR 360 degree rotation servo (5.5kg) (SKU:SER0017)](image/DFR05SR_360_degree_rotation_servo_SER0017.jpg "wikilink") The DF15SR is a double bearing, high torque 360 degree rotation servo. Suitable for mobile robot driven motor.
+![DFR05SR 360 degree rotation servo (5.5kg) (SKU:SER0017)](image/dfr05sr_360_degree_rotation_servo_ser0017.jpg "wikilink") the df15sr is a double bearing, high torque 360 degree rotation servo. suitable for mobile robot driven motor.
 
 Specifications
 --------------
@@ -16,6 +16,6 @@ Specifications
 -   Size: 41x20x38mm
 -   Weight: 48g
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFR05SR 360 degree rotation servo (5.5kg) (SKU:SER0017)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0017&category_id=0&description=1&model=1&product_id=122)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfr05sr 360 degree rotation servo (5.5kg) (sku:ser0017)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0017&category_id=0&description=1&model=1&product_id=122)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

@@ -1,5 +1,5 @@
 
-![DFRduino RoMeo V2 (R3)](image/RomeoV2.png "wikilink")
+![DFRduino RoMeo V2 (R3)](image/romeov2.png "wikilink")
 
 Introduction
 ------------
@@ -58,7 +58,7 @@ Specification
 RoMeo V2 Pinout
 ---------------
 
-![ Fig1: Romeo V2 Pin Out](image/RomeoV2R3.png "wikilink")
+![ Fig1: Romeo V2 Pin Out](image/romeov2r3.png "wikilink")
 
 ### Power solution design
 
@@ -149,7 +149,7 @@ int get_key(unsigned int input)
 
 ### PWM Control Mode
 
-![ Fig4: PWM Motor Control Pin Allocation](image/RomeoMotorJmp.png "wikilink") The PWM DC motor control is implemented by manipulating two digital IO pins and two PWM pins. As illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
+![ Fig4: PWM Motor Control Pin Allocation](image/romeomotorjmp.png "wikilink") the pwm dc motor control is implemented by manipulating two digital io pins and two pwm pins. as illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
 
 Sample Code：
 
@@ -246,7 +246,7 @@ void loop(void)
 
 The Romeo also supports PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) control mode.
 
-![Fig5: PLL Motor Control Pin Allocation Configuration](image/Romeov11xxx.png "wikilink")
+![Fig5: PLL Motor Control Pin Allocation Configuration](image/romeov11xxx.png "wikilink")
 
 Sample Code：
 
@@ -321,5 +321,5 @@ More
 
 -   [Romeo Schematic V2](http://www.dfrobot.com/image/data/DFR0225/Romeo%20V2.0%20sch.pdf)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=romeo&product_id=844) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=romeo&product_id=844) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

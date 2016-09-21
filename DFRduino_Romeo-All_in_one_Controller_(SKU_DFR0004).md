@@ -7,7 +7,7 @@ B. Do not use this device for military or medical purpose as they are not design
 Introduction
 ------------
 
-![DFRduino RoMeo](image/DFRduino_RoMeo1.png "wikilink") RoMeo is an All-in-One microcontroller especially designed for robotics application. Benefit from Arduino open source platform, it is supported by thousands of open source codes, and can be easily expanded with most Arduino Shields. The integrated 2 way DC motor driver and wireless socket gives a much easier way to start your robotic project.
+![DFRduino RoMeo](image/dfrduino_romeo1.png "wikilink") romeo is an all-in-one microcontroller especially designed for robotics application. benefit from arduino open source platform, it is supported by thousands of open source codes, and can be easily expanded with most arduino shields. the integrated 2 way DC motor driver and wireless socket gives a much easier way to start your robotic project.
 
 Specification
 -------------
@@ -33,7 +33,7 @@ Specification
 DFRduino RoMeo Pinout
 ---------------------
 
-![ Figure 1 Romeo Pin Out](image/DFRduino_RoMeo2.png "wikilink") The picture above shows all of the I/O lines and Connectors on the Romeo, which includes:
+![ Figure 1 Romeo Pin Out](image/dfrduino_romeo2.png "wikilink") The picture above shows all of the I/O lines and Connectors on the Romeo, which includes:
 
 -   One Regulated Motor Power Input Terminal (6v to12v)
 -   One Unregulated Servo Power Input Terminal (you supply regulated 4v to 7.2v)
@@ -101,7 +101,7 @@ RoMeo has 7 build in buttons S1-S7 (Figure 2). S1-S5 use analog input 7, S6,S7 u
 | Digital Pin 3 | Button S7    |
 | Analog Pin 7  | Button S1-S5 |
 
-![ Figure 2 Romeo Buttons](image/DFRduino_RoMeo3.png "wikilink")
+![ Figure 2 Romeo Buttons](image/dfrduino_romeo3.png "wikilink")
 
 ### Example use of Button 1-5
 
@@ -165,7 +165,7 @@ int get_key(unsigned int input)
 }
 ```
 
-To enable S6 and S7, please apply the jumpers indicated in the red circle. S6 uses Digital Pin2, S7 uses Digital Pin3. Once these enable jumpers have been applied, Pin 2 and 3 will be occupied (Figure 3). ![ Figure 3 Button Enable Jumpers](image/DFRduino_RoMeo4.png "wikilink")
+To enable S6 and S7, please apply the jumpers indicated in the red circle. S6 uses Digital Pin2, S7 uses Digital Pin3. Once these enable jumpers have been applied, Pin 2 and 3 will be occupied (Figure 3). ![ Figure 3 Button Enable Jumpers](image/dfrduino_romeo4.png "wikilink")
 
 Sample code：
 
@@ -232,7 +232,7 @@ Dual DC Motor Speed Control
 
 ### Hardware Setting
 
-Connect four motor wires to Motor Terminal. And apply power through motor power terminal (Figure 4). ![ Figure 4 Romeo Motor Connection Diagram](image/DFRduino_RoMeo5.png "wikilink")
+Connect four motor wires to Motor Terminal. And apply power through motor power terminal (Figure 4). ![ Figure 4 Romeo Motor Connection Diagram](image/dfrduino_romeo5.png "wikilink")
 
 ### Pin Allocation
 
@@ -247,7 +247,7 @@ Connect four motor wires to Motor Terminal. And apply power through motor power 
 
 ### PWM Control Mode
 
-![ Figure 5 PWM Motor Control Pin Allocation](image/DFRduino_RoMeo6.png "wikilink") The PWM DC motor control is implemented by manipulating two digital IO pins and two PWM pins. As illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
+![ Figure 5 PWM Motor Control Pin Allocation](image/dfrduino_romeo6.png "wikilink") the pwm dc motor control is implemented by manipulating two digital io pins and two pwm pins. as illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
 
 *For previous Romeo board, the pins used to control the motor is Pin 7,8 (Direction), Pin 6,9 (Speed). You can find the information at the right side of the Motor Control Pin Jumpers.*
 
@@ -346,7 +346,7 @@ void loop(void)
 
 The Romeo also support PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) control mode.
 
-![Pll Mode Jumper Configuration](image/Romeo_pll.jpg "wikilink")
+![Pll Mode Jumper Configuration](image/romeo_pll.jpg "wikilink")
 
 Sample Code：
 
@@ -417,6 +417,6 @@ Schematics
 -   [Romeo Schematic V0.9](http://www.dfrobot.com/wiki/images/a/a0/RoMeo_Schematic.png)
 -   [Romeo Schematic V1.0](http://www.dfrobot.com/image/data/DFR0004/RoMeo_Schematic_V1.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Romeo-All in one Controller (Arduino Compatible Atmega 328) (SKU:DFR0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0004&category_id=0&description=1&model=1&product_id=56)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [romeo-all in one controller (arduino compatible atmega 328) (sku:dfr0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0004&category_id=0&description=1&model=1&product_id=56)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

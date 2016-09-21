@@ -1,5 +1,5 @@
 
-![RGB LED Breakout (3528)](image/DFR0239.JPG "wikilink")
+![RGB LED Breakout (3528)](image/dfr0239.jpg "wikilink")
 Introduction
 ------------
  This small size breakout is programmable full-color RGB LED for hobbyists, industrial designers, prototypers, and experimenters. It is designed to allow the easy addition of dynamic indicators, displays, and lighting to existing or new projects. Controlled by PWM channels can be available in soft red, orange, yellow, green, blue and white...The high quality LED has wide viewing angle and optimized light coupling by inter reflector.
@@ -16,7 +16,7 @@ Specification
 
 Connection Diagram
 ------------
- ![RGB LED Breakout (3528) Diagram](image/DFR0239_Diagram1.png "wikilink")
+ ![RGB LED Breakout (3528) Diagram](image/dfr0239_diagram1.png "wikilink")
 
 Sample Code
 ------------
@@ -50,5 +50,5 @@ Documents
 
 [3258 RGB LED dataset](http://www.dfrobot.com/image/data/DFR0239/LL-R3528RGBC-008-B%20datasheet.pdf)
 [RGB Color Table](http://gucky.uni-muenster.de/cgi-bin/rgbtab-en)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RGB LED Breakout (3528) SKU:DFR0239](http://www.dfrobot.com/index.php?route=product/product&product_id=901&search=rgb+led&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rgb led breakout (3528) sku:dfr0239](http://www.dfrobot.com/index.php?route=product/product&product_id=901&search=rgb+led&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

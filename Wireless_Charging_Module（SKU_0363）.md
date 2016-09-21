@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Wireless Charging Module（SKU:0363）](image/EN_DSC5298.jpg "wikilink") Wireless charging refers to the built_in battery device, through the wireless induction mode obtain  power and charging. Wireless charging technology, Originate from wireless power transmission technology,  its working principle is Faraday electromagnetic induction, when the current through the coil, will  produce a magnetic field; and generated magnetic field will be formed the voltage, the voltage will  produce current, and the current will be charged.
+![Wireless Charging Module（SKU:0363）](image/en_dsc5298.jpg "wikilink") wireless charging refers to the built_in battery device, through the wireless induction mode obtain  power and charging. wireless charging technology, Originate from wireless power transmission technology,  its working principle is Faraday electromagnetic induction, when the current through the coil, will  produce a magnetic field; and generated magnetic field will be formed the voltage, the voltage will  produce current, and the current will be charged.
 
 Specifications
 --------------

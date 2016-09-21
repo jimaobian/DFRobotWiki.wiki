@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![LilyPad Tri-Color LED (SKU:DFR0037)](image/LilyPad_Tri-Color_LED.jpg "wikilink")
+![LilyPad Tri-Color LED (SKU:DFR0037)](image/lilypad_tri-color_led.jpg "wikilink")
 
 Blink any color you need! Use the *Tri-Color LED board* as a simple indicator, or by pulsing the red, green, and blue channels, you can create any color. Very bright output. This is a common anode design - to turn on a channel you simply need to ground one of the R/G/B pins to illuminate that channel.
 
@@ -24,6 +24,6 @@ Documents
 -   [LilyPad Tri-Color LED Sticker Sheet](http://www.sparkfun.com/marcomm/SFE03-0010-Packaging-LilyPad-Tri-ColorLED-08467.pdf)
 -   [All LilyPad Product Sticker Sheet](http://www.sparkfun.com/marcomm/SFE03-0010-Packaging-LilyPadFPO-Stickers-MASTER.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LilyPad Tri-Color LED (SKU:DFR0037)](http://www.dfrobot.com/index.php?route=product/product&filter_name=lily&product_id=249)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [lilypad tri-color led (sku:dfr0037)](http://www.dfrobot.com/index.php?route=product/product&filter_name=lily&product_id=249)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Components](/category:_Components "wikilink")

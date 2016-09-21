@@ -1,5 +1,5 @@
 
-![Cherokey 4WD mobile platform](image/Rob0102hole.jpg "wikilink")
+![Cherokey 4WD mobile platform](image/rob0102hole.jpg "wikilink")
 
 Introduction
 ------------
@@ -42,7 +42,7 @@ Specification
 Mainboard Pin Outs
 ------------------
 
-![Cherokey 4WD Mobile Platform Pin out](image/Cherokey_pin_out.png "wikilink") **In the above diagram the 4 digital I/O pins in the lower-right corner can connect to any digital pin of an Arduino or similar microcontroller. In order for it to work you must make sure the correct pins are assigned in your code.**
+![Cherokey 4WD Mobile Platform Pin out](image/cherokey_pin_out.png "wikilink") **in the above diagram the 4 digital i/o pins in the lower-right corner can connect to any digital pin of an arduino or similar microcontroller. in order for it to work you must make sure the correct pins are assigned in your code.**
 
 **Note: D5 and D6 are PWM pins**
 
@@ -58,12 +58,12 @@ Mainboard Pin Outs
 
 Note: If you want to control the motors independently, remove the jumpers from these pins
 
-![Correct and incorrect method of shorting the pins](image/ROB0102_selection_map_insert.png "wikilink")
+![Correct and incorrect method of shorting the pins](image/rob0102_selection_map_insert.png "wikilink")
 
 ## Microcontroller Compatibility
  The Cherokey is compatible with most microcontrollers,such as Arduino UNO, Diecimila, Leonardo, Mega 1280,2560, ADK, Romeo etc.
 If you use the RoMeo, you have complete control of 4 motors simultaneously.
-![Cherokey 4WD_DFRduino UNO](image/Cherokey_Arduino.png "wikilink") ![Cherokey 4WD_Romeo](image/Cherokey_romeo.png "wikilink") ![Cherokey 4WD_Mega](image/Cherokey_mega.png "wikilink")
+![Cherokey 4WD_DFRduino UNO](image/cherokey_arduino.png "wikilink") ![cherokey 4wd_romeo](image/cherokey_romeo.png "wikilink") ![cherokey 4wd_mega](image/cherokey_mega.png "wikilink")
 
     NOTE:
     1 If you use Romeo or a Leonardo board where "RX0"&"TX0" are not exposed, you need to change "Serial" to "Serial1".
@@ -74,16 +74,16 @@ If you use the RoMeo, you have complete control of 4 motors simultaneously.
 
 Install Battery on the back of the board.You can install 5xAA battery holder or lipo battery on the back of the board.
 
-![center](image/Cherokey_AA_battery.png "wikilink")
+![center](image/cherokey_aa_battery.png "wikilink")
 
-![center](image/Cherokey_Lipo_Battery.png "wikilink")
+![center](image/cherokey_lipo_battery.png "wikilink")
 
 Installation Steps
 ------------------
 
 Refer to the [Instruction manual](https://github.com/Arduinolibrary/DFRobot_Cherokey/blob/master/ROB0102%20Instruction%20Manual.pdf) for detailed assembly steps
 
-![Installation Graph](image/InstallationGraph.png "wikilink")
+![Installation Graph](image/installationgraph.png "wikilink")
 
 Sample Code
 -----------
@@ -346,7 +346,7 @@ Conversely, turning right has the motor pins set like so:
 
 Therefore, if you find that your Cherokey's wheels are going in a direction you don't intend them to, try changing the motor pins signal. If they are going the wrong way and the direction pin is set to HIGH, try changing it to LOW, and vice versa. You can use the keyboard control program to debug and verify these settings.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Cherokey 4WD (SKU:ROB0102)](http://www.dfrobot.com/index.php?route=product/product&product_id=896#.UWOMfZP-GeE)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [cherokey 4wd (sku:rob0102)](http://www.dfrobot.com/index.php?route=product/product&product_id=896#.uwoMfZP-GeE)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

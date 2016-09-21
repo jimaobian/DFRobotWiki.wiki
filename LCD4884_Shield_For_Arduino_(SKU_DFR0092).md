@@ -1,5 +1,5 @@
 
-![](image/DFR0092.jpg "wikilink") **Discontinued Product**
+![](image/dfr0092.jpg "wikilink") **Discontinued Product**
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Specification
 PinOut
 ------
 
-![LCD4884 Pinout](image/DFR0092_LCD4884_V1.0_Lauren.png "wikilink")
+![LCD4884 Pinout](image/dfr0092_lcd4884_v1.0_lauren.png "wikilink")
 
 Sample Code
 -----------

@@ -2,7 +2,7 @@
 Example with SHT1x Library
 ==========================
 
-![Example with SHT1x Library](image/ReadSht1x_Test.ino.png "wikilink")
+![Example with SHT1x Library](image/readsht1x_test.ino.png "wikilink")
 
 Source Code
 -----------
@@ -68,7 +68,7 @@ void loop()
 Example of SHARP GP2Y0A41SK0F IR ranger sensor
 ==============================================
 
-![Example of SHARP GP2Y0A41SK0F IR ranger sensor](image/GP2Y0A41SK0F_Test.ino.png "wikilink")
+![Example of SHARP GP2Y0A41SK0F IR ranger sensor](image/gp2y0a41sk0f_test.ino.png "wikilink")
 
 Source Code
 -----------
@@ -138,9 +138,9 @@ float readDistance()
 Example of CO2 Sensor
 =====================
 
-![Example of CO2 Sensor](image/ReadMG811_Test.ino.png "wikilink")
+![Example of CO2 Sensor](image/readmg811_test.ino.png "wikilink")
 
-![Example of CO2 Sensor](image/ReadMG811_Test_2.ino.png "wikilink")
+![Example of CO2 Sensor](image/readmg811_test_2.ino.png "wikilink")
 
 Source Code
 -----------
@@ -216,7 +216,7 @@ float readPercentageCO2()
 Example of CO2 Sensor with smooth algorithm
 ===========================================
 
-![Example with SHT1x Library](image/ReadMG811_Smooth.ino.png "wikilink") ![Example with SHT1x Library](image/ReadMG811_Smooth_2.ino.png "wikilink")
+![Example with SHT1x Library](image/readmg811_smooth.ino.png "wikilink") ![example with sht1x library](image/readmg811_smooth_2.ino.png "wikilink")
 
 Source Code
 -----------

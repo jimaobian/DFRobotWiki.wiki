@@ -1,5 +1,5 @@
 
-![Rotary Switch Module (SKU: DFR0156)](image/Rotary_Switch_Module.jpg "wikilink")
+![Rotary Switch Module (SKU: DFR0156)](image/rotary_switch_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ How to Change Position Number
  Regulating metal buckle among differrnt fixing hole can change position number. ![400px](image/2.png "wikilink")
 Wiring Diagram
 ------------
- ![500px](image/Rotary_Switch_Module_Connection_Diagram1.png "wikilink")
+ ![500px](image/rotary_switch_module_connection_diagram1.png "wikilink")
 Sample Code 1
 ------------
 
@@ -117,7 +117,7 @@ int get_key(unsigned int input)
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Rotary Switch Module V1 (SKU:DFR0156)](http://www.dfrobot.com/index.php?route=product/product&product_id=970#.UcfhhPkwdvl)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rotary switch module v1 (sku:dfr0156)](http://www.dfrobot.com/index.php?route=product/product&product_id=970#.ucfhhPkwdvl)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

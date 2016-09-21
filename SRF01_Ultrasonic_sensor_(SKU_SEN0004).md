@@ -1,13 +1,13 @@
 
-![SRF01 Ultrasonic sensor (SKU:SEN0004)](image/SRF01_ultrasonic_sensor_1.png "wikilink")
+![SRF01 Ultrasonic sensor (SKU:SEN0004)](image/srf01_ultrasonic_sensor_1.png "wikilink")
 
 Overview
 --------
 
 The SRF01 is a single transducer ultrasonic rangefinder in a very small footprint PCB. Connection is to a single pin Serial interface. The serial interface is a standard TTL level UART format of 1 start, 1 stop and no parity bits, and may be connected directly to many controllers, such as the Basic Stamps or the PICAXE. Baud rate at power-up is always 9600, there is a command to change this to 19200 or 38400 baud if preferred. Up to 16 SRF01's may be connected together on a single bus. Like all our rangefinders, the SRF01 can measure in Cm or Inches.
 
-'''Dimensions ''' All dimensions are in inches and approximate. ![center](image/SRF01_ultrasonic_sensor_2.png "wikilink")
-![350px](image/SRF01_ultrasonic_sensor_3.png "wikilink")
+'''Dimensions ''' All dimensions are in inches and approximate. ![center](image/srf01_ultrasonic_sensor_2.png "wikilink")
+![350px](image/srf01_ultrasonic_sensor_3.png "wikilink")
 
 Specifications
 --------------
@@ -44,7 +44,7 @@ During operation the SRF01 maintains the transducer lock automatically, provided
 
 When placed in sleep mode, all activity on the SRF01's processor ceases. The module shuts down and power consumption is reduced to a minimum. This is just a combination of quiescent current in the regulator and leakage current of the processor. Typically 55uA. To wake the SRF01 up from sleep mode send 0xFF. Don't send anything else - no "break", no address, because the 0xFF byte is not a command, it's really just a single transition on the Rx line that wakes up all SRF01's on the serial bus. After waking up the SRF01, you should wait 2mS for the processor clocks to stabilise before sending commands.
 
-![center](image/SRF01_ultrasonic_sensor_4.png "wikilink")
+![center](image/srf01_ultrasonic_sensor_4.png "wikilink")
 
 Testing
 -------
@@ -54,7 +54,7 @@ Testing
 We have a small test program, written in C\# which controls the SRF01 via the Acroname S22 module. A small schottky diode is used to prevent the SRF01 trying to drive the S22's output line (data from the PC). You will need to download and install the FTDI VCP drivers to use the S22. The complete project directory, with all source files, can be [downloaded here](http://www.robot-electronics.co.uk/files/cs_srf01.zip). To use this program you should download and install Microsoft Visual C\# 2008.
 ## Test by Arduino
  **1 Wire**
-If you have an Arduino board, you can simply connect the signal pin of SRF01 to a digital pin which have to defined as serial port,both TX/RX. ![center](image/SRF01_ultrasonic_sensor_connectonly1_pin.png "wikilink")
+If you have an Arduino board, you can simply connect the signal pin of SRF01 to a digital pin which have to defined as serial port,both TX/RX. ![center](image/srf01_ultrasonic_sensor_connectonly1_pin.png "wikilink")
 **2 Upload the Sketch**
 After you connect the sensor correctly, you can test the skecth below on your board.
 
@@ -138,7 +138,7 @@ void SRF01_Cmd(byte Address, byte cmd){               // Function to send comman
 
 **3 Test Result**
 The distance range could be tested from 0-600cm, 700cm is not very stable.
-![center](image/SRF01_ultrasonic_sensor_connectonly1test_result.png "wikilink")
+![center](image/srf01_ultrasonic_sensor_connectonly1test_result.png "wikilink")
 
 For more
 --------
@@ -174,7 +174,7 @@ A rubber grommet is supplied to mount the SRF01. To use this make a 20mm cutout 
 
 FAQ
 ------------
- ![For Q1. Wiring reversely on GND&Vcc](image/SRF01_Ultrasonic_sensor_SEN0004_wrong_connection.jpg "wikilink")
+ ![For Q1. Wiring reversely on GND&Vcc](image/srf01_ultrasonic_sensor_sen0004_wrong_connection.jpg "wikilink")
 
 |                                                                                                                                                               |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -183,4 +183,4 @@ FAQ
 
 '''A. '''Please exchange the GND and Vcc connection. They were wired reversely.
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0004&category_id=0&description=1&model=1&product_id=291) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0004&category_id=0&description=1&model=1&product_id=291) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

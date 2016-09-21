@@ -33,7 +33,7 @@ Mechanical Dimensions
 
 -   Module Size
 
-![ Dimensions (Unit:mm)](image/URM07_sizeUART.jpg "wikilink")
+![ Dimensions (Unit:mm)](image/urm07_sizeuart.jpg "wikilink")
 
 -   Supporting cable length: 15-16cm
 
@@ -65,7 +65,7 @@ Interface Description
 Beam Pattern
 ============
 
-![ beam direction schematic](image/URM07_BeamPattern.jpg "wikilink")
+![ beam direction schematic](image/urm07_beampattern.jpg "wikilink")
 
 Communication Interface
 =======================
@@ -96,13 +96,13 @@ Connection
 
 URM module and the control module is connected via supporting cable or DuPont cable. Any UART interface can be used, pay attention to cross-connect RX and TX.
 
-![ individual connections](image/URM_UART_CON.png "wikilink")
+![ individual connections](image/urm_uart_con.png "wikilink")
 
 Note : If you need to adjust the sequence of the supporting cable , refer to [<http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html> line sequence adjustment method ](/http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html_line_sequence_adjustment_method_ "wikilink")
 
 ### Cascade
 
-![ cascade connection](image/URM_UART_CASCADE.png "wikilink")
+![ cascade connection](image/urm_uart_cascade.png "wikilink")
 
 -   In the cascade mode, the module cannot be the same address.
 

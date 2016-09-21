@@ -1,5 +1,5 @@
 
-![right](image/Bruchless_motor_Driver_icon.jpg "wikilink")
+![right](image/bruchless_motor_driver_icon.jpg "wikilink")
 
 Introduction
 ------------
@@ -34,11 +34,11 @@ For UART, PPM and ANALOG Mode, the communication depends on "S1" and "S2". The p
 #### Software Debugging
 
 Software: [Sensorless BLDC Driver Tool](https://github.com/Arduinolibrary/DFRobot_Veyron_Brushless_motor_Driver/raw/master/Sensorless%20BLDC%20Driver%20Tool%20V1.zip)
-![center](image/DRI0014_connection_1_2new.png "wikilink")
+![center](image/dri0014_connection_1_2new.png "wikilink")
 
 Step1: Please pay attention on "RX" and "TX". This is the connection with USB-TTL convertor. If you want to use UNO, please exchange RX and TX.
 Step2: Open the software, and select the correct COM port.
-![center](image/DRI0014_Software.png "wikilink") Step3: Click "Read" to read the motor status.It will show "Read successfully" on the bottom.
+![center](image/dri0014_software.png "wikilink") step3: click "read" to read the motor status.it will show "Read successfully" on the bottom.
 Step4: Move the slider to control the speed and direction of the motor.
 **For the further detail, please check the [Device Manual(Link)](https://github.com/Arduinolibrary/DFRobot_Veyron_Brushless_motor_Driver/raw/master/motor-driver-manual-V1%20English.pdf).**
 
@@ -46,7 +46,7 @@ Step4: Move the slider to control the speed and direction of the motor.
 
 It is compatible with standard aero-model PPM interface, and you can also set the value of the width and the amplitude of the pulse signal yourself. Values between the minimum value and the medium value stand for clockwise rotation, and those between the medium value and the maximum value stand for counter-clockwise rotation, while the medium value stands for stop.
 
-![center](image/DRI0014_connection_2new.png "wikilink")
+![center](image/dri0014_connection_2new.png "wikilink")
 
 ##### Sample Code
 
@@ -79,7 +79,7 @@ delay(5000);
 
 0~2.5V input stands for clockwise rotation, and 2.5~5V input stands for counter-clockwise rotation, while 2.5V stands for stop.
 
-![center](image/DRI0014_connection_3new.png "wikilink")
+![center](image/dri0014_connection_3new.png "wikilink")
 
 #### Sample Code
 
@@ -111,5 +111,5 @@ Trouble Shooting
     -   Motor: please connect motor to the driver, or it will still show “error”.
     -   Please connect the motor power interface (8~30V) first, and Arduino board later
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Veyron 1x5A Brushless Motor Driver (DRI0014)](http://www.dfrobot.com/index.php?route=product/product&product_id=545&search=brushless&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [veyron 1x5a brushless motor driver (dri0014)](http://www.dfrobot.com/index.php?route=product/product&product_id=545&search=brushless&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

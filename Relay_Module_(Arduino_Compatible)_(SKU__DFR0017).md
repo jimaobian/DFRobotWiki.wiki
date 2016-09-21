@@ -1,5 +1,5 @@
 
-![Relay Module (Arduino Compatible) (SKU: DFR0017)](image/Relay_Module_DFR0017.jpg "wikilink")
+![Relay Module (Arduino Compatible) (SKU: DFR0017)](image/relay_module_dfr0017.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Tutorial
 
 ### Connection Diagram
 
-![](image/Connect_DFR0017_new1.png "wikilink")
+![](image/connect_dfr0017_new1.png "wikilink")
 
 ### Sample Code
 
@@ -63,8 +63,8 @@ More
 -   Relay [data sheet](http://www.dfrobot.com/image/data/DFR0017/JQC_3FF%20v1.0.pdf) current as of: 05/11/2012
 -   [Relay Tutorial](http://www.dfrobot.com/wiki/index.php?title=Tutorial:_DFR0017_V2_Relay)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0017&category_id=0&description=1&model=1&product_id=64)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0017&category_id=0&description=1&model=1&product_id=64)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")
 

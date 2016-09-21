@@ -1,5 +1,5 @@
 
-![right](image/IMGP5217.jpg "wikilink")
+![right](image/imgp5217.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Specification
 Usage
 -----
 
-![Moisture sensor Connection diagram](image/SEN0114_Dia.png "wikilink")
+![Moisture sensor Connection diagram](image/sen0114_dia.png "wikilink")
 
 :{|style="width:50%; " |- |
 
@@ -69,12 +69,12 @@ void loop(){
 Open the Arduino Serial Monitor, and choose its baud rate 57600 as set in the code.
 
 
-![image:DFR0355 serial monitor in Arduino IDE.png](image/DFR0355_serial_monitor_in_Arduino_IDE.png "wikilink")
+![image:DFR0355 serial monitor in Arduino IDE.png](image/dfr0355_serial_monitor_in_arduino_ide.png "wikilink")
 
 <!-- -->
 
 
-![image:SEN0114 serial monitor Observe.png](image/SEN0114_serial_monitor_Observe.png "wikilink")
+![image:SEN0114 serial monitor Observe.png](image/sen0114_serial_monitor_observe.png "wikilink")
 
 More
 ----
@@ -82,5 +82,5 @@ More
 -   **Share**
     -   [Relative humidity to absolute humidity calculator](http://planetcalc.com/2167/)
 
-:![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0114&product_id=599) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+:![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0114&product_id=599) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

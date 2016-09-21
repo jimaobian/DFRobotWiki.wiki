@@ -1,5 +1,5 @@
 
-![12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](image/Motor.jpg "wikilink")
+![12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](image/motor.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,11 +26,11 @@ Specification
 Encoder Diagram
 ---------------
 
-====***Diagram for UNO====*** ![ center](image/FIT0186_encoder.png "wikilink")
+====***Diagram for UNO====*** ![ center](image/fit0186_encoder.png "wikilink")
 
 ====***Interrupt Port with Different Board====***
 
-***Notcie:***attachInterrupt() ![center](image/interrupt.png "wikilink") For example,with UNO board, you want to use interrupt port 0(int.0). You should connect digital pin 2 with the board. So, the following code is only used in UNO and Mega2560. If you want to use Leonardo or Romeo, you should change digital pin 3 instead of digital pin 2.
+***Notcie:***attachInterrupt() ![center](image/interrupt.png "wikilink") for example,with uno board, you want to use interrupt port 0(int.0). you should connect digital pin 2 with the board. so, the following code is only used in uno and mega2560. if you want to use Leonardo or Romeo, you should change digital pin 3 instead of digital pin 2.
 
 ***See the link for detail <http://arduino.cc/en/Reference/AttachInterrupt>***
 
@@ -90,7 +90,7 @@ void wheelSpeed()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](http://www.dfrobot.com/index.php?route=product/product&filter_name=FIT0186&product_id=634#.UWE4PNb8n5-)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [12v dc motor 251rpm w/encoder (sku: fit0186)](http://www.dfrobot.com/index.php?route=product/product&filter_name=fit0186&product_id=634#.uwe4PNb8n5-)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Motor](/category:_Motor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

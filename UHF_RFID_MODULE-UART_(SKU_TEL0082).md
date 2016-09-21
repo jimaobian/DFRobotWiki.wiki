@@ -1,5 +1,5 @@
 
-![UHF RFI Module (SKU:TEL0082)](image/500px-UHF_RFID_MODULE.jpg "wikilink")
+![UHF RFI Module (SKU:TEL0082)](image/500px-uhf_rfid_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -106,7 +106,7 @@ Application
 
 ### Sample 1
 
-This sample shows that using Arduino to control the status exchanging between “Stop reading tags” and “Restart tag identification function” ![Connection diagram](image/Tel_0082_Line_ver.2（2）.png "wikilink")
+This sample shows that using Arduino to control the status exchanging between “Stop reading tags” and “Restart tag identification function” ![Connection diagram](image/tel_0082_line_ver.2（2）.png "wikilink")
 
 #### Sample Code
 
@@ -174,9 +174,9 @@ void loop()
 ```
 
 ##  Sample 2 
- This sample shows that use PC to setting the module. ![Connection diagram](image/Line2_ver.2.png "wikilink") In this application, we use serial monitor to help us more convenient to send and receive commands .By reading the tag command ,we can find out that RFID module do the response and return the tag name .Then we continue to try using other commands .
-**<Notes:Because> using serial to send command from PC,we need to exchange RX/TX.** ![center](image/Tag_read_EN.png "wikilink")
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [UHF RFID MODULE-UART](http://www.dfrobot.com/index.php?route=product/product&product_id=1247&search=TEL0082&description=true#.VqX8ixWF6Uk)
+ This sample shows that use PC to setting the module. ![Connection diagram](image/line2_ver.2.png "wikilink") in this application, we use serial monitor to help us more convenient to send and receive commands .by reading the tag command ,we can find out that rfid module do the response and return the tag name .then we continue to try using other commands .
+**<Notes:Because> using serial to send command from PC,we need to exchange RX/TX.** ![center](image/tag_read_en.png "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uhf rfid module-uart](http://www.dfrobot.com/index.php?route=product/product&product_id=1247&search=tel0082&description=true#.vqx8ixWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

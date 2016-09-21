@@ -1,5 +1,5 @@
 
-![ Bluno Mega2560](image/Bluno_MegaNew.JPG "wikilink")
+![ Bluno Mega2560](image/bluno_meganew.jpg "wikilink")
 
 Introduction
 ------------
@@ -39,7 +39,7 @@ Specification
 Pin Out
 -------
 
-![ Fig1: Bluno Mega2560 Pin Out](image/Bluno_Mega_pinout.png "wikilink")
+![ Fig1: Bluno Mega2560 Pin Out](image/bluno_mega_pinout.png "wikilink")
 
 The figure above shows Bluno Mega2560 controller with all the ports, which includes:
 

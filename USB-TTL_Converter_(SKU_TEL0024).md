@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![USB-TTL Converter (SKU:TEL0024)](image/USB-TTL_Converter.jpg "wikilink") This USB-TTL converter uses CH340T chips which is a little bit high cost, but its performance, compatibility is great. The DTR pin is also available to program Arduino mini, Arduino pro.
+![USB-TTL Converter (SKU:TEL0024)](image/usb-ttl_converter.jpg "wikilink") this usb-ttl converter uses ch340t chips which is a little bit high cost, but its performance, compatibility is great. the DTR pin is also available to program Arduino mini, Arduino pro.
 
 Specificatios
 -------------

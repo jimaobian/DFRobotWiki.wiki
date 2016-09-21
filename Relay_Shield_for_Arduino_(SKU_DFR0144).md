@@ -1,5 +1,5 @@
 
-![Relay Shield](image/DFR0144.jpg "wikilink")
+![Relay Shield](image/dfr0144.jpg "wikilink")
 
 Introduction
 ------------
@@ -40,7 +40,7 @@ The XBee module supports Xbee radios, Bluetooth Bee, and the Wireless programmin
 
 In this sample connection diagram it shows how some LEDs can be controlled via relays, while this is a bit of overkill for controlling LEDs its only meant to be an example. These relays can be used to control lamps, or some other mid-voltage range appliances.
 
-![Controlling LEDs with relays](image/RelaySample.png "wikilink")
+![Controlling LEDs with relays](image/relaysample.png "wikilink")
 
 Sample Code
 -----------
@@ -144,6 +144,6 @@ Additional Documentation
 [RAR File](http://www.dfrobot.com/image/data/DFR0144/DFR0144.rar) with Sample code, schematics, and data sheet
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Relay` `Shield`](http://www.dfrobot.com/index.php?route=product/product&filter_name=relay&product_id=496)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`relay` `shield`](http://www.dfrobot.com/index.php?route=product/product&filter_name=relay&product_id=496)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

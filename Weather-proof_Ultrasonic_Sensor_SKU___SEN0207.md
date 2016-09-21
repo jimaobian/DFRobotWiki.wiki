@@ -1,5 +1,5 @@
 
-![right](image/SEN0207_EN.jpg "wikilink")
+![right](image/sen0207_en.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Board Overview
 |--------------------------------------------------------|---------------------------------------------------|
 | |                                                    |
  |----------------------------------------------------|
- | ![center](image/SEN0207_Line.png "wikilink") |  | |                                               |
+ | ![center](image/sen0207_line.png "wikilink") |  | |                                               |
                                                           |-----------------------------------------------|
                                                           | |                                           |
                                                            |-------------------------------------------|
@@ -44,7 +44,7 @@ This tutorial will demonstrate how to use the Weather-proof Ultrasonic Sensor to
 
 ### Fundamental Principles
 
-![center](image/Ultra-Sonic-seq.JPG "wikilink")
+![center](image/ultra-sonic-seq.jpg "wikilink")
 A short ultrasonic pulse is transmitted at the time 0, reflected by an object. The sensor receives this signal and converts it to an electric signal. The next pulse can be transmitted when the echo fades. This time period is called cycle period. The recommend cycle period should be no less than 50ms. If a 10μs width trigger pulse is sent to the signal pin, the ultrasonic module will output eight 40kHz ultrasonic signals and detect the echo back. The measured distance is proportional to the echo pulse width and can be calculated by the formula above. If no obstacle is detected, the output pin will give a 38ms high level signal.
 
 |                  |
@@ -64,7 +64,7 @@ A short ultrasonic pulse is transmitted at the time 0, reflected by an object. T
 |------------------------|
 | ### Connection Diagram |
 
-![center](image/SEN0207-CONNECT.png "wikilink")
+![center](image/sen0207-connect.png "wikilink")
 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
@@ -104,5 +104,5 @@ There are no questions about this product yet. If you have any problems or sugge
 More Documents
 --------------
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1505&search=SEN0207&description=true#.V7aeVfmqqAx)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1505&search=sen0207&description=true#.v7aeVfmqqAx)
 

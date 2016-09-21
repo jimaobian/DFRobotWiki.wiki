@@ -1,5 +1,5 @@
 
-![URM37 V4.0 Ultrasonic Sensor](image/URM37_V4.0_Ultrasonic_Sensor1.png "wikilink")
+![URM37 V4.0 Ultrasonic Sensor](image/urm37_v4.0_ultrasonic_sensor1.png "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ PinOut
 
 |                       |                                                                     |                                                                                                                                                            |
 |-----------------------|---------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| style="padding: 5px;" | ![center](image/URM37_V4.0_Ultrasonic_Sensor3.png "wikilink") | |         |           |                                                                                                                                  |
+| style="padding: 5px;" | ![center](image/urm37_v4.0_ultrasonic_sensor3.png "wikilink") | |         |           |                                                                                                                                  |
                                                                                                |---------|-----------|----------------------------------------------------------------------------------------------------------------------------------|
                                                                                                | **Num** | **Label** | **Description**                                                                                                                  |
                                                                                                | 1       | VCC       | Power input (reference +5V)                                                                                                      |
@@ -67,7 +67,7 @@ The products have been conducted a set of rigorous tests by us, when you get you
 
 To begin with this Ultrasonic Sensor, there is a software could help to make it a lot of easier.And there are some paramenters you may want to reverse to meet more situations.
 
-![Button for RS232/TTL Choosing](image/800px-URM_37_V4.0_Key.png "wikilink")
+![Button for RS232/TTL Choosing](image/800px-urm_37_v4.0_key.png "wikilink")
 
 ### Button for RS232/TTL Choosing
 
@@ -85,7 +85,7 @@ image:sen0001_ConnectionDiagram.png|TTL Mode Connection Diagram image:URM37232.p
 
 Power on the sensor, read the blink of the LED(active) to get the serial level(see above), wire according to the above picture.After this,you can use our "[URMV3.2HelpMate](http://www.dfrobot.com/image/data/SEN0001/URMV3.2HelpMate.rar)" to test the module.
 
-![URMHelpMate](image/URM37testing.jpg "wikilink")
+![URMHelpMate](image/urm37testing.jpg "wikilink")
 
 The usage of the software is very simple: ensure that there is no other software on the computer occupied the serial port, and then run Mate.exe, select the COM Port, and choose the parameter what you want to measure, and choose the "Continuous Reading ". Click "Measure" it will measure the temperature and the distance.
 
@@ -118,7 +118,7 @@ Here, we are talking about the meaning of the data in EEPROM several addresses.(
 
 In PWM trigger mode, pin COMP/TRIG produces a low level of triggered pulse signal starting distance measurement operation once.
 
-Upload the code below to your arduino board, wire the devices together, then you can realize the distance measurement. ![URM37 V4.0 Ultrasonic Sensor](image/URM37_V4.0_Ultrasonic_pwmtriggermodecon.png "wikilink")
+Upload the code below to your arduino board, wire the devices together, then you can realize the distance measurement. ![URM37 V4.0 Ultrasonic Sensor](image/urm37_v4.0_ultrasonic_pwmtriggermodecon.png "wikilink")
 
 **demo code**
 
@@ -204,7 +204,7 @@ void PWM_Mode()                              // a low pull on pin COMP/TRIG  tri
 
 **result**
 
-Open the IDE serial port, the distance is display on it. ![URM37 V4.0 Ultrasonic Sensor](image/URM37_V4.0_Ultrasonic_Sensor_display_on_the_ide_pwm_trigger1.png "wikilink")
+Open the IDE serial port, the distance is display on it. ![URM37 V4.0 Ultrasonic Sensor](image/urm37_v4.0_ultrasonic_sensor_display_on_the_ide_pwm_trigger1.png "wikilink")
 
 In the above code, you may not get the distance like 500cm, for we just set it like 450cm.This is just a basic demo, after this, we will dive deeper to find more about it. Note: reverse the code”\#define Measure 1 ” to “\#define Measure 0”, and it can read the distance by analog value.
 
@@ -216,7 +216,7 @@ In the above code, you may not get the distance like 500cm, for we just set it l
 
 By means of the computer software or MCU Module, write 0xAA to 0x02 address to switch to automatic measurement mode. Writting a 8-bit 16 binary data to 0x04 address to reverse the measure time interval.
 This module measures distance automatically every 25 ms (Settable) , then compare the data with the set value, if equal to or less than the set value, COMP/TRIG pin output low. In addition, in every measure,the PWM Terminal will read the distance as a low level pulse, 50uS represents 1 cm. **Tips**:if you have set the Compare value, you could use this module as a Ultrasonic Switch.
-![center](image/URM_37_V4.0_2.png‎ "wikilink") Download the sample code to the Arduino board, then wire as shown modules and Arduino connected on ultrasonic distance measurement can be achieved.**Note**:download first before connect the Arduino TX/RX, or download will failed.
+![center](image/urm_37_v4.0_2.png‎ "wikilink") download the sample code to the arduino board, then wire as shown modules and arduino connected on ultrasonic distance measurement can be achieved.**note**:download first before connect the Arduino TX/RX, or download will failed.
 **Demo Code**
 
 ``` cpp
@@ -282,7 +282,7 @@ void AutonomousMode(){
 **result**
 
 Arduino send the distance information to the computer through serial.
-![center](image/URM37V4.0_Serial.png‎ "wikilink")
+![center](image/urm37v4.0_serial.png‎ "wikilink")
 
 #### Serial Passive Mode
 
@@ -354,7 +354,7 @@ void SerialCmd()
 
 **result**
 
-![center](image/URM37V4.0_Serial1.png "wikilink")
+![center](image/urm37v4.0_serial1.png "wikilink")
 
 |                                                                                                            |
 |------------------------------------------------------------------------------------------------------------|
@@ -376,7 +376,7 @@ Servo control command reference table:
 |   HEX  |  20 |  21 |  22 |  23 |  24 |  25 |  26 |  27 |  28 |  29 |  2A |  2B |  2C |  2D |  2E |     |
 | Degree | 188 | 194 | 200 | 206 | 211 | 217 | 223 | 229 | 235 | 241 | 247 | 252 | 258 | 264 | 270 |     |
 
-![](image/URM37_V3.2_Ultrasonic_Sensor7.png "wikilink")
+![](image/urm37_v3.2_ultrasonic_sensor7.png "wikilink")
 
 **Arduino Sketch**
 
@@ -480,7 +480,7 @@ void PWM_Mode(){                                     // a low pull on pin COMP/T
 }
 ```
 
-![The distance measured](image/The_distance_measured.png "wikilink")
+![The distance measured](image/the_distance_measured.png "wikilink")
 
 Protocol
 --------
@@ -562,5 +562,5 @@ More
 -   [Arduino Library from milesburton(IDE 0023 and below)](http://milesburton.com/URM37_Ultrasonic_Distance_Measurement_Library)
 -   [Old version_URM37 V3.2](https://www.dfrobot.com/wiki/index.php?title=URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)#Resources)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=53&search=sen0001&description=true#.VchcPibvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=53&search=sen0001&description=true#.vchcPibvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

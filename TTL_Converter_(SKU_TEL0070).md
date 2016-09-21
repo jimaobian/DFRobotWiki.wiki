@@ -1,5 +1,5 @@
 
-![Multiplexer (SKU:TEL0070)](image/DSC1047.jpg "wikilink")
+![Multiplexer (SKU:TEL0070)](image/dsc1047.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ PIN Function Description
 2.  The signal in the same area can't be convertered. For example, ATTL can't be converted to A232, but it can be convertered to B232.
 3.  Only one input in the same area, but it allows to have multiple outputs.For example，if micro USB interface in A is input，multiplexer can be allowed to have 232、485 and TTL as outputs.
 
-Indicator： **POWER:**power indicator **AR-&gt;BT:** The interface in A as input，the interface in B as output **BR-&gt;AT:** The interface in B as input, the interface in A as output ![center](image/TEL0070_PIN_EN.png "wikilink")
+Indicator： **POWER:**power indicator **AR-&gt;BT:** The interface in A as input，the interface in B as output **BR-&gt;AT:** The interface in B as input, the interface in A as output ![center](image/tel0070_pin_en.png "wikilink")
 
 Usage Direction
 ---------------
@@ -53,7 +53,7 @@ Sample descripition: The multiplexer board achieve USB to TTL, micro USB interfa
 
 4.Plugin the A to B USB to UNO
 
-![center](image/TEL0070_UNO.png "wikilink")
+![center](image/tel0070_uno.png "wikilink")
 
 **STEP 3: Program a sample code for your Arduino UNO**
 [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
@@ -77,9 +77,9 @@ We need a serial monitor for monitoring data. There're lots of good tools like p
 
 Please set the baud rate to 115200 bps and com port.Back to the main interface, click **Connection--Send String**, the following dialog will open.
 
-![600px](image/BlueTooth20.jpg "wikilink") You can send the string in this dialog. The string received can be showed in the other port(UNO port).
+![600px](image/bluetooth20.jpg "wikilink") you can send the string in this dialog. the string received can be showed in the other port(UNO port).
 
-![center](image/BlueTooth21.jpg "wikilink")
+![center](image/bluetooth21.jpg "wikilink")
 
 Thus far，you achieve the function USB to TTL.
 
@@ -107,7 +107,7 @@ Other Reference Connection
 
 |                                                    |                          |
 |----------------------------------------------------|--------------------------|
-| ![center](image/TEL0070_2321.png "wikilink") | |         |            |
+| ![center](image/tel0070_2321.png "wikilink") | |         |            |
                                                       |:-------:|:----------:|
                                                       | **PIN** | **RS-232** |
                                                       |    1    |     DCD    |
@@ -123,7 +123,7 @@ Other Reference Connection
 
 **2.USB to 485 converter**
 
-![center](image/TEL0070_to_485.png "wikilink")
+![center](image/tel0070_to_485.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -133,5 +133,5 @@ More question and cool idea,[visit DFRobot Forum](http://www.dfrobot.com/index.p
 More
 ----
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1029#.UmCtTMZpnMs)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1029#.umctTMZpnMs)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

@@ -1,6 +1,6 @@
 
 
-![Arduino Motor Shield (L293) V2 DRI0001](image/Arduino_Motor_Shield_DRI0001_overall.jpg "wikilink")
+![Arduino Motor Shield (L293) V2 DRI0001](image/arduino_motor_shield_dri0001_overall.jpg "wikilink")
 
 Introduction
 ------------
@@ -11,10 +11,10 @@ The Motor shield is powered directly from Arduino. It is strongly advised that u
 
 Diagram
 ------------
- ![ Motor Shield V1](image/Arduino_Shield2.png "wikilink") ![ Motor Shield V2](image/Arduino_Shield2_sample_V2.JPG "wikilink")
+ ![ Motor Shield V1](image/arduino_shield2.png "wikilink") ![ motor shield v2](image/arduino_shield2_sample_v2.jpg "wikilink")
 
 
-![Connected with two DC motors](image/Arduino_Motor_Shield_DRI0001_diagram.JPG "wikilink")
+![Connected with two DC motors](image/arduino_motor_shield_dri0001_diagram.jpg "wikilink")
 
 Pin Allocation
 --------------
@@ -113,6 +113,6 @@ Schematics
 -   [Schematics](http://www.dfrobot.com/wiki/images/3/31/Arduino_Motor_SCH.png)
 -   [Shield diagram](http://www.shieldlist.org/dfrobot/1a-motor)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0001&category_id=0&description=1&model=1&product_id=59) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=dri0001&category_id=0&description=1&model=1&product_id=59) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink")

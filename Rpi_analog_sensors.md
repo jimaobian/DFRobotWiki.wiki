@@ -28,7 +28,7 @@ Analog Sensor Cable (1 unit)
 
 ### Connection Diagram
 
-![ not found](image/Rpi_analog_wiring.jpg "wikilink") added a LED on the analog pin, to check the voltage level so I can discard other possible problems while running my code and if it does not work
+![ not found](image/rpi_analog_wiring.jpg "wikilink") added a LED on the analog pin, to check the voltage level so I can discard other possible problems while running my code and if it does not work
 
 ![<File:http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg>](image/http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg "wikilink")
 

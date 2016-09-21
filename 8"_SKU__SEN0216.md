@@ -1,5 +1,5 @@
 
-![Water Flow Sensor - 1/8"](image/Name_SEN0216.jpg "wikilink")
+![Water Flow Sensor - 1/8"](image/name_sen0216.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,7 +37,7 @@ Board Overview
 |--------------------------------------------------------------|-----------------------------------------------------------------|
 | |                                                          |
  |----------------------------------------------------------|
- | ![center](image/SEN0216_With_Cable.png "wikilink") |  | |                                                             |
+ | ![center](image/sen0216_with_cable.png "wikilink") |  | |                                                             |
                                                                 |-------------------------------------------------------------|
                                                                 | |                                                         |
                                                                  |---------------------------------------------------------|
@@ -49,7 +49,7 @@ Board Overview
                                                                   | 2          | Red       | VCC      | 5~12V           |
                                                                   | 3          | Black     | GND      | GND             |  |  |  |
 
-**Pulse Signal** ![center](image/SEN0216_SW.png "wikilink")
+**Pulse Signal** ![center](image/sen0216_sw.png "wikilink")
 
 Tutorial
 --------
@@ -71,7 +71,7 @@ In this Tutorial, we'll measure liquid flow using this sensor.
 
 ### Connection Diagram
 
-![center](image/SEN0216_CONNET.png "wikilink")
+![center](image/sen0216_connet.png "wikilink")
 
 ### Sample Code
 
@@ -122,4 +122,4 @@ More
 ----
 
 [CAD File](https://github.com/Arduinolibrary/DFRobot_Water_Flow_Sensor/raw/master/SEN0216_CAD.dwg)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](https://www.dfrobot.com/index.php?route=product/product&search=sen0216&description=true&product_id=1531) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](https://www.dfrobot.com/index.php?route=product/product&search=sen0216&description=true&product_id=1531) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

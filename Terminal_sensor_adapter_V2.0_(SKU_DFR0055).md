@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![right](image/Terminal_sensor_adapter_V2.0_pic.jpg "wikilink") This is a universal sensor adapter V2.0, it can be used together with digital input modules or analog input module. Compared with previous version, we add a 10K resistor between A & B, A & C respectively,so that you don't need to connect addition resistors as the sensor has build-in a pull-up or pull-down resistor. Why need a pull-up or pull down resistor, please refer to <http://blog.makezine.com/2009/03/05/understanding-pullup-and-pulldown-r/>.
+![right](image/terminal_sensor_adapter_v2.0_pic.jpg "wikilink") this is a universal sensor adapter v2.0, it can be used together with digital input modules or analog input module. compared with previous version, we add a 10k resistor between a & b, a & c respectively,so that you don't need to connect addition resistors as the sensor has build-in a pull-up or pull-down resistor. why need a pull-up or pull down resistor, please refer to <http://blog.makezine.com/2009/03/05/understanding-pullup-and-pulldown-r/>.
 
 Generally speaking, this terminal provides a much easier way to connect a switch or any modules that requires pull-up/down resistor to microcontroller.
 Specification
@@ -16,7 +16,7 @@ Specification
 PinOut
 ------
 
-![ Fig1: Adapter Pin Out](image/Instruction_DFR0055_Plugable_Terminal_Sensor_Adapter_new2.png "wikilink")
+![ Fig1: Adapter Pin Out](image/instruction_dfr0055_plugable_terminal_sensor_adapter_new2.png "wikilink")
 
 Application with DS18B20
 ------------------------
@@ -25,7 +25,7 @@ When using temperature [Waterproof DS18B20 Digital temperature sensor](http://ww
 
 ### Application Connection Diagram
 
-![ Fig2: Application CD](image/CD_DFR0055_with_DFR0198_new1.png "wikilink")
+![ Fig2: Application CD](image/cd_dfr0055_with_dfr0198_new1.png "wikilink")
 
 ### Application Sample code
 
@@ -118,6 +118,6 @@ float getTemp(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Terminal sensor adapter V2.0](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0055&product_id=203#.USWmCaWeP5l)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [terminal sensor adapter v2.0](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0055&product_id=203#.uswmCaWeP5l)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink") [category: Modules](/category:_Modules "wikilink")

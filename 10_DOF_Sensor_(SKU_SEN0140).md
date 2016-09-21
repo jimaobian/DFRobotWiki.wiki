@@ -34,7 +34,7 @@ Specification
 Connection Diagram
 ------------------
 
-![ 10 Dof Connection Diagram](image/10_DOF_Sensor_CD.png "wikilink")
+![ 10 Dof Connection Diagram](image/10_dof_sensor_cd.png "wikilink")
 
 Example Code
 ------------
@@ -142,13 +142,13 @@ void PrintData(){
 }
 ```
 
-Open the arduino IDE serial monitor, you will get: ![thumb](image/SEN0140_result_data.png "wikilink")
+Open the arduino IDE serial monitor, you will get: ![thumb](image/sen0140_result_data.png "wikilink")
 
 Related Source
 --------------
 
 [How to Use a Three-Axis Accelerometer for Tilt Sensing.](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Introduction)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [10 DOF Mems IMU Sensor (SKU:SEN0140)](http://www.dfrobot.com/index.php?route=product/product&filter_name=10%20dof&product_id=818#.UT2wghynr58)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [10 dof mems imu sensor (sku:sen0140)](http://www.dfrobot.com/index.php?route=product/product&filter_name=10%20dof&product_id=818#.ut2wghynr58)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

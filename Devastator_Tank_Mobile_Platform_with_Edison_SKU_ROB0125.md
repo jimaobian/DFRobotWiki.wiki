@@ -147,5 +147,5 @@ PDF Download (Tutorial of Devastator Tank Mobile Platform with Edison)
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1379&search=ROB0125&description=true#.VqtQqxV96Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1379&search=rob0125&description=true#.vqtqqxv96uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

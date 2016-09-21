@@ -1,5 +1,5 @@
 
-![Wireless Charging Module（SKU:DFR0363）](image/EN_DSC5298.jpg "wikilink")
+![Wireless Charging Module（SKU:DFR0363）](image/en_dsc5298.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,12 +18,12 @@ Specifications
 Application
 -----------
 
-![Wireless Charging Module(SKU:DFR0363)](image/WirelessPowerSuply.jpg "wikilink") ![Wireless Charging Module(SKU:DFR0363)](image/WirelessPowerSuplyone.jpg "wikilink")
+![Wireless Charging Module(SKU:DFR0363)](image/wirelesspowersuply.jpg "wikilink") ![wireless charging module(sku:dfr0363)](image/wirelesspowersuplyone.jpg "wikilink")
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")
 
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [Editing Wireless Charging Module](http://www.dfrobot.com/index.php?route=product/product&product_id=1283&search=DFR0363&description=true#.VqC5AhWF6Ul) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [editing wireless charging module](http://www.dfrobot.com/index.php?route=product/product&product_id=1283&search=dfr0363&description=true#.vqc5ahwf6ul) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

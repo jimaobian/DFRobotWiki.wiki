@@ -1,5 +1,5 @@
 
-![Romeo for Edison Controller](image/DFR0331.JPG "wikilink")
+![Romeo for Edison Controller](image/dfr0331.jpg "wikilink")
 
 Introduction
 ------------
@@ -49,7 +49,7 @@ Application
 Pinout Diagram
 --------------
 
-![Romeo for Edison Controller](image/DFR0331_pinout.png "wikilink")
+![Romeo for Edison Controller](image/dfr0331_pinout.png "wikilink")
 
 Tutorial
 ------------
@@ -66,11 +66,11 @@ Part List:
 -   micro USB x1
 -   Computer x1
 
-![Part List](image/DFR0331_Part_List1.png "wikilink")
+![Part List](image/dfr0331_part_list1.png "wikilink")
 
 ##### Hardware Connection Diagram
 
-![Hardware Connection Diagram](image/DFR0331_PC_connection1.png "wikilink")
+![Hardware Connection Diagram](image/dfr0331_pc_connection1.png "wikilink")
 
 #### B.The Construction of the Software Environment
 
@@ -86,31 +86,31 @@ Extract to your local folder.
 
     NOTE: There is a bug with Edison Arduion IDE, you have to change your PC location to U.S to avoid IDE FC.
 
-Control Panel--&gt;Change data, time or number formats--&gt;Format--&gt;English(United States) ![center](image/DFR0331_Postition.png "wikilink")
+Control Panel--&gt;Change data, time or number formats--&gt;Format--&gt;English(United States) ![center](image/dfr0331_postition.png "wikilink")
 
 Open Edison Arduion IDE
 **B.Install Driver**
 Download [FTDI drivers](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.10.00%20WHQL%20Certified.exe)
-Install CDM v2.10.00 WHQL Certified.exe ![center](image/DFR0331_driver1.png "wikilink")
-![center](image/DFR0331_driver2.png "wikilink")
+Install CDM v2.10.00 WHQL Certified.exe ![center](image/dfr0331_driver1.png "wikilink")
+![center](image/dfr0331_driver2.png "wikilink")
 
-Download [Intel Edison Drivers](https://communities.intel.com/docs/DOC-23242) ![center](image/DFR0331_Edison_driver.png "wikilink")
+Download [Intel Edison Drivers](https://communities.intel.com/docs/DOC-23242) ![center](image/dfr0331_edison_driver.png "wikilink")
 
 Install Edison Driver
 
-![center](image/DFR0331_Edison_driver1.png "wikilink")
-![center](image/DFR0331_Edison_driver2.png "wikilink")
-![center](image/DFR0331_Edison_driver3.png "wikilink")
-Open the Device Manager, and check Device Driver ![center](image/DFR0331_Edison_Device_Manager.png "wikilink")
+![center](image/dfr0331_edison_driver1.png "wikilink")
+![center](image/dfr0331_edison_driver2.png "wikilink")
+![center](image/dfr0331_edison_driver3.png "wikilink")
+Open the Device Manager, and check Device Driver ![center](image/dfr0331_edison_device_manager.png "wikilink")
 **C.Quick test with the module**
 Open Edison Arduino IDE and open a sample code "Blink"
-![center](image/DFR0331_Edison_Quicktest_Blink.png "wikilink")
+![center](image/dfr0331_edison_quicktest_blink.png "wikilink")
 Select Tools--&gt;Board--&gt;Intel Edison
 Select Tools--&gt;Serial Port--&gt;COM xx
-![center](image/DFR0331_Edison_Quicktest_Board.png "wikilink")
+![center](image/dfr0331_edison_quicktest_board.png "wikilink")
 When the uploading has been finished, the LED will be flashing once a second.
 
-![center](image/DFR0331_Edison_Quicktest_Board_Blink.png "wikilink")
+![center](image/dfr0331_edison_quicktest_board_blink.png "wikilink")
 
 ### Romeo for Edison Controller Typical Applications
 
@@ -125,7 +125,7 @@ Part List and Hardware Connection:
 -   Intel® Edison x1
 -   [Digital Piranha LED light module](https://www.dfrobot.com/index.php?route=product/product&product_id=632&search=led&description=true&page=5) x1
 
-![center](image/DFR0331_Led_Blink.png "wikilink")
+![center](image/dfr0331_led_blink.png "wikilink")
 
 Sample code: Open Arduino IDE, Select Boards --&gt;Intel Edison and COM port
 
@@ -157,7 +157,7 @@ Part List and Hardware Connection:
 -   [Digital Piranha LED light module](https://www.dfrobot.com/index.php?route=product/product&product_id=632&search=led&description=true&page=5) x1
 -   [Digital Push Button](https://www.dfrobot.com/index.php?route=product/product&product_id=1095&search=DFR0029&description=true) x1
 
-![center](image/DFR0331_Button_Test.png "wikilink")
+![center](image/dfr0331_button_test.png "wikilink")
 
 Sample code: Open Arduino IDE, Select Boards --&gt;Intel Edison and COM port
 
@@ -194,7 +194,7 @@ Part List and Hardware Connection:
 -   Intel® Edison x1
 -   [Micro Servo](https://www.dfrobot.com/index.php?route=product/product&product_id=255&search=servo&description=true&category_id=48) x1
 
-![center](image/DFR0331_Servo_Control.png "wikilink")
+![center](image/dfr0331_servo_control.png "wikilink")
 
 Sample code: Open Arduino IDE, Select Boards --&gt;Intel Edison and COM port
 
@@ -238,7 +238,7 @@ Part List and Hardware Connection:
 -   Intel® Edison x1
 -   [Micro Metal Gear Motor](https://www.dfrobot.com/index.php?route=product/product&product_id=874&search=FIT0302&description=true) x1
 
-![center](image/DFR0331_Motor_Control.png "wikilink")
+![center](image/dfr0331_motor_control.png "wikilink")
 
 Sample code: Open Arduino IDE, Select Boards --&gt;Intel Edison and COM port
 In this section, please down load the [DFRobot_Edison library V1.1](https://github.com/Arduinolibrary/DFRobot_Intel_Edison/raw/master/DFRobotEdison%20V1.1.zip) first.
@@ -313,13 +313,13 @@ void loop() {
 }
 ```
 
-![center](image/DFR0331_Analog_value.png "wikilink")
+![center](image/dfr0331_analog_value.png "wikilink")
 
 Atmega8 Firmware Upgrade
 ------------------------
 
 Tools: [FTDI programmer](http://www.dfrobot.com/index.php?route=product/product&product_id=147&search=ftdi&description=true) x1
-Download the [Atmega8 firmware V1.2](https://github.com/Arduinolibrary/DFRobot_Intel_Edison/raw/master/NG%20V1.2.zip) (The newest firmware V1.1+ fixed IIC communication bug) ![center](image/DFR0331_Atmega8_firmware.png "wikilink")
+Download the [Atmega8 firmware V1.2](https://github.com/Arduinolibrary/DFRobot_Intel_Edison/raw/master/NG%20V1.2.zip) (The newest firmware V1.1+ fixed IIC communication bug) ![center](image/dfr0331_atmega8_firmware.png "wikilink")
 
 FAQ
 ---
@@ -372,7 +372,7 @@ Development Tools
 -   [Edison Module Introduction Webpage](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html)
 -   [Edison Development Forum](https://communities.intel.com/community/makers/edison/getting-started?_ga=1.101445057.1901666174.1406084086)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Romeo for Edison Controller(SKU:DFR0350)](https://www.dfrobot.com/index.php?route=product/product&product_id=1238&search=DFR0350&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [romeo for edison controller(sku:dfr0350)](https://www.dfrobot.com/index.php?route=product/product&product_id=1238&search=DFR0350&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

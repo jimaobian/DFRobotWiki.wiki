@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Analog Voltage Divider (SKU: DFR0051)](image/Analog_Voltage_Divider_DFR0051.jpg "wikilink") The *Voltage Divider* can detect the supply voltage upto 25V. The DFRobot Voltage Divider module is based on resistor divider principle. The voltage detection module allows the input voltage to reduce 5 times. As the Arduino analog input voltage is up to 5V, so voltage detection module's input voltage can not be greater than the 5Vx5 = 25V.
+![Analog Voltage Divider (SKU: DFR0051)](image/analog_voltage_divider_dfr0051.jpg "wikilink") the *voltage divider* can detect the supply voltage upto 25v. the dfrobot voltage divider module is based on resistor divider principle. the voltage detection module allows the input voltage to reduce 5 times. as the Arduino analog input voltage is up to 5V, so voltage detection module's input voltage can not be greater than the 5Vx5 = 25V.
 
 Specification
 -------------
@@ -15,12 +15,12 @@ Specification
 Pin Definition
 --------------
 
-![400px](image/Voltage_Divider.jpg "wikilink")
+![400px](image/voltage_divider.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Connect_DFR0051.png "wikilink")
+![Analog sensor connection diagram](image/connect_dfr0051.png "wikilink")
 
 Sample Code
 -----------
@@ -42,6 +42,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Voltage Divider (SKU: DFR0051)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0051&category_id=0&description=1&model=1&product_id=90)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog voltage divider (sku: dfr0051)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0051&category_id=0&description=1&model=1&product_id=90)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Micro DC Geared Motor with Back Shaft (SKU:FIT00016)](image/Micro_DC_Geared_Motor_with_Back_Shaft.jpg "wikilink") The **DFRobot 6V, 180rpm Micro DC Geared Motor with Back Shaft** is ideal for DIY enthusiasts and is designed to easily incorporate the DFRobot Encoder. These motors are inexpensive, small, easy to install, and ideally suited for use in a mobile robot car. The DFRobot RoMeo microcontroller (sold separately) is able to complete the closed-loop PID making use of the optional encoders.
+![Micro DC Geared Motor with Back Shaft (SKU:FIT00016)](image/micro_dc_geared_motor_with_back_shaft.jpg "wikilink") the **dfrobot 6v, 180rpm micro dc geared motor with back shaft** is ideal for diy enthusiasts and is designed to easily incorporate the dfrobot encoder. these motors are inexpensive, small, easy to install, and ideally suited for use in a mobile robot car. the DFRobot RoMeo microcontroller (sold separately) is able to complete the closed-loop PID making use of the optional encoders.
 
 Specifications
 --------------
@@ -33,6 +33,6 @@ Mechanical Characteristics:
 -   Net Weight: 45 g
 -   Size: 55mm x 48.3mm x 23mm
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Micro DC Geared Motor with Back Shaft (SKU:FIT00016)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit00016&category_id=48&description=1&model=1&product_id=100)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [micro dc geared motor with back shaft (sku:fit00016)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit00016&category_id=48&description=1&model=1&product_id=100)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

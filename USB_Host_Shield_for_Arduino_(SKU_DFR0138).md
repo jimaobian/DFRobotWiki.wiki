@@ -1,5 +1,5 @@
 
-![](image/DFR0138.jpg "wikilink")
+![](image/dfr0138.jpg "wikilink")
 
 Introduction
 ------------
@@ -13,5 +13,5 @@ Ducuments
 [Hardware manual](http://www.circuitsathome.com/usb-host-shield-hardware-manual)
 [Building Google ADK hardware](http://www.circuitsathome.com/mcu/building-google-adk-hardware-from-standard-components)
 [Schematics](http://www.dfrobot.com/image/data/DFR0138/USB%20Host%20sch.pdf)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [USB Host Shield for Arduino (SKU:DFR0138)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0138&product_id=498)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [usb host shield for arduino (sku:dfr0138)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0138&product_id=498)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

@@ -15,7 +15,7 @@ Required Hardware
 Connection Diagram
 ------------------
 
-![ Fig1: Setup A](image/Adapter.jpg "wikilink") ![ Fig1: Setup B](image/Arduino_ioshield_xbee_usb.jpg "wikilink")
+![ Fig1: Setup A](image/adapter.jpg "wikilink") ![ fig1: setup b](image/arduino_ioshield_xbee_usb.jpg "wikilink")
 
 Before you started
 ------------------
@@ -50,14 +50,14 @@ Receiving data
 --------------
 
 On the other side, connect your second Xbee to your adapter and computer, Open up the X-CTU terminal or other serial software tool, select the same baud rate and read the "Hello World" string from our robot.
-Click the "Test / Query" button to test whether the XBee module has connected. If all goes well, we will see the following figure xbee test dialog，and it will display the module type and version number. ![ Fig3: Xbee_test](image/xbee_test.png "wikilink") First click on "Modem Parameters and Firmware" in the "Read" button to read out the current parameters XBee module, and then read out in the "Networking & Security" will "Channel" is set to "C", the "PAN ID" setting "3332." ![ Fig4: Xbee_read](image/xbee_read.png "wikilink") In the "Serial interfacing" the "Interface Data Rate", you can modify the XBee baud rate, XBEE module default baud rate 9600 ![ Fig5: Xbee_write](image/xbee_write.png "wikilink") After he main parameters has been set up, click on "Write" button to write the parameter to XBEE module. The two XBee module parameter settings should be consistent. If you have changed the baud rate, and you suddenly want to "read" the XBee module parameters.It will go wrong, because you have to set the baud rate in X-CTU interface the "PC Settings" option in the baud rate to what you set. And then you can read XBee module parameters.
+Click the "Test / Query" button to test whether the XBee module has connected. If all goes well, we will see the following figure xbee test dialog，and it will display the module type and version number. ![ Fig3: Xbee_test](image/xbee_test.png "wikilink") first click on "modem parameters and firmware" in the "read" button to read out the current parameters xbee module, and then read out in the "networking & security" will "channel" is set to "c", the "pan id" setting "3332." ![ fig4: xbee_read](image/xbee_read.png "wikilink") in the "serial interfacing" the "interface data rate", you can modify the xbee baud rate, xbee module default baud rate 9600 ![ fig5: xbee_write](image/xbee_write.png "wikilink") after he main parameters has been set up, click on "write" button to write the parameter to xbee module. the two xbee module parameter settings should be consistent. if you have changed the baud rate, and you suddenly want to "read" the xbee module parameters.it will go wrong, because you have to set the baud rate in x-ctu interface the "pc settings" option in the baud rate to what you set. and then you can read XBee module parameters.
 
 Notes
 -----
 
 -   Shields and other expansion boards connect the Xbee to Arduino directly, not to computer. Therefore you can't Use X-CTU. But you can let your Arduino do all the AT commands for you.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping \[<http://www.dfrobot.com/index.php?route=product/category&path=45_78>| Xbee list\]
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping \[<http://www.dfrobot.com/index.php?route=product/category&path=45_78>| Xbee list\]
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

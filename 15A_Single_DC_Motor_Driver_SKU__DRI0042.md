@@ -1,5 +1,5 @@
 
-![15A Single DC Motor Driver SKU: DRI0042](image/DRI0042_sample.JPG "wikilink")
+![15A Single DC Motor Driver SKU: DRI0042](image/dri0042_sample.jpg "wikilink")
 
 Introduction
 ------------
@@ -11,7 +11,7 @@ Specification
 
 
 
-![Dimension](image/DRI0042_dimension_hole.jpg "wikilink")
+![Dimension](image/dri0042_dimension_hole.jpg "wikilink")
 
 -   Voltage supply: DC 12 ~ 36 V
 -   Voltage supply limit: 6.5 ~ 40 V
@@ -36,7 +36,7 @@ Board Overview
 
 
 
-![500px](image/DRI0042_overall.png "wikilink")
+![500px](image/dri0042_overall.png "wikilink")
 
 :{| style="width:500px; height:440px; " |-style="background-color:\#D8F6FF;"
 
@@ -91,9 +91,9 @@ This tutorial will cover how to use PWM to control a motor using the shield.
 ### Connection Diagram
 
 
-![650px](image/DRI0042_conection_with_mc.png "wikilink")
+![650px](image/dri0042_conection_with_mc.png "wikilink")
 
-:{|style="padding:10px; " |-style="vertical-align:top;" |![left](image/warning_yellow.png "wikilink") |style="background-color:\#F2DEDE; color:\#B84442; padding: 5px; "|![Back view, conductive layer](image/DRI0042_conductive_layer_backside.png "wikilink")
+:{|style="padding:10px; " |-style="vertical-align:top;" |![left](image/warning_yellow.png "wikilink") |style="background-color:\#f2dede; color:\#b84442; padding: 5px; "|![back view, conductive layer](image/dri0042_conductive_layer_backside.png "wikilink")
 
 -   **Facility Safety and the Personal Safety:**
     1.  Please add a fuse@20A between the Power source and the module (9-36V).
@@ -114,7 +114,7 @@ This tutorial will cover how to use PWM to control a motor using the shield.
 You may find that the connector is designed as pluggable type to adapt with Male or Female wires.
 
 
-![pluggable connector](image/DRI0042_pluggable_connector.jpg "wikilink")
+![pluggable connector](image/dri0042_pluggable_connector.jpg "wikilink")
 
 ### Sample Code
 
@@ -183,5 +183,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=DESC#.V7alabh96Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=desc#.v7alabh96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

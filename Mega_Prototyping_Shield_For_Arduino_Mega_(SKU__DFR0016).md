@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Mega Prototyping Shield For Arduino Mega (SKU: DFR0016)](image/Mega_Prototyping_Shield_DFR0016.jpg "wikilink")
+![Mega Prototyping Shield For Arduino Mega (SKU: DFR0016)](image/mega_prototyping_shield_dfr0016.jpg "wikilink")
 
 -   PCB used for Arduino MEGA Prototyping
 -   Multilayer PCB design
@@ -20,6 +20,6 @@ Specification
 -   Lots of GND and +5V rails
 -   DIP prototyping area makes it easy to add more chips
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Mega Prototyping Shield For Arduino Mega (SKU: DFR0016)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0016&category_id=0&description=1&model=1&product_id=60)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [mega prototyping shield for arduino mega (sku: dfr0016)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0016&category_id=0&description=1&model=1&product_id=60)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

@@ -1,5 +1,5 @@
 
-![RGB LED Strip Driver Shield(SKU:DFR0274)](image/DFR0274_pic.JPG "wikilink")
+![RGB LED Strip Driver Shield(SKU:DFR0274)](image/dfr0274_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Specification
 Pin Out
 -------
 
-![center](image/RGB_LED_Strip_Driver_Shield.png "wikilink")
+![center](image/rgb_led_strip_driver_shield.png "wikilink")
 **Arduino Driving Pins:**
 \*D9 -&gt; PWM1 (Blue Output control)
 \*D10 -&gt; PWM2 (Red Output control)
@@ -490,5 +490,5 @@ Documents
 ---------
 
 [Design Schematic](http://www.dfrobot.com/image/data/DFR0274/dfr0274_schematics_v1.pdf)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RGB LED Strip Drivr Shield V1.0](http://www.dfrobot.com/index.php?route=product/product&filter_name=rgb&product_id=1032#.UsKUclA63nc)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rgb led strip drivr shield v1.0](http://www.dfrobot.com/index.php?route=product/product&filter_name=rgb&product_id=1032#.uskUclA63nc)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

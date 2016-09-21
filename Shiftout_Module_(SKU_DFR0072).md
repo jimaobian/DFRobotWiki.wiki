@@ -1,5 +1,5 @@
 
-![](image/DFR0072.jpg "wikilink")
+![](image/dfr0072.jpg "wikilink")
 
 Introduction
 ------------
@@ -11,7 +11,7 @@ At sometime or another you may run out of pins on your Arduino board and need to
 Pin out
 -------
 
-![Shiftout Module](image/DFR0072_pinout.png "wikilink")
+![Shiftout Module](image/dfr0072_pinout.png "wikilink")
 ## Connection Details
 
 
@@ -70,5 +70,5 @@ Documents
 
 -   [Schematic](http://www.dfrobot.com/image/data/DFR0072/Shiftout%20Module%20sch.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Shiftout Module (SKU:DFR0072)](http://www.dfrobot.com/index.php?route=product/product&path=35_39&product_id=189)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [shiftout module (sku:dfr0072)](http://www.dfrobot.com/index.php?route=product/product&path=35_39&product_id=189)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

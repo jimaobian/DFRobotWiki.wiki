@@ -63,7 +63,7 @@ IOS 7+ Device：
 Pinout
 ------
 
-![BLE-LINK pinout](image/BLE-Link_detail.png "wikilink")
+![BLE-LINK pinout](image/ble-link_detail.png "wikilink")
 
 Basic Demo with BLE-link
 ------------------------
@@ -153,7 +153,7 @@ Otherwise, when it was inserted on an Arduino card(e.g.), it won't respond since
 
 {|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com.cn/index.php?route=product/product&product_id=823) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com.cn/index.php?route=product/product&product_id=823) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
 

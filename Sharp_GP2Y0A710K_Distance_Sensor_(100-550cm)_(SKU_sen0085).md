@@ -1,5 +1,5 @@
 
-![](image/SEN0085.jpg "wikilink")
+![](image/sen0085.jpg "wikilink")
 
 Introduction
 ------------
@@ -13,7 +13,7 @@ Simply provide power and ground, and read a continuous analog voltage representi
 Connecting diagram
 ------------------
 
-![](image/SEN0085_connecting_diagram'.png "wikilink")
+![](image/sen0085_connecting_diagram'.png "wikilink")
 User guides
 ------------
  Two "voltage vs distance" diagrams are enough for using it. Voltage is linear to the inverse of distance. (Distance range is 1m to 5.5m)
@@ -22,7 +22,7 @@ Two reference points:
 Then, we have a linear equation of digital value and distance.
 (512-sensorValue)/(1/100-1/distance)=(512-286)/(0.01-0.002)
 =&gt; distance=28250/(sensorValue-229.5)
-![connection diagram for Romeo](image/datasheet1.png "wikilink") ![connection diagram for Romeo](image/datasheet2.png "wikilink")
+![connection diagram for Romeo](image/datasheet1.png "wikilink") ![connection diagram for romeo](image/datasheet2.png "wikilink")
 
 Sample code
 -----------
@@ -70,5 +70,5 @@ Sample code
 
 
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sharp GP2Y0A710K Distance Sensor (100-550cm)(SKU:SEN0085)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0085&product_id=447)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sharp gp2y0a710k distance sensor (100-550cm)(sku:sen0085)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0085&product_id=447)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink")

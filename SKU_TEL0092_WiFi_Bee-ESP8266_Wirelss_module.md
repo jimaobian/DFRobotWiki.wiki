@@ -1,5 +1,5 @@
 
-![WiFi Bee-ESP8266 SKU:TEL0092](image/TEL0092_frontpage.jpg "wikilink")
+![WiFi Bee-ESP8266 SKU:TEL0092](image/tel0092_frontpage.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Specifications
 Pin out
 -------
 
-![500px](image/TEL0092_pinOut.png "wikilink")
+![500px](image/tel0092_pinout.png "wikilink")
 
 Tutorials
 ---------
@@ -52,53 +52,53 @@ These stuffs are needed:
 2 Insert the expansion shield on UNO, and plug ESP8266 in the socket on the expansion shield.
 3 Note the switch: “RUN/Prog” at “Prog” side; “BOOT/UART” at "BOOT" side;
 4 Wire adapter to the expansion shield: **TX- PIN10, RX- PIN11, GND - GND**;
-![500px](image/TEL0092_Connectiondiagram.png "wikilink") 5 Open the sketch "Connect AP", and modify the wifi AP ssid and password of yours;
-![500px](image/TEL0092_Connect_AP_chan.png "wikilink")
+![500px](image/tel0092_connectiondiagram.png "wikilink") 5 Open the sketch "Connect AP", and modify the wifi AP ssid and password of yours;
+![500px](image/tel0092_connect_ap_chan.png "wikilink")
 6 Upload the sketch;
 7 Trun the switch of the expansion shield “RUN/Prog” to “Run” side;
 8 Use software "CoolTerm" to monitor if the AP connection is done.(Configure as the follow picture)
-![500px](image/TEL0092_Connect_AP_para.png "wikilink") ![500px](image/TEL0092_ctmode_choo2asd.jpg "wikilink")
+![500px](image/tel0092_connect_ap_para.png "wikilink") ![500px](image/tel0092_ctmode_choo2asd.jpg "wikilink")
 
 #### 2 TCP_Client_Single
 
 1 Pull the switch"RUN/Prog" to "Prog";
 2 Check the Ip address of your computer, we will use it as the Server Ip address;
 
-![500px](image/TEL0092TCP_Client_Single_checkIPpc.png "wikilink")
+![500px](image/tel0092tcp_client_single_checkippc.png "wikilink")
 
 3 Open sample sketch **"TCP_Client_Single"**, write your **wifi's ssid, password , Server Ip address, port**;
 
-![500px](image/TEL0092TCP_Client_Single_sampleMod.png "wikilink")
+![500px](image/tel0092tcp_client_single_samplemod.png "wikilink")
 
-4 Open the software"TCP/IP Net Assistant V3.8", configure as follow, and click **Connect** to monitor the PC doing as Server; ![500px](image/TEL0092TCP_Client_Single_assisP.png "wikilink")
+4 Open the software"TCP/IP Net Assistant V3.8", configure as follow, and click **Connect** to monitor the PC doing as Server; ![500px](image/tel0092tcp_client_single_assisp.png "wikilink")
 
 5 Upload the modified sketch, and then pull the switch"RUN/Prog" to "RUN";
-6 Open **"CoolTerm"** and monitor the if the AP connection was good; ![500px](image/TEL0092TCP_Client_Single_cooltC.png "wikilink") 7 Send a message from **"TCP/IP Net Assistant V3.8"**, you could see "New message" appear on **"CoolTerm"** . ![500px](image/TEL0092TCP_Client_Single_Send.png "wikilink")
-![500px](image/TEL0092TCP_Client_Single_recv.png "wikilink")
+6 Open **"CoolTerm"** and monitor the if the AP connection was good; ![500px](image/tel0092tcp_client_single_cooltc.png "wikilink") 7 send a message from **"tcp/ip net assistant v3.8"**, you could see "new message" appear on **"coolterm"** . ![500px](image/tel0092tcp_client_single_send.png "wikilink")
+![500px](image/tel0092tcp_client_single_recv.png "wikilink")
 
 #### 3 TCP_Client_multi
 
 1 Pull the switch"RUN/Prog" to "Prog";
-2 Open sample sketch **"TCP_Client_multi"**, write your **wifi's ssid, password , Server Ip address, port**; ![500px](image/TEL0092TCP_Client_multi_modif.png "wikilink")
+2 Open sample sketch **"TCP_Client_multi"**, write your **wifi's ssid, password , Server Ip address, port**; ![500px](image/tel0092tcp_client_multi_modif.png "wikilink")
 
 3 Open another "TCP/IP Net Assistant V3.8", configure as follow, and click **Connect**;
 
-![500px](image/TEL0092TCP_Client_multi_tcpConfig.png "wikilink") 4 Upload the modified sketch, and then pull the switch"RUN/Prog" to "RUN";
-6 Watch**"CoolTerm"** to see if the AP connection was good; ![500px](image/TEL0092TCP_Client_multi_ctemif.png "wikilink") 7 Send a message from different **"TCP/IP Net Assistant V3.8"**, you could see New message appear on **"CoolTerm"** from different server . ![500px](image/TEL0092TCP_Client_moti_Send.png "wikilink")
-![500px](image/TEL0092TCP_Client_multi_recv.png "wikilink")
+![500px](image/tel0092tcp_client_multi_tcpconfig.png "wikilink") 4 Upload the modified sketch, and then pull the switch"RUN/Prog" to "RUN";
+6 Watch**"CoolTerm"** to see if the AP connection was good; ![500px](image/tel0092tcp_client_multi_ctemif.png "wikilink") 7 send a message from different **"tcp/ip net assistant v3.8"**, you could see new message appear on **"coolterm"** from different server . ![500px](image/tel0092tcp_client_moti_send.png "wikilink")
+![500px](image/tel0092tcp_client_multi_recv.png "wikilink")
 
 **Note:**ESP8266 can connect to 5 servers simultaneously.
 
 #### 4 TCP_Pure_Data_Mode
 
 1 Pull the switch"RUN/Prog" to "Prog";
-2 Open sample sketch **"TCP_Pure_Data_Mode"**, write your **wifi's ssid, password , Server Ip address, port**; ![500px](image/TEL0092TCP_Pure_Data_Modemodifioh.jpg "wikilink")
+2 Open sample sketch **"TCP_Pure_Data_Mode"**, write your **wifi's ssid, password , Server Ip address, port**; ![500px](image/tel0092tcp_pure_data_modemodifioh.jpg "wikilink")
 
-3 Open the software"TCP/IP Net Assistant V3.8", configure as follow, and click **Connect** to monitor the PC doing as Server; ![500px](image/TEL0092TCP_Pure_Data_ModeTCPCFI.png "wikilink")
+3 Open the software"TCP/IP Net Assistant V3.8", configure as follow, and click **Connect** to monitor the PC doing as Server; ![500px](image/tel0092tcp_pure_data_modetcpcfi.png "wikilink")
 
 4 Upload the modified sketch, and then pull the switch"RUN/Prog" to "RUN";
-5 Open **"CoolTerm"** and monitor the if the AP connection was good; ![500px](image/TEL0092TCP_Pure_Data_ModeCOOLIF.png "wikilink") 6 Send a message from **"TCP/IP Net Assistant V3.8"**, you could see New message appear on **"CoolTerm"**. ![500px](image/TEL0092TCP_Pure_Data_ModeSEN.png "wikilink")
-![500px](image/TEL0092TCP_Pure_Data_ModeREC.png "wikilink")
+5 Open **"CoolTerm"** and monitor the if the AP connection was good; ![500px](image/tel0092tcp_pure_data_modecoolif.png "wikilink") 6 send a message from **"tcp/ip net assistant v3.8"**, you could see new message appear on **"coolterm"**. ![500px](image/tel0092tcp_pure_data_modesen.png "wikilink")
+![500px](image/tel0092tcp_pure_data_moderec.png "wikilink")
 
 **Note:** When the symbol"&gt;" appeared, it means ESP8266 entered into **Transparent Mode** which transfer data faster than normal mode.
 
@@ -123,7 +123,7 @@ If everything is ok, but still failed connection. You may have a try "Update Fir
 
 Please download the [Firmware and Tools](https://github.com/Arduinolibrary/DFRobot_Wifi_Bee_ESP8266/blob/master/ESP8266Flasher_en.zip?raw=true) first. then Like in **AT mode**, but pull the swith of ESP8266 to "UART" side.Don't forget to pull it back to "BOOT" after updating firmware.
 1 Open software **"ESP_Flasher"**;
-2 Choose Firmware; ![500px](image/TEL0092Firmware2en.png "wikilink") ![ Address at 0x00000](image/TEL0092Firmware3.png "wikilink") ![ Address at 0x40000](image/TEL0092Firmware4.png "wikilink") 3 Choose Serial Port of ESP8266, click **Flash** to burn firmware； ![500px](image/TEL0092Firmware5en_check.png "wikilink") ![500px](image/TEL0092Firmware5en.png "wikilink") ![500px](image/TEL0092Firmware6en.png "wikilink") 4 Wait for done. ![500px](image/TEL0092Firmware7en.png "wikilink")
+2 Choose Firmware; ![500px](image/tel0092firmware2en.png "wikilink") ![ address at 0x00000](image/tel0092firmware3.png "wikilink") ![ address at 0x40000](image/tel0092firmware4.png "wikilink") 3 choose serial port of esp8266, click **flash** to burn firmware； ![500px](image/tel0092firmware5en_check.png "wikilink") ![500px](image/tel0092firmware5en.png "wikilink") ![500px](image/tel0092firmware6en.png "wikilink") 4 wait for done. ![500px](image/tel0092firmware7en.png "wikilink")
 
 Application
 -----------
@@ -217,13 +217,13 @@ AT command
 
 You can setup and control the module completely with AT command through Serial.
 **1 Insert ESP8266 onto the [USB-Serial adapter](http://www.dfrobot.com/index.php?route=product/product&product_id=72&search=FTDI&description=true#.Vp3NdVlPrzY)**
-![300px](image/TEL0092_atmode_choo1.jpg "wikilink")
+![300px](image/tel0092_atmode_choo1.jpg "wikilink")
 **2 Open the Monitor in Arduino IDE. Choosing "Both NL & CR" "115200"**
 
 image:ESP8266_atMode_1.jpg|choosing image:ESP8266_atMode_2.jpg|open monitor
 
 **3 Send "AT" to enter into the AT mode once reveived OK.**
-![450px](image/TEL0092_ctmode_chodum.png "wikilink")
+![450px](image/tel0092_ctmode_chodum.png "wikilink")
 [AT Command Instruction](https://github.com/Arduinolibrary/DFRobot_Wifi_Bee_ESP8266/raw/master/4A-ESP8266__AT%20Instruction%20Set__EN_v0.23.pdf)
 
 Related link
@@ -234,5 +234,5 @@ Related link
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [WiFi Bee-ESP8266 Wirelss module](http://www.dfrobot.com/index.php?route=product/product&product_id=1279&search=TEL0092&description=true#.VqDA6BWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [wifi bee-esp8266 wirelss module](http://www.dfrobot.com/index.php?route=product/product&product_id=1279&search=tel0092&description=true#.vqda6bwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

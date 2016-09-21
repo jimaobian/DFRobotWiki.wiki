@@ -1,5 +1,5 @@
 
-![Xbee Shield For Arduino (no Xbee) (SKU:DFR0015)](image/Xbee_Shield_v_1_1_DFR0015.jpg "wikilink")
+![Xbee Shield For Arduino (no Xbee) (SKU:DFR0015)](image/xbee_shield_v_1_1_dfr0015.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Specification
 PinOut
 ------
 
-![700px](image/DFR0015_Xbee_Shield_For_Arduino.png "wikilink")
+![700px](image/dfr0015_xbee_shield_for_arduino.png "wikilink")
 
 ### More details
 
@@ -46,6 +46,6 @@ More
 -   [Xbee Tutorial](https://sites.google.com/site/xbeetutorial/arduino-and-xbee)
 -   [AT Commands to Toggle an IO on a Remote XBee ZB Radio](http://www.digi.com/support/kbase/kbaseresultdetl?id=3221)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0015&category_id=0&description=1&model=1&product_id=61) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0015&category_id=0&description=1&model=1&product_id=61) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

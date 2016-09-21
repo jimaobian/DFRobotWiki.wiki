@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Hitec HS422 Servo (SKU:SER0002)](image/Hitec_HS422_Servo.jpg "wikilink") The HS-422 has been around for a while and for a good reason, durability and the ability to be easily modified. For inexpensive robotic applications this the perfect servo. It can easily be modified for wheeled applications since the output shaft is supported on the botton and top with bronze bushings and the potentiometer is indirect drive. The circuit board is also seperate from the motor so the potentiometer can be easily accessed. Simply a great servo at a great price.
+![Hitec HS422 Servo (SKU:SER0002)](image/hitec_hs422_servo.jpg "wikilink") the hs-422 has been around for a while and for a good reason, durability and the ability to be easily modified. for inexpensive robotic applications this the perfect servo. it can easily be modified for wheeled applications since the output shaft is supported on the botton and top with bronze bushings and the potentiometer is indirect drive. the circuit board is also seperate from the motor so the potentiometer can be easily accessed. simply a great servo at a great price.
 
 Specifications
 --------------
@@ -32,10 +32,10 @@ Specifications
 Schematics
 ----------
 
-![Servo Angle Schematic](image/Servo_Angle_Schematic_180_3.8.jpg "wikilink")
+![Servo Angle Schematic](image/servo_angle_schematic_180_3.8.jpg "wikilink")
 
-![Standard Servo Schematic](image/Standard_Servo_Schematic.jpg "wikilink")
+![Standard Servo Schematic](image/standard_servo_schematic.jpg "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Hitec HS422 Servo (SKU:SER0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0002&category_id=0&description=1&model=1&product_id=152)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [hitec hs422 servo (sku:ser0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0002&category_id=0&description=1&model=1&product_id=152)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

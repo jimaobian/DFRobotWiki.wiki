@@ -1,5 +1,5 @@
 
-![Speech Synthesis Shield](image/DFR0273_001.png "wikilink")
+![Speech Synthesis Shield](image/dfr0273_001.png "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Specification
 Get Started
 -----------
 
-![Speech Synthesis Shield](image/DFR0273_002.png "wikilink")
+![Speech Synthesis Shield](image/dfr0273_002.png "wikilink")
 
 **Please press RST button on the controller board after uploaded the sketch, or it will affect the normal use.
 ** **Remember the "RST" button on the speech shield is only the speech synthesis chip.
@@ -94,7 +94,7 @@ Description：
 1、char sr\[ \]--&gt;the content which will be read by the module
 2、byte cmd --&gt;the command which will be sent to the module
 3、char a\[ \] --&gt;the content
-![Speech Synthesis Shield](image/DFR0273_003.png "wikilink")
+![Speech Synthesis Shield](image/dfr0273_003.png "wikilink")
 
 For Example：
 
@@ -152,6 +152,6 @@ More
 -   [SpeechSynthesis Library V2](https://github.com/Arduinolibrary/DFRobot_Speech_Synthesis_Sheild_DFR0273/blob/master/SpeechSynthesisV2.rar?raw=true)
 -   [Sample audio of the typical output of this product in English & Chinese.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2140#p9645)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0273&product_id=1086#.U7ZNRvlyDFI) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0273&product_id=1086#.u7znrvlydfi) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRF Series](/category:_DRF_Series "wikilink") [category: Source](/category:_Source "wikilink")

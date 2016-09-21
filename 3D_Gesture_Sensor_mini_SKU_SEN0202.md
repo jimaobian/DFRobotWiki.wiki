@@ -1,5 +1,5 @@
 
-![3D Gesture Sensor mini](image/3D_Gesture_Sensor_mini.jpg "wikilink")
+![3D Gesture Sensor mini](image/3d_gesture_sensor_mini.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Board Overview
 
 |                       |                                                                       |                        |                                                      |
 |-----------------------|-----------------------------------------------------------------------|------------------------|------------------------------------------------------|
-| style="padding: 5px;" | ![3D Gesture Sensor mini](image/3D接口图.png "wikilink") | style="padding: 10px;" | |         |           |                            |
+| style="padding: 5px;" | ![3D Gesture Sensor mini](image/3d接口图.png "wikilink") | style="padding: 10px;" | |         |           |                            |
                                                                                                                           |---------|-----------|----------------------------|
                                                                                                                           | **Num** | **Label** | **Description**            |
                                                                                                                           | 1       | GND       | GND                        |
@@ -51,7 +51,7 @@ Board Overview
 
 ### Connection Diagram
 
-![3D Gesture Sensor mini](image/3D_Gesture_Sensor_mini.png "wikilink")
+![3D Gesture Sensor mini](image/3d_gesture_sensor_mini.png "wikilink")
 
 ### Sample Code
 
@@ -128,4 +128,4 @@ More
 \[Schematic\]
 \[Layout\]
 \[SVG files\]
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

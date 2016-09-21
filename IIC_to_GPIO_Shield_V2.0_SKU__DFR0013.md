@@ -1,5 +1,5 @@
 
-![IIC to GPIO Shield V2.0](image/DFR0013_V2.jpg "wikilink")
+![IIC to GPIO Shield V2.0](image/dfr0013_v2.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,7 +18,7 @@ Specification
 Board Overview
 --------------
 
-![IIC to GPIO Shield V2.0](image/DFR0013_SVG.png "wikilink")
+![IIC to GPIO Shield V2.0](image/dfr0013_svg.png "wikilink")
 
 **Plug** = **0**
 **Unplug** = **1**
@@ -52,7 +52,7 @@ Tutorial
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
 
 ## Connection Diagram
- ![IIC to GPIO Shield V2.0](image/DFR0013_connection.png "wikilink")
+ ![IIC to GPIO Shield V2.0](image/dfr0013_connection.png "wikilink")
 
 ### Sample Code
 
@@ -122,5 +122,5 @@ More
 [Layout V2.0](https://github.com/Arduinolibrary/DFRobot_IIC_to_GPIO_Shield_V2.0/raw/master/IIC%20to%20GPIO%20Shield%20V2%20Layout.pdf)
 [svg files](https://github.com/Arduinolibrary/DFRobot_IIC_to_GPIO_Shield_V2.0/raw/master/DFR0013.svg)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=294&search=dfr0013&description=true#.Vu-2XfmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=294&search=dfr0013&description=true#.vu-2xfmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

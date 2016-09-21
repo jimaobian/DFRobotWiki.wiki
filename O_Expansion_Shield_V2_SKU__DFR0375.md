@@ -1,5 +1,5 @@
 
-![IO Expansion Shield V2 SKU:DFR0375](image/DFRXXXXXX.JPG "wikilink")
+![IO Expansion Shield V2 SKU:DFR0375](image/dfrxxxxxx.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,14 +18,14 @@ Features
 Pin Definitions
 ---------------
 
-![850px](image/DFR0375注释图形.png "wikilink")
+![850px](image/dfr0375注释图形.png "wikilink")
 
 Details
 -------
 
 ### Digital & Analog
 
-![650px](image/DFR0375整个图形.png "wikilink")
+![650px](image/dfr0375整个图形.png "wikilink")
 
 **"D": represents digital signal**
 **"A": represents analog signal**
@@ -45,7 +45,7 @@ One of the biggest benefits of the I/O expansion shield is increased power and G
 
 The shield is compatible with 3.3V and 5V logic. Select desired voltage by shorting either the 3.3 or 5v pins as pictured.
 
-![450px](image/DFR0375电源切换.png "wikilink")
+![450px](image/dfr0375电源切换.png "wikilink")
 
 Cookie I/O Expansion Shield Applications
 ----------------------------------------
@@ -85,7 +85,7 @@ void loop() {
 }
 ```
 
-When there is low ambient light, the LED will turn ON. ![500px](image/DFR0375.png "wikilink")
+When there is low ambient light, the LED will turn ON. ![500px](image/dfr0375.png "wikilink")
 
 FAQ
 ---
@@ -102,5 +102,5 @@ More
 [Layout](https://github.com/Arduinolibrary/DFRobot_Cookie_IO_expansion_shield/raw/master/Cookie%20IO%20Expansion%20shield%20V2.0%20Layout.pdf)
 [SVG file](https://github.com/Arduinolibrary/DFRobot_Cookie_IO_expansion_shield/raw/master/DFR0375.svg)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1447&sort=p.date_added&order=DESC#.V5G3yfmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1447&sort=p.date_added&order=desc#.v5g3yfmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

@@ -1,5 +1,5 @@
 
-![SIM808 GPS/GPRS/GSM Shield](image/TEL0097_SIM808.jpg "wikilink")
+![SIM808 GPS/GPRS/GSM Shield](image/tel0097_sim808.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Specification
 Board Overview
 --------------
 
-![SIM808 GPS/GPRS/GSM Shield](image/TEL0097_pin_mapping.png "wikilink")
+![SIM808 GPS/GPRS/GSM Shield](image/tel0097_pin_mapping.png "wikilink")
 
 Module interface and precautions:
 
@@ -72,23 +72,23 @@ In this section, we will send AT commands through the serial port to debug SIM80
 
 ### Make a Phone Call
 
-![Make a Phone Call](image/TEL0097_Phone_call.png "wikilink") Send AT in the serial port assistant, if it returns **OK**, it means that serial communication has been established. Follow the Figure, enter AT commands, you should get the same content.
+![Make a Phone Call](image/tel0097_phone_call.png "wikilink") send at in the serial port assistant, if it returns **ok**, it means that serial communication has been established. follow the Figure, enter AT commands, you should get the same content.
 
 ### Answer the phone and Hang up
 
-![Answer the phone and Hang up](image/TEL0097_Answer_Hang_up.png "wikilink")
+![Answer the phone and Hang up](image/tel0097_answer_hang_up.png "wikilink")
 
 ### Send SMS
 
-![Send Message](image/TEL0097_Send_Message.png "wikilink")
+![Send Message](image/tel0097_send_message.png "wikilink")
 
 ### Read SMS
 
-![Read Message](image/TEL0097_Read_Message.png "wikilink")
+![Read Message](image/tel0097_read_message.png "wikilink")
 
 ### TCP Communication
 
-![TCP communication](image/TEL0097_TCP.png "wikilink")
+![TCP communication](image/tel0097_tcp.png "wikilink")
 
 ### GPS Orientation
 
@@ -97,7 +97,7 @@ In this section, we will send AT commands through the serial port to debug SIM80
 ` Send AT + CGSN PWR = 1 command (Open the GPS power)`
 ` Send AT + CGNSTST = 1 command (Receive GPS data from the serial port)`
 
-![GPS_debug](image/TEL0097_GPS_debug.jpg "wikilink")
+![GPS_debug](image/tel0097_gps_debug.jpg "wikilink")
 
 ` If the GPS antenna has been placed outside, you should get the right data soon.`
 ` When you want to pause GPS data output, you can sent `**`AT` `+` `CGNSTST` `=` `0`**` command to pause GPS data output.`
@@ -196,5 +196,5 @@ More
 [SVG file](https://github.com/Arduinolibrary/DFRobot_GPS_GPRS_GSM_shield/raw/master/TEL0097_EN.svg)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

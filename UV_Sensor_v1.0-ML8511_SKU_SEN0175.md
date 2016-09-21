@@ -1,5 +1,5 @@
 
-![ UV Sensor v1.0-ML8511](image/SEN0175_pic.jpg "wikilink")
+![ UV Sensor v1.0-ML8511](image/sen0175_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,10 +25,10 @@ Specification
 
 Connection Diagram
 ------------
- ![ML8511 UV Sensor Diagram](image/SEN0175_Diagram.png "wikilink")
+ ![ML8511 UV Sensor Diagram](image/sen0175_diagram.png "wikilink")
 The ML8511 intensity graph
 ------------
- ![The ML8511 intensity graph](image/UV_intensity.jpg "wikilink")
+ ![The ML8511 intensity graph](image/uv_intensity.jpg "wikilink")
 Mapping the outputVoltage to intensity is straight forward. No UV light starts at 1V with a maximum of 15mW/cm2 at around 2.8V. Arduino has a built-in [map() function](http://arduino.cc/en/reference/map), but map() does not work for floats. Thanks to users on the Arduino forum, we have a simple mapFloat() function:
 
     //The Arduino Map function but for floats
@@ -127,7 +127,7 @@ More
 
 -   [Test with a LCD module on Arduino Uno.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2038&p=9278#p9224)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1195&sort=p.date_added&order=DESC) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1195&sort=p.date_added&order=desc) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 

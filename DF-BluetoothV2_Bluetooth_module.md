@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DF-Bluetooth Module - Version 3](image/TEL0026.jpg "wikilink") This DF-Bluetooth module offers an affordable way to let your microcontroller talk to your Bluetooth devices such as Bluetooth mobile phones, laptop, and Bluetooth adapter. The Bluetooth module provides TTL level UART interface which is supported by almost every microcontroller in the market.
+![DF-Bluetooth Module - Version 3](image/tel0026.jpg "wikilink") this df-bluetooth module offers an affordable way to let your microcontroller talk to your bluetooth devices such as bluetooth mobile phones, laptop, and bluetooth adapter. the Bluetooth module provides TTL level UART interface which is supported by almost every microcontroller in the market.
 
 It is also designed to be compatible with most popular Arduino controller. Simply plug into Arduino IO Expansion Shield, a Bluetooth Arduino is ready to use.
 
@@ -26,7 +26,7 @@ Specification
 15. Default serial setting: 115200/N/8/1
 16. Default Pairing Code: 0000
 
-![center](image/DF-Bluetooth2.png "wikilink")
+![center](image/df-bluetooth2.png "wikilink")
 
 | Pin | Definition     |
 |-----|----------------|
@@ -47,11 +47,11 @@ The DF-Bluetooth module is based on the specification of Bluetooth V2.0, compati
 
 The IVT BlueSoleil is recommended to manager all your Bluetooth devices.
 
-Here is the sample: *Step 1*: Open BlueSoleil software (Figure 1) and right click the yellow ball in the centre screen, click “Search Devices” , an icon named EPBMX-COM will appear after few seconds. The EPBMX-COM is the DF-Bluetooth module. ![Figure 1](image/DF-Bluetooth3.png "wikilink")
+Here is the sample: *Step 1*: Open BlueSoleil software (Figure 1) and right click the yellow ball in the centre screen, click “Search Devices” , an icon named EPBMX-COM will appear after few seconds. The EPBMX-COM is the DF-Bluetooth module. ![Figure 1](image/df-bluetooth3.png "wikilink")
 
-*Step 2*: Right click EPBMX-COM icon, click “Pair”. A window will popup ask for PassKey which is “0000” by default (Figure 2). ![Figure 2](image/DF-Bluetooth4.png "wikilink")
+*Step 2*: Right click EPBMX-COM icon, click “Pair”. A window will popup ask for PassKey which is “0000” by default (Figure 2). ![Figure 2](image/df-bluetooth4.png "wikilink")
 
-*Step 3*: Double click EPBMX-COM to connect to DF-Bluetooth. ![Figure 3](image/DF-Bluetooth5.png "wikilink")
+*Step 3*: Double click EPBMX-COM to connect to DF-Bluetooth. ![Figure 3](image/df-bluetooth5.png "wikilink")
 
 *Step 4*: Upload test code to Arduino.
 

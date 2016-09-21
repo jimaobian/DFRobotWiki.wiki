@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![2WD Mobile Platform for Arduino (SKU:ROB0005)](image/2WD_Mobile_Platform_for_Arduino.jpg "wikilink") This **2WD Mobile Platform for Arduino** is a small, low-cost mobile platform for use with a standard Arduino microcontroller. The robot comes as a kit which includes two drive motors, wheels (and rear caster ball), frame and all mounting hardware.
+![2WD Mobile Platform for Arduino (SKU:ROB0005)](image/2wd_mobile_platform_for_arduino.jpg "wikilink") this **2wd mobile platform for arduino** is a small, low-cost mobile platform for use with a standard arduino microcontroller. the robot comes as a kit which includes two drive motors, wheels (and rear caster ball), frame and all mounting hardware.
 
 The Arduino 2WD four-wheel-drive robot is based on the DFRobot and widely used as self-developed control panel for Arduino platform. The platform 51 can be used not only to control STC controller, AVR controller but also for the world wide promotion for the use of Arduino controller. The Arduino platform has world's large number of users and abundant examples are available of procedures used. The two differential drives, the use of near zero turning radius, high-strength aluminum alloy body materials, plus high-quality high-speed motor and a flexible rubber wheel makes it suitable for indoor flat road surface.
 
@@ -42,6 +42,6 @@ Assembly guide
 --------------
 
 You may download the assembly guide in PDF from [here](http://www.dfrobot.com/image/data/ROB0005/3PA%20InstructionManual%20V1.1.pdf). Alternativley you can see this [picture guide](3PA_Assembly_Guide_(SKU_ROB0005) "wikilink").
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [2WD Mobile Platform for Arduino (SKU:ROB0005)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0005&category_id=0&description=1&model=1&product_id=65)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [2wd mobile platform for arduino (sku:rob0005)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0005&category_id=0&description=1&model=1&product_id=65)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

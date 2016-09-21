@@ -13,9 +13,9 @@ The kit is designed to be compatible with Arduino.
 Connection Diagram
 ------------------
 
-Keypad CD ![600px](image/DF0129_CD.jpg "wikilink")
-Wheel pad CD ![600px](image/DFR0129_CD2.jpg "wikilink")
-Touch pad CD ![600px](image/DFR0129_CD3.jpg "wikilink")
+Keypad CD ![600px](image/df0129_cd.jpg "wikilink")
+Wheel pad CD ![600px](image/dfr0129_cd2.jpg "wikilink")
+Touch pad CD ![600px](image/dfr0129_cd3.jpg "wikilink")
 
     NOTE: The pin number is the same to the PCB board one.
 
@@ -226,5 +226,5 @@ More
 
 -   [How to adjust the capacitance sensing?](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1805)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Capacitive Touch Kit For Arduino (SKU:DFR0129)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0129&product_id=463)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [capacitive touch kit for arduino (sku:dfr0129)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0129&product_id=463)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![RoMeo BLE (SKU:DFR0305)](image/RoMeo_BLE_sample_(SKU-DFR0305).jpg "wikilink")
+![RoMeo BLE (SKU:DFR0305)](image/romeo_ble_sample_(sku-dfr0305).jpg "wikilink")
 
 Introduction
 ------------
@@ -43,7 +43,7 @@ Specifications
 Pin Description
 ---------------
 
-![ Figure 1 Romeo BLE Pin Out](image/Romeo_BLE_Pinout.png "wikilink")
+![ Figure 1 Romeo BLE Pin Out](image/romeo_ble_pinout.png "wikilink")
 
 More detail:
 
@@ -305,7 +305,7 @@ RoMeo BLE used 2 motor drivers so as to save time for robot fans spent on making
 |                                                                                                 |                                           |
 |-------------------------------------------------------------------------------------------------|-------------------------------------------|
 |
- ![ Fig4: PWM Motor Control Pin Allocation](image/RomeoMotorJmp.png "wikilink")  | |           |                           |
+ ![ Fig4: PWM Motor Control Pin Allocation](image/romeomotorjmp.png "wikilink")  | |           |                           |
                                                                                                    |:---------:|:-------------------------:|
                                                                                                    |    Pin    |          Function         |
                                                                                                    | Digital 4 | Motor 1 Direction control |
@@ -413,7 +413,7 @@ The Romeo also supports PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) c
 |                                                                                                             |                                           |
 |-------------------------------------------------------------------------------------------------------------|-------------------------------------------|
 |
- ![Fig5: PLL Motor Control Pin Allocation Configuration](image/Romeov11xxx.png "wikilink")  | |           |                           |
+ ![Fig5: PLL Motor Control Pin Allocation Configuration](image/romeov11xxx.png "wikilink")  | |           |                           |
                                                                                                                |:---------:|:-------------------------:|
                                                                                                                |    Pin    |          Function         |
                                                                                                                | Digital 4 |   Motor 1 Enable control  |
@@ -518,4 +518,4 @@ More
 -   Old Version:[Romeo V2-All in one Controller](http://www.dfrobot.com/wiki/index.php/Romeo_V2-All_in_one_Controller_(R3)_(SKU:DFR0225))
 -   3D module (Share by Jared Peters) [Clink Here](https://www.thingiverse.com/thing:1239087)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1176&search=romeo+ble&description=true) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1176&search=romeo+ble&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

@@ -1,5 +1,5 @@
 
-![LilyPad Arduino Main Board (SKU: DFR0085)](image/LilyPad_Arduino_Main_Board.jpg "wikilink")
+![LilyPad Arduino Main Board (SKU: DFR0085)](image/lilypad_arduino_main_board.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,6 +24,6 @@ Documents
 -   [LilyPad Arduino Documentation](http://www.arduino.cc/en/Main/ArduinoBoardLilyPad)
 -   [LilyPad Eagle Files](http://www.sparkfun.com/datasheets/DevTools/LilyPad/LilyPad-Mainboard-v18.zip) released under [Creative Commons License](http://creativecommons.org/licenses/by-sa/3.0/)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LilyPad Arduino Main Board (SKU: DFR0085)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0085&category_id=0&description=1&model=1&product_id=172)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [lilypad arduino main board (sku: dfr0085)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0085&category_id=0&description=1&model=1&product_id=172)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

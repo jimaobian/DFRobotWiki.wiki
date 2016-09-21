@@ -1,5 +1,5 @@
 
-![Microwave Sensor](image/SEN0192.jpg "wikilink")
+![Microwave Sensor](image/sen0192.jpg "wikilink")
 
 Introduction
 ------------
@@ -43,7 +43,7 @@ Board Overview
 
 |                                                   |
 |---------------------------------------------------|
-| ![right](image/SEN0192-LINE.png "wikilink") |
+| ![right](image/sen0192-line.png "wikilink") |
 
 |
 
@@ -64,19 +64,19 @@ Sensor Module Description
 
 ### Antenna Description
 
-![image:SEN0192-002.png ](image/SEN0192-002.png "wikilink")
+![image:SEN0192-002.png ](image/sen0192-002.png "wikilink")
 ## Signal Processing
  The following diagram demonstrates the working principle of the sensor module. It works by amplifying a tiny signal which is received by the microwave sensor, and then through the comparison circuit it converts the signal into a square signal with a digital output of 0 or 1 which an Arduino or other micro controller can easily handle.
-![image:SEN0192-001.png ](image/SEN0192-001.png "wikilink")
+![image:SEN0192-001.png ](image/sen0192-001.png "wikilink")
 ## Signal Detection Range
  Detection Angle: The angle of detection is 72 degrees with the antenna in a parallel direction (azimuth) The vertical (pitch) direction of the antenna is 36 degrees.
-![image:SEN0192-003.png](image/SEN0192-003.png "wikilink")
+![image:SEN0192-003.png](image/sen0192-003.png "wikilink")
 
 ### Install
 
 Microwaves can penetrate through walls. So sometimes it is inaccuracies when microwaves penetrate to outside walls and detect moving objects in non-target areas. Be sure to choose an installation location to avoid this!
 
-![image:SEN0192-004.png](image/SEN0192-004.png "wikilink")
+![image:SEN0192-004.png](image/sen0192-004.png "wikilink")
 
 ### Indicators and Output Status
 
@@ -121,7 +121,7 @@ Tutorial
 #### Connection Diagram
 
 |}
-![center](image/SEN0192-CON.png "wikilink")
+![center](image/sen0192-con.png "wikilink")
 {|style="background-color:\#F2DEDE;color:\#B84442; padding:10px;" |-style="vertical-align:top;align:center" |![center](image/warning_yellow.png "wikilink") | Align the antenna surface towards the area you need to detect |}
 {|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Note**: The sensor can be adjusted continuously within the range of 2-16m. Turn the potentiometer in the direction of MIN and the detection range decreases. Turn the potentiometer in the opposite direction and the detection range increases. |}
 {|style="width: 95%;background-color:\#FFEFCF;" |
@@ -193,4 +193,4 @@ More
 -   [Arduino Interrupt library](https://github.com/nxcosa/MicroWave/blob/master/MsTimer2.zip?raw=true)
 -   [Schematic](https://github.com/nxcosa/MicroWave/raw/master/SEN0192%20Microwave%20sensor%20schematic.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1403&sort=p.date_added&order=DESC#.V5G5ofmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1403&sort=p.date_added&order=desc#.v5g5ofmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).

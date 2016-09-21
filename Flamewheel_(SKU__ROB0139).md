@@ -48,10 +48,10 @@ Tutorial
 ## Frame Assembly
 Refer to the installation instructions for frame assembly
 1. Route wires through assembly as pictured:
-   ![<File:Wire> Routing1.png](image/Wire_Routing1.png "wikilink")
-   ![<File:Wire> Routing2.png](image/Wire_Routing2.png "wikilink")
+   ![<File:Wire> Routing1.png](image/wire_routing1.png "wikilink")
+   ![<File:Wire> Routing2.png](image/wire_routing2.png "wikilink")
 2. After installing the frame, connect motor and power wires
-   ![<File:Connections.png>](image/Connections.png "wikilink")
+   ![<File:Connections.png>](image/connections.png "wikilink")
    Connect a USB cable and upload the following code to your Flamewheel using Arduino IDE.
    **Please note** you will need to install Romeo BLE Mini [libraries](https://github.com/CainZ/Romeo-BLE-mini/blob/master/ROMEO_M.zip?raw=true) to upload the code successfully:
 
@@ -171,14 +171,14 @@ Refer to the installation instructions for frame assembly
 
 ### GoBLE APP
 
-![<File:QRGoBLE.png>](image/QRGoBLE.png "wikilink")
+![<File:QRGoBLE.png>](image/qrgoble.png "wikilink")
 1. Scan the QR code or manually download and install GoBLE (currently supported by iOS only)
 2. After installing GoBLE, enable Bluetooth on your device and start the GoBLE app
 3. Scan for devices by clicking the magnifying glass at the top
 4. Select your device
    You will now be in control!
 
-![<File:GoBLE> instructions.png](image/GoBLE_instructions.png "wikilink")
+![<File:GoBLE> instructions.png](image/goble_instructions.png "wikilink")
 
 
 FAQ and Troubleshooting

@@ -32,7 +32,7 @@ Sensor Connection
 
 This sensor requires a 4.7K Ohm resistor between the voltage and Signal pin. as seen in the picture below. Optionally you can use a [Plugable Terminal sensor adapter](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=203)to help in making this connection secure.
 
-![center](image/DFR0198Connection_1.png "wikilink")
+![center](image/dfr0198connection_1.png "wikilink")
 
 Sample Code
 -----------
@@ -113,7 +113,7 @@ Additional documentation
 
 [ZIP file](http://www.dfrobot.com/image/data/DFR0198/DFRobot%20DFR0198.zip) With sample codes, datasheet, and required libraries.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Waterproof DS18B20 Digital Temperature Sensor (SKU:DFR0198)](http://www.dfrobot.com/index.php?route=product/product&product_id=689)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [waterproof ds18b20 digital temperature sensor (sku:dfr0198)](http://www.dfrobot.com/index.php?route=product/product&product_id=689)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

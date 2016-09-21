@@ -1,5 +1,5 @@
 
-![Electronic compass with tilt compensation HMC6343 (SKU:SEN0037)](image/SEN0037.jpg "wikilink")
+![Electronic compass with tilt compensation HMC6343 (SKU:SEN0037)](image/sen0037.jpg "wikilink")
 
 Overview
 --------
@@ -19,5 +19,5 @@ Documents
 
 -   [Datasheet](http://www.magneticsensors.com/datasheets/HMC6343.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Electronic compass with tilt compensation HMC6343 (SKU:SEN0037)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0037&category_id=0&description=1&model=1&product_id=286)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [electronic compass with tilt compensation hmc6343 (sku:sen0037)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0037&category_id=0&description=1&model=1&product_id=286)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

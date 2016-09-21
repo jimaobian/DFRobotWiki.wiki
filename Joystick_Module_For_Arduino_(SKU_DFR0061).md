@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Joystick Module For Arduino (SKU:DFR0061)](image/Joystick_Module_For_Arduino.jpg "wikilink")
+![Joystick Module For Arduino (SKU:DFR0061)](image/joystick_module_for_arduino.jpg "wikilink")
 
 Lots of robot projects need joystick. This module provides a affordable solution to that. Simply connect to two analog inputs, the robot is at your commands with X,Y control. It also has a switch that is connected to a digital pin. This joystick module can be easily connect to Arduino by [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink") with supplied cables.
 
@@ -63,5 +63,5 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Joystick Module For Arduino(SKU:DFR0061)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0061&product_id=349)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [joystick module for arduino(sku:dfr0061)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0061&product_id=349)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink")

@@ -1,5 +1,5 @@
 
-![](image/Christmas_rover.jpg "wikilink")
+![](image/christmas_rover.jpg "wikilink")
 
 Rules
 -----

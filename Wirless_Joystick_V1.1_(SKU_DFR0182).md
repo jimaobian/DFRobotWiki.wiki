@@ -1,5 +1,5 @@
 
-![Wireless Joystick V1.1](image/ArduJoy.jpg "wikilink")
+![Wireless Joystick V1.1](image/ardujoy.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Program the gamepad by using the [FTDI Basic Breakout 3.3/5V](http://www.dfrobot
 PCB View
 --------
 
-![Inside view of Joystick](image/DFR0182-Joystick.png "wikilink")
+![Inside view of Joystick](image/dfr0182-joystick.png "wikilink")
 
 NOTE: To program the controller please select "arduino Duemilanove w/ATMega 328"
 
@@ -113,5 +113,5 @@ void printData(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [<http://www.dfrobot.com/index.php?route=product/product&product_id=651> Wirless Joystick V1.1 (SKU:DFR0182)](/http://www.dfrobot.com/index.php?route=product/product&product_id=651_Wirless_Joystick_V1.1_(SKU:DFR0182) "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [<http://www.dfrobot.com/index.php?route=product/product&product_id=651> wirless joystick v1.1 (sku:dfr0182)](/http://www.dfrobot.com/index.php?route=product/product&product_id=651_wirless_joystick_v1.1_(SKU:DFR0182) "wikilink")
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

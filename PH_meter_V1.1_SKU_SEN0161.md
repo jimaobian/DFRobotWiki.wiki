@@ -1,5 +1,5 @@
 
-![Analog pH Meter Kit](image/DSC0018.JPG "wikilink")
+![Analog pH Meter Kit](image/dsc0018.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,18 +30,18 @@ Specification
 pH Electrode Size
 -----------------
 
-![600px](image/Phsize.jpg "wikilink")
+![600px](image/phsize.jpg "wikilink")
 pH Electrode Characteristics
 ------------
  The output of pH electrode is Millivolts,and the pH value of the relationship is shown as follows (25 ℃):
-![left](image/Ph-mv.jpg "wikilink")
+![left](image/ph-mv.jpg "wikilink")
 Use the pH Meter
 ------------
 
 
 ### Connecting Diagram
 
-![700px](image/PH_connection.png "wikilink")
+![700px](image/ph_connection.png "wikilink")
 
 ### Step to Use the pH Meter
 
@@ -164,7 +164,7 @@ Documents
 \[pH Electrode Manual\]
 \[Sample Code\]
 \[Zips For All Above\]
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [pH meter(SKU:SEN0161)](http://www.dfrobot.com/index.php?route=product/product&filter_name=pH&product_id=1025#.UliSrGOS201)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ph meter(sku:sen0161)](http://www.dfrobot.com/index.php?route=product/product&filter_name=ph&product_id=1025#.uliSrGOS201)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: SEN_Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")
 
 Link

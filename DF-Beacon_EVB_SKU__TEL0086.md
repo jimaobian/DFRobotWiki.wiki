@@ -1,5 +1,5 @@
 
-![DF-Beacon EVB](image/TEL0086_DF-Beacon_EVB.jpg "wikilink")
+![DF-Beacon EVB](image/tel0086_df-beacon_evb.jpg "wikilink")
 
 Introduction
 ------------
@@ -31,7 +31,7 @@ Specification
 Pinout
 ------
 
-![DF-Beacon EVB Pinout](image/DF-Beacon_EVB.jpg "wikilink")
+![DF-Beacon EVB Pinout](image/df-beacon_evb.jpg "wikilink")
 
 Update BLE Firmware
 -------------------
@@ -53,7 +53,7 @@ For the reason of unified management, we will put all BLE AT command on the BLUN
 
 [BLE AT Command Configuration](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Configure_the_BLE_through_AT_command)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DF-Beacon EVB SKU: TEL0086](http://www.dfrobot.com/index.php?route=product/product&product_id=1222&search=tel0086&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [df-beacon evb sku: tel0086](http://www.dfrobot.com/index.php?route=product/product&product_id=1222&search=tel0086&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

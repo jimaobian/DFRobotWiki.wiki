@@ -2,7 +2,7 @@
 Introducation
 -------------
 
-![9g micro servo (1.6kg) (SKU:SER0006)](image/9g_micro_servo.jpg "wikilink") This is the most mini servo. Only weights 9 gram and gives you a 1.6kg.cm torque. Pretty strong regarding its size. Suitable for Beam type robot.
+![9g micro servo (1.6kg) (SKU:SER0006)](image/9g_micro_servo.jpg "wikilink") this is the most mini servo. only weights 9 gram and gives you a 1.6kg.cm torque. pretty strong regarding its size. suitable for Beam type robot.
 
 Specifications
 --------------
@@ -17,6 +17,6 @@ Specifications
 -   Size: 22mmx12.5mmx29.5mm
 -   Weight: 9 grams
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [9g micro servo (1.6kg) (SKU:SER0006)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0006&category_id=0&description=1&model=1&product_id=255)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [9g micro servo (1.6kg) (sku:ser0006)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0006&category_id=0&description=1&model=1&product_id=255)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

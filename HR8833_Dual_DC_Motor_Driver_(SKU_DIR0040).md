@@ -1,5 +1,5 @@
 
-![HR8833 Dual DC Motor Driver](image/DRI0040_Motor_Driver.jpg "wikilink")
+![HR8833 Dual DC Motor Driver](image/dri0040_motor_driver.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Pin Out
 
 |                                                            |                                                                 |
 |------------------------------------------------------------|-----------------------------------------------------------------|
-| ![center](image/200px-DRI0040_HR8833.png "wikilink") | |           |          |                                      |
+| ![center](image/200px-dri0040_hr8833.png "wikilink") | |           |          |                                      |
                                                               |-----------|----------|--------------------------------------|
                                                               | **Grade** | **name** | **Functional Description**           |
                                                               | 1         | VCC      | Power 3.3V-5V or IO port output high |
@@ -53,7 +53,7 @@ Tutorial
     -   Arduino IDE version 1.6.8 [click to download Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
 ## Wiring diagram
- ![Arduino Connection](image/800px-DRI0040_Arduino_Connection.png "wikilink")
+ ![Arduino Connection](image/800px-dri0040_arduino_connection.png "wikilink")
 {|border="1" cellspacing="0" align="center" cellpadding="5" width="500px" |- !style="background:\#7dc2f5"|channel logic input !style="background:\#7dc2f5"|digital port |- |align="center"|IA1 |align="center"|10 |- |align="center"|IA2 |align="center"|12 |- |align="center"|IB1 |align="center"|11 |- |align="center"|IB2 |align="center"|13 |}
 
 ### Sample code
@@ -131,7 +131,7 @@ More
 \[HR8833 Datasheet\]
 \[SVG file\]
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
 [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

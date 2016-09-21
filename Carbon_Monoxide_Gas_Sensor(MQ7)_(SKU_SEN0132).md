@@ -21,12 +21,12 @@ Pin Definition
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/Analoginputsensor.jpg "wikilink")
+![Analog Sensor Pin Definition](image/analoginputsensor.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Connect_DFR0049.png "wikilink")
+![Analog sensor connection diagram](image/connect_dfr0049.png "wikilink")
 
 Sample Code
 -----------
@@ -47,6 +47,6 @@ delay(100);
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Carbon Monoxide Gas Sensor(MQ7) (SKU:DFR0132)](https://www.dfrobot.com/index.php?route=product/product&product_id=686&search=SEN0132&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [carbon monoxide gas sensor(mq7) (sku:dfr0132)](https://www.dfrobot.com/index.php?route=product/product&product_id=686&search=SEN0132&description=true)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

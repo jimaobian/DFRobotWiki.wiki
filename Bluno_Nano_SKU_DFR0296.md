@@ -1,5 +1,5 @@
 
-![ Bluno Nano_DFR0296](image/BLUNO_Nano_side.JPG "wikilink")
+![ Bluno Nano_DFR0296](image/bluno_nano_side.jpg "wikilink")
 
 Introduction
 ------------
@@ -42,7 +42,7 @@ Specification
 PinOut
 ------
 
-![BLUNO Nano pinout](image/Bluno-nano.png "wikilink")
+![BLUNO Nano pinout](image/bluno-nano.png "wikilink")
 
 Basic Demo with Bluno nano
 --------------------------
@@ -103,7 +103,7 @@ More
 
 -   [BLE-link Documents shared with Bluno](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Documents)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=bluno&product_id=1122#.U7t0_flyDFI) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=bluno&product_id=1122#.u7t0_flydfi) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
 

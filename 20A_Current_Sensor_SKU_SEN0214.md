@@ -30,7 +30,7 @@ Board Overview
 
 |                                          |             |
 | ---------------------------------------- | ----------- |
-| ![400px](image/SEN0214-LINE.png "wikilink") |             |
+| ![400px](image/sen0214-line.png "wikilink") |             |
 | ---------                                | ----------- |
 | **Num**                                  | **Label**   |
 | 1                                        | -           |
@@ -57,7 +57,7 @@ This tutorial will teach you to use the 20A current sensor.
 
 ### Connection Diagram
 
-![800px](image/SEN0214-CONNET.png "wikilink")
+![800px](image/sen0214-connet.png "wikilink")
 
 ### Sample Code
 
@@ -197,5 +197,5 @@ More
     -   [Code](https://github.com/nxcosa/20A-CURRENT-SENSOR/blob/master/_20AcurrentSensor.ino)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

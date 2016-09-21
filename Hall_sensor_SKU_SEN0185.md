@@ -1,5 +1,5 @@
 
-![Digital Hall sensor SKU: SEN0185](image/Hall_sensor.jpg "wikilink")
+![Digital Hall sensor SKU: SEN0185](image/hall_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,12 +24,12 @@ Pinout
 2.  VCC
 3.  Signal
 
-![](image/SN0185_module.jpg "wikilink")
+![](image/sn0185_module.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital Hall sensor Diagram](image/SEN0185_connect.jpg "wikilink")
+![Digital Hall sensor Diagram](image/sen0185_connect.jpg "wikilink")
 
 Sample Code
 ------------
@@ -55,7 +55,7 @@ void loop(){
 
 More
 ------------
- ![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital magnetic sensor SKU: DFR0033](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0033&product_id=233#.UiBMaRunpfQ)
+ ![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital magnetic sensor sku: dfr0033](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0033&product_id=233#.uibMaRunpfQ)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

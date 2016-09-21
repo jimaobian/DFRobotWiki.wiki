@@ -1,5 +1,5 @@
 
-![](image/Light_disc_version_1.JPG "wikilink")
+![](image/light_disc_version_1.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Specification
 Connection Diagram
 ------------------
 
-![DFR0106 Connection Diagram](image/Connect_DFR0106.png "wikilink")
+![DFR0106 Connection Diagram](image/connect_dfr0106.png "wikilink")
 
 This Disk requires PWM pins, you may use any Pins capable of PWM output.
 
@@ -60,6 +60,6 @@ Sample code
     }
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Light` `Disc` `(SKU:DFR0106)`](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0106&product_id=350)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`light` `disc` `(sku:dfr0106)`](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0106&product_id=350)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

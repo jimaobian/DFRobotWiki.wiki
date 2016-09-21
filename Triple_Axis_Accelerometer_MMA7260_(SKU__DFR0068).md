@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Triple Axis Accelerometer MMA7260 (SKU: DFR0068)](image/Triple_Axis_Accelerometer_MMA7260.jpg "wikilink")
+![Triple Axis Accelerometer MMA7260 (SKU: DFR0068)](image/triple_axis_accelerometer_mma7260.jpg "wikilink")
 
 The MMA7260Q from Freescale is a very nice sensor with easy analog interface. The MMA7260QT is a 3.3V part and outputs an analog voltage for each of the three outputs. This voltage is in ratio to the measured acceleration and to the supply voltage (ratiometric). It has selectable sensitivity by dip switch. You will need some extra hardware to convert this analog signal to a usable digital one. The Arduino is really good option for it. This break board is especially designed for Arduino which has 3 JST connector that can be easily plug into our IO/Sensor expansion board.
 
@@ -23,7 +23,7 @@ Specification
 Wiring Diagram
 --------------
 
-![MMA7260 Connection Diagram](image/DFR0068_CD.jpg "wikilink")
+![MMA7260 Connection Diagram](image/dfr0068_cd.jpg "wikilink")
 
 The diagram consist of the following items:
 
@@ -67,6 +67,6 @@ Reference
 -   [Tom Igoe's online tutorial using the MMA7260Q](http://itp.nyu.edu/physcomp/sensors/Reports/MMA7260Q)
 
 And we have collected some useful 3-axis data processing methods: [How to Use a Three-Axis Accelerometer for Tilt Sensing.](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Introduction)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Triple Axis Accelerometer MMA7260 (SKU: DFR0068)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0068&product_id=132)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [triple axis accelerometer mma7260 (sku: dfr0068)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0068&product_id=132)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

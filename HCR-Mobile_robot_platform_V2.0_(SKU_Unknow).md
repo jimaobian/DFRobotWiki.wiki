@@ -2,7 +2,7 @@
 Introduction
 ============
 
-![HCR-Mobile robot platform](image/Home_Care_Robot.JPG "wikilink") The **HCR Mobile Robot Kit** is a two wheel drive mobile robot platform which has three levels included (if you want, you can use only the parts you need, or make a two level robot). The kit includes two motors, 2 wheels (and one rotating third wheel) and all associated plates and hardware. The supports include spaces for servos and sensors and the base has holes specifically for mini-its motherboards. This is a second release of the HCR. In this update, new motors and new wheels have been updated. The composition of the sensors is changed. Now, there are 6 URM sensors in 6 different directions. And about the new motor, this is DFRobot customized high quality DC motor. The best part of this motor is that it is a quiet and high torque output motor with optical encoder building. The optical encoder gives 663 pulse per rotation which is able to sensor 0.54 degree rotation from the shaft. The resolution can meet a general PID speed control requirements. A new level for users to do more interesting things. Like a Kinect for XBOX 360.
+![HCR-Mobile robot platform](image/home_care_robot.jpg "wikilink") the **hcr mobile robot kit** is a two wheel drive mobile robot platform which has three levels included (if you want, you can use only the parts you need, or make a two level robot). the kit includes two motors, 2 wheels (and one rotating third wheel) and all associated plates and hardware. the supports include spaces for servos and sensors and the base has holes specifically for mini-its motherboards. this is a second release of the hcr. in this update, new motors and new wheels have been updated. the composition of the sensors is changed. now, there are 6 urm sensors in 6 different directions. and about the new motor, this is dfrobot customized high quality dc motor. the best part of this motor is that it is a quiet and high torque output motor with optical encoder building. the optical encoder gives 663 pulse per rotation which is able to sensor 0.54 degree rotation from the shaft. the resolution can meet a general pid speed control requirements. a new level for users to do more interesting things. like a Kinect for XBOX 360.
 
 Specifications
 --------------
@@ -31,17 +31,17 @@ Part List
 Hardware Architecture
 =====================
 
-![Picture1 the hardware architecture](image/Hardware.jpg "wikilink")
+![Picture1 the hardware architecture](image/hardware.jpg "wikilink")
 
 Connection
 ==========
 
-![Picture2 Connection Diagram](image/Connection.jpg "wikilink")
+![Picture2 Connection Diagram](image/connection.jpg "wikilink")
 
 GMR Board
 =========
 
-![Picture3 The GMR board](image/GMR_Board.jpg "wikilink")
+![Picture3 The GMR board](image/gmr_board.jpg "wikilink")
 
 Attention: The yellow wires are jump wires.
 
@@ -50,7 +50,7 @@ And for this GMR board 3 microcontrollers should be used. Two Arduino Nano and o
 Switch System
 =============
 
-![Picture4 Switch system of the HCR](image/Switch_System.jpg "wikilink")
+![Picture4 Switch system of the HCR](image/switch_system.jpg "wikilink")
 
 Testing
 =======
@@ -308,7 +308,7 @@ DC Motor Driver 2×15A – Lite/ Sabertooth dual 12A motor driver
 
 ### Sabertooth dual 12A motor driver
 
-![Sabertooth](image/Sabertooth.jpg "wikilink")
+![Sabertooth](image/sabertooth.jpg "wikilink")
 
 -   **Specifications**
 -   Up to 18V in: 12A continuous, 15A peak per channel.
@@ -325,7 +325,7 @@ DC Motor Driver 2×15A – Lite/ Sabertooth dual 12A motor driver
 
 ### DC Motor Driver 2×15A – Lite
 
-![DC Motor Driver 2X15A-Lite](image/Dcmotor.jpg "wikilink")
+![DC Motor Driver 2X15A-Lite](image/dcmotor.jpg "wikilink")
 
 -   **Specifications**
 -   Input Voltage:4.8-35V
@@ -371,7 +371,7 @@ Can be connect on the Master then giving a method to control the HCR by wireless
 IR sensor: Sharp GP2D12
 -----------------------
 
-![IR Sensor](image/IR.jpg "wikilink")
+![IR Sensor](image/ir.jpg "wikilink")
 
 -   **Specifications**
 -   operating voltage: 4.5 V to 5.5 V

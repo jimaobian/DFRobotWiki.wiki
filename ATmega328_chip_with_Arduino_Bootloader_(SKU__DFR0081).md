@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![ATmega328 chip with Arduino Bootloader (SKU: DFR0081)](image/ATmega328_chip_with_Arduino_Bootloader.jpg "wikilink")
+![ATmega328 chip with Arduino Bootloader (SKU: DFR0081)](image/atmega328_chip_with_arduino_bootloader.jpg "wikilink")
 
 The name says it all on this one. An ATmega328 in DIP package, pre-loaded with the Arduino (16MHz) Bootloader. This will allow you to use Arduino code in your custom embedded project without having to use an actual Arduino board.
 
@@ -19,5 +19,5 @@ Documents
 -   [Programming Reference](http://www.arduino.cc/en/Reference/HomePage)
 -   [Atmel Datasheets](http://www.atmel.com/products/default.asp?source=redirect)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [ATmega328 chip with Arduino Bootloader (SKU: DFR0081)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0081&category_id=0&description=1&model=1&product_id=170)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [atmega328 chip with arduino bootloader (sku: dfr0081)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0081&category_id=0&description=1&model=1&product_id=170)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Components](/category:_Components "wikilink")

@@ -13,13 +13,13 @@ Precautions:
 
 1. Instruction Manual says nothing about how to deal with motor wire. The next pictrue tells it.
 
-![center](image/3PA_1.png "wikilink")
+![center](image/3pa_1.png "wikilink")
 
 2. Finished the robot chassis.Then following the connection diagram to wire the hardware.
 
-![Motor Connection](image/ROB0118_Motor.png "wikilink")
+![Motor Connection](image/rob0118_motor.png "wikilink")
 
-![Physical map](image/3PA_2.png "wikilink")
+![Physical map](image/3pa_2.png "wikilink")
 
 ### STEP 2: Debug Motor
 

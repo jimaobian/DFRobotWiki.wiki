@@ -1,5 +1,5 @@
 
-![DFRobot Speaker](image/FIT0449.jpg "wikilink")
+![DFRobot Speaker](image/fit0449.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,12 +24,12 @@ Pin Definitions
 2.  Power supply (VCC)
 3.  Input signal (Signal)
 
-![300px](image/FIT0449_引脚图.png "wikilink")
+![300px](image/fit0449_引脚图.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Speaker speaker with amplifier module connection diagram](image/FIT0449_连接图.png "wikilink")
+![Speaker speaker with amplifier module connection diagram](image/fit0449_连接图.png "wikilink")
 
     Note: The speaker signal input can be connected to any digital pin
 
@@ -191,5 +191,5 @@ More
 -   [Dimension](https://github.com/Arduinolibrary/DFRobot_Speaker_Module/raw/master/Dimension.pdf)
 -   [SVG files](https://github.com/Arduinolibrary/DFRobot_Speaker_Module/raw/master/SVG%20file.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1401&search=speaker&description=true#.V06DwHqEC-W) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1401&search=speaker&description=true#.v06dwhqec-w) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

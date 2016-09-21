@@ -29,7 +29,7 @@ Board Overview
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Simple module like analog/digital sensor needs no table for explanation. |}
 
 
-![500px](image/Name_DFRxxxx_sample1.png "wikilink")
+![500px](image/name_dfrxxxx_sample1.png "wikilink")
 
 :{| style="width:500px; height:300px; " |-style="background-color:\#D8F6FF;"
 
@@ -94,5 +94,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

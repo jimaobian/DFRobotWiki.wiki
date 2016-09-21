@@ -1,5 +1,5 @@
 
-![](image/Tel0083.JPG "wikilink")
+![](image/tel0083.jpg "wikilink")
 
 Introduction
 ------------
@@ -80,7 +80,7 @@ You can then query the object to get various tidbits of data. To test whether th
 GPS with LCD Sample Code
 ------------------------
 
-![](image/GPS+LCD.JPG "wikilink")
+![](image/gps+lcd.jpg "wikilink")
 
 GPS receiver Arduino
 VCC —————— VCC
@@ -184,6 +184,6 @@ Documents
 [U-Center Download](http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html)
 [U-Center User Guide](http://www.u-blox.com/images/downloads/Product_Docs/u-center_UserGuide_(UBX-13005250).pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [GPS Receiver for Arduino (Model A)](http://www.dfrobot.com/index.php?route=product/product&filter_name=GPS&product_id=1103#.UzU27flyDFI)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [gps receiver for arduino (model a)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gps&product_id=1103#.uzu27flyDFI)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink")

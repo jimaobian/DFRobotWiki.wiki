@@ -1,5 +1,5 @@
 
-![4WD MiniQ Cherokey (SKU:ROB0111)](image/ROB0111.jpg "wikilink")
+![4WD MiniQ Cherokey (SKU:ROB0111)](image/rob0111.jpg "wikilink")
 
 Introduction
 ------------
@@ -45,7 +45,7 @@ Specification
 Layout Introduction
 -------------------
 
-![4WD MiniQ Complete Kit (SKU:ROB0050)](image/4WD-EN.png "wikilink") Function about every component：
+![4WD MiniQ Complete Kit (SKU:ROB0050)](image/4wd-en.png "wikilink") Function about every component：
 
 -   Infrared transmitter：transmit the infrared signal, the signal can be used for detecting obstacles
 -   Infrared receiver：receive infrared signal, the signal can be used for obstacle avoidance
@@ -108,6 +108,6 @@ D16(MOSI)— Buzzer
 [miniQ Sample Code](http://www.dfrobot.com/image/data/ROB0050)
 [Tutorial](http://www.dfrobot.com/image/data/ROB0050)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1189&search=4wd&description=true) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1189&search=4wd&description=true) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![](image/DFR0089.jpg "wikilink") This shiftout LED Kit includes a very simple and small LED display module. It makes it possible for you to directly connect many 7-segment led modules in a chain. So you could diy a simple timer or a clock display , and many other devices that require the use of 7 segment LEDs.
+![](image/dfr0089.jpg "wikilink") this shiftout led kit includes a very simple and small led display module. it makes it possible for you to directly connect many 7-segment led modules in a chain. so you could diy a simple timer or a clock display , and many other devices that require the use of 7 segment LEDs.
 
 Specification
 -------------
@@ -65,6 +65,6 @@ void loop() {
 ```
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Shift` `out` `LED` `kit` `(SKU:DFR0089)`](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=568)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`shift` `out` `led` `kit` `(sku:dfr0089)`](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=568)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Components](/category:_Components "wikilink") [category: source](/category:_source "wikilink")

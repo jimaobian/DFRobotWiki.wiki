@@ -1,5 +1,5 @@
 
-![Editing Mini Touch kit](image/IMGP5175.jpg "wikilink")
+![Editing Mini Touch kit](image/imgp5175.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ Assembly instructions
 
 |                                                                   |                                                                           |
 |-------------------------------------------------------------------|---------------------------------------------------------------------------|
-| ![Close up of PCB](image/IMGP5181.JPG "wikilink") | ![Close up of Sensor pad](image/IMGP5184.JPG "wikilink") |
+| ![Close up of PCB](image/imgp5181.jpg "wikilink") | ![close up of sensor pad](image/imgp5184.jpg "wikilink") |
 
 ------------------------------------------------------------------------
 
@@ -68,5 +68,5 @@ Video of sensor in use
 
 <videoflash>HIFz47Wvbr4</videoflash>
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Mini Touch kit (SKU:SEN0104)](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=594)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [mini touch kit (sku:sen0104)](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=594)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink")

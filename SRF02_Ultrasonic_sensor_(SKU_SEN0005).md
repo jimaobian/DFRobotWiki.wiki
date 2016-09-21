@@ -1,5 +1,5 @@
 
-![SRF02 Ultrasonic range finder (SKU:SEN0005)](image/SRF02_Ultrasonic_sensor_2.png "wikilink")
+![SRF02 Ultrasonic range finder (SKU:SEN0005)](image/srf02_ultrasonic_sensor_2.png "wikilink")
 
 Introduction
 ------------
@@ -98,7 +98,7 @@ Sample Code(IIC Mode)
 Connection Diagram(UART Mode)
 -----------------------------
 
-![600px](image/Bitmap.png "wikilink")
+![600px](image/bitmap.png "wikilink")
 
 Sample Code(UART Mode)
 ----------------------
@@ -157,6 +157,6 @@ Related Documents
 
 [SRF02 Ultrasonic sensor user manual](http://robot-electronics.co.uk/htm/srf02tech.htm)
 \[<http://www.robot-electronics.co.uk/htm/arduino_examples.htm#SRF02>, SRF08, SRF10, SRF235 sample usage\]
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SRF02 Ultrasonic sensor (SKU:SEN0005)](http://www.dfrobot.com/index.php?route=product/product&keyword=SRF02&category_id=0&product_id=325)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [srf02 ultrasonic sensor (sku:sen0005)](http://www.dfrobot.com/index.php?route=product/product&keyword=SRF02&category_id=0&product_id=325)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

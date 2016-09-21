@@ -1,5 +1,5 @@
 
-![SEN0206 IR Thermometer Sensor](image/IR_Thermometer_Sensor_SEN0206.jpg "wikilink")
+![SEN0206 IR Thermometer Sensor](image/ir_thermometer_sensor_sen0206.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Pin Outs
 
 |                                                                                                           |                                              |
 |-----------------------------------------------------------------------------------------------------------|----------------------------------------------|
-| ![IR Thermometer Sensor-MLX90614](image/IR_Thermometer_Sensor-MLX90614.jpg "wikilink") | |           |          |                   |
+| ![IR Thermometer Sensor-MLX90614](image/ir_thermometer_sensor-mlx90614.jpg "wikilink") | |           |          |                   |
                                                                                                              |-----------|----------|-------------------|
                                                                                                              | **Label** | **Name** | **Function**      |
                                                                                                              | 1         | VCC      | Positive Terminal |
@@ -43,7 +43,7 @@ Tutorial
 
 ### Connection Diagram
 
-![IR Thermometer Sensor-MLX90614 Wire Diagram](image/IR_Thermometer_Sensor-MLX90614_Wire_Diagram.jpg "wikilink")
+![IR Thermometer Sensor-MLX90614 Wire Diagram](image/ir_thermometer_sensor-mlx90614_wire_diagram.jpg "wikilink")
 
 ### Sample Code
 
@@ -88,11 +88,11 @@ void loop() {
 
 Before using the infrared temperature measurement module it is important to understand the concept of "field of view" (FOV). FOV is determined when a thermopile receives 50% of the radiation signal, and also related to the main axis of the sensor. As shown in the figure below, the size of the FOV is indicated on the horizontal axis. This measured temperature is actually the weighted average temperature of the object in the FOV and the measurement accuracy can only be ensured when the testing object totally covers the FOV of the infrared sensor. This means that the distance between the measurement terminal point and the bus bar must be ensured to meet the demands to guarantee the temperature measurement accuracy.
 
-In greater detail, this module has a FOV of 35° so tan35° = the radius of the testing object ÷ the distance between the infrared sensor and testing object. e.g.: the radius of the testing object is 5cm, so the measuring distance is 7cm (that means the measurement result is most accurate within this scope). The FOV graph of this sensor is below: ![The points of measurement all need to be in the field](image/BBC_FOV.png "wikilink")
+In greater detail, this module has a FOV of 35° so tan35° = the radius of the testing object ÷ the distance between the infrared sensor and testing object. e.g.: the radius of the testing object is 5cm, so the measuring distance is 7cm (that means the measurement result is most accurate within this scope). The FOV graph of this sensor is below: ![The points of measurement all need to be in the field](image/bbc_fov.png "wikilink")
 
 ### Result
 
-IR Thermometer Sensor-MLX90614 Test Result ![IR Thermometer Sensor-MLX90614 Test Result](image/IR_Thermometer_Sensor-MLX90614_Test_Result.jpg "wikilink")
+IR Thermometer Sensor-MLX90614 Test Result ![IR Thermometer Sensor-MLX90614 Test Result](image/ir_thermometer_sensor-mlx90614_test_result.jpg "wikilink")
 
 FAQ
 ---
@@ -110,4 +110,4 @@ Resources
 [SCG files](https://github.com/DFRobot/IR-Thermometer-Sensor-MLX90614/raw/master/SEN0206-SVG.svg)
 [IR Thermometer Sensor MLX90614 Github Repository](https://github.com/DFRobot/IR-Thermometer-Sensor-MLX90614)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1495&sort=p.date_added&order=DESC#.V5Gw3_mqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1495&sort=p.date_added&order=desc#.v5gw3_mqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

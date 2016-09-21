@@ -1,5 +1,5 @@
 
-![Wireless Power (SKU:DFR0362)](image/EN_DSC5306.JPG "wikilink")
+![Wireless Power (SKU:DFR0362)](image/en_dsc5306.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,7 +18,7 @@ Specification
 Connection Diagram
 ------------------
 
-![ Digital Wireless_Power_1A](image/Wireless_Power_1A.png "wikilink")
+![ Digital Wireless_Power_1A](image/wireless_power_1a.png "wikilink")
 
 Simple Code
 -----------
@@ -67,5 +67,5 @@ More
 ------------
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [Wireless Charging Module 5V/1A](http://www.dfrobot.com/index.php?route=product/product&product_id=1284&search=DFR0362&description=true#.VqC6ZRWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [wireless charging module 5v/1a](http://www.dfrobot.com/index.php?route=product/product&product_id=1284&search=dfr0362&description=true#.vqc6zrwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

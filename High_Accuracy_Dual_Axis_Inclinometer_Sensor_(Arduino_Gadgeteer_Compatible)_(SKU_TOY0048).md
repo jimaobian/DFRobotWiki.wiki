@@ -1,5 +1,5 @@
 
-![ Dual Axis Inclinometer Sensor](image/TOY0048pic.jpg "wikilink")
+![ Dual Axis Inclinometer Sensor](image/toy0048pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ User Guide
 
 ### Arduino Connection Diagram
 
-![ Arduino connection Diagram](image/TOY0048connection.png "wikilink")
+![ Arduino connection Diagram](image/toy0048connection.png "wikilink")
 
 ### Pin Number
 
@@ -87,7 +87,7 @@ Related Documents
 
 [sca100t D02 datasheet](http://www.dfrobot.com.cn/images/upload/File/201312301627301858vh.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [High Accuracy Dual Axis Inclinometer Sensor (SKU:TOY0048)](http://www.dfrobot.com/index.php?route=product/product&filter_name=toy0048&product_id=1079#.Uv2NPPlyDFI)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [high accuracy dual axis inclinometer sensor (sku:toy0048)](http://www.dfrobot.com/index.php?route=product/product&filter_name=toy0048&product_id=1079#.uv2NPPlyDFI)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

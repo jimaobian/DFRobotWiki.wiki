@@ -1,5 +1,5 @@
 
-![Digital White LED Light Module (SKU: DFR0021)](image/Digital_White_LED_Light_Module_DFR0021.jpg "wikilink")
+![Digital White LED Light Module (SKU: DFR0021)](image/digital_white_led_light_module_dfr0021.jpg "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ LED light module pin definition :
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Connect_DFR0021.png "wikilink")
+![Digital module connection diagram](image/connect_dfr0021.png "wikilink")
 
 Sample Code
 -----------
@@ -57,6 +57,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital White LED Light Module (SKU: DFR0021)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0021&category_id=0&description=1&model=1&product_id=133)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital white led light module (sku: dfr0021)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0021&category_id=0&description=1&model=1&product_id=133)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Components](/category:_Components "wikilink") [category: source](/category:_source "wikilink")

@@ -1,5 +1,5 @@
 
-![](image/DRI0018_new.jpg "wikilink")
+![](image/dri0018_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Tutorial
 
 ### Diagram
 
-![DC Motor Driver 2x15A diagram](image/Diagram_DRI0018_new.png "wikilink")
+![DC Motor Driver 2x15A diagram](image/diagram_dri0018_new.png "wikilink")
 
 LA_IS,LB_IS,RA_IS & RB_IS is for current sense and diagnosis.
 
@@ -255,8 +255,8 @@ More
 -   [Schematic](http://www.dfrobot.com/image/data/DRI0018/DC%20Motor%20Driver%202x15A_lite%20SCH.pdf)
 -   [BTS7960 datasheet](http://www.dfrobot.com/image/data/DRI0018/BTS7960.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=796#.UFgCx43ib3E)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=796#.ufgCx43ib3E)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Module](/category:_Module "wikilink")
 

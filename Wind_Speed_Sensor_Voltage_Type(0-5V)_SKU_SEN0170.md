@@ -1,5 +1,5 @@
 
-![right](image/SEN0170_windspeedmeter_800x800.jpg "wikilink")
+![right](image/sen0170_windspeedmeter_800x800.jpg "wikilink")
 
 Introduction
 ------------
@@ -46,11 +46,11 @@ Feature
 Connection Diagram
 ------------------
 
-![ Wind Speed sensor Diagram](image/SEN0170_Diagram.png "wikilink")
+![ Wind Speed sensor Diagram](image/sen0170_diagram.png "wikilink")
 
 Please make the external power (DC 9-24V) and the wiring to Arudino in same ground, i.e. connect GND to arduino as well as to external power's GND. In the diagram, it was not indicated out.
 
-![ Wind Speed sensor Diagram](image/SEN0170_interface.png "wikilink")
+![ Wind Speed sensor Diagram](image/sen0170_interface.png "wikilink")
 
 ` Red ------ +9-24V`
 ` Black ---- GND`
@@ -92,7 +92,7 @@ Yellow Cable<---->A0
 Dimension Diagram
 -----------------
 
-![](image/SEN0170_dimension1.png "wikilink") ![](image/SEN0170_dimension2.png "wikilink")
+![](image/sen0170_dimension1.png "wikilink") ![](image/sen0170_dimension2.png "wikilink")
 
 Relationship between Speed and Output value
 -------------------------------------------
@@ -133,6 +133,6 @@ Relationship between Speed and Output value
 
 **Formula: V=6\*U**
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Wind Speed Sensor](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0170&product_id=1114)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wind speed sensor](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0170&product_id=1114)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

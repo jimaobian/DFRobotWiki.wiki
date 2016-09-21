@@ -1,5 +1,5 @@
 
-![Bluno Beetle (SKU:DFR0339)](image/DFR0339_front.jpg "wikilink")
+![Bluno Beetle (SKU:DFR0339)](image/dfr0339_front.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Pinout Diagram
 
 |                                                                 |                                                                      |
 |:---------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| ![Bluno Beetle](image/DFR0339.png "wikilink") | ![Bluno Beetle](image/DFR0339_back.png "wikilink") |
+| ![Bluno Beetle](image/dfr0339.png "wikilink") | ![bluno beetle](image/dfr0339_back.png "wikilink") |
 
 -   Pin Mapping
 
@@ -99,7 +99,7 @@ It is better to update the newest firmware for the better experience. As Bluno B
 ICSP interface
 --------------
 
-![center](image/DFR0339_ICSP.png "wikilink")
+![center](image/dfr0339_icsp.png "wikilink")
 
 -   ICSP1: Atmega 328P
 -   ICSP2: CC2540
@@ -107,5 +107,5 @@ ICSP interface
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1259&search=DFR0339&description=true#.VqX7WhWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1259&search=dfr0339&description=true#.vqx7whwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

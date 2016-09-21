@@ -1,5 +1,5 @@
 
-![Analog Voltage Divider V2](image/DFR0051_pic.JPG "wikilink")
+![Analog Voltage Divider V2](image/dfr0051_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -17,7 +17,7 @@ Specification
 Connection Diagram
 ------------------
 
-![ Analog Voltage Divider diagram](image/DFR0051_Dia.png "wikilink")
+![ Analog Voltage Divider diagram](image/dfr0051_dia.png "wikilink")
 
 Sample Code
 -----------
@@ -43,7 +43,7 @@ Version history
 ---------------
 
 [Analog Voltage Divider](http://www.dfrobot.com/wiki/index.php?title=Analog_Voltage_Divider_(SKU:_DFR0051))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Voltage Divider V2_SKU:DFR0051)](http://www.dfrobot.com/index.php?route=product/product&product_id=90#.UoGd1_mVNU1)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog voltage divider v2_sku:dfr0051)](http://www.dfrobot.com/index.php?route=product/product&product_id=90#.uogd1_mVNU1)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

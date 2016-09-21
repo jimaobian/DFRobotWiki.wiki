@@ -1,5 +1,5 @@
 
-![Editing Micro DC Motor with Encoder-SJ01 SKU: FIT0450](image/W4A9932.JPG "wikilink")
+![Editing Micro DC Motor with Encoder-SJ01 SKU: FIT0450](image/w4a9932.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ Pin Description
 |                                                    |                                                                                                                         |
 |----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
 |                                                    |                                                                                                                         |
-| ![<FILE:FIT0450.png>](image/FIT0450.png "wikilink") | |           |                          |                                                                              |
+| ![<FILE:FIT0450.png>](image/fit0450.png "wikilink") | |           |                          |                                                                              |
                                                       |-----------|--------------------------|------------------------------------------------------------------------------|
                                                       | **Grade** | **Name**                 | **Functional Description**                                                   |
                                                       | 1         | Motor power supply pin + | 3-7.5V，Rated voltage6V                                                      |
@@ -52,7 +52,7 @@ Tutorial
 
 ### Wiring Diagram
 
-![center](image/FIT0450+UNO.png "wikilink")
+![center](image/fit0450+uno.png "wikilink")
 
 This tutorial is about Encoder usage. We are using D2&D3 as driving pins, you can select other ones, but it requires at least 1 interrupt pin. (We selected D2, Interrupt 0 in this tutorial).
 
@@ -121,7 +121,7 @@ void wheelSpeed()
 **Code 1 phenomenon:**
 Explanation: Serial data, when the motor forward, the output value&gt; 0, when the motor reverse rotation, digital output &lt;0. The faster the motor speed, the greater the absolute value of number.
 
-![center](image/FIT0450_data_out.png "wikilink")
+![center](image/fit0450_data_out.png "wikilink")
 
 ### Encoder Sample Code2
 
@@ -227,5 +227,5 @@ More
 -   [Motor dimension drawing](https://github.com/Arduinolibrary/DFRobot_Micro_DC_Geared_Motor_with_Encoder/raw/master/FIT0450%20Micro%20DC%20Motor%20with%20Encoder-SJ01.pdf)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

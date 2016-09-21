@@ -16,16 +16,16 @@ Select boot loader pins J13, position 1-2. It is not marked on the Diagram but i
 
 ### Applying Power
 
-![right](image/sdb_v2.2_4.png "wikilink") To power the SDB boards, simply connect the ground wire from your supply to the screw terminal labeled “GND”, and then connect the positive wire from your supply to the screw terminal labeled “+12V”. *NOTE: DO NOT apply voltage over 15V DC.*
+![right](image/sdb_v2.2_4.png "wikilink") to power the sdb boards, simply connect the ground wire from your supply to the screw terminal labeled “gnd”, and then connect the positive wire from your supply to the screw terminal labeled “+12v”. *nOTE: DO NOT apply voltage over 15V DC.*
 
 ### Serial hardware configuration
 
-![RS232/TTL Selection Jumpers](image/sdb_v2.2_5.png "wikilink") The SDB board supports RS232/TTL interface. The RS232/TTL output mode is selected by jumpers. The Flash loader tool should be configured with Parity EVEN, Echo Disabled and Timeout 5. Your COM port and the baud rate 115200 (check jumper selection is right )
+![RS232/TTL Selection Jumpers](image/sdb_v2.2_5.png "wikilink") the sdb board supports rs232/ttl interface. the rs232/ttl output mode is selected by jumpers. the flash loader tool should be configured with parity even, echo disabled and timeout 5. your COM port and the baud rate 115200 (check jumper selection is right )
 
 Tutorial
 --------
 
-![<File:mainConfig.png>](image/mainConfig.png "wikilink") After you have connected Serial, applied power and configured the board you should be able to click next ![<File:targetReady.png>](image/targetReady.png "wikilink") proceed and open the new window to select the new firmware version. ![<File:hexSelect.png>](image/hexSelect.png "wikilink") ![<File:targetList.png>](image/targetList.png "wikilink") ![<File:successUpload.png>](image/successUpload.png "wikilink")
+![<File:mainConfig.png>](image/mainconfig.png "wikilink") after you have connected serial, applied power and configured the board you should be able to click next ![<file:targetready.png>](image/targetready.png "wikilink") proceed and open the new window to select the new firmware version. ![<file:hexselect.png>](image/hexselect.png "wikilink") ![<file:targetlist.png>](image/targetlist.png "wikilink") ![<file:successupload.png>](image/successupload.png "wikilink")
 
 Trouble Shooting
 ----------------
@@ -36,6 +36,6 @@ Other resources
 -   [STM flash tool](http://www.dfrobot.com/image/data/DFR0057/Flash%20Loader%20Demo.rar)
 -   [Firmware V2.3 Hex File](http://www.dfrobot.com/image/data/DFR0057/SDB-V23-RS485-19200.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sensor/Motor Drive Board - Version 2.3 (SKU:DFR0057)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0057&category_id=0&description=1&model=1&product_id=99)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sensor/motor drive board - version 2.3 (sku:dfr0057)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0057&category_id=0&description=1&model=1&product_id=99)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink")

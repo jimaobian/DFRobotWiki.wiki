@@ -218,8 +218,8 @@ void loop() {
 ### Check that it works
 
 1. After burning is complete, open the serial monitor. Window displays your IP address.
-![center](image/ideip.png "wikilink") 2. Open a browser -&gt; Enter the IP address -&gt; Enter to open the page.
-![center](image/ip.png "wikilink") 3. Serial Monitor has a corresponding feedback data
+![center](image/ideip.png "wikilink") 2. open a browser -&gt; Enter the IP address -&gt; Enter to open the page.
+![center](image/ip.png "wikilink") 3. serial Monitor has a corresponding feedback data
 ![center](image/ip2.png "wikilink")
  Relay module Application examples
 ------------
@@ -238,6 +238,6 @@ Note that the actual parameters.
     -   Operate tiem (at nomi. Vot.): 10ms
     -   Release time (at nomi. Vot.): 5ms
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [X-Board Relay](http://www.dfrobot.com/index.php?route=product/product&product_id=837)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [x-board relay](http://www.dfrobot.com/index.php?route=product/product&product_id=837)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRF Series](/category:_DRF_Series "wikilink") [category: Source](/category:_Source "wikilink")

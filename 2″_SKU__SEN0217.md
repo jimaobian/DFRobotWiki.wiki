@@ -1,5 +1,5 @@
 
-![Water Flow Sensor - 1/2"](image/Name_SEN0217.jpg "wikilink")
+![Water Flow Sensor - 1/2"](image/name_sen0217.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,7 +37,7 @@ Board Overview
 |--------------------------------------------------------------|-----------------------------------------------------------------|
 | |                                                          |
  |----------------------------------------------------------|
- | ![center](image/SEN0217_With_Cable.png "wikilink") |  | |                                                             |
+ | ![center](image/sen0217_with_cable.png "wikilink") |  | |                                                             |
                                                                 |-------------------------------------------------------------|
                                                                 | |                                                         |
                                                                  |---------------------------------------------------------|
@@ -49,7 +49,7 @@ Board Overview
                                                                   | 2          | Red       | VCC      | 5~12V           |
                                                                   | 3          | Black     | GND      | GND             |  |  |  |
 
-**Pulse Signal** ![center](image/SEN0216_SW.png "wikilink")
+**Pulse Signal** ![center](image/sen0216_sw.png "wikilink")
 
 Tutorial
 --------
@@ -71,7 +71,7 @@ In this Tutorial, we'll measure liquid flow using this sensor.
 
 ### Connection Diagram
 
-![center](image/SEN0217_CONNET.png "wikilink")
+![center](image/sen0217_connet.png "wikilink")
 
 ### Sample Code
 
@@ -120,4 +120,4 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1517&sort=p.date_added&order=DESC#.V7amxbh96Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1517&sort=p.date_added&order=desc#.v7amxbh96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

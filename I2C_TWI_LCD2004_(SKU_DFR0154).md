@@ -1,5 +1,5 @@
 
-![center](image/IMGP4650.jpg "wikilink")
+![center](image/imgp4650.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Weight: 75g
 
 ### Connection Diagram
 
-![I2C LCD Connection Diagram](image/Connect_DFR0154.png "wikilink")
+![I2C LCD Connection Diagram](image/connect_dfr0154.png "wikilink")
 
 ### Sample code
 
@@ -104,5 +104,5 @@ Documents
 [hd44780 Datasheet.pdf LCD datasheet](http://www.dfrobot.com/image/data/DFR0154/LCD2004)
 [Datasheet.pdf PCA8574 Datasheet](http://www.dfrobot.com/image/data/DFR0154/PCA8574)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [I2C TWI LCD2004 (SKU:DFR0154)](http://www.dfrobot.com/index.php?route=product/product&path=53&product_id=590)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [i2c twi lcd2004 (sku:dfr0154)](http://www.dfrobot.com/index.php?route=product/product&path=53&product_id=590)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

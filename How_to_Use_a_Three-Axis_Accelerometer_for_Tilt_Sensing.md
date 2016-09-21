@@ -16,7 +16,7 @@ Basic knowledge
 5. Simple vector algebra expressions are derived for computing the tilt of the accelerometer from vertical or the rotation angle between any two accelerometer readings.
 6. The most common application of accelerometers in consumer electronics is switching between portrait or landscape display modes. An algorithm is presented for controlling a tablet PC’s display orientation.
 
-==Yaw-Pitch-Roll== Let's take a look at what's the Yaw-Pitch-Roll(ψ-θ-φ). ![ Description of roll-pitch-yaw](image/Yaw-Pitch-Roll.png "wikilink")
+==Yaw-Pitch-Roll== Let's take a look at what's the Yaw-Pitch-Roll(ψ-θ-φ). ![ Description of roll-pitch-yaw](image/yaw-pitch-roll.png "wikilink")
 There are totally six suquences for any physical rotation:
 
 1.  R-xyz
@@ -30,13 +30,13 @@ Different rotation suquence may result in the same posture, or saying that the s
 
 image:roll.gif|X - Roll - φ image:picth.gif|Y - Pitch - θ image:yaw.gif|Z - Yaw - ψ
 
-And the estimation of R-xyz is (From [Freescale](http://www.freescale.com/files/sensors/doc/app_note/AN3461.pdf)): ![300px](image/Yaw-Pitch-Roll_estimationSe.png "wikilink")
+And the estimation of R-xyz is (From [Freescale](http://www.freescale.com/files/sensors/doc/app_note/AN3461.pdf)): ![300px](image/yaw-pitch-roll_estimationse.png "wikilink")
 
 Tilt Angle
 ------------
  We have already studied the Yaw-Pitch-Roll angle, they could tell how to rotate an object by its X - Y axis to a specified posture. Actually, there is another method to expree the exact spatial position, that is Tilt angle showing in the picture below. How to understand the relationship between them? You may came to think the Cartesian coordinates and Polar coordinates, that's it.
 
-![600px](image/Tilt_angle.png "wikilink")
+![600px](image/tilt_angle.png "wikilink")
 
 And the estimation of the angles is (From [Bosch Sensortec](http://www.dfrobot.com/image/data/SEN0168/BMA220%20datasheet.pdf)):
 

@@ -1,5 +1,5 @@
 
-![right](image/DSC0584.JPG "wikilink")
+![right](image/dsc0584.jpg "wikilink")
 
 
 **Introduction**

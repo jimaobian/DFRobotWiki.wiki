@@ -1,5 +1,5 @@
 
-![3-Phase Brushless Motor](image/FIT0421.JPG "wikilink")
+![3-Phase Brushless Motor](image/fit0421.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,14 +25,14 @@ Specification
 Motor Dimension
 ---------------
 
-![Product Name](image/FIT0421_Dimension.JPG "wikilink")
+![Product Name](image/fit0421_dimension.jpg "wikilink")
 
 Pins
 ----
 
 |                                                        |
 |:------------------------------------------------------:|
-| ![right](image/FIT0421-PIN.png "wikilink") |
+| ![right](image/fit0421-pin.png "wikilink") |
 
 <table>
 <tbody>
@@ -105,7 +105,7 @@ First, prepare the following hardware and software.
 
 After the hardware, the module is connected with the UNO in the following diagram.
 
-![500px](image/FIT0421-CONNECT.png "wikilink")
+![500px](image/fit0421-connect.png "wikilink")
 
 {|style="width: 100%;background-color:\#F9E3B8;" |
 
@@ -154,5 +154,5 @@ More
 |------------------------------------------------------------------------------------------------------------|
 | Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |
 
-![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1362&search=fit0421&description=true>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1362&search=fit0421&description=true) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1362&search=fit0421&description=true>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1362&search=fit0421&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

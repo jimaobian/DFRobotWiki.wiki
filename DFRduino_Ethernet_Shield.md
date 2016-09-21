@@ -1,5 +1,5 @@
 
-![FRduino Ethernet Shield V1.0 SKU:DFR0272](image/DSCF6250.JPG "wikilink")
+![FRduino Ethernet Shield V1.0 SKU:DFR0272](image/dscf6250.jpg "wikilink")
 
 Introduction
 ------------
@@ -70,7 +70,7 @@ Tutorial
 
 2. Connect RJ45 cable to the Ethernet board.
 
-![center](image/W5200_connection.JPG "wikilink")
+![center](image/w5200_connection.jpg "wikilink")
 
 {|style="width: 95%;background-color:\#F8EEDB;" |
 
@@ -86,7 +86,7 @@ Tutorial
 
 4. Revise the sketch which is for the Dreamer MEGA X2 PORT to match UNO port.
 
-![center](image/MEGA_X2.PNG "wikilink")
+![center](image/mega_x2.png "wikilink")
 
 5. Change the IP address which you need, then upload the sketch.
 
@@ -106,7 +106,7 @@ IPAddress ip(192,168,0,217);
 
 |}
 
-Open your browser, and input your advice IP address.(In this example, it is 192.168.0.217). If you saw 6 groups analog data and it refreshes every 5 seconds, then it works well as a webserver. ![center](image/analog_input.PNG "wikilink")
+Open your browser, and input your advice IP address.(In this example, it is 192.168.0.217). If you saw 6 groups analog data and it refreshes every 5 seconds, then it works well as a webserver. ![center](image/analog_input.png "wikilink")
 
 FAQ
 ---
@@ -129,6 +129,6 @@ Documentation
 -   [Schematics](http://www.dfrobot.com.cn/image/data/TOY0022/W5200%20Ethernet%20SCH.pdf)
 -   [library download link](http://www.dfrobot.com/image/data/DFR0272/Ethernet.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0272&product_id=1028) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0272&product_id=1028) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

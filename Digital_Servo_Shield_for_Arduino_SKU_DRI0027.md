@@ -1,5 +1,5 @@
 
-![Digital Servo Shield for Ardhuino_DRI0027](image/DRI0027.jpg "wikilink")
+![Digital Servo Shield for Ardhuino_DRI0027](image/dri0027.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Specification
 
 Pin Out
 ------------
- ![Digital Servo Shield for Ardhuino_PinOut](image/DRI0027_Pinout_update2.png "wikilink")
+ ![Digital Servo Shield for Ardhuino_PinOut](image/dri0027_pinout_update2.png "wikilink")
 
 ## More Details
 
@@ -47,7 +47,7 @@ Pin Out
 
 Connection Diagram
 ------------
- ![Digital Servo Shield for Ardhuino_Diagram](image/DRI0027_Diagram.png "wikilink")
+ ![Digital Servo Shield for Ardhuino_Diagram](image/dri0027_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -155,8 +155,8 @@ void controlServo(char val) {
 
 |}
 
-![Send command after uploading.](image/DRI0027_Serial_monitor_command.png "wikilink")
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shop from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=958#.UaQPX0AwfN4) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![Send command after uploading.](image/dri0027_serial_monitor_command.png "wikilink")
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shop from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=958#.uaqpx0awfn4) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Shield](/category:_Shield "wikilink")
 

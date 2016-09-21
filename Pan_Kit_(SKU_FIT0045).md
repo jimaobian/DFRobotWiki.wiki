@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DF05BB Tilt/Pan Kit (SKU:FIT0045)](image/Pan_Kit.jpg "wikilink") This DF05BB Pan and Tilt assembly for horizontal surface mount. Made using two DFRobot servo brackets. Perfect for your small remote piloted robot! Includes hardware and two DF05 ball bearing servos.
+![DF05BB Tilt/Pan Kit (SKU:FIT0045)](image/pan_kit.jpg "wikilink") this df05bb pan and tilt assembly for horizontal surface mount. made using two dfrobot servo brackets. perfect for your small remote piloted robot! Includes hardware and two DF05 ball bearing servos.
 
 Specifications
 --------------
@@ -16,6 +16,6 @@ Specifications
 -   Size: 41x20x38mm
 -   Weight: 48g
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DF05BB Tilt/Pan Kit (SKU:FIT0045)](http://www.dfrobot.com/index.php?route=product/product&keyword=FIT0045&category_id=0&description=1&model=1&product_id=146)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [df05bb tilt/pan kit (sku:fit0045)](http://www.dfrobot.com/index.php?route=product/product&keyword=FIT0045&category_id=0&description=1&model=1&product_id=146)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

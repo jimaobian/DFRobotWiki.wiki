@@ -1,5 +1,5 @@
 
-![I/O Expansion Shield fot LaunchPad](image/DFR0257.JPG "wikilink")
+![I/O Expansion Shield fot LaunchPad](image/dfr0257.jpg "wikilink")
 
 Introduction
 ------------
@@ -17,13 +17,13 @@ Specification
 
 Pin Out
 ------------
- ![center](image/DFR0257pinout.png "wikilink")
+ ![center](image/dfr0257pinout.png "wikilink")
 ===More Details:=== **Servo Power:**Addition power to P2_0 ~ P2_7 for connecting servos.
-**MOSI & MISO Selection:**If you want to use SPI, pay attention to which MCU you are using. Check the two jumper caps in the following image. ![MOSI&MISO Selection of different MCU](image/SIP_Details.png "wikilink")
+**MOSI & MISO Selection:**If you want to use SPI, pay attention to which MCU you are using. Check the two jumper caps in the following image. ![MOSI&MISO Selection of different MCU](image/sip_details.png "wikilink")
 Software development tools
 ------------
  The MSP430 LaunchPad is supported by several software tools to help you lift off. Depending on your experience level, there are multiple points of entry, from beginners to professionals and anywhere in-between.Like Energia & Modkit is more friendly for beginners.Code Composer Studio,IAR Embedded Workbench for TI MSP430 are Professional software development tools.
-===Energia – A simple IDE for LaunchPad=== Energia is an open-source electronics prototyping platform with the goal to bring the Wiring and [Arduino](http://www.arduino.cc/) framework to the Texas Instruments MSP430 based LaunchPad. Almost,the same IDE with Arduino. As the following image show, to the users of Arduino,this similar processing environment will be friendly,easy & quick to start your project. ![center](image/Blink_Energia.jpg "wikilink")
+===Energia – A simple IDE for LaunchPad=== Energia is an open-source electronics prototyping platform with the goal to bring the Wiring and [Arduino](http://www.arduino.cc/) framework to the Texas Instruments MSP430 based LaunchPad. Almost,the same IDE with Arduino. As the following image show, to the users of Arduino,this similar processing environment will be friendly,easy & quick to start your project. ![center](image/blink_energia.jpg "wikilink")
 Links
 ------------
 
@@ -58,7 +58,7 @@ void loop() {
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [IO Expansion Shield for Launchpad (SKU:DFR0257)](http://www.dfrobot.com/index.php?route=product/product&product_id=987#.Ue-ey40wdvk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [io expansion shield for launchpad (sku:dfr0257)](http://www.dfrobot.com/index.php?route=product/product&product_id=987#.ue-ey40wdvk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

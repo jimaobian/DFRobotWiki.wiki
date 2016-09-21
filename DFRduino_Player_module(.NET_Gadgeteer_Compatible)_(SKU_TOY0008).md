@@ -1,5 +1,5 @@
 
-![ DFRduino Player module](image/TOY0018pic.jpg "wikilink")
+![ DFRduino Player module](image/toy0018pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Specification
 Diagram
 -------
 
-![ DFRduino Player module](image/TOY0008_Dia.png "wikilink")
+![ DFRduino Player module](image/toy0008_dia.png "wikilink")
 
 **OUT:output 1ms Low level after finish a song**
 

@@ -1,5 +1,5 @@
 
-![PIR Motion Sensor V1.0](image/DSC0691.jpg "wikilink")
+![PIR Motion Sensor V1.0](image/dsc0691.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,7 +37,7 @@ PinOut
 ### Overview of the Detector
 
 The pyroelectric infrared motion sensor integrates a digital integrated body pyroelectric infrared detector whose model is AM412.
-This detector is a digital intelligent PIR sensor. It interfaces directly with up to two conventional PIR sensors via a high impedance differential input. The PIR signal is converted to a 15 bit digital value on chip. A LED indicates whenever the PIR signal is above the selected threshold. All signal processing is performed digitally. ![center](image/PIR_sequential_en.jpg "wikilink")
+This detector is a digital intelligent PIR sensor. It interfaces directly with up to two conventional PIR sensors via a high impedance differential input. The PIR signal is converted to a 15 bit digital value on chip. A LED indicates whenever the PIR signal is above the selected threshold. All signal processing is performed digitally. ![center](image/pir_sequential_en.jpg "wikilink")
 
 ### Output Characteristic
 
@@ -49,7 +49,7 @@ Tutorial
 
 ### Connection Diagram
 
-![center](image/DFR0171_Connect.png "wikilink")
+![center](image/dfr0171_connect.png "wikilink")
 
 ### Sample Code
 
@@ -111,6 +111,6 @@ More
 -   [Schematic](http://www.dfrobot.com/image/data/SEN0171/SEN0171_V1_Schematic.pdf)
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1140#.U5GoLvmSwWl)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1140#.u5goLvmSwWl)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

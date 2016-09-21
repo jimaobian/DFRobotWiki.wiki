@@ -23,12 +23,12 @@ Pin Definition
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/Analoginputsensor.jpg "wikilink")
+![Analog Sensor Pin Definition](image/analoginputsensor.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Connect_DFR0049.png "wikilink")
+![Analog sensor connection diagram](image/connect_dfr0049.png "wikilink")
 
 Sample Code
 -----------

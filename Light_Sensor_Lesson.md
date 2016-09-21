@@ -2,12 +2,12 @@
 Introduction
 ------------
 
-![center](image/Lesson7_Experiment.jpg "wikilink")
+![center](image/lesson7_experiment.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![center](image/Lesson_7_B.png "wikilink")
+![center](image/lesson_7_b.png "wikilink")
 
 Code Sample
 -----------

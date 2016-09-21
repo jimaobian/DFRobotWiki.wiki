@@ -30,7 +30,7 @@ Features
 Connection Diagram
 ------------------
 
-![center](image/URM05_CD.JPG "wikilink")
+![center](image/urm05_cd.jpg "wikilink")
 
 Sample Code
 -----------
@@ -86,5 +86,5 @@ void Measure()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM05 High Power Ultrasonic Range Finder (SKU:SEN0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0003&category_id=0&description=1&model=1&product_id=112)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm05 high power ultrasonic range finder (sku:sen0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0003&category_id=0&description=1&model=1&product_id=112)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: Discontinued](/category:_Discontinued "wikilink")

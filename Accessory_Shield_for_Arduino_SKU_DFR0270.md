@@ -1,5 +1,5 @@
 
-![Accessory Shield for Arduino SKU:DFR0270](image/DFRO270-1.jpg "wikilink")
+![Accessory Shield for Arduino SKU:DFR0270](image/dfro270-1.jpg "wikilink")
 
 Introduction
 ------------
@@ -39,7 +39,7 @@ Documents
 -   [oled SSD1306 datasheet](http://www.dfrobot.com.cn/download/DFR0267/SSD1306.pdf)
 -   [BLUNO Wiki](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Accessory Shield for Arduino SKU:DFR0270](http://www.dfrobot.com/index.php?route=product/product&filter_name=bluno&product_id=1045#.UsZa4nnxU8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [accessory shield for arduino sku:dfr0270](http://www.dfrobot.com/index.php?route=product/product&filter_name=bluno&product_id=1045#.usza4nnxU8M)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

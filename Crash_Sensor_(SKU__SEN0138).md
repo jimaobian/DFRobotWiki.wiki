@@ -1,5 +1,5 @@
 
-![Crash Sensor (SKU: SEN0138)](image/SEN0138_CRASH.jpg "wikilink")
+![Crash Sensor (SKU: SEN0138)](image/sen0138_crash.jpg "wikilink")
 
 Introduction
 ------------
@@ -36,7 +36,7 @@ This is a small micro switch sensor designed for the Arduino. It could be direct
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/SEN0138R_CrashSensor_CD.png "wikilink")
+![Connection Diagram](image/sen0138r_crashsensor_cd.png "wikilink")
 
 Sample Code
 -----------
@@ -74,7 +74,7 @@ void loop(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Crash Sensor (SKU: SEN0138)](http://www.dfrobot.com/index.php?route=product/product&product_id=762#.UIDsasXMjHh)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [crash sensor (sku: sen0138)](http://www.dfrobot.com/index.php?route=product/product&product_id=762#.uidsasXMjHh)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -6,14 +6,14 @@ REPLACED BY: [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_S
 
 ### Introduction
 
-![Arduino I/O Expansion Shield (SKU: DFR0014)](image/Arduino_IO_Expansion_Shield.jpg "wikilink") The *Arduino I/O Expansion Shield* provides an easy way to connect sensors, servos and RS485 device to Arduino board. It expands Arduino’s Digital I/O and Analog Input Pins with Power and GND. It also provides separate PWM Pins which are compatible with standard servo connector. Another unique feature is that the I/O shield has a build-in RS485 converter which allows Arduino communicating with RS485 devices. The communication socket provides an extremely easy way to plug a wireless module such as [APC220 Radio Data Module(SKU:TEL0005)](APC220_Radio_Data_Module(SKU_TEL0005) "wikilink") and [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](DF-BluetoothV3_Bluetooth_module_(SKU_TEL0026) "wikilink"). It has an individual power input for Servos. A servo power jumper allows user to select using external power or internal power to drive the Servos.
+![Arduino I/O Expansion Shield (SKU: DFR0014)](image/arduino_io_expansion_shield.jpg "wikilink") the *arduino i/o expansion shield* provides an easy way to connect sensors, servos and rs485 device to arduino board. it expands arduino’s digital i/o and analog input pins with power and gnd. it also provides separate pwm pins which are compatible with standard servo connector. another unique feature is that the i/o shield has a build-in rs485 converter which allows arduino communicating with rs485 devices. the communication socket provides an extremely easy way to plug a wireless module such as [apc220 radio data module(sku:tel0005)](apc220_radio_data_module(sku_tel0005) "wikilink") and [df-bluetoothv3 bluetooth module (sku:tel0026)](df-bluetoothv3_bluetooth_module_(sku_tel0026) "wikilink"). it has an individual power input for servos. a servo power jumper allows user to select using external power or internal power to drive the Servos.
 
 *It was replaced by* [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink")
 
 Diagram
 -------
 
-![Arduino I/O Expansion Shield](image/Arduino_Shield1.png "wikilink")
+![Arduino I/O Expansion Shield](image/arduino_shield1.png "wikilink")
 
 RS485
 -----

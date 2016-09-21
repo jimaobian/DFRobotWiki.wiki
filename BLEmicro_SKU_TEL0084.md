@@ -1,5 +1,5 @@
 
-![BLEmicro SKU:TEL0084](image/BLEmicro1_n.jpg "wikilink")
+![BLEmicro SKU:TEL0084](image/blemicro1_n.jpg "wikilink")
 
 Introduction
 ------------
@@ -46,13 +46,13 @@ AT Command List
 
 The AT Mode Switch is not work at Firmware version V1.8 or later.you can enter the command "+++" in serial port monitor with "No line ending" to enter the AT CMD Mode.
 
-![Fig1: +++ enter the AT CMD Mode](image/Plusplus.jpg "wikilink")
+![Fig1: +++ enter the AT CMD Mode](image/plusplus.jpg "wikilink")
 
 1. Select the "Both NL & CR" and 115200 baud in the two pull-down menu
 
 2. Type or copy the AT command in the dialog like this and press send button
 
-![Fig1: enter the AT command，remember selectting the Both NL & CR](image/ATcommand_1.jpg "wikilink")
+![Fig1: enter the AT command，remember selectting the Both NL & CR](image/atcommand_1.jpg "wikilink")
 
 3. If the BLE is successfully configured , you will receive "OK" from it
 
@@ -217,5 +217,5 @@ More
 -   [**How to make your own Bluno board**](https://github.com/Arduinolibrary/DFRobot_BLEmicro/blob/master/BLE%20micro%20demo%20-Bluno%20mainboard.pdf?raw=true)
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [Store Link Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1216&search=tel0084&description=true#.Vc1bRCbvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [store link click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1216&search=tel0084&description=true#.vc1bRCbvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

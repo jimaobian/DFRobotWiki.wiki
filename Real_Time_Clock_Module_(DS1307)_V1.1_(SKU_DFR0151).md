@@ -1,5 +1,5 @@
 
-![right](image/IMGP9616.jpg "wikilink")
+![right](image/imgp9616.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,7 +37,7 @@ Tutorial
 
 ### Connection diagram
 
-![Connection Diagram for Arduino UNO](image/DFR0151_Conn.png "wikilink")
+![Connection Diagram for Arduino UNO](image/dfr0151_conn.png "wikilink")
 {|border="0" cellspacing="0" align="center" cellpadding="5" width="600px" |- |style="background-color:\#78CDF8" align="center" colspan=2|**Wiring instruction** |- |align="center"| GND——GND |align="center"| VCC——5V |- |align="center"| SDA——A4 |align="center"| SCL——A5 |- |align="center"| DS——D2 |align="center"| |- |}
 
 ### Sample Code
@@ -154,7 +154,7 @@ void loop()
 
 ### Result
 
-![center](image/DFR0151_Res.png "wikilink")
+![center](image/dfr0151_res.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -176,5 +176,5 @@ More
 -   [Forum discussion about EEPROM](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=935&p=4818#p4818)
 -   [Youtube: How to control a Real Time Clock. RTC using the Arduino Leonardo.](https://youtu.be/aPObIVGm1us)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=879#.UUmY4RwqAZ4)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=879#.uumY4RwqAZ4)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

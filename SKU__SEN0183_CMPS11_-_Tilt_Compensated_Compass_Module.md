@@ -1,5 +1,5 @@
 
-![350px SEN0183 CMPS11 - Tilt Compensated Compass Module](image/SEN0183_CMPS11_product.jpg "wikilink")
+![350px SEN0183 CMPS11 - Tilt Compensated Compass Module](image/sen0183_cmps11_product.jpg "wikilink")
 
 How to use
 ----------
@@ -11,7 +11,7 @@ Here, we will try the **IIC mode** on Arduino UNO.
 
 ### Diagram
 
-![450px](image/SEN0183_CMPS11_DIA.png "wikilink")
+![450px](image/sen0183_cmps11_dia.png "wikilink")
 ## Sketch
  Copy the sketch into the arduino IDE, and upload.
 
@@ -90,7 +90,7 @@ Here, we will try the **IIC mode** on Arduino UNO.
       return(data);
     }
 
-![600px](image/SEN0183_CMPS11_result.jpg "wikilink")
+![600px](image/sen0183_cmps11_result.jpg "wikilink")
 
 Official Forum
 --------------
@@ -100,5 +100,5 @@ Official Forum
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [CMPS11 - Tilt Compensated Compass Module](http://www.dfrobot.com/index.php?route=product/product&product_id=1275&search=SEN0183&description=true#.VqDB6BWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [cmps11 - tilt compensated compass module](http://www.dfrobot.com/index.php?route=product/product&product_id=1275&search=sen0183&description=true#.vqdb6bwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

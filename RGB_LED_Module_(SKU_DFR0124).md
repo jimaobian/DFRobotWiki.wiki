@@ -1,5 +1,5 @@
 
-![](image/DFR0124.jpg "wikilink")
+![](image/dfr0124.jpg "wikilink")
 
 introduction
 ------------
@@ -33,7 +33,7 @@ Specifications
 
 Connection diagram
 ------------
- ![connection diagram for Romeo](image/TLC_RGB_LED.jpg "wikilink")
+ ![connection diagram for Romeo](image/tlc_rgb_led.jpg "wikilink")
 
 User guides
 -----------
@@ -449,5 +449,5 @@ Documentation
 
 -   [Arduino library](http://www.dfrobot.com/image/data/DFR0124/Tlc5940.rar)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RGB LED Module (SKU:DFR0124)](http://www.dfrobot.com/index.php?route=product/product&filter_name=rgb&product_id=459)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rgb led module (sku:dfr0124)](http://www.dfrobot.com/index.php?route=product/product&filter_name=rgb&product_id=459)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

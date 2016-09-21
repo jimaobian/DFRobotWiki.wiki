@@ -14,7 +14,7 @@ Click here to go back <u><big><big>[Bluno M3 SKU:DFR0329](Bluno_M3_SKU_DFR0329 "
 
 There are 39 GPIO pins on Bluno M3 which are compatible with Arduino I/O pins.
 
-![Blune M3](image/DFR0329_M3GPIO.png "wikilink")
+![Blune M3](image/dfr0329_m3gpio.png "wikilink")
 
 ### GPIO Reference
 
@@ -54,7 +54,7 @@ USART stands for **Universal Synchronous/Asynchronous Receiver/Transmitter**. Bl
 -   Serial4 8(Rx4) & 9(Tx4)
 -   Serial5 54(Rx5) & 53(Tx5)
 
-**USART1 connects to the on-board RX1/TX1 pins. Bluetooth also uses the same USART.** ![Blune M3](image/DFR0329_M3UART.png "wikilink")
+**USART1 connects to the on-board RX1/TX1 pins. Bluetooth also uses the same USART.** ![Blune M3](image/dfr0329_m3uart.png "wikilink")
 
 ### USART Reference
 
@@ -137,7 +137,7 @@ Bluno M3 supports two PWM modes:
 `      In `**`MODE_8_BIT`**` mode, ulValue  range: 0 ~ 255， Dutycycle = ulValue / 255 * 100% `
 `      In `**`MODE_12_BIT`**` mode, ulValue  range: 0 ~ 4095，Dutycycle = ulValue / 4095 * 100% `
 
-![Blune M3](image/PWM.png "wikilink")
+![Blune M3](image/pwm.png "wikilink")
 
 ### PWM Reference Function
 
@@ -231,7 +231,7 @@ Bluno M3 has 11 ADC pins: A0, A1, A2, A3, A4, A5, A6, A7, A8, A9, A10. Their vol
 `   2.Command `**`uint32_t` `adcRead` `(uint32_t` `ulPin)`**`, this function converts the Pin `**`ulPin`**` analog input value to the corresponding one in the other mode.`
 `     (E.g. If the voltage on A2 is 1.5V, you will get 116 under `**`ADC_8_BIT`**` pin mode, and you will get 465 and 1861 under `**`ADC_10_BIT`**` and `**`ADC_12_BIT`**` pin mode with this commend.)`
 
-![Blune M3](image/ADC.png "wikilink")
+![Blune M3](image/adc.png "wikilink")
 
 ### ADC Reference Function
 
@@ -314,7 +314,7 @@ Mode 2:
 
 All Bluno M3 digital I/O pins (D0~D38) can be used as external interrupt pins.
 
-![Blune M3](image/Bluno_M3_Interrupt.png "wikilink")
+![Blune M3](image/bluno_m3_interrupt.png "wikilink")
 
 ### Reference Function
 
@@ -1407,7 +1407,7 @@ An example for Bluno M3 and SD module
 ` has initialized ,which generate a sine-wave on the PC8.Of course the PC8 must be attached a low pass filter,which can be made samply of two resistances and two capacitances,i.e.`
 ` RC integrated circuit.Generally TIM8 have 4 independent channels which can be configure as out compare mode, so user can change the following code to generate mulititude sine-wave at`
 ` the same time.  the schematic drawing shows as follow:`
-` `![Blune` `M3`](image/Bluno_M3_LowPassFilter.png "wikilink")
+` `![Blune` `M3`](image/bluno_m3_lowpassfilter.png "wikilink")
 
 ### Example
 
@@ -1695,4 +1695,4 @@ An example for Bluno M3 and SD module
 
 STM32F103RET6 supports SWD online simulation debugging, it needs 4 pins: GND, RST, SWDIO, SWDCLK. The upload speed can reach 10M/s. Bluno M3 retains SWD port for STM32 standard development. It is easy to monitor STM32 internal register parameters and the status of program running via the SWD port.
 
-If you need this function, you will need an emulator. Compatible emulators are ST-link and J-Link, and their corresponding IDEs are IAR and Keil4. Arduino IDE doesn't support SWD online debugging, so you need to change to IAR. Related instructions are well documented online. ![Blune M3](image/Bluno_M3_SWD.png "wikilink")
+If you need this function, you will need an emulator. Compatible emulators are ST-link and J-Link, and their corresponding IDEs are IAR and Keil4. Arduino IDE doesn't support SWD online debugging, so you need to change to IAR. Related instructions are well documented online. ![Blune M3](image/bluno_m3_swd.png "wikilink")

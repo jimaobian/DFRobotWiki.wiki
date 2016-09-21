@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![I2C/TWI LCD1602 Module (SKU: TOY0046)](image/I2C_LCD1602_TOY0046.jpg "wikilink") This is another great LCD display compatible with Gadgeteer modules from DFRobot. With limited pin resources, your project will quicly run out of resources using normal LCDs. With this I2C interface LCD module, you only need 2 lines (I2C)to display the information.If you already have I2C devices in your project, this LCD module actually cost no more resources at all. The adress can be set from 0x20-0x27.Fantastic for Arduino or gadgeteer based projects.
+![I2C/TWI LCD1602 Module (SKU: TOY0046)](image/i2c_lcd1602_toy0046.jpg "wikilink") this is another great lcd display compatible with gadgeteer modules from dfrobot. with limited pin resources, your project will quicly run out of resources using normal lcds. with this i2c interface lcd module, you only need 2 lines (i2c)to display the information.if you already have i2c devices in your project, this lcd module actually cost no more resources at all. the adress can be set from 0x20-0x27.fantastic for Arduino or gadgeteer based projects.
 
 Specification
 -------------
@@ -17,7 +17,7 @@ Specification
 Contrast Adjust
 ---------------
 
-The contrast can be adjusted by the potential-meter displayed in the following picture. ![600px](image/Toy0046_pinout.jpg "wikilink")
+The contrast can be adjusted by the potential-meter displayed in the following picture. ![600px](image/toy0046_pinout.jpg "wikilink")
 
 Address Setting
 ---------------
@@ -156,7 +156,7 @@ Projects
 
 -   \[<http://arduino.cc/forum/index.php/topic,63302.0.html>| DYP-ME007 Ultrasound range finder - display distance on a I2C 2x16 LCD\]
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [I2C/TWI LCD1602 Module (SKU: DFR0063)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0063&category_id=0&description=1&model=1&product_id=135)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [i2c/twi lcd1602 module (sku: dfr0063)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0063&category_id=0&description=1&model=1&product_id=135)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: LCDs](/category:_LCDs "wikilink")
 
 [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

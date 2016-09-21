@@ -1,5 +1,5 @@
 
-![Wheel Encoders for DFRobot 3PA and 4WD Rovers SKU:SEN0038](image/FIT0029_AS_04.jpg "wikilink")
+![Wheel Encoders for DFRobot 3PA and 4WD Rovers SKU:SEN0038](image/fit0029_as_04.jpg "wikilink")
 
 Introduction
 ------------
@@ -86,18 +86,18 @@ void RwheelSpeed()
 Assembly Guide
 --------------
 
-![center](image/FIT0029_AS_01.jpg "wikilink") Step1:
+![center](image/fit0029_as_01.jpg "wikilink") Step1:
 
-![center](image/FIT0029_AS_02.jpg "wikilink") Step2:
+![center](image/fit0029_as_02.jpg "wikilink") Step2:
 
-![center](image/FIT0029_AS_03.jpg "wikilink") Step3:
+![center](image/fit0029_as_03.jpg "wikilink") Step3:
 
-![center](image/FIT0029_AS_04.jpg "wikilink")
+![center](image/fit0029_as_04.jpg "wikilink")
 
 FAQ
 ---
 
-![Serial monitor](image/SEN0038.png "wikilink")
+![Serial monitor](image/sen0038.png "wikilink")
 
 |                                                                                                                                                     |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -110,4 +110,4 @@ Encoder Schematics
 ------------------
 
 [Encoder Schematics](http://www.dfrobot.com/wiki/images/b/b9/FIT0029_Encoder_Schematics.png)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Wheel Encoders for DFRobot 3PA and 4WD Rovers (SKU:SEN0038)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0038&category_id=0&description=1&model=1&product_id=98) [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink") [category: source](/category:_source "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wheel encoders for dfrobot 3pa and 4wd rovers (sku:sen0038)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0038&category_id=0&description=1&model=1&product_id=98) [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink") [category: source](/category:_source "wikilink")

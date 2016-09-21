@@ -1,5 +1,5 @@
 
-![URM06-ANALOG Ultrasonic](image/URM06-Analog.JPG "wikilink")
+![URM06-ANALOG Ultrasonic](image/urm06-analog.jpg "wikilink")
 
 Introduction
 ------------
@@ -13,7 +13,7 @@ The URM06 series sensors are the best ultrasonic sensor available in the market 
 Specification
 -------------
 
-![center](image/URM05_2.png "wikilink")
+![center](image/urm05_2.png "wikilink")
 
 -   Working Voltage: 6V-12V (5V is acceptable but not recommended)
 -   Rated Current: 16mA
@@ -39,7 +39,7 @@ Applications
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/URM06_ANALOG.png "wikilink")
+![Connection Diagram](image/urm06_analog.png "wikilink")
 
 Pin Definition
 --------------
@@ -92,7 +92,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM06-ANALOG Ultrasonic_SKU:SEN0152](http://www.dfrobot.com/index.php?route=product/product&product_id=1034#.UniJUZH7k8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm06-analog ultrasonic_sku:sen0152](http://www.dfrobot.com/index.php?route=product/product&product_id=1034#.uniJUZH7k8M)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

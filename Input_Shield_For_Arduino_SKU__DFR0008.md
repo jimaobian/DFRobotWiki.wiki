@@ -1,5 +1,5 @@
 
-![Input Shield For Arduino V2](image/DFR0008_pic.JPG "wikilink")
+![Input Shield For Arduino V2](image/dfr0008_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -185,7 +185,7 @@ Version history
 ---------------
 
 [Arduino Input shield](http://www.dfrobot.com/wiki/index.php/Arduino_Input_Shield_(SKU:_DFR0008))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Input Shield For Arduino_SKU:DFR0008](http://www.dfrobot.com/index.php?route=product/product&product_id=62#.UncyHfmVNGY)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [input shield for arduino_sku:dfr0008](http://www.dfrobot.com/index.php?route=product/product&product_id=62#.uncyHfmVNGY)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

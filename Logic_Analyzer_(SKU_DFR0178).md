@@ -1,5 +1,5 @@
 
-![](image/IMGP4753.jpg "wikilink")
+![](image/imgp4753.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,19 +35,19 @@ Connection diagrams
 
 ![thumb](image/20120119_152949.jpg "wikilink")
 
-config: ![thumb](image/I2c.png "wikilink")
+config: ![thumb](image/i2c.png "wikilink")
 
 ### Serial TTL
 
 ![thumb](image/20120119_153231.jpg "wikilink")
 
-config: ![thumb](image/Serial.png "wikilink")
+config: ![thumb](image/serial.png "wikilink")
 
 ### SPI
 
 ![thumb](image/20120119_155131.jpg "wikilink")
 
-config: ![thumb](image/Spi.png "wikilink")
+config: ![thumb](image/spi.png "wikilink")
 
 -   NOTE: It does not matter to which pin on the analyzer you connect each signal. This will be configured in the logic analyzer software later, as shown in the screen shots above.
 
@@ -58,5 +58,5 @@ Logic Analyzer (1 unit)
 USB Cable (1 unit)
 Jumper wire (10 units)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Logic Analyzer (SKU:DFR0178)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0178&product_id=601)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [logic analyzer (sku:dfr0178)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0178&product_id=601)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category:Components](/category:Components "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Johnny 5 Robot Kit (SKU:ROB0010)](image/Johnny_5_Robot_Kit.jpg "wikilink") The Lynxmotion Johnny 5 Robot Kit is a very cool and completely functional model of the ever popular movie robot. The kit is available as a full Johnny 5 combo kit, or just the torso and rotating base to be added to a different style base. The robot is designed for indoor or outdoor use and performs well on many different surfaces.
+![Johnny 5 Robot Kit (SKU:ROB0010)](image/johnny_5_robot_kit.jpg "wikilink") the lynxmotion johnny 5 robot kit is a very cool and completely functional model of the ever popular movie robot. the kit is available as a full johnny 5 combo kit, or just the torso and rotating base to be added to a different style base. the robot is designed for indoor or outdoor use and performs well on many different surfaces.
 
 The Mechanics
 -------------
@@ -22,6 +22,6 @@ Documents
 -   [Assembly Guide for the RH-01 Hands](http://www.lynxmotion.com/images/html/build090.htm)
 -   [Assembly Guide for the Johnny 5 Torso](http://www.lynxmotion.com/images/html/build121.htm)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Johnny 5 Robot Kit (SKU:ROB0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0010&category_id=0&description=1&model=1&product_id=149)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [johnny 5 robot kit (sku:rob0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0010&category_id=0&description=1&model=1&product_id=149)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

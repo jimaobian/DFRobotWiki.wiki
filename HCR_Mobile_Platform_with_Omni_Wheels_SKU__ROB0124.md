@@ -1,5 +1,5 @@
 
-![HCR Mobile Platform with Omni Wheels](image/ROB0124.jpg "wikilink")
+![HCR Mobile Platform with Omni Wheels](image/rob0124.jpg "wikilink")
 
 Introduction
 ------------
@@ -50,14 +50,14 @@ Connection Diagram
 ------------------
 
 **Mechanical Structure Installation**
-![HCR Mobile Platform with Omni Wheels Bottom](image/ROB0124_bottom.png "wikilink")
-![HCR Mobile Platform with Omni Wheels top](image/ROB0124_top.png "wikilink")
+![HCR Mobile Platform with Omni Wheels Bottom](image/rob0124_bottom.png "wikilink")
+![HCR Mobile Platform with Omni Wheels top](image/rob0124_top.png "wikilink")
 More Structure Installation, please refer to [**<big><big>Assemble Manual</big></big>**](https://github.com/DFRobot/HCR-Mobile-Platform-with-Omni-Wheels/raw/master/HCR%20Assemble%20Manual.pdf)
 
 **Power System**
-![HCR Power System](image/ROB0124_power_system_connection.png "wikilink")
+![HCR Power System](image/rob0124_power_system_connection.png "wikilink")
 **Internal Connection**
-![HCR Internal Connection](image/ROB0124_internal_connection.png "wikilink")
+![HCR Internal Connection](image/rob0124_internal_connection.png "wikilink")
 
 HCR Mobile Platform Sample Code
 -------------------------------
@@ -984,5 +984,5 @@ More
 -   [HCR Repository](https://github.com/DFRobot/HCR-Mobile-Platform-with-Omni-Wheels)
 -   [HCR 3D model](https://github.com/DFRobot/HCR-Mobile-Platform-with-Omni-Wheels/raw/master/omniHCR.stp)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1494&search=ROB0124&description=true#.V5GQcvmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1494&search=rob0124&description=true#.v5gqcvmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

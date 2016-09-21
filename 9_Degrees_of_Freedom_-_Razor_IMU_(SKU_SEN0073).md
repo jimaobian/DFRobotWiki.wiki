@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![9 Degrees of Freedom - Razor IMU](image/Degrees_of_Freedom_-_Razor_IMU.jpg "wikilink")
+![9 Degrees of Freedom - Razor IMU](image/degrees_of_freedom_-_razor_imu.jpg "wikilink")
 
 The 9DOF Razor IMU incorporates four sensors - an LY530AL (single-axis gyro), LPR530AL (dual-axis gyro), ADXL345 (triple-axis accelerometer), and HMC5843 (triple-axis magnetometer) - to give you nine degrees of inertial measurement. The outputs of all sensors are processed by an on-board ATmega328 and output over a serial interface. With the work of Jordi Munoz and many others, the 9DOF Razor can become an Attitude and Heading Reference System. This enables the 9DOF Razor to become a very powerful control mechanism for UAVs, autonomous vehicles and image stabilization systems.
 
@@ -31,6 +31,6 @@ Features
 -   3.5-16VDC input
 -   ON-OFF control switch and reset switch
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [9 Degrees of Freedom - Razor IMU (SKU:SEN0073)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0073&category_id=0&description=1&model=1&product_id=187)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [9 degrees of freedom - razor imu (sku:sen0073)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0073&category_id=0&description=1&model=1&product_id=187)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

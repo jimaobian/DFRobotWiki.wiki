@@ -1,5 +1,5 @@
 
-![](image/TOY004401.jpg "wikilink")
+![](image/toy004401.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,8 +37,8 @@ Documents
 Diagram
 -------
 
-![TOY0044 diagram](image/TOY004402.png "wikilink")
-![UV index](image/UV_index.png "wikilink")
+![TOY0044 diagram](image/toy004402.png "wikilink")
+![UV index](image/uv_index.png "wikilink")
 
 ### Sample Code
 
@@ -64,7 +64,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [UV Sensor (SKU:TOY0044)](http://www.dfrobot.com/index.php?route=product/product&product_id=834)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uv sensor (sku:toy0044)](http://www.dfrobot.com/index.php?route=product/product&product_id=834)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![EcoDuino](image/Ecoduino.jpg "wikilink")
+![EcoDuino](image/ecoduino.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Instruction
 
 ### Overall diagram
 
-![Overall_diagram](image/Overall_diagram.jpg "wikilink")
+![Overall_diagram](image/overall_diagram.jpg "wikilink")
 
 ### Auto flower watering system A
 
@@ -64,7 +64,7 @@ Instruction
 6.  Click “Settings” and configure each item according to the configuration of the hardware.
 7.  Click “Connect” then you can manage the Auto flower watering system.
 
-Note: This client software can automatically collect data transmitted from sensors through the serial port. You can modify settings yourself. ![center](image/gardening.jpg "wikilink") ![center](image/AFWSI2.jpg "wikilink") ![center](image/AFWSI3.jpg "wikilink")
+Note: This client software can automatically collect data transmitted from sensors through the serial port. You can modify settings yourself. ![center](image/gardening.jpg "wikilink") ![center](image/afwsi2.jpg "wikilink") ![center](image/afwsi3.jpg "wikilink")
 
 ### Auto flower watering system B
 
@@ -88,7 +88,7 @@ There are five analog inputs on this AFWS controller board which means you can c
 2.  Connect five soil moisture sensors to the analog inputs on the AFWS controller board. And plug each soil moisture sensor into soil in different pots.
 3.  Fix the water tube on the horn of the servo, and the servo is mounted on a platform which lies a proper distance to the flower pots. When any one of them needs water, the tube outlet will turn to it and water it.
 
-![center](image/AFWSI4.jpg "wikilink")
+![center](image/afwsi4.jpg "wikilink")
 Sample code
 ------------
 
@@ -200,5 +200,5 @@ if(pig1>50&&pig2>50&&pig3>50&&pig4>50&&pig5>50) flower.offpump();//stop watering
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Auto flower watering kit(SKU:KIT0003)](http://www.dfrobot.com/index.php?route=product/product&product_id=641)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [auto flower watering kit(sku:kit0003)](http://www.dfrobot.com/index.php?route=product/product&product_id=641)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

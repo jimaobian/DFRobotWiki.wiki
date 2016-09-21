@@ -1,5 +1,5 @@
 
-![DF-Bluetooth Module - Version 3](image/TEL0026.jpg "wikilink")
+![DF-Bluetooth Module - Version 3](image/tel0026.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ PinOut
 |                                            |                              |
 |--------------------------------------------|------------------------------|
 |
- ![150px](image/TEL0026_new.png "wikilink")  | |         |                |
+ ![150px](image/tel0026_new.png "wikilink")  | |         |                |
                                               |---------|----------------|
                                               | **Pin** | **Definition** |
                                               | GND     | GND            |
@@ -70,7 +70,7 @@ So if you turn the NO.2 switch on, you can use the AT mode to set the Bluetooth 
 
 ------------------------------------------------------------------------
 
-![USB to TTL module](image/TEL0010.jpg "wikilink")
+![USB to TTL module](image/tel0010.jpg "wikilink")
 
 1.  Plug the Bluetooth module into the **USB to TTL module**;
 2.  Turn on the AT mode switch of the Bluetooth module;
@@ -101,7 +101,7 @@ Image:Coolterm Preferences 38400.png|Set **Serial Port** Image:Coolterm Preferen
 
 ------------------------------------------------------------------------
 
-![Send AT command & return value](image/Coolterm_at_responsem_emxample.png "wikilink") Now use the **CoolTerm** to send AT commands to the Bluetooth Module and see what information the Bluetooth will answer to the computer.
+![Send AT command & return value](image/coolterm_at_responsem_emxample.png "wikilink") Now use the **CoolTerm** to send AT commands to the Bluetooth Module and see what information the Bluetooth will answer to the computer.
 
 
 For example:
@@ -184,15 +184,15 @@ The IVT BlueSoleil is recommended to manager all your Bluetooth devices.
 
 *Step 3*: Open BlueSoleil software (Figure 1) and right click the yellow ball in the centre screen, click “Search Devices” , an icon named EPBMX-COM will appear after few seconds. The EPBMX-COM is the DF-Bluetooth module.
 
-![Figure 1](image/DF-Bluetooth3.png "wikilink")
+![Figure 1](image/df-bluetooth3.png "wikilink")
 
 *Step 4*: Right click EPBMX-COM icon, click “Pair”. A window will popup ask for PassKey which is “1234” by default (Figure 2).LINK-LED on the Bluetooth will blink if the Pair is successful and the LED is on.
 
-![Figure 2](image/DF-Bluetooth4.png "wikilink")
+![Figure 2](image/df-bluetooth4.png "wikilink")
 
 *Step 5*: Right click EPBMX-COM, click “Search Service”. Then a serial port will appear and right click EPBMX-COM again and choose the choice “Connect Bluetooth Serial Port (C0MXX)” and you can see the LINK-LED on the Bluetooth will be lit if the LED switch is on.
 
-![Figure 3](image/Connection.jpg "wikilink")
+![Figure 3](image/connection.jpg "wikilink")
 
 *Step 6*: Upload test code to Arduino. Please unplug the Bluetooth module from the Arduino board while uploading test code.
 
@@ -216,7 +216,7 @@ void loop()
 Plug the Bluetooth module on the Arduino board again after finishing uploading the codes. Then open the serial monitor to see what Arduino is sending to Bluetooth module. You can also use **CoolTerm** to check the communication.
 
 
-![Figure 4](image/Sending_Information1.jpg "wikilink")
+![Figure 4](image/sending_information1.jpg "wikilink")
 
 |                                                                                                                                                                                                                                            |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -262,6 +262,6 @@ More
 -   [USB to Serial Converter](http://www.dfrobot.com/index.php?route=product/product&filter_name=usb&product_id=104)
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0026&product_id=360) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=tel0026&product_id=360) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category:Product Manual](/category:Product_Manual "wikilink") [category:TEL Series](/category:TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink")

@@ -1,5 +1,5 @@
 
-![Product Name](image/DFR0210.jpg "wikilink")
+![Product Name](image/dfr0210.jpg "wikilink")
 
 Introduction
 ------------
@@ -121,7 +121,7 @@ In this Tutorial, we will use two [BLE Link](http://www.dfrobot.com/index.php?ro
     -   [Install the APK file](https://raw.githubusercontent.com/DFRobot/BlunoBasicDemo/master/Android/BlunoBasicDemo.apk) into your Android phone
     -   Compile the [source code](https://github.com/DFRobot/BlunoBasicDemo/tree/master/IOS/BlunoBasicDemo) into your Apple device
 
-![center](image/DFR0210-BLELINK.jpg "wikilink")
+![center](image/dfr0210-blelink.jpg "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 === Bee1 &lt;==&gt; Hardware Serial Port; Bee2 &lt;==&gt; Software Serial Port === |}
@@ -131,7 +131,7 @@ In this Tutorial, we will use two [BLE Link](http://www.dfrobot.com/index.php?ro
 | #### Connection Diagram |
 
 If you need Bee1 working with the hardware serial port, and Bee2 working with the software serial port, you can change the jumpers and switches like so:
-![center](image/DFR0210-CON1.png "wikilink")
+![center](image/dfr0210-con1.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -187,7 +187,7 @@ void loop()
 #### Connection Diagram
 
 |} If you need Bee1 working with the software serial port, and Bee2 working with the hardware serial port, you can change the jumpers and switches like so:
-![center](image/DFR0210-CON.png "wikilink")
+![center](image/dfr0210-con.png "wikilink")
 
 |                  |
 |------------------|
@@ -243,7 +243,7 @@ void loop()
 
 |} If you need both BLE LINK modules working with the hardware serial port alternately, you can change the jumpers and switches like so:
 (You can select a pin from digital 4-12 as the xBee Enable pin to make them work. The following example uses "D4".
-![center](image/DFR0210-CON2.png "wikilink")
+![center](image/dfr0210-con2.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -309,5 +309,5 @@ More
 
 [schematic](https://github.com/Arduinolibrary/DFRobot_Bees_shield/raw/master/Bees%20shield%20V1.3%20sch.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1393&search=DFR0210&description=true#.VsK8gPmF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1393&search=dfr0210&description=true#.vsk8gpmf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

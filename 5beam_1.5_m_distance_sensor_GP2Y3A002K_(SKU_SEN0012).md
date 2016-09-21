@@ -1,5 +1,5 @@
 
-![5beam 1.5 m distance sensor GP2Y3A002K (SKU:SEN0012)](image/SEN0012.jpg "wikilink")
+![5beam 1.5 m distance sensor GP2Y3A002K (SKU:SEN0012)](image/sen0012.jpg "wikilink")
 
 Description
 -----------
@@ -16,5 +16,5 @@ Technical Specifications
 -   Standard :33-50 mA current consumption
 -   Output: analog output, proportional to the distance and detection.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [5beam 1.5 m distance sensor GP2Y3A002K (SKU:SEN0012)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0010&category_id=0&description=1&model=1&product_id=113)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [5beam 1.5 m distance sensor gp2y3a002k (sku:sen0012)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0010&category_id=0&description=1&model=1&product_id=113)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Discontinued](/category:_Discontinued "wikilink")

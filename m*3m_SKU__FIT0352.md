@@ -22,7 +22,7 @@ Technical Specifications
 Connection Guide
 ----------------
 
-![Connection](image/WS2812connectguide01.png "wikilink")
+![Connection](image/ws2812connectguide01.png "wikilink")
 
 As the LED strip needs about over 3A current, so the power should be able to supply 5V@3A so we can make our Arduino work use this source. And the image upon shows how to uses a 5V power to feed our Arduino.
 

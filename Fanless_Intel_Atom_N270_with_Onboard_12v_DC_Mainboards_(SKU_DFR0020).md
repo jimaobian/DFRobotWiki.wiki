@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Fanless Intel Atom N270 with Onboard 12v DC Mainboards (SKU:DFR0020)](image/Fanless_Intel_Atom_N270_with_Onboard_12v_DC_Mainboards.jpg "wikilink") Robots are getting more and more complex, they often require additional of multimedia, network communications, and image processing capabilities. The traditional PC system eats a lot of power which is critical for most battery operated mobile robots. This mini270 IPC has low power consumption chipset, the whole power consumption of the system only has 12W which is really great. It comes with a beautiful black aluminum alloy chassis.
+![Fanless Intel Atom N270 with Onboard 12v DC Mainboards (SKU:DFR0020)](image/fanless_intel_atom_n270_with_onboard_12v_dc_mainboards.jpg "wikilink") robots are getting more and more complex, they often require additional of multimedia, network communications, and image processing capabilities. the traditional pc system eats a lot of power which is critical for most battery operated mobile robots. this mini270 ipc has low power consumption chipset, the whole power consumption of the system only has 12w which is really great. it comes with a beautiful black aluminum alloy chassis.
 
 It comes with a fully assembly system with 16G SSD harddisk and 802.11 b/g wifi capability. The 16G SSD hardisk gives a great benefit for mobile robot application.
 
@@ -113,6 +113,6 @@ Onboard Flash 1/2G (Optional)</p></td>
 </tbody>
 </table>
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Fanless Intel Atom N270 with Onboard 12v DC Mainboards (SKU:DFR0020)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0020&category_id=0&description=1&model=1&product_id=226)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [fanless intel atom n270 with onboard 12v dc mainboards (sku:dfr0020)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0020&category_id=0&description=1&model=1&product_id=226)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

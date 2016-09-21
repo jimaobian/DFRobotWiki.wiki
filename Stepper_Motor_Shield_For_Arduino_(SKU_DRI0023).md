@@ -1,5 +1,5 @@
 
-![Stepper Motor Shield For Arduino](image/DRI0023_pic.jpg "wikilink")
+![Stepper Motor Shield For Arduino](image/dri0023_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,23 +21,23 @@ Specification
 Pin Out& Diagram
 ----------------
 
-![Stepper Motor Shield For Arduino](image/DRI0023.png "wikilink")
+![Stepper Motor Shield For Arduino](image/dri0023.png "wikilink")
 \*Wireless program switch:
 
 -   -   **RUN:**Finish downloading code and running
     -   **PROG:**While downloade code and programming
 -   Dip switch settings for Micro step resolution can be found on the back of the board. (Allows you to set different rotational speeds as per your requirement). See table below:
 
-![center](image/DRi0023_resolution.png "wikilink")
+![center](image/dri0023_resolution.png "wikilink")
 ===Step (and microstep) size=== Stepper motors typically have a step size specification (e.g. 1.8° or 200 steps per revolution), which applies to full steps. A microstepping driver such as the A4988 allows higher resolutions by allowing intermediate step locations, which are achieved by energizing the coils with intermediate current levels. For instance, driving a motor in quarter-step mode will give the 200-step-per-revolution motor 800 microsteps per revolution by using four different current levels.
 The resolution (step size) selector inputs (MS1, MS2, and MS3) enable selection from the five step resolutions according to the table below. MS1 and MS3 have internal 100kΩ pull-down resistors and MS2 has an internal 50kΩ pull-down resistor, so leaving these three microstep selection pins disconnected results in full-step mode. For the microstep modes to function correctly, the current limit must be set low enough (see below) so that current limiting gets engaged. Otherwise, the intermediate current levels will not be correctly maintained, and the motor will skip microsteps.
 ## More details
- ![center](image/DRI0023_connector1.png "wikilink")
+ ![center](image/dri0023_connector1.png "wikilink")
 
 -   screwless terminals to connect cables quickly & easily
 -   The other form of connector for JST2.54 or femable headers
 
-![center](image/DRI0023_driver.png "wikilink") Adjustable current control lets you set the maximum current output with a potentiometer, which lets you use voltages above your stepper motor’s rated voltage to achieve higher step rates. The A4988 supports such active current limiting, and the trimmer potentiometer on the board can be used to set the current limit. One way to set the current limit is to put the driver into full-step mode and to measure the current running through a single motor coil without clocking the STEP input. The measured current will be 0.7 times the current limit (since both coils are always on and limited to 70% of the current limit setting in full-step mode).
+![center](image/dri0023_driver.png "wikilink") adjustable current control lets you set the maximum current output with a potentiometer, which lets you use voltages above your stepper motor’s rated voltage to achieve higher step rates. the a4988 supports such active current limiting, and the trimmer potentiometer on the board can be used to set the current limit. one way to set the current limit is to put the driver into full-step mode and to measure the current running through a single motor coil without clocking the step input. the measured current will be 0.7 times the current limit (since both coils are always on and limited to 70% of the current limit setting in full-step mode).
 The A4988 driver IC has a maximum current rating of 2 A per coil, but the actual current you can deliver depends on how well you can keep the IC cool. The carrier’s printed circuit board is designed to draw heat out of the IC, but to supply more than approximately 1 A per coil, a heat sink or other cooling method is required.
 **Two small driver boards can get hot enough to burn you long before the chip overheats. Take care.**
 
@@ -78,7 +78,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Dual Bipolar Stepper Motor Shield for Arduino (A4988) (SKU:DRI0023)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dri0023&product_id=1060#.Urj5V_SVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dual bipolar stepper motor shield for arduino (a4988) (sku:dri0023)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dri0023&product_id=1060#.urj5V_SVNU0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Shield](/category:_Shield "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

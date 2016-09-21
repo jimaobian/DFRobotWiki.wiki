@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Digital IR Receiver Module (SKU:DFR0094)](image/DFR0094.jpg "wikilink") IR is widely used in remoter control. With this IR receiver, the Arduino project is able to receive command from any IR remoter controller if you have the right decoder. Well, it will be also easy to make your own IR controller using IR transmitter.
+![Digital IR Receiver Module (SKU:DFR0094)](image/dfr0094.jpg "wikilink") ir is widely used in remoter control. with this ir receiver, the arduino project is able to receive command from any ir remoter controller if you have the right decoder. well, it will be also easy to make your own IR controller using IR transmitter.
 
 Specification
 -------------
@@ -17,7 +17,7 @@ Wiring Diagram
 
 The following image shows a suggested connection method. You may use any Digital I/O pin that is not in use by another device.
 NOTE: In the sample code below Digital pin 11 is in use, you may either change your wiring or change the sample code to match.
-![IR Receiver connection diagram](image/Connect_DFR0094.png "wikilink")
+![IR Receiver connection diagram](image/connect_dfr0094.png "wikilink")
 
 Sample Code
 -----------
@@ -58,5 +58,5 @@ void loop() {
 
 [IR Remote Library](http://www.dfrobot.com/image/data/DFR0107/IRremote.zip) Includes some sample codes for sending and receiving.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [IR Receiver Module](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0094&product_id=351)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ir receiver module](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0094&product_id=351)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

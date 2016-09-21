@@ -1,5 +1,5 @@
 
-![right](image/DFR0198.jpg "wikilink")
+![right](image/dfr0198.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Board Overview
 |-------------------------------------------------|---------------------------------------------------------------------------------|
 | |                                             |
  |---------------------------------------------|
- | ![right](image/SEN0211-LINE.png "wikilink") |  | |                                                                             |
+ | ![right](image/sen0211-line.png "wikilink") |  | |                                                                             |
                                                    |-----------------------------------------------------------------------------|
                                                    | |                                                                         |
                                                     |-------------------------------------------------------------------------|
@@ -65,11 +65,11 @@ This tutorial will demonstrate how to use the AC transformer and AC sensor modul
 
 ### Connection Diagram
 
-![center](image/SEN0211-CONNECT1.png "wikilink")
+![center](image/sen0211-connect1.png "wikilink")
 
 |                                               |                                                                                                                               |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | The probe of the AC transformer can only clamp to one AC wire at a time. <b>It cannot be clamped to two at the same time!</b> |
+| ![center](image/warning_yellow.png "wikilink") | the probe of the ac transformer can only clamp to one ac wire at a time. <b>It cannot be clamped to two at the same time!</b> |
 
 ### Sample Code
 
@@ -168,11 +168,11 @@ long readVref()
 |-------------------------------------------|
 | ### Connection Diagram with LiquidCrystal |
 
-![center](image/SEN0211-CONNECT.png "wikilink")
+![center](image/sen0211-connect.png "wikilink")
 
 |                                               |                                                                                                                         |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | The probe of the AC transformer can only clamp one AC wire at a time. <b>It cannot be clamped two at the same time!</b> |
+| ![center](image/warning_yellow.png "wikilink") | the probe of the ac transformer can only clamp one ac wire at a time. <b>It cannot be clamped two at the same time!</b> |
 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
@@ -292,5 +292,5 @@ More
 [Schematic](https://github.com/DFRobot/Analog-AC-Current-Sensor/raw/master/SEN0211%20Analog%20AC%20Current%20Sensor%20Schematic.PDF)
 [Layout](https://github.com/DFRobot/Analog-AC-Current-Sensor/raw/master/SEN0211%20Analog%20AC%20Current%20Sensor%20Layout.PDF)
 [Github Respository](https://github.com/DFRobot/Analog-AC-Current-Sensor)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1486&sort=p.date_added&order=DESC#.V5G0EPmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1486&sort=p.date_added&order=desc#.v5g0epmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

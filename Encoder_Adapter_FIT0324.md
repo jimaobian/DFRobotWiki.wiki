@@ -1,5 +1,5 @@
 
-![Encoder Adapter(SKU:FIT0324)](image/FIT0324.JPG "wikilink")
+![Encoder Adapter(SKU:FIT0324)](image/fit0324.jpg "wikilink")
 
 Introduction
 ------------
@@ -16,7 +16,7 @@ Specification
 Encoder Diagram
 ---------------
 
-![Diagram for using encoder with Encoder Adapter](image/FIT0324_dia.png "wikilink")
+![Diagram for using encoder with Encoder Adapter](image/fit0324_dia.png "wikilink")
 Encoder Sample Code
 ------------
 
@@ -78,7 +78,7 @@ void wheelSpeed()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Encoder Adapter(SKU:FIT0324)](http://www.dfrobot.com/index.php?route=product/product&product_id=976#.UdYrEvkwdvk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [encoder adapter(sku:fit0324)](http://www.dfrobot.com/index.php?route=product/product&product_id=976#.udyrEvkwdvk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Motor](/category:_Motor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

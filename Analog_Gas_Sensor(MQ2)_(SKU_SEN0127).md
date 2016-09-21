@@ -22,12 +22,12 @@ Pin Definition
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/Analoginputsensor.jpg "wikilink")
+![Analog Sensor Pin Definition](image/analoginputsensor.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Connect_DFR0049.png "wikilink")
+![Analog sensor connection diagram](image/connect_dfr0049.png "wikilink")
 
 Sample Code
 -----------
@@ -48,6 +48,6 @@ delay(100);
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Gas Sensor(MQ2) (SKU:DFR0127)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gas&product_id=681)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog gas sensor(mq2) (sku:dfr0127)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gas&product_id=681)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

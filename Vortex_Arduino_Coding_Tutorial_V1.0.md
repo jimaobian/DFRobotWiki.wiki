@@ -1,5 +1,5 @@
 
-![Vortex Robot](image/Vortex.jpg "wikilink")
+![Vortex Robot](image/vortex.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,7 +21,7 @@ Specification
 Overview
 --------
 
-![Vortex Robot](image/Vortex_hardware.png "wikilink")
+![Vortex Robot](image/vortex_hardware.png "wikilink")
 
 -   Feature:
     -   Bluetooth Communication
@@ -51,7 +51,7 @@ Vortex is a programmable robot based on Arduino open-source hardware. There are 
 
 ------------------------------------------------------------------------
 
-![Vortex_BLE_wireless_programming](image/Vortex_BLE_wireless_programming.png "wikilink")
+![Vortex_BLE_wireless_programming](image/vortex_ble_wireless_programming.png "wikilink")
 
 1.  Unscrew the screw and open the USB programming port.
 2.  <big>**Turn on Vortex power switch**</big>, and plug in the Micro usb cable, it will install the driver automatically if you have installed Arduino IDE. If not, you can find it in the driver file in Arduino IDE folder--&gt;Drivers folder.
@@ -62,7 +62,7 @@ Vortex is a programmable robot based on Arduino open-source hardware. There are 
 
 ------------------------------------------------------------------------
 
-![Vortex_USB_programming](image/Vortex_USB_programming.png "wikilink")
+![Vortex_USB_programming](image/vortex_usb_programming.png "wikilink")
 
 BLE wireless programming could let you get rid of the mess USB cable, and make a free real-time debugging.
 
@@ -127,7 +127,7 @@ Vortex has six Grayscale Sensors around the body. Achieving two-color detection.
 
 |                                                               |                        |
 |---------------------------------------------------------------|------------------------|
-| ![center](image/Vortex_grayscale_sensor.png "wikilink") | |          |         |
+| ![center](image/vortex_grayscale_sensor.png "wikilink") | |          |         |
                                                                  |----------|---------|
                                                                  | **Num.** | **Pin** |
                                                                  | 1        | A3      |
@@ -453,7 +453,7 @@ Vortex is using optical-electricity encoder.
 -   Left Encoder: Interrupt 0 (D2)
 -   Right Encoder: Interrupt 1 (D3)
 
-![Vortex Robot](image/Vortex_Encoder.png "wikilink")
+![Vortex Robot](image/vortex_encoder.png "wikilink")
 
 **Sample Code**
 
@@ -527,13 +527,13 @@ void loop() {
 
 **Result**
 
-![Vortex Robot](image/Vortex_Encoder_result.png "wikilink")
+![Vortex Robot](image/vortex_encoder_result.png "wikilink")
 
 ### Robot Eye
 
 Vortex uses two 5x5 leds matrix as its eye, IIC interface.
 
-![Vortex Robot](image/Vortex_eye.png "wikilink")
+![Vortex Robot](image/vortex_eye.png "wikilink")
 
 ``` cpp
 /***************************************************
@@ -604,7 +604,7 @@ More
 -   [Vortex Home Page](http://www.dfrobot.com/vortex/)
 -   [All resources for Vortex Download page](http://www.dfrobot.com/vortex/download.html)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Go Shopping
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") Go Shopping
 
 -   [**Vortex - A New Robot Teaches Kids About Coding (Single Pack)**](http://www.dfrobot.com/index.php?route=product/product&product_id=1315&search=vortex&description=true#.Vz7SafmqqAw)
 -   [**Vortex - A New Robot Teaches Kids About Coding (2 Pack)**](http://www.dfrobot.com/index.php?route=product/product&product_id=1314&search=vortex&description=true#.Vz7SavmqqAw)

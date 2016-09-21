@@ -1,5 +1,5 @@
 
-![](image/DFR0156.JPG "wikilink")
+![](image/dfr0156.jpg "wikilink")
 
 introduction
 ------------
@@ -28,5 +28,5 @@ Specifications
 -   EEPROM: 4 KB
 -   Clock Speed :16 MHz
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRduino MEGA ADK (Arduino Compatible) (SKU:DFR0156)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0156&product_id=520)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrduino mega adk (arduino compatible) (sku:dfr0156)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0156&product_id=520)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

@@ -24,7 +24,7 @@ Specification
 Pinout Diagram
 --------------
 
-![ 6 Dof IMU Shield pinout](image/DFR0209_6_DOF_IMU_Shield_-_Lauren.png "wikilink")
+![ 6 Dof IMU Shield pinout](image/dfr0209_6_dof_imu_shield_-_lauren.png "wikilink")
 
 Example Code
 ------------
@@ -142,7 +142,7 @@ Documents
 -   [Schematic](http://www.dfrobot.com/image/data/DFR0209/6DOF%20Shield%20V1.1%20sch.pdf)
 -   [Zip files with datasheets](http://www.dfrobot.com/image/data/DFR0209/DFRobot%20DFR0209.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [6 Dof IMU Shield](http://www.dfrobot.com/index.php?route=product/product&filter_name=6%20dof&product_id=788#.UMXdzU09ha0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [6 dof imu shield](http://www.dfrobot.com/index.php?route=product/product&filter_name=6%20dof&product_id=788#.umxdzU09ha0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Shields](/category:_Shields "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

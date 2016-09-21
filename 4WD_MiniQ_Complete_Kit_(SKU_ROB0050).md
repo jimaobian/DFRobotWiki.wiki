@@ -1,5 +1,5 @@
 
-![4WD MiniQ Complete Kit V2 (SKU:ROB0050)](image/ROB0050V2oVER.jpg "wikilink") ![4WD MiniQ Complete Kit V1 (SKU:ROB0050)](image/ROB0050.jpg "wikilink")
+![4WD MiniQ Complete Kit V2 (SKU:ROB0050)](image/rob0050v2over.jpg "wikilink") ![4wd miniq complete kit v1 (sku:rob0050)](image/rob0050.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Specification
 Layout Introduction
 -------------------
 
-![4WD MiniQ Complete Kit (SKU:ROB0050)](image/4WD-EN.png "wikilink") Function about every component：
+![4WD MiniQ Complete Kit (SKU:ROB0050)](image/4wd-en.png "wikilink") Function about every component：
 
 -   Infrared transmitter：transmit the infrared signal, the signal can be used for detecting obstacles
 -   Infrared receiver：receive infrared signal, the signal can be used for obstacle avoidance
@@ -110,6 +110,6 @@ D16(MOSI)— Buzzer
 -   [miniQ Sample Code](https://github.com/Arduinolibrary/Source/blob/master/Code.rar?raw=true)
 -   [Tutorial](https://github.com/Arduinolibrary/Source/blob/master/Tutorial%20pdf.rar?raw=true)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=ROB0050&product_id=426) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=rob0050&product_id=426) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

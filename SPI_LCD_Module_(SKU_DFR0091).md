@@ -1,14 +1,14 @@
 
 1.  REDIRECT [3-wire Serial LCD Module (Arduino Compatible) (SKU:DFR0091)](3-wire_Serial_LCD_Module_(Arduino_Compatible)_(SKU_DFR0091) "wikilink")
 
-![](image/DFR0091.jpg "wikilink")
+![](image/dfr0091.jpg "wikilink")
 
 Introduction
 ------------
 
 This LCD module uses a 128x64 liquid crystal display that support Chinese character , English characters and even graphics. It can exhibit 4 lines and 12 English characters/6 Chinese characters per line. It is suitable for interactive work with Arduino.
 
-It features a backlit control, pallerlel or serial control, contrast adjust. It can be connect to our interface shield via IDC6 socket and cables. ![connection diagram for LCD Module](image/DFR0091_CD.jpg "wikilink")
+It features a backlit control, pallerlel or serial control, contrast adjust. It can be connect to our interface shield via IDC6 socket and cables. ![connection diagram for LCD Module](image/dfr0091_cd.jpg "wikilink")
 
 Mode Selection
 --------------
@@ -205,5 +205,5 @@ Documents
 2.  [Arduiono Library(Parallel)](http://www.dfrobot.com/image/data/DFR0091/LCD12864R.rar)
 3.  The Chinese character is encoded using GBK code. [GBK code chart](http://ff.163.com/newflyff/gbk-list/)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SPI LCD Module (SKU:DFR0091)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0091&product_id=372)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [spi lcd module (sku:dfr0091)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0091&product_id=372)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink")

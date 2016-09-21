@@ -49,11 +49,11 @@ Features
 Raspberry Pi Meet Arduino Shield Pinout
 ---------------------------------------
 
-![ Fig1: Pi Meet Arduino Pinout](image/DFR0311_v1_Pinout.png "wikilink")
+![ Fig1: Pi Meet Arduino Pinout](image/dfr0311_v1_pinout.png "wikilink")
 
 ### Feature Introduction Diagram
 
-![ Fig2: Feature Introduction](image/DFR0311_v1_FeatureIntroduction.png "wikilink")
+![ Fig2: Feature Introduction](image/dfr0311_v1_featureintroduction.png "wikilink")
 
 Get Started with Pi Meet Arduino
 --------------------------------
@@ -80,14 +80,14 @@ root@raspberrypi:/home/pi# sudo apt-get install python-rpi.gpio
 
 ### Hardware Connection
 
-![ Fig3: Relay CD](image/DFR0311_v1_RelayCD.png "wikilink")
+![ Fig3: Relay CD](image/dfr0311_v1_relaycd.png "wikilink")
 
 ### Step by Step tutorial
 
 **1.**Plug the Pi Meet Arduino shield to the Raspberry Pi, Which connected with the power and Ethernet.
 **2.**Connect the Relay module(or LED module) to your Pi as the hardware connection shown.
 **3.**Login in your Pi by [Putty](http://www.putty.org/).
-![ Fig4: Login SSH](image/DFR0311_Login_Page.PNG "wikilink")
+![ Fig4: Login SSH](image/dfr0311_login_page.png "wikilink")
 **4.**Create a Python example code using nano.
 
 ``` java
@@ -115,7 +115,7 @@ while True:
 root@raspberrypi:/home/pi# python blink.py
 ```
 
-![ Fig4: SwitchRelay](image/DFR0311_Switching_Relay_500.gif "wikilink")
+![ Fig4: SwitchRelay](image/dfr0311_switching_relay_500.gif "wikilink")
 **6.**<Ctrl>+<C> to stop running the python demo. =. = The switching of the relay module create the noise...
 
 Program the Arduino shield using Pi
@@ -150,10 +150,10 @@ root@raspberrypi:/home/pi# sudo apt-get install arduino
 root@raspberrypi:/home/pi# sudo vncserver
 ```
 
-**3.**Log in the remote desktop to Pi using TightVNC Viewer. **4.**Launch your Arduino IDE. Open the blink sample sketch. Choose the leonardo as the board connected and open the right port as the picture shown. ![ Fig2: Arduino IDE and program the shield](image/DFR0311_ArduinoIDE.png "wikilink") **5.**Click "Upload" to program it.
+**3.**Log in the remote desktop to Pi using TightVNC Viewer. **4.**Launch your Arduino IDE. Open the blink sample sketch. Choose the leonardo as the board connected and open the right port as the picture shown. ![ Fig2: Arduino IDE and program the shield](image/dfr0311_arduinoide.png "wikilink") **5.**click "Upload" to program it.
 
 ### Trouble shooting
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Expansion Shield for Raspberry Pi](http://www.dfrobot.com/index.php?route=product/product&product_id=1148#.U85Q7PmSwWm)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino expansion shield for raspberry pi](http://www.dfrobot.com/index.php?route=product/product&product_id=1148#.u85Q7PmSwWm)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

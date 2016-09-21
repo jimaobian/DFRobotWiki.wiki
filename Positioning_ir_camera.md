@@ -1,5 +1,5 @@
 
-![Positioning IR Camera](image/Positioning_ir_camera_435.JPG "wikilink")
+![Positioning IR Camera](image/positioning_ir_camera_435.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Pinout
 Connection Diagram
 ------------------
 
-![Positioning IR Camera - Connection Diagram](image/Positioning_ir_camera_connection_diagram_1500.jpg "wikilink")
+![Positioning IR Camera - Connection Diagram](image/positioning_ir_camera_connection_diagram_1500.jpg "wikilink")
 
 Sample Code
 -----------
@@ -240,5 +240,5 @@ FAQ
 |----------------------------------------------------------------------------------------------------------------|
 | For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Positioning IR Camera (SKU:SEN0158)](http://www.dfrobot.com/index.php?route=product/product&filter_name=positioning%20ir%20camera&product_id=1088)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [positioning ir camera (sku:sen0158)](http://www.dfrobot.com/index.php?route=product/product&filter_name=positioning%20ir%20camera&product_id=1088)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -31,7 +31,7 @@ Hardware
 --------
 
 **[Bluno Microcontroller v2.0](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267)**
-![400px](image/DFR0267_bluno_detail.png "wikilink")
+![400px](image/dfr0267_bluno_detail.png "wikilink")
 Bluno is an Arduino UNO-based board which integrates a TICC2540 Bluetooth 4.0 chip. It is compatible with Android 4.3+ or IOS 7.0+ devices.
 Bluetooth functionality allows:
 \*Wireless programming via BLE
@@ -41,25 +41,25 @@ Bluetooth functionality allows:
 
 Because Bluno is based on an Arduino UNO, it is compatible with all Arduino UNO pins. If you swap out an Arduino UNO-based project for a Bluno board, your Arduino project can go wireless!
 '''[I/O Expansion Shield v7.1](http://www.dfrobot.com/wiki/index.php/IO_Expansion_Shield_for_Arduino_V7_SKU:DFR0265)
-![300px](image/DFR0265_IO_Expansion_Shield_v7.png "wikilink")
+![300px](image/dfr0265_io_expansion_shield_v7.png "wikilink")
 This is an expansion shield for the Arduino UNO. It is compatible with Bluno, Mega2560 or Romeo boards.
 For this project it will give us extra I/O pins to connect our RGB LED strip and sound sensor.
 **[Analog Sound Sensor v2.0](http://www.dfrobot.com/wiki/index.php/Analog_Sound_Sensor_SKU:_DFR0034)**
-![200px](image/DFR0034_Analog_Sound_Sensor_v2.png "wikilink")
+![200px](image/dfr0034_analog_sound_sensor_v2.png "wikilink")
 An analog sound sensor is typically used to detect loudness in ambient noise.
 **[Audio Analyzer v2.0](http://www.dfrobot.com/wiki/index.php?title=Audio_Analyzer_v2_SKU:DFR0126)**
-![200px](image/DFR0126_Audio_Analyzer_V2.png "wikilink")
+![200px](image/dfr0126_audio_analyzer_v2.png "wikilink")
 This module, used in combination with an analog sound sensor, will give your micro controller ears. This module features a MSGEQ7 graphic equalizer display filter. It operates by breaking down sound information in to 7 frequency bands where the peak level for each band can be read. The 7 frequencies it measures are: 63Hz, 160Hz, 400Hz, 1kHz, 2.5kHz, 6.25kHz and 16kHz.
 Common uses for an audio analyzer include sound visualizers, pattern detection in music or sound activation for a micro controller. For this project we will use it to detect Christmas music.
 **[3m RGB LED Strip (WS2812)](http://www.dfrobot.com/wiki/index.php/Digital_RGB_LED_Weatherproof_Strip_60LED/m*3m_SKU:_FIT0352)**
-![400px](image/FIT0352_LED_Strip.png "wikilink")
+![400px](image/fit0352_led_strip.png "wikilink")
 This is a long strip of RGB LEDS, each containing a tiny WS2812 chip ([datasheet](http://www.dfrobot.com/image/data/FIT0352/WS2812_en.pdf)). Thanks to the WS2812 chip, every LED in the strip is individually addressable. The strip is 3 meters long and contains 60 LEDs per meter. We recommend using 1 amp of power per meter (3m = 5v@3a). You can cut the strip to any size you wish. Each strip is sheathed in waterproof silicon rubber making it super durable *and* weatherproof. The LED strip will be the main part of our project.
 
 
 Connections
 -----------
 
-![Connect the modules as pictured using jumper wires](image/LED_circuit.png "wikilink")
+![Connect the modules as pictured using jumper wires](image/led_circuit.png "wikilink")
 5V@3A is coming from the external power supply to the Bluno and the LED strip via the connector.
 The digital signal for the LED strip is provided by digital pin 6 on the Bluno. Use a F-F jumper wire for this.
 The audio analyzer module's output is connected to the analog 0 pin on the Bluno. The connector is provided with the module. Make sure that the +, - and s pins are correctly aligned or the circuit will not function.
@@ -396,7 +396,7 @@ FAQs
 -   3.Are LED strips easily broken?
     -   We have tested strips many times with very few issues.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RGB LED Strip Kit for Arduino (support iPhone & Android)](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=1077)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rgb led strip kit for arduino (support iphone & android)](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=1077)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Kits](/category:_Kits "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

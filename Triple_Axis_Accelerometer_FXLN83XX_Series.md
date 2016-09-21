@@ -1,5 +1,5 @@
 
-![Product Name](image/SEN0178_icon.JPG "wikilink")
+![Product Name](image/sen0178_icon.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ User Manual
 
 |                                                                                 |                                                                               |
 |:-------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------:|
-| ![FXLN83XXQR1_Front](image/FXLN83XXQR1_Front.PNG "wikilink") | ![FXLN83XXQR1_Back](image/FXLN83XXQR1_Back.PNG "wikilink") |
+| ![FXLN83XXQR1_Front](image/fxln83xxqr1_front.png "wikilink") | ![fxln83xxqr1_back](image/fxln83xxqr1_back.png "wikilink") |
 
 |   SKU   |   Chip   |  H  |   L  | Bandwidth |
 |:-------:|:--------:|:---:|:----:|:---------:|
@@ -61,7 +61,7 @@ In this section, we will teach you how to read the correct accelerated velocity.
 |------------------------|
 | ### Connection Diagram |
 
-![center](image/SEN0178_Arduino_Connection.png "wikilink")
+![center](image/sen0178_arduino_connection.png "wikilink")
 
 |                      |
 |----------------------|
@@ -126,7 +126,7 @@ Similarly, you could get sensor initial value "X" & "Y" and corresponding value 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Note: The gravitational acceleration are always downward, and its value are only related to the local gravity. We regulate its direction as acceleration positive direction. For example: when the object is moving upward with the acceleration of "a", its acceleration will be "g+a". |
 
-![center](image/SEN0178_position.png "wikilink")
+![center](image/sen0178_position.png "wikilink")
 
 -   **Step 3**
 
@@ -173,7 +173,7 @@ Upload the sample code, we will get the perfect acceleration velocity.
       delay(100);
     }
 
-![center](image/SEN0178_result.png "wikilink")
+![center](image/sen0178_result.png "wikilink")
 
 Now, you can see that there is only a "g" on Z-axis, when you leave it resting horizontally.
 
@@ -195,6 +195,6 @@ More
 [Roll/Pitch/Yaw data convert](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Introduction)
 [FXLN83XX datasheet](https://github.com/Arduinolibrary/DFRobot_3_Axis_Accelerometer_FXLN83XX/raw/master/FXLN83xxQ-364618.pdf)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1358&search=SEN0178&description=true#.VqdQZxWF6Uk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1358&search=sen0178&description=true#.vqdqzxwf6uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 |}

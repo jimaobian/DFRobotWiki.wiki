@@ -33,7 +33,7 @@ Mechanical Dimensions
 
 -   Module Size
 
-![尺寸图（单位：mm）](image/URM07_sizei2c.jpg "wikilink")
+![尺寸图（单位：mm）](image/urm07_sizei2c.jpg "wikilink")
 
 -   Supporting cable length: 15-16cm
 
@@ -65,7 +65,7 @@ Interface Description
 Beam Pattern
 ============
 
-![beam direction schematic](image/URM07_BeamPattern.jpg "wikilink")
+![beam direction schematic](image/urm07_beampattern.jpg "wikilink")
 
 Communication Protocol
 ======================
@@ -113,11 +113,11 @@ Connection
 
 URM module and the control module is connected via supporting cable or DuPont cable. Any I2C interface can be used.
 
-![individual connections](image/URM_I2C_CONNECT.png "wikilink")
+![individual connections](image/urm_i2c_connect.png "wikilink")
 
 ### Cascade
 
-![cascade](image/URM_I2C_CASCADE.png "wikilink")
+![cascade](image/urm_i2c_cascade.png "wikilink")
 
 -   In the cascade mode, the module cannot be the same address.
 

@@ -1,5 +1,5 @@
 
-![Micro Metal DC Geared Motor w/Driver](image/DFR0399.jpg "wikilink")
+![Micro Metal DC Geared Motor w/Driver](image/dfr0399.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Motor Overview
 
 |                                                               |                                            |
 |---------------------------------------------------------------|--------------------------------------------|
-| ![DFR0399](image/DFR0399_1.png "wikilink") | |         |           |                  |
+| ![DFR0399](image/dfr0399_1.png "wikilink") | |         |           |                  |
                                                                  |---------|-----------|------------------|
                                                                  | **No.** | **Label** | **Description**  |
                                                                  | 1       | Signal    | PWM signal input |
@@ -54,7 +54,7 @@ The motor works similar to a 360 degree rotation servo, using the servo library 
 ## Connection Diagram
 
 
-![Micro Metal DC Geared Motor w/Driver](image/DFR0399_connection.png "wikilink")
+![Micro Metal DC Geared Motor w/Driver](image/dfr0399_connection.png "wikilink")
 
 ### Sample Code
 
@@ -110,8 +110,8 @@ More
 
 [Dimension](https://github.com/Arduinolibrary/DFRobot_DC_Micro_Metal_Gear_Motor_with_Driver/raw/master/Dimension.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [Gravity: DC Micro Metal Gear Motor w/Driver - 75:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1489&sort=p.date_added&order=DESC#.V5GzD_mqqAw)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [Gravity: DC Micro Metal Gear Motor w/Driver - 50:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1488&sort=p.date_added&order=DESC#.V5GzbvmqqAw)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [Gravity: DC Micro Metal Gear Motor w/Driver - 30:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1487&sort=p.date_added&order=DESC#.V5GzmPmqqAw)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [gravity: dc micro metal gear motor w/driver - 75:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1489&sort=p.date_added&order=desc#.v5gzD_mqqAw)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [gravity: dc micro metal gear motor w/driver - 50:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1488&sort=p.date_added&order=desc#.v5gzbvmqqAw)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [gravity: dc micro metal gear motor w/driver - 30:1](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1487&sort=p.date_added&order=desc#.v5gzmPmqqAw)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

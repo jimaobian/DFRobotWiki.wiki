@@ -1,5 +1,5 @@
 
-![μHex](image/DFR0343_F90.png "wikilink")
+![μHex](image/dfr0343_f90.png "wikilink")
 
 Introduction
 ------------
@@ -38,7 +38,7 @@ Specification
 Pin Definition
 --------------
 
-![uHex](image/DFR0343_pinout.png "wikilink")
+![uHex](image/dfr0343_pinout.png "wikilink")
 
 |             |                   |               |                  |                         |
 |:-----------:|:-----------------:|:-------------:|:----------------:|:-----------------------:|
@@ -67,7 +67,7 @@ Programming
 
 The board type of uHex is same to Arduino Pro or Pro Mini (3.3V, 8 MHz) w/ ATmega328, you could select it in the board menu, and program it with FTDI programmer. （**Note: The bootloader of uHex is different from Arduino Pro or Pro Mini one. Please don't update bootloader by this one.**）
 
-![uHex_FTDI_connection_diagram](image/DFR0343_FTDI_Programming.png "wikilink")
+![uHex_FTDI_connection_diagram](image/dfr0343_ftdi_programming.png "wikilink")
 
 Sample Code
 -----------
@@ -100,7 +100,7 @@ Please download the Arduino library [microPoly Library](https://github.com/LeoYa
 FAQ
 ---
 
-![μHex](image/DFR0343_B90.png "wikilink")
+![μHex](image/dfr0343_b90.png "wikilink")
 
 -   **Question**: What is the image on the back of uHex？
 
@@ -117,5 +117,5 @@ Answer: uHex is using built-in 8M RC resource and completely meets the demands o
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [UHex Low-power Controller](http://www.dfrobot.com/index.php?route=product/product&product_id=1266&search=DFR0343&description=true#.VqC2BWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [uhex low-power controller](http://www.dfrobot.com/index.php?route=product/product&product_id=1266&search=dfr0343&description=true#.vqc2bwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

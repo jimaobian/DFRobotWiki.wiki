@@ -1,5 +1,5 @@
 
-![](image/Dfr0206_V2.jpg "wikilink")
+![](image/dfr0206_v2.jpg "wikilink")
 
 Introduction
 ------------
@@ -10,7 +10,7 @@ This Nixie module for Arduino makes it prossible to drive the Nixie tube directl
 
 |                                               |                                                                                                                               |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | The voltage on board is over 170Vdc when working. Do NOT touch inside the crylic board if you do not know what you are doing. |
+| ![center](image/warning_yellow.png "wikilink") | the voltage on board is over 170vdc when working. do NOT touch inside the crylic board if you do not know what you are doing. |
 
 ## Specification
 
@@ -27,7 +27,7 @@ This Nixie module for Arduino makes it prossible to drive the Nixie tube directl
 Connection Diagram
 ------------------
 
-![Nixi tube V2.0 Connection diagram](image/DFR0206_V2.0_connection.png "wikilink")
+![Nixi tube V2.0 Connection diagram](image/dfr0206_v2.0_connection.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: The jumper cable can only drive one module regularly. If you have more than 2 Nixie Modules, please use an adapter 5V on the module. |}
 
@@ -105,7 +105,7 @@ More
 -   [Hack A Day](http://hackaday.com/2012/09/09/it-was-only-a-matter-of-time-before-we-saw-nixie-modules-for-the-arduino/)
 -   [Nixie Module Schematics](http://www.dfrobot.com/image/data/DFR0206/NixieTubeM_Schematic_Prints.pdf)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=738) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=738) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![right](image/DFR0332.jpg "wikilink")
+![right](image/dfr0332.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Specification
 Connection Diagram
 ------------------
 
-![center](image/DFR0332_connection.png "wikilink")
+![center](image/dfr0332_connection.png "wikilink")
 
 Sample Code
 -----------
@@ -52,5 +52,5 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Fan Module (DFR0332)](http://www.dfrobot.com/index.php?route=product/product&product_id=1227&search=DFR0332&description=true#.VqdHGBWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [fan module (dfr0332)](http://www.dfrobot.com/index.php?route=product/product&product_id=1227&search=dfr0332&description=true#.vqdHGBWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

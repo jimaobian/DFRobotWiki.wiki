@@ -1,5 +1,5 @@
 
-![Weight Sensor Module(SKU:SEN0160)](image/DSC1120.jpg "wikilink")
+![Weight Sensor Module(SKU:SEN0160)](image/dsc1120.jpg "wikilink")
 
 Introduction
 ------------
@@ -59,9 +59,9 @@ Note:The weighing platform will be made by yourself according to the weight sens
 
 #### Connection Diagram
 
-![ Connection Diagram](image/Connection_Diagram_HX711.png "wikilink")
+![ Connection Diagram](image/connection_diagram_hx711.png "wikilink")
 
-![ Physical wiring diagram](image/Connection_Diagram_HX711_2.png "wikilink")
+![ Physical wiring diagram](image/connection_diagram_hx711_2.png "wikilink")
 
 ## Software Requirement
 
@@ -72,17 +72,17 @@ Note:The weighing platform will be made by yourself according to the weight sens
 ## Detail Steps
  1. Install the [Arduino library](http://www.dfrobot.com/image/data/SEN0160/Arduino%20sample%20code.zip) to your Arduino IDE. Open the sample code ,which is named SerialScale.ino.
 
-![ sample code](image/HX711_5.png "wikilink")
+![ sample code](image/hx711_5.png "wikilink")
 
 2. Upload the sample code to UNO. When finished, you put the weight sensor horizontally, one end with four wires is fixed on the table, the other one suspended.
 
-![ place the sensor](image/HX711_6.png "wikilink")
+![ place the sensor](image/hx711_6.png "wikilink")
 
 3. Open the Serial montior，and press the sensor according to the label direction.
 
-![ label direction](image/HX711_7.png "wikilink")
+![ label direction](image/hx711_7.png "wikilink")
 
-![ press the sensor](image/HX711_8.png "wikilink")
+![ press the sensor](image/hx711_8.png "wikilink")
 
 Check the Serial monitor, when you press the sensor
 
@@ -93,11 +93,11 @@ Right image:Abnormal data.
 **Possible Reasons:**
 a. Forced direction is wrong.
 b. Maybe the connection isn't firm.
-![ The date in the Serial Monitor](image/HX711_11.png "wikilink")
+![ The date in the Serial Monitor](image/hx711_11.png "wikilink")
 
 4. Install the weighing platform
 
-![ weight platform](image/HX711_14.jpg "wikilink")
+![ weight platform](image/hx711_14.jpg "wikilink")
 
 5. Thus, far ,the weight scale will be finished within one more step-- zero adjustment.
 
@@ -109,7 +109,7 @@ You only need to adjust the number 1992 to find the appropriate value for weight
 
 The structure of the weight sensor
 ------------
- ![450px](image/Internal_structure_of_the_sensor.png "wikilink")
+ ![450px](image/internal_structure_of_the_sensor.png "wikilink")
 
 Old Version Wiki
 ------------
@@ -121,7 +121,7 @@ Documents
 1.  [schematic](http://www.dfrobot.com/image/data/SEN0160/Weight%20Sensor%20Module%20V0.2%20SCH.pdf)
 2.  [Hx711 datasheet](http://www.dfrobot.com/image/data/SEN0160/hx711_english.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Weight Sensor Module(SKU:SEN0160)](http://www.dfrobot.com/index.php?route=product/product&product_id=1031&search=sen0160&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [weight sensor module(sku:sen0160)](http://www.dfrobot.com/index.php?route=product/product&product_id=1031&search=sen0160&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

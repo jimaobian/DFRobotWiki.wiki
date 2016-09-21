@@ -2,14 +2,14 @@
 Introduction
 ------------
 
-![Arduino LCD KeyPad Shield (SKU: DFR0009)](image/LCD&KeyPad_Shield.jpg "wikilink") The *LCD Keypad shield* is developed for Arduino compatible boards, to provide a user-friendly interface that allows users to go through the menu, make selections etc. It consists of a 1602 white character blue backlight LCD. The keypad consists of 5 keys — select, up, right, down and left. To save the digital IO pins, the keypad interface uses only one ADC channel. The key value is read through a 5 stage voltage divider.
+![Arduino LCD KeyPad Shield (SKU: DFR0009)](image/lcd&keypad_shield.jpg "wikilink") the *lcd keypad shield* is developed for arduino compatible boards, to provide a user-friendly interface that allows users to go through the menu, make selections etc. it consists of a 1602 white character blue backlight lcd. the keypad consists of 5 keys — select, up, right, down and left. to save the digital io pins, the keypad interface uses only one adc channel. the key value is read through a 5 stage voltage divider.
 
 Note: Version 1.1 main updates are the button values, which have being updated on the example code. For older version check the comments and edit, or use the Enhanced V1.0 library
 
 Diagram
 -------
 
-![LCD&Keypad Shield Diagram](image/Arduino_Shield8.png "wikilink") ![Pin Out Diagram](image/LCD_Shield.png "wikilink")
+![LCD&Keypad Shield Diagram](image/arduino_shield8.png "wikilink") ![pin out diagram](image/lcd_shield.png "wikilink")
 
 Pin Allocation
 --------------
@@ -226,6 +226,6 @@ Old libraries for V1:
 -   [LCDKeypad](http://www.dfrobot.com/image/data/DFR0009/LCDKeypad.zip)
 -   [DFR_Key](http://www.dfrobot.com/image/data/DFR0009/DFR_Key.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino LCD&KeyPad Shield (SKU: DFR0009)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0009&category_id=0&description=1&model=1&product_id=51)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino lcd&keypad shield (sku: dfr0009)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0009&category_id=0&description=1&model=1&product_id=51)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

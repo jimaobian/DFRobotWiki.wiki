@@ -23,7 +23,7 @@ Simple rain detector Cheap steam level switch Touch sensor based on humidity
 
 ### Connection Diagram
 
-![Stream_Sensor Connection Diagram](image/Stream_Sensor_CD_UNO.png "wikilink")
+![Stream_Sensor Connection Diagram](image/stream_sensor_cd_uno.png "wikilink")
 
 ### Sample Code
 

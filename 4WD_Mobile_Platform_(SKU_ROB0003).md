@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![4WD Mobile Platform (SKU:ROB0003)](image/4WD_Mobile_Platform.jpg "wikilink") The DFRobot 4WD Arduino Mobile Platform is intended for use with the [DFRobot RoMeo Microcontroller](http://www.dfrobot.com/wiki/index.php/RoMeo_BLE_(SKU:DFR0305)). It includes 4 drive motors, 4 wheels and an attachable chassis. The chassis can be mounted on top of the base of the 4WD Mobile Platform -- by serving as a "second level," the chassis allows you to add more electronics (such as sensors, etc) while also providing space for a standard [servo](http://arduino.cc/en/reference/servo) motor. The body of the 4WD Mobile Platform is comprised of high-strength aluminum alloy, which makes it both sturdy and lightweight. This makes it ideal for use on outdoor grass, gravel, sand or sloped surfaces, to name a few.
+![4WD Mobile Platform (SKU:ROB0003)](image/4wd_mobile_platform.jpg "wikilink") the dfrobot 4wd arduino mobile platform is intended for use with the [dfrobot romeo microcontroller](http://www.dfrobot.com/wiki/index.php/romeo_ble_(sku:dfr0305)). it includes 4 drive motors, 4 wheels and an attachable chassis. the chassis can be mounted on top of the base of the 4wd mobile platform -- by serving as a "second level," the chassis allows you to add more electronics (such as sensors, etc) while also providing space for a standard [servo](http://arduino.cc/en/reference/servo) motor. the body of the 4wd mobile platform is comprised of high-strength aluminum alloy, which makes it both sturdy and lightweight. this makes it ideal for use on outdoor grass, gravel, sand or sloped surfaces, to name a few.
 
 Through use of the RoMeo Microcontroller, Bluetooth, and its capacity for servos and additional electronics, the 4WD Arduino Mobile Platform is highly customizable, making it well-suited for robot competitions and research-related projects.
 
@@ -47,6 +47,6 @@ Documents
 -   [Assembly tutorial](http://www.youtube.com/watch?v=H_OThKDM44Q) (Video)
 -   [RoMeo BLE (microcontroller](http://www.dfrobot.com/wiki/index.php/RoMeo_BLE_(SKU:DFR0305))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [4WD Mobile Platform (SKU:ROB0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0003&category_id=0&description=1&model=1&product_id=97)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [4wd mobile platform (sku:rob0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0003&category_id=0&description=1&model=1&product_id=97)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink")

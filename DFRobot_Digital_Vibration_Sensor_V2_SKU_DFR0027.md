@@ -1,5 +1,5 @@
 
-![Digital Vibration Sensor V2](image/DFR0027.JPG "wikilink")
+![Digital Vibration Sensor V2](image/dfr0027.jpg "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ Tutorial
 
 ### Connection Diagram
 
-![connection diagram](image/DFR0027_Dia.png "wikilink")
+![connection diagram](image/dfr0027_dia.png "wikilink")
 
 ### Sample Code
 
@@ -83,7 +83,7 @@ More
 
 [Digital Vibration Sensor V1](http://www.dfrobot.com/wiki/index.php/DFRobot_Digital_Vibration_Sensor_(SKU:DFR0027))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot DFRobot Digital Vibration Sensor V2_SKU:DFR0027](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0027&product_id=79#.UnnipPmVNU0)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot dfrobot digital vibration sensor v2_sku:dfr0027](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0027&product_id=79#.unnipPmVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

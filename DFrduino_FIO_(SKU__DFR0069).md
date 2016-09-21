@@ -1,5 +1,5 @@
 
-![DFrduino FIO (SKU: DFR0069)](image/DFrduino_FIO.jpg "wikilink")
+![DFrduino FIO (SKU: DFR0069)](image/dfrduino_fio.jpg "wikilink")
 
 Introduction
 ------------
@@ -38,6 +38,6 @@ Documents
 -   [Arduino Fio](http://arduino.cc/en/Main/ArduinoBoardFio)
 -   [Schematics](http://www.dfrobot.com/image/data/DFR0069/Arduino-Fio-schematic.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFrduino FIO (SKU: DFR0069)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0069&category_id=0&description=1&model=1&product_id=111)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrduino fio (sku: dfr0069)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0069&category_id=0&description=1&model=1&product_id=111)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

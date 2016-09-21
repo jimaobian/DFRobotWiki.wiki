@@ -1,5 +1,5 @@
 
-![Beetle](image/Beetle_face45_pic.png "wikilink")
+![Beetle](image/beetle_face45_pic.png "wikilink")
 
 
 Overview

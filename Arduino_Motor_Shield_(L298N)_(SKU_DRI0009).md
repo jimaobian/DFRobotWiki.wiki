@@ -38,11 +38,11 @@ PinOut
 
 The shield supports PWM and PLL(Phased Locked Loop) control Modes. The PWM mode uses E1 and E2 to generate PWM signal. The PLL mode uses M1 and M2 to generate phase control signal.
 
-![Control Mode Selection Jumpers](image/Arduino_Shield4.png "wikilink")
+![Control Mode Selection Jumpers](image/arduino_shield4.png "wikilink")
 
 '''Motor Terminal: ''' Two DC motors are connected to blue motor terminals. The male header behide the terminals are the same as the motor terminals.
 
-![Motor terminal](image/Arduino_Shield5.png "wikilink")
+![Motor terminal](image/arduino_shield5.png "wikilink")
 
 **PWRIN：**
 
@@ -51,7 +51,7 @@ The motors can be powered by external power supply when the motor current exceed
 -   PWRIN: External Power
 -   VIN: Arduino Power
 
-![The motors are powered by external power supply](image/Arduino_Shield6.png "wikilink")
+![The motors are powered by external power supply](image/arduino_shield6.png "wikilink")
 
 **Control Signal Truth Table：**
 
@@ -85,7 +85,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Motor Shield](image/Arduino_Shield3.png "wikilink")
+![Motor Shield](image/arduino_shield3.png "wikilink")
 
 ### Sample Code
 
@@ -153,7 +153,7 @@ Trouble shooting
 ------------
  PWM speed control is used to simulate different voltage value accounted for by adjusting the air to control the voltage applied across the motor level to achieve speed.
 
-![center](image/DF-MD_V1.3_8.jpg "wikilink")
+![center](image/df-md_v1.3_8.jpg "wikilink")
 
 |                                          |
 | ---------------------------------------- |
@@ -167,6 +167,6 @@ More
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0009&category_id=0&description=1&model=1&product_id=69) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=dri0009&category_id=0&description=1&model=1&product_id=69) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink")

@@ -1,5 +1,5 @@
 
-![Beetle](image/Beetle_face45_pic.png "wikilink")
+![Beetle](image/beetle_face45_pic.png "wikilink")
 
 
 Introduction
@@ -107,7 +107,7 @@ Use has been normal, after loading a new program, the computer can not find the 
      available user  program(such as blink).If the Beetle / Leonardo has lost contact with computer，it can't automatically reset,it needs
     to be loaded manually reset mode，Beetle resets through a short jumper  RESET and GND of ICSP interface to achieve.
 
-![Beetle-ICSP interface](image/Beetle_ICSP.png "wikilink")
+![Beetle-ICSP interface](image/beetle_icsp.png "wikilink")
 
 More question and cool idea,[visit DFRobot Forum](http://www.dfrobot.com/index.php?route=DFblog/blogs)
 
@@ -116,5 +116,5 @@ More
 ----
 
 [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1075&search=DFR0282&description=true#.VcG2-fnvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1075&search=dfr0282&description=true#.vcg2-fnvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

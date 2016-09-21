@@ -1,5 +1,5 @@
 
-![Audio Analyzer](image/DSCF5611.JPG "wikilink")
+![Audio Analyzer](image/dscf5611.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,8 +18,8 @@ Connection Diagram
 ------------
 
 
-![Wiring Diagram for Sound Sensor](image/Diagram_sensor.PNG "wikilink")
-![Wiring Diagram for 3.5mm Jack](image/35mm_diagram.PNG "wikilink")
+![Wiring Diagram for Sound Sensor](image/diagram_sensor.png "wikilink")
+![Wiring Diagram for 3.5mm Jack](image/35mm_diagram.png "wikilink")
 
 ### Sample code
 
@@ -247,6 +247,6 @@ while (1)
 NOTE: This code contributed by forum member Pandora.
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Audio` `Analyzer`](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=514)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`audio` `analyzer`](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=514)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

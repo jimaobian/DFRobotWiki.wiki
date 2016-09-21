@@ -1,5 +1,5 @@
 
-![RLY-8-RS485 8 Relay Controller](image/DFR0290.jpg "wikilink")
+![RLY-8-RS485 8 Relay Controller](image/dfr0290.jpg "wikilink")
 
 Introduction
 ------------
@@ -46,7 +46,7 @@ In this section, we will introduce some typical connection:
 
 -   **Ethernet**
 
-![800px](image/DFR0290-CON1.png "wikilink")
+![800px](image/dfr0290-con1.png "wikilink")
 
 |                                                                                                                                                                                                                                      |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -54,17 +54,17 @@ In this section, we will introduce some typical connection:
 
 -   RS485 BUS
 
-![800px](image/DFR0290-CON2.png "wikilink")
+![800px](image/dfr0290-con2.png "wikilink")
 
 ### PC Control of POE Relay
 
 #### Open the Software
 
-![500px](image/DFR0290-EXE1.png "wikilink")
+![500px](image/dfr0290-exe1.png "wikilink")
 
 #### Select the network, and then select the network Control button, enter the network control interface
 
-![500px](image/DFR0290-EXE2.png "wikilink")
+![500px](image/dfr0290-exe2.png "wikilink")
 
 |                                                                                                                         |
 |-------------------------------------------------------------------------------------------------------------------------|
@@ -72,7 +72,7 @@ In this section, we will introduce some typical connection:
 
 #### Network Control of POE Relay
 
-![700px](image/DFR0290-EXE3.png "wikilink")
+![700px](image/dfr0290-exe3.png "wikilink")
 
 |                                                                                                                           |
 |---------------------------------------------------------------------------------------------------------------------------|
@@ -80,17 +80,17 @@ In this section, we will introduce some typical connection:
 
 #### Control the POE relay with RS485 BUS
 
-![500px](image/DFR0290-EXE5.png "wikilink")
-![500px](image/DFR0290-EXE4.png "wikilink")
+![500px](image/dfr0290-exe5.png "wikilink")
+![500px](image/dfr0290-exe4.png "wikilink")
 ### Reset and Restore Factory Settings
  To reset the factory default settings, hold the reset button until the lights begin to flash.
-![600px](image/DFR0290-RESTART.png "wikilink")
+![600px](image/dfr0290-restart.png "wikilink")
 
 ## Control
 
 
-![600px](image/RLY-8-reasult.png "wikilink")
-![600px](image/RLY-8-reasult1.jpg "wikilink")
+![600px](image/rly-8-reasult.png "wikilink")
+![600px](image/rly-8-reasult1.jpg "wikilink")
 
 FAQ
 ---
@@ -118,5 +118,5 @@ More
 -   [USB/RS485 and JSON Communication protocol](https://github.com/nxcosa/RLY-8-Relay-Controller/raw/master/RELY-8-POE-EN.pdf)
 -   [Relay-8 Github](https://github.com/nxcosa/RLY-8-Relay-Controller)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shop online at the [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1388&search=DFR0290&description=true#.VsK4VPmF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shop online at the [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1388&search=dfr0290&description=true#.vsk4vpmf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

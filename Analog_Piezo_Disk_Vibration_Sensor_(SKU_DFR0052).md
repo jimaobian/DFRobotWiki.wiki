@@ -1,5 +1,5 @@
 
-![Analog Piezo Disk Vibration Sensor (SKU:DFR0052)](image/DFR0052_xiu.jpg "wikilink")
+![Analog Piezo Disk Vibration Sensor (SKU:DFR0052)](image/dfr0052_xiu.jpg "wikilink")
 
 Introduction
 ------------
@@ -14,14 +14,14 @@ Specification
 | -   Power supply: Not necessary to power the module
  -   Interface: Analog
  -   Current: less than 1mA
- -   Weight: 10g                                      | ![Pin Definition](image/VibrationSensorSKUDFR0052_pin.png "wikilink") |
+ -   Weight: 10g                                      | ![Pin Definition](image/vibrationsensorskudfr0052_pin.png "wikilink") |
 
 Tutorial
 --------
 
 ### Connection diagram
 
-![center](image/DFR0052_Con.png "wikilink")
+![center](image/dfr0052_con.png "wikilink")
 
 ### Sample Code
 
@@ -43,7 +43,7 @@ void loop()
 
 When pressure is applied not to the piezoelectric ceramics, the analog output of 0; when pressure is applied to the piezoelectric ceramics, the analog output will send the change, but as the pressure increases.
 
-![center](image/Result_DFR0052.png "wikilink")
+![center](image/result_dfr0052.png "wikilink")
 
 FAQ
 ------------
@@ -64,8 +64,8 @@ More
 ----
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0052&product_id=399) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0052&product_id=399) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

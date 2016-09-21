@@ -1,5 +1,5 @@
 
-![Adjustable Infrared Sensor Switch](image/Sen0164.JPG "wikilink")
+![Adjustable Infrared Sensor Switch](image/sen0164.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Specification
 Connecting Diagram
 ------------------
 
-![Adjustable Infrared Sensor Switch Dia](image/Sen0164.png "wikilink")
+![Adjustable Infrared Sensor Switch Dia](image/sen0164.png "wikilink")
 \*RED---&gt;VCC
 
 -   YELLOW--&gt;Signal
@@ -52,7 +52,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Adjustable Infrared Sensor Switch (50cm) (SKU:SEN0164)](http://www.dfrobot.com/index.php?route=product/product&product_id=1011#.UkKSlYZi1GY)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [adjustable infrared sensor switch (50cm) (sku:sen0164)](http://www.dfrobot.com/index.php?route=product/product&product_id=1011#.ukkSlYZi1GY)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

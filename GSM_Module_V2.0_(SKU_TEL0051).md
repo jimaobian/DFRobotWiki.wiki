@@ -21,7 +21,7 @@ This GPS/GPRS/GSM shield uses an embedded SIM548C chip from SIMCom.Featuring an 
 Pin Out
 -------
 
-![GPS/GPRS/GSM Module V2.0 (SKU:TEL0051)](image/Tel0051_pinout_diagram_v1.PNG "wikilink")
+![GPS/GPRS/GSM Module V2.0 (SKU:TEL0051)](image/tel0051_pinout_diagram_v1.png "wikilink")
 **More details about switches:**
 \***Switch S1:** PC upload program to Arduino board/PC communicates with GPS/GPRS/GSM Module( Arduino programming/module communication).
 
@@ -46,7 +46,7 @@ it is recommended you to supply 7~12v power via the power jack. When using the G
 **Module driver pin jumpers:**
 Applying the Module Pin Jumpers(J10-J12) will allocate Pin 3,4,5 for driving the module. Removing the jumpers will release the above Pins, and you could connect the driver pins to the other digital pins on your board to avoid the pin conflict.
 
-**Hardware Connection photo:**![TEL0051 Hardware connection](image/Tel0051_hardware_connection_photo_1.jpg "wikilink")
+**Hardware Connection photo:**![TEL0051 Hardware connection](image/tel0051_hardware_connection_photo_1.jpg "wikilink")
 
 **Following the steps included in the sketch below first!** The Sketch for GSM mode:
 
@@ -125,13 +125,13 @@ void loop(){
 #### Serial communication
 
 **Default baudrate: 9600**
-Please do some settings as [\#Recommended settings](#Recommended_settings "wikilink"$5) before connection.If have trouble sending Ctrl+Z, please refers to [\#Ways to send Ctrl +Z in Coolterm](#Ways_to_send_Ctrl_+Z_in_Coolterm "wikilink"$5) ![Serial monitor](image/TEL0051_GSM_coolterm_test.PNG‎ "wikilink")
+Please do some settings as [\#Recommended settings](#Recommended_settings "wikilink"$5) before connection.If have trouble sending Ctrl+Z, please refers to [\#Ways to send Ctrl +Z in Coolterm](#Ways_to_send_Ctrl_+Z_in_Coolterm "wikilink"$5) ![Serial monitor](image/tel0051_gsm_coolterm_test.png‎ "wikilink")
 
 #### GSM module signal strength test
 
 **Signal strength test with on-chip antenna:**
 Sending AT command for signal quantity report AT+CSQ through serial port terminal application, will receive signal strength as below.
-![GSM module signal strength test with on-chip antenna](image/GSM_Signal_Test_OnchipAntenna.png "wikilink")
+![GSM module signal strength test with on-chip antenna](image/gsm_signal_test_onchipantenna.png "wikilink")
 The returned data “15,0”, the first value “15” means the signal strength is:
 
 | Value | Signal Strength            |
@@ -144,7 +144,7 @@ The returned data “15,0”, the first value “15” means the signal strength
 
 The later value “0” means channel bit error rate.
 **Signal strength test with external antenna:**
-![GSM module signal strength test with external antenna](image/Tel0051_GSM_signalTest_externalAntenna.png "wikilink")
+![GSM module signal strength test with external antenna](image/tel0051_gsm_signaltest_externalantenna.png "wikilink")
 
 #### Types of AT commands and responses
 
@@ -255,7 +255,7 @@ void loop(){
 
 **Serial communication**
 Default baudrate: 4800
-[Coolterm](http://freeware.the-meiers.org/CoolTermWin.zip)(or Arduino serial monitor) is the recommended serial port terminal application. After serial port is successfully connected with PC in Coolterm, GPS module will send out data continuously as below: ![Serial monitor in GPS mode via USB port](image/TEL0051_GPS_USB_module.png‎ "wikilink")
+[Coolterm](http://freeware.the-meiers.org/CoolTermWin.zip)(or Arduino serial monitor) is the recommended serial port terminal application. After serial port is successfully connected with PC in Coolterm, GPS module will send out data continuously as below: ![Serial monitor in GPS mode via USB port](image/tel0051_gps_usb_module.png‎ "wikilink")
 
 > > For location of the data received, please refer to [Location Mapping (GPRMC)](http://www.sanav.com/gps_tracking/webtrac-4/maps/MapLocationGPRMC.aspx)
 
@@ -580,24 +580,24 @@ void altitude()//get altitude data
 
 **Serial communication**
 Default baudrate: 4800
-![Serial monitor in GPS mode via Arduino board](image/Tel0051_GPS_Arduino_module.PNG "wikilink")
+![Serial monitor in GPS mode via Arduino board](image/tel0051_gps_arduino_module.png "wikilink")
 
 Tips for Coolterm usage
 -----------------------
 
 ### Recommended settings
 
-Settings below is recommended ![Recommended Coolterm settings](image/TEL0051_coolterm_settings.PNG "wikilink")
+Settings below is recommended ![Recommended Coolterm settings](image/tel0051_coolterm_settings.png "wikilink")
 
 ### How to send out text message in GSM mode via Coolterm
 
 After the network indication LED showing GSM module has found the network, we can use it to send out message.
-**Setp 1:** Set the system to text mode(as opposed to PDU mode) with command AT+CMGF=1(type "AT+CMGF=1" in the input line, then press <ENTER> KEY), you will get response as below. ![Step 1](image/Tel0051_Coolterm_send_message_step1.PNG "wikilink") **Step 2:** Set message receiver number with command AT+CMGS="Number"(replace Number with your destination number),after pressing <ENTER> key, it will show as follow ![Step 2](image/Tel0051_Coolterm_send_message_step2.PNG "wikilink") **Step 3:** Type in you message content, end with pressing <ENTER> key. ![Step 3](image/Tel0051_Coolterm_send_message_step3.PNG "wikilink") **Step 4:** Send Ctrl character Ctrl+Z to verify your message sending (just pressing Ctrl and Z simultaneously, <ENTER> key is not need after that).If it send out successfully, it will show as below. ![Step 4](image/Tel0051_Coolterm_send_message_step4.PNG "wikilink")
-====Ways to send Ctrl +Z in Coolterm==== '''1. '''After typing the message text, press enter key, it will show: !['Enter' after text finished](image/Tel0051_Coolterm_send_message_step3.PNG "wikilink")
+**Setp 1:** Set the system to text mode(as opposed to PDU mode) with command AT+CMGF=1(type "AT+CMGF=1" in the input line, then press <ENTER> KEY), you will get response as below. ![Step 1](image/tel0051_coolterm_send_message_step1.png "wikilink") **step 2:** set message receiver number with command at+cmgs="number"(replace number with your destination number),after pressing <enter> key, it will show as follow ![step 2](image/tel0051_coolterm_send_message_step2.png "wikilink") **step 3:** type in you message content, end with pressing <enter> key. ![step 3](image/tel0051_coolterm_send_message_step3.png "wikilink") **step 4:** send ctrl character ctrl+z to verify your message sending (just pressing ctrl and z simultaneously, <enter> key is not need after that).if it send out successfully, it will show as below. ![step 4](image/tel0051_coolterm_send_message_step4.png "wikilink")
+====Ways to send Ctrl +Z in Coolterm==== '''1. '''After typing the message text, press enter key, it will show: !['Enter' after text finished](image/tel0051_coolterm_send_message_step3.png "wikilink")
 
 `     Then, in the input area, pressing Ctrl+Z will send out the single ctrl character successfully as below:`
 
-![After press Ctrl+Z](image/Tel0051_Coolterm_send_message_step4.PNG "wikilink") '''2. '''Ctrl characters can also be sent out in their hexadecimal format, in which form 1A is the value of Ctrl+Z: ![Sending Ctrl+Z with in hexadecimal format](image/Tel0051_Coolterm_ctrl_sending_3.PNG "wikilink")
+![After press Ctrl+Z](image/tel0051_coolterm_send_message_step4.png "wikilink") '''2. '''ctrl characters can also be sent out in their hexadecimal format, in which form 1a is the value of ctrl+z: ![sending ctrl+z with in hexadecimal format](image/tel0051_coolterm_ctrl_sending_3.png "wikilink")
 
 ### FQA about coolterm usage in GSM/GPRS/GPS module V2.0
 
@@ -620,7 +620,7 @@ Related links
 -   [Schematic](http://www.dfrobot.com/image/data/TEL0051/GSM%20GPRS%20GPS4%20SCH.pdf)
 -   [SIM548c datasheet](http://www.dfrobot.com/image/data/TEL0051/sim548c.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [GPS/GPRS/GSM Module V2.0 (SKU:TEL0051)](http://www.dfrobot.com/index.php?route=product/product&product_id=673)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [gps/gprs/gsm module v2.0 (sku:tel0051)](http://www.dfrobot.com/index.php?route=product/product&product_id=673)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

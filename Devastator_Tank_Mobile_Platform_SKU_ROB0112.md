@@ -1,5 +1,5 @@
 
-![Devastator Tank Mobile Platform](image/Rob0112.jpg "wikilink")
+![Devastator Tank Mobile Platform](image/rob0112.jpg "wikilink")
 
 Introduction
 ------------
@@ -36,7 +36,7 @@ For chassis assembly please refer to the [Assembly manual](https://github.com/Ar
 
 ### Electronics
 
-![center](image/Connections2.png "wikilink")
+![center](image/connections2.png "wikilink")
 
 #### Microcontroller Power Connections
 
@@ -202,7 +202,7 @@ Conversely, turning right has the motor pins set like so:
     }
 
 Therefore, if you find that your Devastator's wheels are going in a direction you don't intend them to, try changing the motor pins signal. If they are going the wrong way and the direction pin is set to HIGH, try changing it to LOW, and vice versa. You can use the keyboard control program to debug and verify these settings.
-![center](image/ROB0112_run_Structure.jpg "wikilink")
+![center](image/rob0112_run_structure.jpg "wikilink")
 
 FAQ
 ---
@@ -218,7 +218,7 @@ More
 ------------
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1219&search=rob0112&description=true#.VoocM1Iu8a0) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1219&search=rob0112&description=true#.voocm1iu8a0) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")
 

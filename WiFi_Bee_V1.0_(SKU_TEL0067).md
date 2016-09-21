@@ -1,5 +1,5 @@
 
-![WiFi Bee V1.0 (SKU:TEL0067)](image/IGP9860.jpg "wikilink")
+![WiFi Bee V1.0 (SKU:TEL0067)](image/igp9860.jpg "wikilink")
 
 Introduction
 ------------
@@ -49,7 +49,7 @@ Here's all the hardware needed.
 
 1. We need a serial monitor for configuring the WIFI Bee setting in this part. There're lots of good tools like putty,CoolTerm and Arduino serial monitor. In this case, we choose the Coolterm, which is compatible with both Windows and Mac.
 
-2. Click the Options bottom, set the baud rate to 9600 as following and choose the right serial port : ![Fig1: Coolterm setting](image/Coolterm_baud.png "wikilink")
+2. Click the Options bottom, set the baud rate to 9600 as following and choose the right serial port : ![Fig1: Coolterm setting](image/coolterm_baud.png "wikilink")
 
 3. Click the "Connect" botton and open the com port.
 
@@ -57,9 +57,9 @@ Here's all the hardware needed.
 
 5. Type **show net** <cr> and it will show current network settings as Figure 2 shown(switch to both NL & CR line endings, to input AT commands).
 
-6. Type **scan** <cr> to view a list of Wifi networks around as Figure 2 shown. ![Fig2: Enter command mode & Show net & Scan network](image/Coolterm_scan.png "wikilink")
+6. Type **scan** <cr> to view a list of Wifi networks around as Figure 2 shown. ![Fig2: Enter command mode & Show net & Scan network](image/coolterm_scan.png "wikilink")
 
-7. If the access is an open access point, you could inout **join** *your router's SSID* <cr> to connect to associate with it, as Figure 3 shown. If not, please go to step8. ![Fig3:Join](image/Coolterm_join.png "wikilink")
+7. If the access is an open access point, you could inout **join** *your router's SSID* <cr> to connect to associate with it, as Figure 3 shown. If not, please go to step8. ![Fig3:Join](image/coolterm_join.png "wikilink")
 
 8. If it is secure network which requires password, you could do some settings by:
 
@@ -81,15 +81,15 @@ Here's all the hardware needed.
 
 **reboot**
 
-Monitor will reply shown in Figure 4: ![Fig4:Join secure network](image/Coolterm_pass.png "wikilink")
+Monitor will reply shown in Figure 4: ![Fig4:Join secure network](image/coolterm_pass.png "wikilink")
 
 9. After the Wifi Bee reboot, it will automatically connect to your router.
 
-10.If all goes well, the monitor replies with current ip address and opened port. It can be easily figured out in the Figure 5 that the ip address of my Wifi Bee is 192.168.0.177 and the port is 2000. Once your message stopped until "READY" and did nothing after reboot, there is a possibility that the module haven't been set into the state of connecting wlan automatically, so you can try "set wlan join 1" before saving the config and then reboot(Page 30,Wifly Command Reference). ![Fig5:Connect successfully](image/Coolterm_success.png "wikilink")
+10.If all goes well, the monitor replies with current ip address and opened port. It can be easily figured out in the Figure 5 that the ip address of my Wifi Bee is 192.168.0.177 and the port is 2000. Once your message stopped until "READY" and did nothing after reboot, there is a possibility that the module haven't been set into the state of connecting wlan automatically, so you can try "set wlan join 1" before saving the config and then reboot(Page 30,Wifly Command Reference). ![Fig5:Connect successfully](image/coolterm_success.png "wikilink")
 
 11.Use Web browser to access <http://>*ip*:*port* like: **<http://192.168.0.177:2000>**, and the monitor receives the http request from the Web browser shown in Figure 6. However, the Web browser will not receive anything for the wifi bee replies nothing.
 
-![Fig6:Http request](image/Web_browser.png "wikilink")
+![Fig6:Http request](image/web_browser.png "wikilink")
 
 12.For more command please view [Wifly Command Reference](http://www.dfrobot.com/image/data/TEL0067/rn-wiflycr-um-1.0r.pdf)
 
@@ -101,11 +101,11 @@ Monitor will reply shown in Figure 4: ![Fig4:Join secure network](image/Coolterm
 
 3. Type **telnet** *ip port* like: **telnet 192.168.0.177 2000**
 
-4. Type **$$$** quickly to enter the command mode and then we can set the Wifi Bee conveniently, which is shown in Figure7 ![Fig7:Telnet](image/Telnet.png "wikilink")
+4. Type **$$$** quickly to enter the command mode and then we can set the Wifi Bee conveniently, which is shown in Figure7 ![Fig7:Telnet](image/telnet.png "wikilink")
 
 ### Connect to the TCP server from Wifi Bee
 
-In this section, I choose [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to work as an TCP client and send commands to the WIFI Bee. ![ Fig8: config putty](image/Putty_wifi_bee.png "wikilink") 1. Config the Host Name and Port.Set the connection type to Raw and Press open! Then you will connect to the server created by WIFI. ![ Fig9: config putty](image/Putty_success.png "wikilink") 2. Now you could send commands via the TCP client simulated by putty to the WIFI shield. Thus putty will receive the strings sent from the Serial monitor also.
+In this section, I choose [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to work as an TCP client and send commands to the WIFI Bee. ![ Fig8: config putty](image/putty_wifi_bee.png "wikilink") 1. config the host name and port.set the connection type to raw and press open! then you will connect to the server created by wifi. ![ fig9: config putty](image/putty_success.png "wikilink") 2. now you could send commands via the tcp client simulated by putty to the wifi shield. thus putty will receive the strings sent from the Serial monitor also.
 
 ### Static IP Address Communication
 
@@ -261,7 +261,7 @@ void printIP(){
 }
 ```
 
-When you have upload the code, it will display the IP address and the enabled port ( by default 80 on the configuration code ): ![Fig9:Serial port](image/Serial_port.png "wikilink") Input the IP address into your browser address ： ![Fig10:Serial browser](image/Serial_browser.png "wikilink") Now you can watch your Arduino on the network. Note, the code will automatically refresh every 5 seconds, but you can disable by commenting out the refreshing meta tag.
+When you have upload the code, it will display the IP address and the enabled port ( by default 80 on the configuration code ): ![Fig9:Serial port](image/serial_port.png "wikilink") input the ip address into your browser address ： ![fig10:serial browser](image/serial_browser.png "wikilink") now you can watch your arduino on the network. note, the code will automatically refresh every 5 seconds, but you can disable by commenting out the refreshing meta tag.
 
 Documents
 ---------
@@ -271,5 +271,5 @@ Documents
 -   [Wifly Command Reference](http://www.dfrobot.com/image/data/TEL0067/rn-wiflycr-um-1.0r.pdf)
 -   [WiFly Evaluation Kit](http://www.dfrobot.com/image/data/TEL0067/rn-wifly-eval-um-ver1.32r.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [WiFi Bee V1.0 (SKU:TEL0067)](http://www.dfrobot.com/index.php?route=product/product&product_id=885#.UVAXi79nqwA)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wifi bee v1.0 (sku:tel0067)](http://www.dfrobot.com/index.php?route=product/product&product_id=885#.uvaXi79nqwA)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: TEL_Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

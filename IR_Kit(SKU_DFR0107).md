@@ -1,5 +1,5 @@
 
-![right](image/IRKit1.jpg "wikilink")
+![right](image/irkit1.jpg "wikilink")
 
 Introduction
 ------------
@@ -284,7 +284,7 @@ More question and cool idea, visit [DFRobot Forum](http://www.dfrobot.com/index.
 More
 ----
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0107&product_id=366)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0107&product_id=366)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: source](/category:_source "wikilink")

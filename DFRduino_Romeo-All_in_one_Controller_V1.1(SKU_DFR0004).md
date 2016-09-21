@@ -1,5 +1,5 @@
 
-![DFRduino RoMeo V1.1](image/RomeoV1-1.jpg "wikilink")
+![DFRduino RoMeo V1.1](image/romeov1-1.jpg "wikilink")
 
 Introduction
 ------------
@@ -34,7 +34,7 @@ Specification
 DFRduino RoMeo Pinout
 ---------------------
 
-![ Fig1: Romeo Pin Out](image/Romeo_v1.1_pinout_Diagram.png "wikilink") The picture above shows all of the I/O lines and Connectors on the Romeo, which includes:
+![ Fig1: Romeo Pin Out](image/romeo_v1.1_pinout_diagram.png "wikilink") The picture above shows all of the I/O lines and Connectors on the Romeo, which includes:
 
 -   One Regulated Motor Power Input Terminal (6v to12v)
 -   One Unregulated Servo Power Input Terminal (you supply regulated 4v to 7.2v)
@@ -94,7 +94,7 @@ RoMeo has 5 build in buttons S1-S5 (Figure 2). S1-S5 use analog input 7,
 |--------------|--------------|
 | Analog Pin 7 | Button S1-S5 |
 
-![ Fig2: Romeo Buttons](image/RomeoButtons.png "wikilink")
+![ Fig2: Romeo Buttons](image/romeobuttons.png "wikilink")
 
 ### Example use of Button 1-5
 
@@ -163,7 +163,7 @@ Dual DC Motor Speed Control
 
 ### Hardware Setting
 
-Connect four motor wires to Motor Terminal. And apply power through motor power terminal (Figure 4). ![Fig3: Romeo Motor Connection Diagram](image/RomeoSample.png "wikilink")
+Connect four motor wires to Motor Terminal. And apply power through motor power terminal (Figure 4). ![Fig3: Romeo Motor Connection Diagram](image/romeosample.png "wikilink")
 
 ### Pin Allocation
 
@@ -178,7 +178,7 @@ Connect four motor wires to Motor Terminal. And apply power through motor power 
 
 ### PWM Control Mode
 
-![ Fig4: PWM Motor Control Pin Allocation](image/RomeoMotorJmp.png "wikilink") The PWM DC motor control is implemented by manipulating two digital IO pins and two PWM pins. As illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
+![ Fig4: PWM Motor Control Pin Allocation](image/romeomotorjmp.png "wikilink") the pwm dc motor control is implemented by manipulating two digital io pins and two pwm pins. as illustrated in the diagram above (Figure 5), Pin 4,7 (7,8 for old Romeo version) are motor direction control pins, Pin 5,6 (6,9 for old Romeo version) are motor speed control pins.
 
 *For previous Romeo board, the pins used to control the motor is Pin 7,8 (Direction), Pin 6,9 (Speed). You can find the information at the right side of the Motor Control Pin Jumpers.*
 
@@ -277,7 +277,7 @@ void loop(void)
 
 The Romeo also supports PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) control mode.
 
-![Fig5: PLL Motor Control Pin Allocation Configuration](image/Romeov11xxx.png "wikilink")
+![Fig5: PLL Motor Control Pin Allocation Configuration](image/romeov11xxx.png "wikilink")
 
 Sample Code：
 
@@ -349,6 +349,6 @@ Schematics
 -   [Romeo Schematic V1.0](http://www.dfrobot.com/image/data/DFR0004/RoMeo_Schematic_V1.pdf)
 -   [Romeo Schematic V0.9](http://www.dfrobot.com/wiki/images/a/a0/RoMeo_Schematic.png)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Romeo-All in one Controller (Arduino Compatible Atmega 328) (SKU:DFR0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0004&category_id=0&description=1&model=1&product_id=56)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [romeo-all in one controller (arduino compatible atmega 328) (sku:dfr0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0004&category_id=0&description=1&model=1&product_id=56)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

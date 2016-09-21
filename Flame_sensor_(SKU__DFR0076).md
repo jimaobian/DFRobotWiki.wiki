@@ -1,5 +1,5 @@
 
-![Flame sensor (SKU: DFR0076)](image/Flame_sensor.jpg "wikilink")
+![Flame sensor (SKU: DFR0076)](image/flame_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -42,6 +42,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Flame sensor (SKU: DFR0076)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0076&category_id=0&description=1&model=1&product_id=195)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [flame sensor (sku: dfr0076)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0076&category_id=0&description=1&model=1&product_id=195)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

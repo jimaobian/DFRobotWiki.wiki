@@ -26,7 +26,7 @@
 **Electrode Size**
 ------------------
 
-![800px](image/EC_size.png "wikilink")
+![800px](image/ec_size.png "wikilink")
 
 
 **Use the EC Meter(Elementary)**
@@ -34,7 +34,7 @@
 
 ### Connecting Diagram
 
-![550px](image/EC_Meter_Sys.png "wikilink")
+![550px](image/ec_meter_sys.png "wikilink")
 
 ## Step to Use the EC Meter
 

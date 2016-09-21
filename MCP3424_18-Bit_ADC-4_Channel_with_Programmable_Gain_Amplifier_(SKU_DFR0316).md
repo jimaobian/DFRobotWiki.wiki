@@ -1,5 +1,5 @@
 
-![](image/DFR0316_45.png "wikilink")
+![](image/dfr0316_45.png "wikilink")
 
 Introduction
 ------------
@@ -42,7 +42,7 @@ Specifications
 Interface
 ---------
 
-![center](image/DFR0316_pinout.png "wikilink")
+![center](image/dfr0316_pinout.png "wikilink")
 
 -   Input and output pins showed in the diagram.
 
@@ -71,7 +71,7 @@ c) Software List
 
 d) Connected diagram
 
-![center`](image/DFR0316_connect1.png "wikilink")
+![center`](image/dfr0316_connect1.png "wikilink")
 
 e) Step by step
 

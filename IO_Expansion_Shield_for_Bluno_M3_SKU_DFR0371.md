@@ -1,5 +1,5 @@
 
-![IO Expansion Shield for Bluno M3](image/DFR0371.JPG "wikilink")
+![IO Expansion Shield for Bluno M3](image/dfr0371.jpg "wikilink")
 
 Introduction
 ------------
@@ -139,5 +139,5 @@ More
 [SVG files](https://github.com/Arduinolibrary/DFRobot_IO_Expansion_Shield_for_Bluno_M3/raw/master/DFR0371_SVG.zip)
 [Github repository](https://github.com/Arduinolibrary/DFRobot_IO_Expansion_Shield_for_Bluno_M3)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1370&search=DFR0371&description=true#.VqtQ-xV96Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1370&search=dfr0371&description=true#.vqtq-xv96uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

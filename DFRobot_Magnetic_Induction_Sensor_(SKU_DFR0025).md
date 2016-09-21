@@ -27,12 +27,12 @@ Magnetic induction module pin definition :
 
 :\#GND
 
-![digital input module](image/Magnetic_Induction_Sensor.png "wikilink")
+![digital input module](image/magnetic_induction_sensor.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Magnetic_Induction_Sensor_Connection_Diagram.png "wikilink")
+![Digital module connection diagram](image/magnetic_induction_sensor_connection_diagram.png "wikilink")
 
 Sample Code
 -----------

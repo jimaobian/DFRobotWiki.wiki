@@ -23,7 +23,7 @@ Specification
 Dimension
 ---------
 
-![center](image/DFR0386_dimension.png "wikilink")
+![center](image/dfr0386_dimension.png "wikilink")
 
 HOW TO USE
 ----------
@@ -32,10 +32,10 @@ HOW TO USE
 
 -   Connect the module to your Pi
 
-![center](image/DFR0386_connection_1.png "wikilink")
-![center](image/DFR0386_connection_2.jpg "wikilink")
-\*The module leads to the TX&RX pins, you could set the information via this port. ![center](image/DFR0386_connection_3.png "wikilink")
-![center](image/DFR0386_connection_4.png "wikilink")
+![center](image/dfr0386_connection_1.png "wikilink")
+![center](image/dfr0386_connection_2.jpg "wikilink")
+\*The module leads to the TX&RX pins, you could set the information via this port. ![center](image/dfr0386_connection_3.png "wikilink")
+![center](image/dfr0386_connection_4.png "wikilink")
 
 |                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------|
@@ -45,51 +45,51 @@ HOW TO USE
 
 -   1. Input "sudo raspi-config" to Open Raspberry Pi I2C interface
 
-![center](image/DFR0386_tutorial_1.png "wikilink")
+![center](image/dfr0386_tutorial_1.png "wikilink")
 
 -   2. Select "Advanced Options"
 
-![center](image/DFR0386_tutorial_2.png "wikilink")
+![center](image/dfr0386_tutorial_2.png "wikilink")
 
 -   3. Select "I2C"
 
-![center](image/DFR0386_tutorial_3.png "wikilink")
+![center](image/dfr0386_tutorial_3.png "wikilink")
 
 -   4. Select "YES"
 
-![center](image/DFR0386_tutorial_4.png "wikilink")
+![center](image/dfr0386_tutorial_4.png "wikilink")
 
 -   5. Input "sudo vim.tiny /etc/modules" to add the module
 
-![center](image/DFR0386_tutorial_5.png "wikilink")
+![center](image/dfr0386_tutorial_5.png "wikilink")
 
 -   6. Add "i2c-dev" device
 
-![center](image/DFR0386_tutorial_6.png "wikilink")
+![center](image/dfr0386_tutorial_6.png "wikilink")
 
 -   7. Install I2C tools, input "sudo apt-get install i2c-tools"
 
-![center](image/DFR0386_tutorial_7.png "wikilink")
+![center](image/dfr0386_tutorial_7.png "wikilink")
 
 -   8. Input "sudo reboot" to reboot Raspberry Pi; Input "sudo i2cdetect-y1" after a reboot. If everything goes well, the module will be detected normally.
 
-![center](image/DFR0386_tutorial_8.png "wikilink")
+![center](image/dfr0386_tutorial_8.png "wikilink")
 
 -   9. Input "sudo su--" to get "root"; input "modprobe i2c-dev" to load I2C device.
 
-![center](image/DFR0386_tutorial_9.png "wikilink")
+![center](image/dfr0386_tutorial_9.png "wikilink")
 
 -   10. Input "echo "ds1307 0x68" &gt;/sys/class/i2c-adapter/i2c-1/new_device" to load to Raspberry Pi system I2C device.
 
-![center](image/DFR0386_tutorial_10.png "wikilink")
+![center](image/dfr0386_tutorial_10.png "wikilink")
 
 -   11. Now you can use "hwclock" command to use this module, refer to "man hwclock" for more details.
 
 "hwclock -r" Get RTC module time
-"hwclock -w" Set system time ![center](image/DFR0386_tutorial_11.png "wikilink")
+"hwclock -w" Set system time ![center](image/dfr0386_tutorial_11.png "wikilink")
 
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from \[StoreLink **DFRobot Store**\] or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from \[storelink **dfrobot store**\] or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

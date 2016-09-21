@@ -1,5 +1,5 @@
 
-![right](image/DSC0100.JPG "wikilink")
+![right](image/dsc0100.jpg "wikilink")
 
 
 **Introduction**
@@ -56,7 +56,7 @@
 --------------------
 
 The default address code of the remote control is floating,so if you use the [RF Shield 315MHz(TEL0075)](http://www.dfrobot.com/index.php?route=product/product&product_id=1089#.Ux7ZIPmSw4o),you must remove all the jumpers.You can also disassemble the remote control to revise the address code.When disassembled,you will see the situation as shown in the following picture.
-![600px](image/FIT0355.png "wikilink")
+![600px](image/fit0355.png "wikilink")
 By three rows of metal welding points, the first row is grounding terminal, the second row is address pins, and the third row is high level terminal.Every address pin can set to a state of High,Low and Flaoting.If jump to L,the address pin is Low level;If jump to H,the address pin is High level;If not jump,the address pin is Floating.
 The encoding is similar to the RF shield,just the difference is that A0~A7 line sequence is not the same.You can use the soldering iron to modify the address code.Anyway,the address code must be equal between wireless control and RF shield!
 

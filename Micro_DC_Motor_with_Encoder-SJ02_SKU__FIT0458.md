@@ -1,5 +1,5 @@
 
-![Editing Micro DC Motor with Encoder-SJ02 SKU: FIT0458](image/W4A9921.JPG "wikilink")
+![Editing Micro DC Motor with Encoder-SJ02 SKU: FIT0458](image/w4a9921.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Pin Description
 
 |                                                    |                                                                                                                         |
 |----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ![<FILE:FIT0458.png>](image/FIT0458.png "wikilink") | |           |                          |                                                                              |
+| ![<FILE:FIT0458.png>](image/fit0458.png "wikilink") | |           |                          |                                                                              |
                                                       |-----------|--------------------------|------------------------------------------------------------------------------|
                                                       | **Grade** | **Name**                 | **Functional Description**                                                   |
                                                       | 1         | Motor power supply pin + | 3-7.5V，Rated voltage6V                                                      |
@@ -50,7 +50,7 @@ Tutorial
 
 ### Wiring Diagram
 
-![center](image/FIT0458+UNO.png "wikilink")
+![center](image/fit0458+uno.png "wikilink")
 
 This tutorial is intended to use the encoder, Select D2 pin and D3 pin, Wherein D2 as an interrupt port, D3 as an input pin. In practice, two pins need to ensure that one of pins must be an interrupt pin, and the other definable (see the interrupt port with different board).
 
@@ -119,7 +119,7 @@ void wheelSpeed()
 **Code 1 Expected Output:**
 Explanation: Here you can see serial data. When the motor turns forward, the digital output value is &gt; 0. When the motor reverses direction, digital output &lt; 0. The faster the motor's speed, the greater the value of the number.
 
-![center](image/FIT0450_data_out.png "wikilink")
+![center](image/fit0450_data_out.png "wikilink")
 
 ### Encoder Sample Code2
 

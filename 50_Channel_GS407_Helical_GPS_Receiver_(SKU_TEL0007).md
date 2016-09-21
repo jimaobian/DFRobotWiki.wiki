@@ -1,5 +1,5 @@
 
-![50 Channel GS407 Helical GPS Receiver (SKU:TEL0007)](image/50_Channel_GS407_Helical_GPS_Receiver.png "wikilink")
+![50 Channel GS407 Helical GPS Receiver (SKU:TEL0007)](image/50_channel_gs407_helical_gps_receiver.png "wikilink")
 
 Introduction
 ------------
@@ -41,6 +41,6 @@ Documents
 -   [u-blox 5 Protocol Specification](http://www.sparkfun.com/datasheets/GPS/Modules/u-blox5_Protocol_Specifications%28GPS.G5-X-07036%29.pdf)
 -   [u-blox Configuration Software](http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [50 Channel GS407 Helical GPS Receiver (SKU:TEL0007)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0007&category_id=0&description=1&model=1&product_id=253)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [50 channel gs407 helical gps receiver (sku:tel0007)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0007&category_id=0&description=1&model=1&product_id=253)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink")

@@ -1,5 +1,5 @@
 
-![UHF RFI Module (SKU:TEL0081)](image/500px-UHF_RFID_MODULE.jpg "wikilink")
+![UHF RFI Module (SKU:TEL0081)](image/500px-uhf_rfid_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -108,7 +108,7 @@ This sample shows that use **Arduino** to control the status exchanging between 
 
 |                                                                              |                                                                                 |
 |:----------------------------------------------------------------------------:|:-------------------------------------------------------------------------------:|
-| ![Connection diagram](image/TEL0081_line2.png "wikilink") | ![Connection diagram](image/Tel0081_realline.JPG "wikilink") |
+| ![Connection diagram](image/tel0081_line2.png "wikilink") | ![connection diagram](image/tel0081_realline.jpg "wikilink") |
 
 #### Sample Code
 
@@ -177,10 +177,10 @@ void loop()
 
 ### Sample 2
 
-This sample shows that use **PC** to setting the module.we still need **converter**（such as Multi USB/RS232/RS485/TTL Converter) to change RS485 into USB. ![Connection diagram](image/TEL0081_line.png "wikilink") In this application, we use serial monitor to help us more convenient to send and receive commands .By reading the tag command ,we can find out that RFID module do the response and return the tag name .Then we continue to try using other commands .
+This sample shows that use **PC** to setting the module.we still need **converter**（such as Multi USB/RS232/RS485/TTL Converter) to change RS485 into USB. ![Connection diagram](image/tel0081_line.png "wikilink") in this application, we use serial monitor to help us more convenient to send and receive commands .by reading the tag command ,we can find out that rfid module do the response and return the tag name .then we continue to try using other commands .
 
-![center](image/Tag_read_EN.png "wikilink")
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [UHF RFID MODULE-RS485](http://www.dfrobot.com/index.php?route=product/product&product_id=1246&search=TEL0081&description=true#.VqX9AxWF6Uk)
+![center](image/tag_read_en.png "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uhf rfid module-rs485](http://www.dfrobot.com/index.php?route=product/product&product_id=1246&search=tel0081&description=true#.vqx9AxWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![Terminal sensor adapter V2](image/DFR0055_pic.JPG "wikilink")
+![Terminal sensor adapter V2](image/dfr0055_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Pin Out
 
 [Understanding pull-up and pull-down resistors](http://makezine.com/2009/03/05/understanding-pullup-and-pulldown-r/)
 
-![ Fig1: Adapter Pin Out](image/DFR0055.png "wikilink")
+![ Fig1: Adapter Pin Out](image/dfr0055.png "wikilink")
 
 Application with DS18B20
 ------------------------
@@ -29,7 +29,7 @@ When using temperature [Waterproof DS18B20 Digital temperature sensor](http://ww
 
 ### Application Connection Diagram
 
-![ Fig2: Application CD](image/DFR0055_Dia.png "wikilink")
+![ Fig2: Application CD](image/dfr0055_dia.png "wikilink")
 
 Sample Code
 -----------
@@ -126,7 +126,7 @@ Version history
 
 [Terminal sensor adapter V1.1](http://www.dfrobot.com/wiki/index.php/Terminal_sensor_adapter_V2.0_(SKU:DFR0055))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Terminal sensor adapter V2.0 (SKU:DFR0055)](http://www.dfrobot.com/index.php?route=product/product&product_id=203#.UnhXNvmVNGY)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [terminal sensor adapter v2.0 (sku:dfr0055)](http://www.dfrobot.com/index.php?route=product/product&product_id=203#.unhXNvmVNGY)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

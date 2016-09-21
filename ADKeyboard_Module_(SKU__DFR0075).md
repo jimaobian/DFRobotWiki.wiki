@@ -1,5 +1,5 @@
 
-![ADKeyboard Module (SKU: DFR0075)](image/ADKeyboard_Module.jpg "wikilink")
+![ADKeyboard Module (SKU: DFR0075)](image/adkeyboard_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -16,12 +16,12 @@ Specifications
 Pin out Diagram
 ---------------
 
-![250px](image/ADKeyboard_Module.png "wikilink")
+![250px](image/adkeyboard_module.png "wikilink")
 
 Wiring Diagram
 --------------
 
-![800px](image/ADKeyboard_Module_Connection_Diagram.png "wikilink")
+![800px](image/adkeyboard_module_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -92,6 +92,6 @@ int get_key(unsigned int input)
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [ADKeyboard Module (SKU: DFR0075)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0075&category_id=0&description=1&model=1&product_id=197)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [adkeyboard module (sku: dfr0075)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0075&category_id=0&description=1&model=1&product_id=197)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

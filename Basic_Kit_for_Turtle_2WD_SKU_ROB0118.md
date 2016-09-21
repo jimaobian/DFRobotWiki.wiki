@@ -10,13 +10,13 @@ Precautions:
 
 1. Instruction Manual says nothing about how to deal with motor wire. The next pictrue tells it.
 
-![center](image/3PA_1.png "wikilink")
+![center](image/3pa_1.png "wikilink")
 
 2. Finished the robot chassis.Then following the connection diagram to wire the hardware.
 
-![Motor Connection](image/ROB0118_Motor.png "wikilink")
+![Motor Connection](image/rob0118_motor.png "wikilink")
 
-![Physical map](image/3PA_2.png "wikilink")
+![Physical map](image/3pa_2.png "wikilink")
 
 ### STEP 2: Debug Motor
 
@@ -78,19 +78,19 @@ Precautions:
 
 ### STEP 3：Install Upper Plate
 
-**1. Prepare the Materials** ![center](image/cherokey_RomeoBLE3.png "wikilink")
+**1. Prepare the Materials** ![center](image/cherokey_romeoble3.png "wikilink")
 
 **2. Fixed Ultrasonic Sensor Position**
 
 Please see the [Installation Manual](http://www.dfrobot.com.cn/images/upload/File/20141030183325g7lofm.pdf)
-**3. Fixed Servo Position** ![center](image/3PA_3.png "wikilink")
+**3. Fixed Servo Position** ![center](image/3pa_3.png "wikilink")
 
 ### STEP4: Debug Ultrasonic Sensor and Servo
 
 **1. Hardware Connection**
-![Ultrasonic Sensor and Servo Controll](image/URM37+Servo.png "wikilink")
+![Ultrasonic Sensor and Servo Controll](image/urm37+servo.png "wikilink")
 
-![center](image/cherokey_RomeoBLE6.png "wikilink")
+![center](image/cherokey_romeoble6.png "wikilink")
 
 **2. Download Code**
 Install the library firstly. [Metro libray](http://www.dfrobot.com.cn/images/upload/File/20141031110246wu4065.rar)
@@ -311,5 +311,5 @@ Install the library firstly. [Metro libray](http://www.dfrobot.com.cn/images/upl
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1225&search=ROB0118&description=true#.VqYBHRWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1225&search=rob0118&description=true#.vqybhrwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

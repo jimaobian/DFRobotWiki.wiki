@@ -32,8 +32,8 @@ For all sound sensitive projects, a sound proof case is recommended for all mech
 Encoder Diagram
 ---------------
 
-![Diagram for using encoder with Encoder Adapter](image/FIT0324_dia.png "wikilink")
-![Diagram for using encoder without Encoder Adapter](image/FIT0277_encoder.png "wikilink")
+![Diagram for using encoder with Encoder Adapter](image/fit0324_dia.png "wikilink")
+![Diagram for using encoder without Encoder Adapter](image/fit0277_encoder.png "wikilink")
 Encoder Sample Code
 ------------
 
@@ -95,7 +95,7 @@ void wheelSpeed()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [12V high quality and quiet DC Motor 146rpm w/Encoder (SKU:FIT0277)](http://www.dfrobot.com/index.php?route=product/product&filter_name=motor&page=3&product_id=777)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [12v high quality and quiet dc motor 146rpm w/encoder (sku:fit0277)](http://www.dfrobot.com/index.php?route=product/product&filter_name=motor&page=3&product_id=777)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Motor](/category:_Motor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

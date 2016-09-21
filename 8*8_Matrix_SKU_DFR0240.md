@@ -142,7 +142,7 @@ void loop () {
 /*************** end of sample3.c ******************/
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [8\*8 Matrix (SKU:DFR0240)](http://www.dfrobot.com/index.php?route=product/product&product_id=985#.UeZpeY0wdvk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [8\*8 matrix (sku:dfr0240)](http://www.dfrobot.com/index.php?route=product/product&product_id=985#.uezpeY0wdvk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

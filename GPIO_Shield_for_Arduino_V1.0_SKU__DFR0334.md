@@ -1,5 +1,5 @@
 
-![GPIO Shield for Arduino V1.0](image/Name_DFR0334.jpg "wikilink")
+![GPIO Shield for Arduino V1.0](image/name_dfr0334.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Board Overview
 
 |                                                                                          |                                                                                                   |
 |------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| ![GPIO Shield for Arduino V1.0](image/DFR0334_board_Overview.png "wikilink") | |         |                               |                                                     |
+| ![GPIO Shield for Arduino V1.0](image/dfr0334_board_overview.png "wikilink") | |         |                               |                                                     |
                                                                                             |---------|-------------------------------|-----------------------------------------------------|
                                                                                             | **Num** | **Name**                      | **Description**                                     |
                                                                                             | 1       | External Power                | 5 VDC                                               |
@@ -71,7 +71,7 @@ One of the biggest benefits of the I/O expansion shield is more power and GND pi
 
 ### VCC Jumper Caps
 
-There are two Jump caps, you can change the position of two caps for the different VCC power input. See the following schematic for details: ![300px](image/DFR0334_Schematic.png "wikilink") The middle pin is the shield VCC pin.
+There are two Jump caps, you can change the position of two caps for the different VCC power input. See the following schematic for details: ![300px](image/dfr0334_schematic.png "wikilink") The middle pin is the shield VCC pin.
 If you connect caps on the left side, VCC pins get power from the shield external port;
 If you connect caps on the right side, VCC pins get power from the board 5V port;
 This is suitable for some applications that require greater current.
@@ -93,7 +93,7 @@ Tutorial
     -   Arduino IDE [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
 
 ## Connection Diagram
- ![GPIO Shield for Arduino](image/DFR0334_Arduino_connection.png "wikilink")
+ ![GPIO Shield for Arduino](image/dfr0334_arduino_connection.png "wikilink")
 
 ### Sample Code
 
@@ -144,4 +144,4 @@ More Documents
 [Layout](https://github.com/Arduinolibrary/DFRobot_GPIO_Shield_for_Arduino/raw/master/GPIO%20Shield%20for%20Arduino%20layout.pdf)
 [PCA9555 Datasheet](https://github.com/Arduinolibrary/DFRobot_GPIO_Shield_for_Arduino/raw/master/PCA9555%20Datasheet.pdf)
 [SVG files](https://github.com/Arduinolibrary/DFRobot_GPIO_Shield_for_Arduino/raw/master/GPIO%20Shield%20for%20Ardunio%20.svg)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1509&sort=p.date_added&order=DESC#.V7akx7h96Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1509&sort=p.date_added&order=desc#.v7akx7h96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

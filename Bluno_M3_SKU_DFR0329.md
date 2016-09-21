@@ -1,5 +1,5 @@
 
-![Bluno M3](image/DFR0329_Bluno_M3.JPG "wikilink")
+![Bluno M3](image/dfr0329_bluno_m3.jpg "wikilink")
 
 Overview
 --------
@@ -43,7 +43,7 @@ The STM32 is a 3.3V processor. Do NOT use any 5V sensor/module with it in case o
 Board Overview
 --------------
 
-![Blune M3](image/DFR0329_Pin_Definition.png "wikilink")
+![Blune M3](image/dfr0329_pin_definition.png "wikilink")
 
 -   M3 Hardware UART1 connects to RX1/TX1 and Bluetooth communications port
 -   SCL/SDA is a default internal IIC interface, compatible with Arduino IIC use-pattern
@@ -79,7 +79,7 @@ QuickStart
 
 In this section, we will guide you how to use Bluno M3 step by step.
 
-![](image/DFR0329_Bluno_M3_SVG.png "wikilink")
+![](image/dfr0329_bluno_m3_svg.png "wikilink")
 
 |                                            |
 |--------------------------------------------|
@@ -99,13 +99,13 @@ Download Bluno M3 Arduino IDE —— \[<https://onedrive.live.com/redir?resid=7B
 1. Open Control Panel &gt; System and Security &gt; System &gt; Advanced System Settings &gt; Environment Variables
 2. Select **PATH**, and click **Edit...** button
 
-![](image/DFR0329_Environment_Variables1.png "wikilink")
+![](image/dfr0329_environment_variables1.png "wikilink")
 
 3. Copy the Arduino IDE 1.5.5 (Bluno M3 Version) directory path you downloaded before in to PATH. For example: **C:\\Arduino\\hardware\\tools\\avr\\utils\\bin**. Click **OK**.
 
 Note: If there are a lot of directories in **PATH**, you can use "**;**"(semicolon) to split them.
 
-![](image/DFR0329_Environment_Variables2.png "wikilink")
+![](image/dfr0329_environment_variables2.png "wikilink")
 
 |                             |
 |-----------------------------|
@@ -113,7 +113,7 @@ Note: If there are a lot of directories in **PATH**, you can use "**;**"(semicol
 
 1. Connect Bluno M3 to your PC's USB port, open **Hardware Devices** and select the **Driver** folder.
 Note: The **Driver** folder is located in your Arduino IDE 1.5.5 (Bluno M3 version) hardware drivers folder.
-e.g. **C:\\Arduino\\hardware\\drivers** ![](image/DFR0329_Bluno_M3_driver.png "wikilink")
+e.g. **C:\\Arduino\\hardware\\drivers** ![](image/dfr0329_bluno_m3_driver.png "wikilink")
 
 |                  |
 |------------------|
@@ -122,12 +122,12 @@ e.g. **C:\\Arduino\\hardware\\drivers** ![](image/DFR0329_Bluno_M3_driver.png "w
 ` 1) Open Arduino IDE 1.5.5 (Bluno M3 Version)`
 ` 2) Select "Bluno M3" and COM port`
 
-![](image/DFR0329_Bluno_M3_blink.png "wikilink")
+![](image/dfr0329_bluno_m3_blink.png "wikilink")
 
 ` 3) Click "Files" > "Examples" > "0.1 Basic" > "Blink" to open the sample code "Blink".`
 ` 4) Click "Upload" to upload the sketch to the device.`
 
-![](image/DFR0329_Bluno_M3_blink2.png "wikilink")
+![](image/dfr0329_bluno_m3_blink2.png "wikilink")
 
 You should see the on-board LED flashing on and off every second.
 
@@ -208,5 +208,5 @@ More
 [Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink"$5)
 \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Bluno M3 Resource\] (OneDriver)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1369&search=DFR0329&description=true#.VsK2IvmF6Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1369&search=dfr0329&description=true#.vsk2ivmf6uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

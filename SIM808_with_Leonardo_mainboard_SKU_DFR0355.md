@@ -1,5 +1,5 @@
 
-![SIM808 with Leonardo mainboard SKU:DFR0355](image/DFR0355_overall.jpg "wikilink")
+![SIM808 with Leonardo mainboard SKU:DFR0355](image/dfr0355_overall.jpg "wikilink")
 
 Introduction
 ------------
@@ -51,7 +51,7 @@ Board Overview
 --------------
 
 
-![border](image/DFR0355PinOutOverall.png "wikilink")
+![border](image/dfr0355pinoutoverall.png "wikilink")
 
 :{|style="width:750px; height:800px; " !style="width:60px; " | |-style="background-color:\#63B7CE; height:40px; " |**Num**||**Label**||**Description** |- |style="text-align:center;"| 1 || RESET|| Reset Leonardo MCU |- style="background-color:\#B7DDE8; " |style="text-align:center;"| 2 || USB|| Connect with PC via Arduino USB port |- |style="text-align:center;"| 3 || Net || SIM808 network indicator
 
@@ -89,7 +89,7 @@ Board Overview
 
 ------------------------------------------------------------------------
 
-![Description on back view](image/DFR0355backDTRRI.jpg "wikilink") ![Connect RI with D8 with a Jumper](image/DFR0355backDTRRI_connection.png "wikilink")
+![Description on back view](image/dfr0355backdtrri.jpg "wikilink") ![connect ri with d8 with a jumper](image/dfr0355backdtrri_connection.png "wikilink")
 
 This port gets the working state of the board in code. By connecting the Arduino digital pins to DTR or RI, you can read the text info on the board's back. e.g. If I connect D8 to RI, then I could know RI pin state by writing this line in code:
 
@@ -113,7 +113,7 @@ RI - Ring Indicator. The behavior of the RI pin is shown in the following table 
 
 |                                                                                       |                                                                                                                                                                                                      |
 |---------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![The behaviors of the RI](image/DFR0335IR_response.jpg "wikilink") | |               |                                                                                                                                                                                  |
+| ![The behaviors of the RI](image/dfr0335ir_response.jpg "wikilink") | |               |                                                                                                                                                                                  |
                                                                                          |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
                                                                                          | ''' State ''' | '''RI response '''                                                                                                                                                               |
                                                                                          | Standby       | HIGH                                                                                                                                                                             |
@@ -192,7 +192,7 @@ Since USB port does not directly connect to the SIM808 port. We need upload a de
 </tbody>
 </table>
 
-![DFR0355 communication mechanism](image/DFR0355_Communication.png "wikilink")
+![DFR0355 communication mechanism](image/dfr0355_communication.png "wikilink")
 
 ``` cpp
 /*
@@ -244,7 +244,7 @@ void loop() {
 
 |}
 
-![Shown as Leonardo in Device manager](image/DFR0355_in_Device_manager.png "wikilink")
+![Shown as Leonardo in Device manager](image/dfr0355_in_device_manager.png "wikilink")
 
 #### Commissioning
 
@@ -262,14 +262,14 @@ void loop() {
 4.  BOOT SIM808 by pressing the BOOT white button for 2 seconds if the NET indicator LED is OFF.
 5.  Upload the Debugging Code above to Leonardo.
 
-:{|align="center" |![Install the SIM card](image/DFR0355_install_sim.JPG "wikilink") |![Power supply & USB connection & BOOT](image/DFR0355_power_usb.jpg "wikilink") |}
+:{|align="center" |![Install the SIM card](image/dfr0355_install_sim.jpg "wikilink") |![power supply & usb connection & boot](image/dfr0355_power_usb.jpg "wikilink") |}
 
 ### Make a Call
 
 Please choose the board and serial port for the main board, then open your Arduino **Serial Monitor**, and choose Baud Rate@ **115200**, Format@ **Carriage Return**, you can also use other software or even wireless module.
 
 
-![image:DFR0355 serial monitor in Arduino IDE.png](image/DFR0355_serial_monitor_in_Arduino_IDE.png "wikilink")
+![image:DFR0355 serial monitor in Arduino IDE.png](image/dfr0355_serial_monitor_in_arduino_ide.png "wikilink")
 
 1.  Send **AT** to enter AT mode, you will get **OK**, or please check the serial monitor setting or if the NET led is flashing every 3 seconds.
 2.  Send **ATD170\*\*\*\*9217;** to make a call, do not forget the ";" in the end;
@@ -277,7 +277,7 @@ Please choose the board and serial port for the main board, then open your Ardui
 4.  If rejected, you will see **NO CARRIER**.
 
 
-![image:DFR0355 make a call.png](image/DFR0355_make_a_call.png "wikilink")
+![image:DFR0355 make a call.png](image/dfr0355_make_a_call.png "wikilink")
 
 ===Answer/Reject an Incoming Call===
 
@@ -286,7 +286,7 @@ Please choose the board and serial port for the main board, then open your Ardui
 3.  Send **ATA** to answer the call
 4.  Send **ATH** to reject the call
 
-:![image:DFR0355 answer call.png](image/DFR0355_answer_call.png "wikilink")
+:![image:DFR0355 answer call.png](image/dfr0355_answer_call.png "wikilink")
 
 ### Send a Message
 
@@ -294,7 +294,7 @@ We recommend using **DF Serial Debugger** because when you are going to send the
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. |}
 
-![Received the message](image/DFR0355_phone_receive_sms.png "wikilink")
+![Received the message](image/dfr0355_phone_receive_sms.png "wikilink")
 
 
 Open **DF Serial Debugger** and copy the settings according to the image below. If you cannot open the port, please check if the port is occupied by the Arduino IDE serial monitor.
@@ -305,7 +305,7 @@ Open **DF Serial Debugger** and copy the settings according to the image below. 
 4.  Send **1A**(HEX) as an end to send the message
 5.  You will get **OK**, and the message will be sent
 
-:![AT command, SMS](image/DFR0355_send_sms_DF_serial.png "wikilink")
+:![AT command, SMS](image/dfr0355_send_sms_df_serial.png "wikilink")
 
 ### Read a Message
 
@@ -314,7 +314,7 @@ Open **DF Serial Debugger** and copy the settings according to the image below. 
 3.  Send **AT+CMGR=1** to read the message of 1. The message "Test!" should display
 
 
-![border](image/DFR0355_read_sms.png "wikilink")
+![border](image/dfr0355_read_sms.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. |}
 
@@ -339,7 +339,7 @@ Once you are able to do this you can continue:
 4.  Send **0x1A** in HEX as an end, after a while, if the site received your data, you will see **SEND OK**
 5.  After a while, the connection with the site will break off automatically if no more data is transmitted. You can also send **AT+CIPCLOSE** to break the connection.
 
-:![image:DFR0355 TCP Communication.png](image/DFR0355_TCP_Communication.png "wikilink")
+:![image:DFR0355 TCP Communication.png](image/dfr0355_tcp_communication.png "wikilink")
 
 ### GPS Feature
 
@@ -351,7 +351,7 @@ We recommend using this feature outside for best perfomance.
 The module should then start displaying GPS location data.
 
 
-![image: DFR0355 gps at command.png](image/DFR0355_gps_at_command.png "wikilink")
+![image: DFR0355 gps at command.png](image/dfr0355_gps_at_command.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. |}
 
@@ -364,7 +364,7 @@ The module should then start displaying GPS location data.
 Drive SIM808 via Library
 ------------------------
 
-![Library should be in the Arduino **installation folder**](image/SIM808_DFR0355_lib_place.png "wikilink") [Download the SIM808 library](https://github.com/leffhub/DFRobotSIM808_Leonardo_mainboard/raw/master/Library/SIM808.zip) and install it to **Arduino-1.5.\*\\libraries** instead of Documents\\Arduino\\Library!
+![Library should be in the Arduino **installation folder**](image/sim808_dfr0355_lib_place.png "wikilink") [download the sim808 library](https://github.com/leffhub/dfrobotsim808_leonardo_mainboard/raw/master/library/sim808.zip) and install it to **arduino-1.5.\*\\libraries** instead of Documents\\Arduino\\Library!
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
 
@@ -375,10 +375,10 @@ Drive SIM808 via Library
 
 |}
 
-:![](image/DFR0355_library_in_Arduino.png "wikilink") Open Arduino V1.5.\*, and you will find the sample sketch in the examples menu, upload it according to your needs, and please note that we will use **Newline** and a baudrate of **9600** in this section .
+:![](image/dfr0355_library_in_arduino.png "wikilink") open arduino v1.5.\*, and you will find the sample sketch in the examples menu, upload it according to your needs, and please note that we will use **Newline** and a baudrate of **9600** in this section .
 
 
-![border](image/settings_Arduino_newline_9600.png "wikilink")
+![border](image/settings_arduino_newline_9600.png "wikilink")
 
 ## Make Voice Call
  **Steps:**
@@ -393,7 +393,7 @@ Drive SIM808 via Library
     -   If you close the serial monitor and open it again, you will not see any information in the window but it will still be waiting for you to input a number to call. This is because the code runs the **setup()** only once.
 
 
-![border](image/DFR0355_notice_call_failed.png "wikilink")
+![border](image/dfr0355_notice_call_failed.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
 
@@ -418,7 +418,7 @@ Drive SIM808 via Library
 3.  You can send a Newline to hang up
 
 
-![image: DFR0355 answer a call.png](image/DFR0355_answer_a_call.png "wikilink")
+![image: DFR0355 answer a call.png](image/dfr0355_answer_a_call.png "wikilink")
 
 **Function Explanation:**
 
@@ -427,14 +427,14 @@ Drive SIM808 via Library
 
 ### Send SMS
 
-![Received the test message!](image/DFR0355_send_sms_serial.png "wikilink") **Steps:**
+![Received the test message!](image/dfr0355_send_sms_serial.png "wikilink") **Steps:**
 
 1.  Send the **receiver number** after you see the message **GSM initialized**
 2.  Send a message after you see the message **Now, enter SMS...**
 3.  After a while the receiver will receive the message
 
 
-![image:DFR0355 send sms serial sender.png](image/DFR0355_send_sms_serial_sender.png "wikilink")
+![image:DFR0355 send sms serial sender.png](image/dfr0355_send_sms_serial_sender.png "wikilink")
 
 **Function Explanation:**
 
@@ -458,7 +458,7 @@ The GPS feature should be used outside, here we used it just for an explanation 
 3.  Then it will get the state if there is any available GPS data. If it is avaible, then the data will be sent to the server
 
 
-![image:DFR0355 GPS TCP serial.png](image/DFR0355_GPS_TCP_serial.png "wikilink")
+![image:DFR0355 GPS TCP serial.png](image/dfr0355_gps_tcp_serial.png "wikilink")
 
 **Function Explanation:**
 
@@ -473,7 +473,7 @@ The GPS feature should be used outside, here we used it just for an explanation 
 FAQ
 ---
 
-![For Q1](image/DFR0355faq_BT.png "wikilink")
+![For Q1](image/dfr0355faq_bt.png "wikilink")
 
 |                                                                                                                                                                                                      |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -499,5 +499,5 @@ More
 -   **Suggest Link**
     -   [Ubidots, A cloud service to capture and make sense of sensor data ...](http://ubidots.com/)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1448&sort=p.date_added&order=DESC#.V5G3o_mqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1448&sort=p.date_added&order=desc#.v5g3o_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

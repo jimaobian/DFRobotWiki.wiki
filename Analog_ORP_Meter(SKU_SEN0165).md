@@ -30,14 +30,14 @@
 **ORP Standard Solution Temperature Characteristics**
 -----------------------------------------------------
 
-![left](image/ORP_mV.jpg "wikilink")
+![left](image/orp_mv.jpg "wikilink")
 
 **Use the ORP Meter**
 ---------------------
 
 ### Connecting Diagram
 
-![600px](image/ORP_meter_2.png "wikilink")
+![600px](image/orp_meter_2.png "wikilink")
 ## Step to Use the ORP Meter
  **Cautions:**
 \* Please use an external switching power supply,and the voltage as close as possible to the +5.00V. More accurate the voltage, more higher the accuracy!
@@ -158,4 +158,4 @@ Sample code for testing the ORP meter and get the sensor feedback from the Ardui
 -   [ORP Composite Electrode Manual](http://www.dfrobot.com/image/data/SEN0165/ORP%20Composite%20Electrode%20Manual.pdf)
 -   [Arduino sample code](http://www.dfrobot.com/image/data/SEN0165/ORPSensorSample.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [ORP meter(SKU:SEN0165)](http://www.dfrobot.com/index.php?route=product/product&filter_name=orp&product_id=1071#.UuXSjxCS2Um)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [orp meter(sku:sen0165)](http://www.dfrobot.com/index.php?route=product/product&filter_name=orp&product_id=1071#.uuxSjxCS2Um)

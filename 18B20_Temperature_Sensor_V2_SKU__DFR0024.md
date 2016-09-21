@@ -1,5 +1,5 @@
 
-![18B20 Temperature Sensor V2 SKU:DFR0024](image/DFR0024_PIC.jpg "wikilink")
+![18B20 Temperature Sensor V2 SKU:DFR0024](image/dfr0024_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,7 +18,7 @@ Specification
 
 Connection Diagram
 ------------
- ![18B20 Temperature Sensor Diagram](image/DFR0024.png "wikilink")
+ ![18B20 Temperature Sensor Diagram](image/dfr0024.png "wikilink")
 
 Sample Code
 ------------
@@ -98,7 +98,7 @@ Version History
 
 -   [18B20 Temperature Sensor V1_SKU: DFR0024](http://www.dfrobot.com/wiki/index.php?title=18B20_Temerature_Sensor_(Arduino_Compatible)_(SKU:_DFR0024))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [18B20 Temerature Sensor (Arduino Compatible) SKU:DFR0024](http://www.dfrobot.com/index.php?route=product/product&filter_name=18b20&product_id=164#.UsUmffSVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [18b20 temerature sensor (arduino compatible) sku:dfr0024](http://www.dfrobot.com/index.php?route=product/product&filter_name=18b20&product_id=164#.usumffSVNU0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

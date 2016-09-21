@@ -1,5 +1,5 @@
 
-![HMC6352 Compass (SKU:SEN0060)](image/HMC6352_Compass.jpg "wikilink")
+![HMC6352 Compass (SKU:SEN0060)](image/hmc6352_compass.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,6 +28,6 @@ Documents
 -   [Example project in Portuguese - Thanks Tiago!](http://lusorobotica.com/index.php/topic,36.0.html)
 -   [Digital Compass How-To Video](http://www.youtube.com/watch?v=sBKHdt0OdPg)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [HMC6352 Compass (SKU:SEN0060)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0060&category_id=0&description=1&model=1&product_id=154)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [hmc6352 compass (sku:sen0060)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0060&category_id=0&description=1&model=1&product_id=154)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

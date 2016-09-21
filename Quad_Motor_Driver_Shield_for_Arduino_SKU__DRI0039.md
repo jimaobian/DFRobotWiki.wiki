@@ -1,5 +1,5 @@
 
-![Quad Motor Driver Shield](image/DRI0039.jpg "wikilink")
+![Quad Motor Driver Shield](image/dri0039.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Board Overview
 
 |                                                     |                                                                                          |
 |-----------------------------------------------------|------------------------------------------------------------------------------------------|
-| ![name](image/QuadMotorDriverShield.png "wikilink") | |           |               |             |              |           |                 |
+| ![name](image/quadmotordrivershield.png "wikilink") | |           |               |             |              |           |                 |
                                                        |-----------|---------------|-------------|--------------|-----------|-----------------|
                                                        | **Motor** | **Direction** | **Forward** | **Backward** | **Speed** | **Speed range** |
                                                        | M1        | 4             | LOW         | HIGH         | 3         | 0-255           |
@@ -45,7 +45,7 @@ Tutorial
 
 ### Connection Diagram
 
-![name](image/QuadMotorDriverShield.png "wikilink")
+![name](image/quadmotordrivershield.png "wikilink")
 
 ### Sample Code
 
@@ -157,5 +157,5 @@ More
 [TB6612 Datasheet](https://github.com/Arduinolibrary/DFRobot_Quad_Motor_Driver_Shield/raw/master/TB6612FNG.pdf)
 [SVG files](https://github.com/Arduinolibrary/DFRobot_Quad_Motor_Driver_Shield/raw/master/QuadMotorDriverShield.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

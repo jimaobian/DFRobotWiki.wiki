@@ -1,5 +1,5 @@
 
-![Breadboard Plugin Components Pack](image/KIT0098.jpg "wikilink")
+![Breadboard Plugin Components Pack](image/kit0098.jpg "wikilink")
 
 Overview
 --------
@@ -33,7 +33,7 @@ Specification
 
 |                                                                       |                                                       |
 |-----------------------------------------------------------------------|-------------------------------------------------------|
-| ![resistors](image/KIT0098_Resistor.jpg "wikilink") | |                                                   |
+| ![resistors](image/kit0098_resistor.jpg "wikilink") | |                                                   |
                                                                          |---------------------------------------------------|
                                                                          | **Description**                                   |
                                                                          | Package: 1206                                     |
@@ -44,7 +44,7 @@ Specification
 
 |                                                                         |                                                       |
 |-------------------------------------------------------------------------|-------------------------------------------------------|
-| ![Capacitors](image/KIT0098_Capacitor.jpg "wikilink") | |                                                   |
+| ![Capacitors](image/kit0098_capacitor.jpg "wikilink") | |                                                   |
                                                                            |---------------------------------------------------|
                                                                            | **Description**                                   |
                                                                            | Package: 1206                                     |
@@ -55,7 +55,7 @@ Specification
 
 |                                                             |                                                                |
 |-------------------------------------------------------------|----------------------------------------------------------------|
-| ![Leds](image/KIT0098_LED.jpg "wikilink") | |                                                            |
+| ![Leds](image/kit0098_led.jpg "wikilink") | |                                                            |
                                                                |------------------------------------------------------------|
                                                                | **Description**                                            |
                                                                | Package: 1206 (PCB integrates current limiting resistance) |
@@ -66,7 +66,7 @@ Specification
 
 |                                                                 |                                                     |
 |-----------------------------------------------------------------|-----------------------------------------------------|
-| ![Diodes](image/KIT0098_Diode.jpg "wikilink") | |                                                 |
+| ![Diodes](image/kit0098_diode.jpg "wikilink") | |                                                 |
                                                                    |-------------------------------------------------|
                                                                    | **Description**                                 |
                                                                    | Type: SS14 (Schottky Barrier Rectifiers)        |
@@ -77,7 +77,7 @@ Specification
 
 |                                                                                  |                                                     |
 |----------------------------------------------------------------------------------|-----------------------------------------------------|
-| ![Transistor-NPN](image/KIT0098_Transistor-NPN.jpg "wikilink") | |                                                 |
+| ![Transistor-NPN](image/kit0098_transistor-npn.jpg "wikilink") | |                                                 |
                                                                                     |-------------------------------------------------|
                                                                                     | **Description**                                 |
                                                                                     | Type: BC817-25                                  |
@@ -88,7 +88,7 @@ Specification
 
 |                                                                                  |                                                     |
 |----------------------------------------------------------------------------------|-----------------------------------------------------|
-| ![Transistor-PNP](image/KIT0098_Transistor-NPN.jpg "wikilink") | |                                                 |
+| ![Transistor-PNP](image/kit0098_transistor-npn.jpg "wikilink") | |                                                 |
                                                                                     |-------------------------------------------------|
                                                                                     | **Description**                                 |
                                                                                     | Type: BC807-25                                  |
@@ -99,7 +99,7 @@ Specification
 
 |                                                                                                            |                               |
 |------------------------------------------------------------------------------------------------------------|-------------------------------|
-| ![Breadboard Plugin Connector](image/KIT0098_Breadboard_Plugin_Connector.jpg "wikilink") | |                           |
+| ![Breadboard Plugin Connector](image/kit0098_breadboard_plugin_connector.jpg "wikilink") | |                           |
                                                                                                               |---------------------------|
                                                                                                               | **Description**           |
                                                                                                               | Support 4 x 3-Pin modules |
@@ -112,7 +112,7 @@ Instructions
 
 -   **Circuit Schematic**
 
-![Schematic](image/KIT0098_connector_sch.png "wikilink")
+![Schematic](image/kit0098_connector_sch.png "wikilink")
 
 -   **Breadboard**
 
@@ -120,7 +120,7 @@ The kit supports following kinds of breadboard:
 \*Breadboard 1: it is the default supported breadboard, can use it directly.
 \*Breadboard 2: If using this kind of bread board, resolder Pin at "M" and solder the Pin to “L” or “R”.
 
-![Breadboard`](image/KIT0098_breadboard.png "wikilink")
+![Breadboard`](image/kit0098_breadboard.png "wikilink")
 
 -   **Usage tutorial**
 
@@ -128,7 +128,7 @@ The kit supports following kinds of breadboard:
 2.  Plug the back pins into Breadboard
 3.  Plug the Module on the breadboard plugin board. (Please notice the power polarities)
 
-![guide`](image/KIT0098_connector.png "wikilink")
+![guide`](image/kit0098_connector.png "wikilink")
 
 FAQ
 ---
@@ -142,4 +142,4 @@ There is no question about this product yet, if you have any problem or suggesti
 More
 ----
 
-![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1386&search=kit0098&description=true#.VoN_yfmqqAw>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1386&search=kit0098&description=true#.VoNyfmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1386&search=kit0098&description=true#.VoN_yfmqqAw>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1386&search=kit0098&description=true#.vonyfmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo)

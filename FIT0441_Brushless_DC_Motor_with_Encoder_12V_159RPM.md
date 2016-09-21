@@ -1,5 +1,5 @@
 
-![Product Name](image/FIT0441.jpg "wikilink")
+![Product Name](image/fit0441.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,14 +22,14 @@ Specification
     -   Direction control
     -   Feedback pulse output
 
-![](image/FIT0441-SIZE.jpg "wikilink")
+![](image/fit0441-size.jpg "wikilink")
 
 Pins
 ----
 
 |                                                        |
 |:------------------------------------------------------:|
-| ![right](image/FIT0441-PIN.png "wikilink") |
+| ![right](image/fit0441-pin.png "wikilink") |
 
 <table>
 <tbody>
@@ -96,7 +96,7 @@ First, prepare the following hardware and software.
 
 After the hardware, the module is connected with the UNO in the following diagram.
 
-![500px](image/FIT0441-CONNECT.png "wikilink")
+![500px](image/fit0441-connect.png "wikilink")
 
 {|style="width: 100%;background-color:\#F9E3B8;" |
 
@@ -143,7 +143,7 @@ void loop() {
 
 ```
 
-![400px](image/FIT0441-serial.png "wikilink")
+![400px](image/fit0441-serial.png "wikilink")
 
 More
 ----
@@ -152,5 +152,5 @@ More
 |-----------------------------------------------------------------------------------------------------------------------|
 | If you have any questions or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) |
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1364&search=FIT0441&description=true#.VsK3iPmF6Uk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1364&search=fit0441&description=true#.vsk3ipmf6uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

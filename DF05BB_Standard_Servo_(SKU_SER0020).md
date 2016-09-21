@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DF05BB Standard Servo (SKU:SER0020)](image/DF05BB_Standard_Servo.jpg "wikilink") DF05BB high torque servo, suitable for the production head, arm, biped robot, etc.
+![DF05BB Standard Servo (SKU:SER0020)](image/df05bb_standard_servo.jpg "wikilink") DF05BB high torque servo, suitable for the production head, arm, biped robot, etc.
 
 Specifications
 --------------
@@ -16,6 +16,6 @@ Specifications
 -   Size: 40.2 X 20.2 X 43.2mm
 -   Weight: 42g
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DF05BB Standard Servo (SKU:SER0020)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0020&category_id=0&description=1&model=1&product_id=236)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [df05bb standard servo (sku:ser0020)](http://www.dfrobot.com/index.php?route=product/product&keyword=SER0020&category_id=0&description=1&model=1&product_id=236)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink")

@@ -1,5 +1,5 @@
 
-![URM06-PULSE Ultrasonic](image/Oled_side.JPG "wikilink")
+![URM06-PULSE Ultrasonic](image/oled_side.jpg "wikilink")
 
 Introduction
 ------------
@@ -9,7 +9,7 @@ To Do
 Specification
 -------------
 
-![center](image/URM05_2.png "wikilink")
+![center](image/urm05_2.png "wikilink")
 
 -   Working Voltage: 6V-12V
 -   Rated Current: 16mA
@@ -35,7 +35,7 @@ Applications
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/URM06_PULSE.png "wikilink")
+![Connection Diagram](image/urm06_pulse.png "wikilink")
 
 Pin Definition
 --------------
@@ -45,7 +45,7 @@ Pin Definition
 -   Trig: Measurement trigger pin - Low level pulse over 50us triggers one distance measurement. Holding this pin LOW will repeats the measurement every 100ms.
 -   ECHO: Pulse signal output pin – 1us high level pulse equals 1mm in distance. If error occurs in detection, a 15000us high level pulse will be generated.
 
-![Timing Diagram](image/TTL.png "wikilink")
+![Timing Diagram](image/ttl.png "wikilink")
 
 Sample Code
 -----------
@@ -92,7 +92,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital Servo Shield for Arduino(SKU:DRI0027)](http://www.dfrobot.com/index.php?route=product/product&product_id=958#.UaQPX0AwfN4)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital servo shield for arduino(sku:dri0027)](http://www.dfrobot.com/index.php?route=product/product&product_id=958#.uaqPX0AwfN4)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

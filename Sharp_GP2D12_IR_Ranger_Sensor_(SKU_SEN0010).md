@@ -1,5 +1,5 @@
 
-![Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](image/Sharp_GP2D12_IR_Ranger_Sensor_1.png "wikilink")
+![Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](image/sharp_gp2d12_ir_ranger_sensor_1.png "wikilink")
 
 Introduction
 ------------
@@ -17,5 +17,5 @@ Specification
 
 [More Information](http://www.dfrobot.com/image/data/SEN0010/manual.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sharp GP2D12 IR Ranger Sensor (SKU:SEN0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0010&category_id=0&description=1&model=1&product_id=113)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sharp gp2d12 ir ranger sensor (sku:sen0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0010&category_id=0&description=1&model=1&product_id=113)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

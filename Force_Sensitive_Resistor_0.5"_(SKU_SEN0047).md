@@ -1,5 +1,5 @@
 
-![Force Sensitive Resistor 0.5" (SKU:SEN0047)](image/Force_Sensitive_Resistor.jpg "wikilink")
+![Force Sensitive Resistor 0.5" (SKU:SEN0047)](image/force_sensitive_resistor.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,6 +22,6 @@ Documents
 
 -   [FSR Integration Guide](http://www.sparkfun.com/datasheets/Sensors/Pressure/fsrguide.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Force Sensitive Resistor 0.5" (SKU:SEN0047)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0047&category_id=0&description=1&model=1&product_id=266)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [force sensitive resistor 0.5" (sku:sen0047)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0047&category_id=0&description=1&model=1&product_id=266)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

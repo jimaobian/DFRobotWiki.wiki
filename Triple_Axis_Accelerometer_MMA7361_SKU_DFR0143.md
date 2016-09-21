@@ -1,5 +1,5 @@
 
-![Triple Axis Accelerometer MMA7361](image/DFR0413_pic.JPG "wikilink")
+![Triple Axis Accelerometer MMA7361](image/dfr0413_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Specification
 
 Connection Diagram
 ------------
- ![Triple Axis Accelerometer MMA7361 diagram](image/DFR0143_V2.png "wikilink")
+ ![Triple Axis Accelerometer MMA7361 diagram](image/dfr0143_v2.png "wikilink")
 Sample Code
 ------------
 
@@ -93,7 +93,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Triple Axis Accelerometer MMA7361_DFR0143](http://www.dfrobot.com/index.php?route=product/product&product_id=507#.UoGqefmVNU1)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [triple axis accelerometer mma7361_dfr0143](http://www.dfrobot.com/index.php?route=product/product&product_id=507#.uogqefmVNU1)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

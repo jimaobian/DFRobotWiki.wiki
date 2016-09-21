@@ -1,5 +1,5 @@
 
-![Adjustable Infrared Sensor Switch (SKU:SEN0019)](image/SEN0188.jpg "wikilink")
+![Adjustable Infrared Sensor Switch (SKU:SEN0019)](image/sen0188.jpg "wikilink")
 
 Introduction
 ------------
@@ -40,7 +40,7 @@ Board Overview
 {| style="width:100%" ! style="width: 20%;" | ! style="width: 80%;" | |- | style="padding: 5px;"align="left"|
 
 
-![left](image/SEN0188-LINE.png "wikilink")
+![left](image/sen0188-line.png "wikilink")
 
 | style="padding: 5px;"align="left"|
 
@@ -77,7 +77,7 @@ This tutorial will teach you how to use the fingerprint module to input and read
 |------------------------|
 | ### Connection Diagram |
 
-![center](image/SEN0188-Connected.png "wikilink")
+![center](image/sen0188-connected.png "wikilink")
 
 {|border="1" |- |align="center" |**Fingerprint Pin** |align="center" |**UNO Pin** |- |align="center"| VIN |align="center"| 5V |- |align="center"| TD |align="center"| 2 (Software Serial RX) |- |align="center"| RD |align="center"| 3 (Software Serial TX) |- |align="center"| GND |align="center"| GND |- |}
 
@@ -100,13 +100,13 @@ This tutorial will teach you how to use the fingerprint module to input and read
 -   Connect UNO and fingerprint module according to the connection diagram.
 -   If you want to clear all previous saved fingerprint template, please change the number which arrows point 0 to 1, if you don't want to clear all fingerprint data. just keep it "0" in the code.
 
-![600px](image/SEN0188-008.png "wikilink")
+![600px](image/sen0188-008.png "wikilink")
 
 -   Select the Board and Port
 -   Upload
 -   Open Serial monitor
 
-![600px](image/SEN0188-001.png "wikilink")
+![600px](image/sen0188-001.png "wikilink")
 
 ##### Serial Pont
 
@@ -115,7 +115,7 @@ This tutorial will teach you how to use the fingerprint module to input and read
 -   Check Autoscroll
 
 After you finish seting its parameter and make sure the connection is right, you will get this display in the serial monitor：
-![400px](image/SEN0188-002.png "wikilink")
+![400px](image/sen0188-002.png "wikilink")
 #### Set mode
 
 
@@ -127,33 +127,33 @@ After you finish seting its parameter and make sure the connection is right, you
 
 -   Now please enter your fingerprint ID in the serial monitor and then click the "Send" button.
 
-![400px](image/SEN0188-003.png "wikilink")
+![400px](image/sen0188-003.png "wikilink")
 
 ##### Put your finger on the fingerprint module
 
 -   Don't move finger until you get "Remove finger".
 
-![400px](image/SEN0188-004.png "wikilink")
+![400px](image/sen0188-004.png "wikilink")
 
 ##### Move your finger
 
 -   Don't move finger until you see "Remove finger"
 
-![400px](image/SEN0188-005.png "wikilink")
+![400px](image/sen0188-005.png "wikilink")
 
 ##### Confirm your fingerprint again
 
 -   It will tell you to enter the fingerprint again, put the same finger on the module again.
 -   Don't move finger until you see "Remove finger"
 
-![400px](image/SEN0188-006.png "wikilink")
+![400px](image/sen0188-006.png "wikilink")
 
 ##### Store successfully and you can input to the next finger again
 
 -   Stored successfully
 -   Keep going to input fingerprint if you want
 
-![400px](image/SEN0188-007.png "wikilink")
+![400px](image/sen0188-007.png "wikilink")
 
 #### Read fingerprints
 
@@ -163,19 +163,19 @@ After you finish seting its parameter and make sure the connection is right, you
 -   Set Board and Port；
 -   Open Serial Monitor；
 
-![400px](image/SEN0188-009.png "wikilink")
+![400px](image/sen0188-009.png "wikilink")
 
 ##### Read fingerprints
 
 -   If the fingerprint module is connect successful, it will always prompt you to press your fingers
 
-![400px](image/SEN0188-010.png "wikilink")
+![400px](image/sen0188-010.png "wikilink")
 
 ##### Read Succeeded
 
 -   Press your finger on the screen and do not move, you may also be prompted to press the fingers, but the prompting message will be slower, if your fingerprints has been in the template, it will appear as shown
 
-![400px](image/SEN0188-011.png "wikilink")
+![400px](image/sen0188-011.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -187,6 +187,6 @@ More
 
 [Fingerprint Datasheet](https://github.com/Arduinolibrary/DFRobot_Fingerprint_Sensor/raw/master/Z70-Fingerprint%20user%20manual.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Fingerprint (SKU:SEN0188)](http://www.dfrobot.com/index.php?route=product/product&product_id=1343&search=SEN0188&description=true#.VqdOHhWF6Uk)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [fingerprint (sku:sen0188)](http://www.dfrobot.com/index.php?route=product/product&product_id=1343&search=sen0188&description=true#.vqdOHhWF6Uk)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

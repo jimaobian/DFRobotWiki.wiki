@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![ArduIMU Sensor Board - Six Degrees of Freedom (Main) (SKU: DFR0046)](image/ArduIMU_Sensor_Board_-_Six_Degrees_of_Freedom_(Main)_DFR0046.jpg "wikilink") The *Arduino-compatible IMU* is a project by Chris Anderson and Jordi Muñoz to create an AHRS (attitude heading reference system) for UAV control and general motion capture. This is the main board for the ArduIMU 6DOF. By itself, this board works as a 4DOF -- it produces three axes of acceleration and one axis of angular velocity data. This board can be connected to up to two Ardu 6DOF daughter boards which will each add one more axis of angular velocity information.
+![ArduIMU Sensor Board - Six Degrees of Freedom (Main) (SKU: DFR0046)](image/arduimu_sensor_board_-_six_degrees_of_freedom_(main)_dfr0046.jpg "wikilink") the *arduino-compatible imu* is a project by chris anderson and jordi muñoz to create an ahrs (attitude heading reference system) for uav control and general motion capture. this is the main board for the arduimu 6dof. by itself, this board works as a 4dof -- it produces three axes of acceleration and one axis of angular velocity data. this board can be connected to up to two Ardu 6DOF daughter boards which will each add one more axis of angular velocity information.
 
 The *ArduIMU 6DOF main board* comes equipped with one LISY300AL, a single axis ±300°/s gyro, and one ADXL335, a three axis ±3g accelerometer. All filtering components are included. There are no on-board regulators so power provided should be clean and regulated 3.3V.
 

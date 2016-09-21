@@ -1,5 +1,5 @@
 
-![Analog Gas Sensor(MQ3) SKU：SEN0128](image/SEN0128_pic.JPG "wikilink")
+![Analog Gas Sensor(MQ3) SKU：SEN0128](image/sen0128_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Connecting Diagram
 ------------
 
 
-![Analog Gas Sensor](image/SEN0127_Dia.png "wikilink")
+![Analog Gas Sensor](image/sen0127_dia.png "wikilink")
 
 Sample Code
 -----------
@@ -45,7 +45,7 @@ delay(100);
 Version history
 ------------
  [Analog Gas Sensor(MQ3) V1](http://www.dfrobot.com/wiki/index.php?title=Analog_Gas_Sensor(MQ3)_(SKU:SEN0128))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Gas Sensor(MQ3)_SKU:SEN0128](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0128&product_id=682#.UsUBLfSVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog gas sensor(mq3)_sku:sen0128](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0128&product_id=682#.usuBLfSVNU0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

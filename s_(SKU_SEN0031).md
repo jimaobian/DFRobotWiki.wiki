@@ -40,6 +40,6 @@ Documents
 
 -   [IDG500 Datasheet](http://www.sparkfun.com/datasheets/Components/SMD/Datasheet_IDG500.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Gyro Breakout Board - IDG500 Dual 500°/s (SKU:SEN0031)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0031&category_id=0&description=1&model=1&product_id=143)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [gyro breakout board - idg500 dual 500°/s (sku:sen0031)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0031&category_id=0&description=1&model=1&product_id=143)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

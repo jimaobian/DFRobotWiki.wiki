@@ -20,8 +20,8 @@ Technical Specifications
 Connection Diagram
 ------------------
 
-![Wiring Diagram for Sound Sensor](image/DFR0126+DFR0034_CONNECT.png "wikilink")
-![Wiring Diagram for 3.5mm Jack](image/DFR0126+3.5mmCONNECT.png "wikilink")
+![Wiring Diagram for Sound Sensor](image/dfr0126+dfr0034_connect.png "wikilink")
+![Wiring Diagram for 3.5mm Jack](image/dfr0126+3.5mmconnect.png "wikilink")
 
 ### Sample code
 
@@ -249,6 +249,6 @@ while (1)
 NOTE: This code contributed by forum member Pandora.
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Audio` `Analyzer`](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=514)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`audio` `analyzer`](http://www.dfrobot.com/index.php?route=product/product&filter_name=audio&product_id=514)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

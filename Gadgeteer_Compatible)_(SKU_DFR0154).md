@@ -1,5 +1,5 @@
 
-![I2C TWI LCD2004 Module](image/DFR0154_Ge_Pic.jpg "wikilink")
+![I2C TWI LCD2004 Module](image/dfr0154_ge_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Specification
 Contrast Adjust
 ---------------
 
-The contrast can be adjusted by the potential-meter displayed in the following picture. ![600px](image/Toy0046_pinout.jpg "wikilink")
+The contrast can be adjusted by the potential-meter displayed in the following picture. ![600px](image/toy0046_pinout.jpg "wikilink")
 
 I2C Address Setting
 -------------------
@@ -57,7 +57,7 @@ I2C Address Setting
 Connection Diagram
 ------------------
 
-![I2C LCD Connection Diagram](image/Connect_DFR0154.png "wikilink")
+![I2C LCD Connection Diagram](image/connect_dfr0154.png "wikilink")
 
     NOTE: V1.2 has a different power pinout from V1.1, please check the history version for the old connection diagram.
 
@@ -178,5 +178,5 @@ Version history
 
 -   [I2C TWI LCD2004 (SKU:DFR0154)](http://www.dfrobot.com/wiki/index.php?title=I2C_TWI_LCD2004_(SKU:DFR0154))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [I2C TWI LCD2004 (SKU:DFR0154)](http://www.dfrobot.com/index.php?route=product/product&path=53&product_id=590)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [i2c twi lcd2004 (sku:dfr0154)](http://www.dfrobot.com/index.php?route=product/product&path=53&product_id=590)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

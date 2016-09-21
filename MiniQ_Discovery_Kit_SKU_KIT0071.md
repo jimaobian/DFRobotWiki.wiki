@@ -1,5 +1,5 @@
 
-![MiniQ Discovery Kit](image/KIT0071Pic.jpg "wikilink")
+![MiniQ Discovery Kit](image/kit0071pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Specification
 Connection Diagram
 ------------------
 
-![MiniQ_Discovery_Kit_Diagram](image/KIT0071_miniQ.png "wikilink")
+![MiniQ_Discovery_Kit_Diagram](image/kit0071_miniq.png "wikilink")
 
 Sample Code
 -----------
@@ -168,7 +168,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [MiniQ Discovery Kit_SKU:KIT0071](http://www.dfrobot.com/index.php?route=product/product&keyword=discov%20&product_id=1144)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [miniq discovery kit_sku:kit0071](http://www.dfrobot.com/index.php?route=product/product&keyword=discov%20&product_id=1144)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: KIT Series](/category:_KIT_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

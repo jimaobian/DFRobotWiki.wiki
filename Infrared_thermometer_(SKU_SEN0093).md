@@ -1,5 +1,5 @@
 
-![](image/DSCF6456.JPG "wikilink")
+![](image/dscf6456.jpg "wikilink")
 Introduction
 ------------
  The TNm infrared thermometer module is a long distance thermometer specially designed for a high sensitivity, high accuracy,low noise and low power consumption. MEMS thermopile detector and a high accurate ambient temperature compensation technique are used for the TNm infrared thermometer module.
@@ -22,7 +22,7 @@ Introduction
 Connection Diagram
 ------------------
 
-![Connection Diagram for Infrared Thermometer](image/Connect_SEN0093.png "wikilink")
+![Connection Diagram for Infrared Thermometer](image/connect_sen0093.png "wikilink")
 
 ### Sample Code
 
@@ -95,5 +95,5 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Infrared thermometer (SKU:SEN0093)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0093&product_id=569)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [infrared thermometer (sku:sen0093)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0093&product_id=569)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

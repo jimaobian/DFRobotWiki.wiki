@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRduino Leonardo](image/Leonardo.jpg "wikilink")
+![DFRduino Leonardo](image/leonardo.jpg "wikilink")
 
 DFRobot Leonardo with Xbee socket is an Arduino Leonardo variant processor.The Arduino Leonardo is based on the ATmega32u4 chip. It is the latest addition to the Arduino family. Compared with the earlier Arduino controllers,by using the ATmega32U4 as its sole microcontroller, allows the Leonardo to be cheaper and simpler to use.Also, because the 32U4 is handling the USB directly, code libraries are available which allow the board to emulate a computer keyboard, mouse, and more using the USB-HID protocol!
 
@@ -33,7 +33,7 @@ Specification
 Leonardo Pin Out
 ----------------
 
-![DFRduino Leonardo Pin Out](image/Leonardopinout.png "wikilink")
+![DFRduino Leonardo Pin Out](image/leonardopinout.png "wikilink")
 
 Xbee Tutorial
 -------------
@@ -88,7 +88,7 @@ void loop()
 Connection diagram
 ------------------
 
-![DFRduino Leonardo With Xbee](image/Wp_leonardo.jpg "wikilink") ![DFRduino Leonardo With Xbee](image/Monitor.png "wikilink")
+![DFRduino Leonardo With Xbee](image/wp_leonardo.jpg "wikilink") ![dfrduino leonardo with xbee](image/monitor.png "wikilink")
 
 Documents
 ---------
@@ -98,6 +98,6 @@ Documents
 -   [Arduino Leonardo product page](http://arduino.cc/en/Main/ArduinoBoardLeonardo)
 -   [Latest Arduino IDE](http://arduino.cc/en/Main/Software)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Leonardo with Xbee R3(SKU:DFR0221)](http://www.dfrobot.com/index.php?route=product/product&product_id=832)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot leonardo with xbee r3(sku:dfr0221)](http://www.dfrobot.com/index.php?route=product/product&product_id=832)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

@@ -1,5 +1,5 @@
 
-![Analog Rotation Sensor V2 (SKU: DFR0058)](image/DFR0058.jpg "wikilink")
+![Analog Rotation Sensor V2 (SKU: DFR0058)](image/dfr0058.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Pin Definition
 
 |                                                   |                                                                                                                                                                                         |
 |---------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![400px](image/DRF0058_pin.png "wikilink") | |           |                                     |       |                                                             |     |                         |      |                      |
+| ![400px](image/drf0058_pin.png "wikilink") | |           |                                     |       |                                                             |     |                         |      |                      |
                                                      |-----------|-------------------------------------|-------|-------------------------------------------------------------|-----|-------------------------|------|----------------------|
                                                      | **Color** | **Description** |- align = "center" | BLACK | GND |- style="background-color:\#B7DDE8; " align = "center" | RED | VCC |- align = "center" | BLUE | Analog Signal Output |  |
 
@@ -45,7 +45,7 @@ In this tutorial we rotate the Analog Rotation Sensor V2 to output the analog vo
 
 #### Connection Diagram
 
-|} ![Analog Rotation Sensor V2 connection diagram](image/DFR0058_Connection.png "wikilink")
+|} ![Analog Rotation Sensor V2 connection diagram](image/dfr0058_connection.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -88,12 +88,12 @@ void loop() {
 Dimension Diagram
 -----------------
 
-![1000px](image/DFR0058_Dimension.png "wikilink")
+![1000px](image/dfr0058_dimension.png "wikilink")
 
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=86&search=DFR0058&description=true#.VsK77vmF6Uk) or [Analog Rotation Sensor V2 (SKU: DFR0058)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0058&category_id=0&description=1&model=1&product_id=86)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=86&search=dfr0058&description=true#.vsk77vmf6uk) or [analog rotation sensor v2 (sku: dfr0058)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0058&category_id=0&description=1&model=1&product_id=86)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

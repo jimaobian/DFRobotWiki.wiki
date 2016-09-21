@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![HCR-Mobile robot platform (SKU:ROB00021)](image/HCR-Mobile_robot_platform.jpg "wikilink") The **HCR Mobile Robot Kit** is a two wheel drive mobile robot platform which has three levels included (if you want, you can use only the parts you need, or make a two level robot). The kit includes two motors, 2 wheels (and one rotating third wheel) and all associated plates and hardware. The supports include spaces for servos and sensors and the base has holes specifically for mini-itx motherboards.
+![HCR-Mobile robot platform (SKU:ROB00021)](image/hcr-mobile_robot_platform.jpg "wikilink") the **hcr mobile robot kit** is a two wheel drive mobile robot platform which has three levels included (if you want, you can use only the parts you need, or make a two level robot). the kit includes two motors, 2 wheels (and one rotating third wheel) and all associated plates and hardware. the supports include spaces for servos and sensors and the base has holes specifically for mini-itx motherboards.
 
 -   [HCR Assembly Guide (SKU:ROB0021)](HCR_Assembly_Guide_(SKU_ROB0021) "wikilink")
 
@@ -44,13 +44,13 @@ DC Motor Specification
 Encoder Connection Diagram V1
 -----------------------------
 
-![center](image/Encoder_Connection.PNG "wikilink")
+![center](image/encoder_connection.png "wikilink")
 
 
 Encoder Connection Diagram V2
 -----------------------------
 
-![center](image/Encoder_Connection_(new_Version)(Web).jpg "wikilink")
+![center](image/encoder_connection_(new_version)(web).jpg "wikilink")
 
 
 Documents
@@ -60,6 +60,6 @@ Documents
 -   [HCR Assembly Guide (SKU:ROB0021)](HCR_Assembly_Guide_(SKU_ROB0021) "wikilink")
 -   [HCR Encoder Schematics](http://www.dfrobot.com/image/data/ROB0021/ROB0021_Encoder_SC.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [HCR-Mobile robot platform (SKU:ROB00021)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0002&category_id=0&description=1&model=1&product_id=63)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [hcr-mobile robot platform (sku:rob00021)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0002&category_id=0&description=1&model=1&product_id=63)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: Diagram](/category:_Diagram "wikilink")

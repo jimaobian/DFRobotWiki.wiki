@@ -1,5 +1,5 @@
 
-![LSM303 Tilt Compensated Compass](image/SEN0079.jpg "wikilink")
+![LSM303 Tilt Compensated Compass](image/sen0079.jpg "wikilink")
 
 Introduction
 ------------
@@ -134,5 +134,5 @@ More
 
 [Github Repository](https://github.com/DFRobot/MagneticSencor)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LSM303 Tilt Compensated Compass(SEN0079)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0079&product_id=640)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [lsm303 tilt compensated compass(sen0079)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0079&product_id=640)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

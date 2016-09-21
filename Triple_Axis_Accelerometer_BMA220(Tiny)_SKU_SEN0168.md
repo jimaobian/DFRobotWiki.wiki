@@ -1,5 +1,5 @@
 
-![Analog Gas Sensor(MQ2) SKU：SEN0127](image/SEN0168_PIC.JPG "wikilink")
+![Analog Gas Sensor(MQ2) SKU：SEN0127](image/sen0168_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Specification
 
 Connecting Diagram
 ------------
- ![Triple Axis Accelerometer BMA220 (Tiny)](image/SEN0168_Diagram.png "wikilink")
+ ![Triple Axis Accelerometer BMA220 (Tiny)](image/sen0168_diagram.png "wikilink")
 Sample Code
 ------------
 
@@ -117,5 +117,5 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Triple Axis Accelerometer BMA220 (Tiny) SKU:SEN0168](http://www.dfrobot.com/index.php?route=product/product&product_id=1085#.Ut9ZKhCS270)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [triple axis accelerometer bma220 (tiny) sku:sen0168](http://www.dfrobot.com/index.php?route=product/product&product_id=1085#.ut9ZKhCS270)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

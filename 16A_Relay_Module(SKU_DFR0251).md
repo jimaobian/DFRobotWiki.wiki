@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![16A Relay Module (SKU: DFR0251)](image/DSC0218.jpg "wikilink") A relay is an electrically operated switch, which has a control system (also known as the input circuit) and the controlled system (also known as the output circuit), usually used in automatic control circuit.It is actually "automatic switch" ,using a small electric current to control a larger current.Therefore, the relay has the effects on the automatical automatic adjustment, security, conversion circuit in the circuit and so on .
+![16A Relay Module (SKU: DFR0251)](image/dsc0218.jpg "wikilink") a relay is an electrically operated switch, which has a control system (also known as the input circuit) and the controlled system (also known as the output circuit), usually used in automatic control circuit.it is actually "automatic switch" ,using a small electric current to control a larger current.therefore, the relay has the effects on the automatical automatic adjustment, security, conversion circuit in the circuit and so on .
 
 Relays are used where it is necessary to control a circuit by a low-power signal (with complete electrical isolation between control and controlled circuits), or where several circuits must be controlled by one signal.
 
@@ -42,14 +42,14 @@ Link Appliance Side:
 3.  NC(OUT1): Normally closed, which means that when the relay is off (a digital low "0" is received from Arduino) the device is ON
 4.  NO(OUT2): Normally open, which means that when the relay is on (a digital high "1" is received from Arduino) the device is ON.
 
-![400px](image/Relay_tutorial.png "wikilink")
+![400px](image/relay_tutorial.png "wikilink")
 
 WARNING: Please be very carful not to play with live circuits! 120V or 220V should not be taken lightly. Make sure the appliance to be tinkered with is unplugged from mains. (DO NOT CONNECT IT TO THE WALL WHILE MESSING WITH THE CABLE!)
 
 Test Connection Diagram
 -----------------------
 
-![500px](image/R.png "wikilink")
+![500px](image/r.png "wikilink")
 
 Sample Code
 -----------
@@ -104,7 +104,7 @@ Sending a digital high or a "1" will trigger the relay. Sending a digital low or
 
 ![500px](image/22.jpg "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [16A Relay Module (Arduino Compatible)(SKU:DFR0251)](http://www.dfrobot.com/index.php?route=product/product&filter_name=Relay&product_id=992#.Ufh5PdL8l0s)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [16a relay module (arduino compatible)(sku:dfr0251)](http://www.dfrobot.com/index.php?route=product/product&filter_name=relay&product_id=992#.ufh5PdL8l0s)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")
 

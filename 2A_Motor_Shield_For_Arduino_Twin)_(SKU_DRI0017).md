@@ -1,5 +1,5 @@
 
-![2A Motor Shield For Arduino Twin](image/DSC1257.jpg "wikilink")
+![2A Motor Shield For Arduino Twin](image/dsc1257.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Application
 PinOut
 ------
 
-![center](image/DRI0017_pinout_en.png "wikilink")
+![center](image/dri0017_pinout_en.png "wikilink")
 
 -   Power Selection Jumper: The motors can be powered by external power supply(PWMIN) or VIN from Arduino control board(e.g., UNO). Default is VIN showed by the diagram. Note: There are two jumpers in parallel that can afford heavy current.
 
@@ -91,7 +91,7 @@ Target: Control speed and direction of DC motor
 
 #### Step3: Wiring
 
-![center`](image/DRI0017_MotorConnect_en.png "wikilink")
+![center`](image/dri0017_motorconnect_en.png "wikilink")
 
 #### Step4: Sample Code
 
@@ -192,7 +192,7 @@ More question and cool idea,[visit DFRobot Forum](http://www.dfrobot.com/index.p
 More
 ----
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1180&search=DRI0017&description=true#.Vc20GSbvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1180&search=dri0017&description=true#.vc20GSbvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink")

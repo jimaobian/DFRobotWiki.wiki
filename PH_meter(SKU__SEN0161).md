@@ -1,5 +1,5 @@
 
-![Analog pH Meter Kit SKU: SEN0161](image/DFR0161_picture.JPG "wikilink") ![Analog pH Meter Kit SKU: SEN0169](image/DFR0169_picture.JPG "wikilink")
+![Analog pH Meter Kit SKU: SEN0161](image/dfr0161_picture.jpg "wikilink") ![analog ph meter kit sku: sen0169](image/dfr0169_picture.jpg "wikilink")
 
 Introduction
 ------------
@@ -9,7 +9,7 @@ Need to measure water quality and other parameters but haven't got any low cost 
 Specification
 -------------
 
-![SEN0161 dimension](image/Phsize.jpg "wikilink")
+![SEN0161 dimension](image/phsize.jpg "wikilink")
 
 -   Module Power: 5.00V
 -   Circuit Board Size: 43mm×32mm
@@ -75,7 +75,7 @@ pH Electrode Characteristics
 The output of pH electrode is Millivolts, and the pH value of the relationship is shown as follows (25 ℃):
 
 
-![border](image/Ph-mv.jpg "wikilink")
+![border](image/ph-mv.jpg "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: It is normal that if your reading is much different with the table since you are not reading from the electrode directly but from the voltage adapter, it has converted the original voltage (-5V ~ +5V) to Arduino compatible voltage, i.e. 0 ~ 5V. [See the discussion on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1845#p9333) |}
 
@@ -85,7 +85,7 @@ Usage
 ### Connecting Diagram
 
 
-![450px](image/PH_meter_connection1_(1).png "wikilink")
+![450px](image/ph_meter_connection1_(1).png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
 
@@ -98,7 +98,7 @@ Usage
 
 ===Method 1. Software Calibration=== The software calibration is easier than the next part - Hardware Calibration through the Potentiometer. Because it writes the calibration values into Arduino's EEPROM, so you can calibrate once for all if you won't replace your Arduino. It uses mathematical method that to draw a line using two points, i.e. using the Acid standard solution, pH = 4.00 and alkaline pH = 10.00 or 9.18 to draw the linear relation between the voltage and the pH value.
 
-![For NOTE 3. Arduino sample sketch "**EEPROM Clear**"](image/Arduino_clear_EEPROM.png "wikilink")
+![For NOTE 3. Arduino sample sketch "**EEPROM Clear**"](image/arduino_clear_eeprom.png "wikilink")
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
 
 1.  During the calibration (from step 4 to step 7), **power outage** should be avoided, or you will have to start over from step 4.
@@ -116,19 +116,19 @@ Usage
 2.  Upload the sample code "Software Calibration" below to UNO.
 3.  Open Serial Monitor, choose command format as “Both NL & CR”and 115200.
 4.  Send “**Calibration**” to enter Calibration Mode, and you will see “Enter Calibration Mode” directly.
-    ![border](image/SEN0161_enter_ca.png "wikilink")
+    ![border](image/sen0161_enter_ca.png "wikilink")
 5.  Acid Calibration
     1.  Wash your pH probe with pure water (distilled water is best) and dryer it in case of diluting the standard pH solution. Insert it into standard acid solution of pH = 4.0. Wait several seconds till the readings get relative stable.
     2.  Enter “**acid:4.00**”(no bland space, lower case), and you will get “Acid Calibration Successful” notice. Then go on with Alkali Calibration.
-        ![border](image/SEN0161_enter_send_ac.png "wikilink")
+        ![border](image/sen0161_enter_send_ac.png "wikilink")
 
 6.  Alkali Calibration
     1.  Take out the pH probe out of the acid solution, CLEAN it again as you did in last step. After this, insert it into the standard alkali solution with pH = 10 or 9.18. Waiting for the stable readings
     2.  Enter “**alkali:10.00**”, and you will see “Alkali Calibration Successful”.
-        ![border](image/SEN0161_enter_alkali.png "wikilink")
+        ![border](image/sen0161_enter_alkali.png "wikilink")
 
 7.  Enter “exit” to finish calibration. You will see “Calibration Successful,Exit Calibration Mode”.
-    ![border](image/SEN0161_cali_exit.png "wikilink")
+    ![border](image/sen0161_cali_exit.png "wikilink")
 8.  Check if the pH meter was calibrated successfully with the solution pH = 4.00, 9.18, 10.00, if the readings are within the error of 0.1. Congrats!
 
 <File:SEN0161> check cal ac.png|In Standard acid solution pH = 4.00 <File:SEN0161> check cal alkali.png|In Standard alkali solution pH = 10.00
@@ -542,5 +542,5 @@ Documents
 [pH Electrode Manual](http://www.dfrobot.com/image/data/SEN0161/PH%20composite%20electrode%20manual.pdf), SEN0161 is E-201 in this manual, and SEN0169 is another band which share the same character with SEN0161.
 [Zips For All Above](http://www.dfrobot.com/image/data/SEN0161/DFRobot%20SEN0161.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from **DFRobot Store**: [SEN0161](http://www.dfrobot.com/index.php?route=product/product&filter_name=pH&product_id=1025#.UliSrGOS201) / [SEN0169](http://www.dfrobot.com/index.php?route=product/product&product_id=1110&search=sen0169&description=true#.VlLsK1qSBIt), or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from **dfrobot store**: [sen0161](http://www.dfrobot.com/index.php?route=product/product&filter_name=ph&product_id=1025#.ulisrgos201) / [sen0169](http://www.dfrobot.com/index.php?route=product/product&product_id=1110&search=sen0169&description=true#.vllsk1qsbit), or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: SEN_Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

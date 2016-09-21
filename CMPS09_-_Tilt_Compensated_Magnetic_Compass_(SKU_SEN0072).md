@@ -1,5 +1,5 @@
 
-![CMPS09 - Tilt Compensated Magnetic Compass (SKU:SEN0072)](image/CMPS09_Tilt_Compensated_Magnetic_Compass.jpg "wikilink")
+![CMPS09 - Tilt Compensated Magnetic Compass (SKU:SEN0072)](image/cmps09_tilt_compensated_magnetic_compass.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,6 +28,6 @@ Documents
 -   [Sample code for wide range of microcontroller](http://www.robot-electronics.co.uk/acatalog/examples.html)
 -   [Compass FAQ](http://www.robot-electronics.co.uk/htm/cmpsqa.shtml)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [CMPS09 - Tilt Compensated Magnetic Compass (SKU:SEN0072)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0072&category_id=0&description=1&model=1&product_id=137)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [cmps09 - tilt compensated magnetic compass (sku:sen0072)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0072&category_id=0&description=1&model=1&product_id=137)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

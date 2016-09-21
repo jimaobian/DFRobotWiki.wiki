@@ -1,5 +1,5 @@
 
-![DHT22 Temperature and humidity module SKU:SEN0137](image/DHT22_PIC.jpg "wikilink")
+![DHT22 Temperature and humidity module SKU:SEN0137](image/dht22_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -115,4 +115,4 @@ Please download the Library of **[DHT22](https://codeload.github.com/nethoncho/A
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1102&search=SEN0137+&description=true#.VcwT4kuS3Dd) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1102&search=sen0137+&description=true#.vcwt4kus3dd) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

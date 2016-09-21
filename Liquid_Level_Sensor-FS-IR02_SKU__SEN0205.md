@@ -1,5 +1,5 @@
 
-![Liquid Level Sensor-FS-IR02](image/Name_SEN0205.jpg "wikilink")
+![Liquid Level Sensor-FS-IR02](image/name_sen0205.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,14 +30,14 @@ Board Overview
 
 |                                                                                                             |                                             |
 |-------------------------------------------------------------------------------------------------------------|---------------------------------------------|
-| ![Liquid Level Sensor-FS-IR02](image/SEN0205_probe.jpg "wikilink")                       | |            |          |                 |
+| ![Liquid Level Sensor-FS-IR02](image/sen0205_probe.jpg "wikilink")                       | |            |          |                 |
                                                                                                                |------------|----------|-----------------|
                                                                                                                | **Num.**   | **Name** | **Description** |
                                                                                                                | 1 (Red)    | GND      | Probe_GND      |
                                                                                                                | 2 (Yellow) | GND      | Probe_GND      |
                                                                                                                | 3 (Blue)   | VCC      | Probe_VCC      |
                                                                                                                | 4 (Whitel) | OUT      | Signal Output   |  |
-| ![Liquid Level Sensor-FS-IR02 convert board](image/SEN0205_convert_board.jpg "wikilink") | |          |          |                 |
+| ![Liquid Level Sensor-FS-IR02 convert board](image/sen0205_convert_board.jpg "wikilink") | |          |          |                 |
                                                                                                                |----------|----------|-----------------|
                                                                                                                | **Num.** | **Name** | **Description** |
                                                                                                                | Left_1  | GND      | Probe_GND      |
@@ -53,7 +53,7 @@ Tutorial
 
 ### Installation
 
-![1000px](image/SEN0205_Installation_1.jpg "wikilink") ![1000px](image/SEN0205_Installation_2.jpg "wikilink") ![600px](image/SEN0205_Arduino_connection.png "wikilink")
+![1000px](image/sen0205_installation_1.jpg "wikilink") ![1000px](image/sen0205_installation_2.jpg "wikilink") ![600px](image/sen0205_arduino_connection.png "wikilink")
 ## Requirements
 
 
@@ -111,5 +111,5 @@ More
 [SVG file](https://github.com/Arduinolibrary/DFRobot_Liquid_Level_Sensor_FS_IR02/raw/master/SEN0205__Liquid_Level_Sensor-FS-IR02.svg)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1470&sort=p.date_added&order=DESC#.V5G1uPmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1470&sort=p.date_added&order=desc#.v5g1upmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

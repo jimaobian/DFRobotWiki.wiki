@@ -1,5 +1,5 @@
 
-![right](image/DSC0424.JPG "wikilink")
+![right](image/dsc0424.jpg "wikilink")
 
 **Introduction**
 ----------------
@@ -32,12 +32,12 @@ The electrode is suitable for all kinds of printing, circuit board factory, wast
 --------------------------------
 
 The output of the pH electrode is Millivolts,and the relationship between pH value and output voltage is shown as follows (25 ℃):
-![left](image/Ph-mv.jpg "wikilink")
+![left](image/ph-mv.jpg "wikilink")
 
 **Dimensional Drawing**
 -----------------------
 
-![500px](image/H-101.jpg "wikilink")
+![500px](image/h-101.jpg "wikilink")
 
 **Use and Maintenance**
 -----------------------

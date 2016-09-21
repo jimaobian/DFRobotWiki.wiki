@@ -1,5 +1,5 @@
 
-![Barometric Pressure Sensor (SKU:TOY0058)](image/Toy0058-front.JPG "wikilink")
+![Barometric Pressure Sensor (SKU:TOY0058)](image/toy0058-front.jpg "wikilink")
 
 Introduction
 ------------
@@ -31,7 +31,7 @@ Pin Definition
 3.  SCL
 4.  SDA
 
-![Pin Definition](image/Barometric_Pressure_Sensor-pins.png "wikilink")
+![Pin Definition](image/barometric_pressure_sensor-pins.png "wikilink")
 
 Documents
 ---------
@@ -42,13 +42,13 @@ Documents
 Characteristic Curve
 --------------------
 
-![](image/600px-TOY0058_characteristic_curve.png "wikilink")
+![](image/600px-toy0058_characteristic_curve.png "wikilink")
 
 Sample
 ------
 
-![TOY0058 diagram](image/Toy0058_connect.png "wikilink")
-![The result in Serial Monitor](image/Toy0058com.png "wikilink")
+![TOY0058 diagram](image/toy0058_connect.png "wikilink")
+![The result in Serial Monitor](image/toy0058com.png "wikilink")
 
 ### Sample Code
 
@@ -251,7 +251,7 @@ unsigned long bmp180ReadUP()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Barometric Pressure Sensor(SKU:TOY0058)](https://www.dfrobot.com/index.php?route=product/product&product_id=1221&search=TOY0058&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [barometric pressure sensor(sku:toy0058)](https://www.dfrobot.com/index.php?route=product/product&product_id=1221&search=TOY0058&description=true)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

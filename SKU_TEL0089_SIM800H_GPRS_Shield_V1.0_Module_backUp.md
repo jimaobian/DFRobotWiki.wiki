@@ -1,5 +1,5 @@
 
-![SIM800H GPRS Shield](image/TEL0089_frontpage.jpg "wikilink")
+![SIM800H GPRS Shield](image/tel0089_frontpage.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Specifications
 Pin out
 -------
 
-![center](image/TEL0089_pinOut_DSCcri.png "wikilink")
+![center](image/tel0089_pinout_dsccri.png "wikilink")
 
 **Specification:**
 
@@ -89,7 +89,7 @@ Press the button boot for 2 seconds **OR** upload follow sketch.
         void loop(){
         }
 
-3 Choosing the right board and Serial port at arduino IDE menu bar. Open the serial monitor or other Serial Assistant software. Choosig"Both NL & CR". Wait for the net led to blink as finding net, then you could sent AT command. Other wise check the external power supply or SIM card and Reset. ![500px](image/TEL0089_ATmode_moniU.png "wikilink")
+3 Choosing the right board and Serial port at arduino IDE menu bar. Open the serial monitor or other Serial Assistant software. Choosig"Both NL & CR". Wait for the net led to blink as finding net, then you could sent AT command. Other wise check the external power supply or SIM card and Reset. ![500px](image/tel0089_atmode_moniu.png "wikilink")
 
 ### Typical AT command list
 
@@ -147,7 +147,7 @@ Tutorials about Library Using
 4.  Open different sketch, select the right board "UNO" and "Srial port", upload sketch to the UNO;
 5.  Turn the switch to "USB".
 
-The sketches showing in the chapter are included in the library. ![thumb All sketch are in the library](image/TEL0089_sample_sketch.png "wikilink")
+The sketches showing in the chapter are included in the library. ![thumb All sketch are in the library](image/tel0089_sample_sketch.png "wikilink")
 **Note: When using the library, due to the incoming serial data is too large, the original Arduino serial cache buffer needs to be changed to be larger, there are two ways:**
 1. Extract the **hardware.zip**, if your Arduino IDE is below 1.5.5 version, cut **HardwareSerial.cpp** to *Arduino\\hardware\\arduino\\cores\\arduino* and cover the original file. If it is version 1.5.5 or later, then cut the **HardwareSerial.h** to **Arduino\\hardware\\arduino\\cores\\arduino** and cover the original file.
 2. If your Arduino IDE is below 1.5.5 version, open the **HardwareSerial.cpp** file in the **Arduino\\hardware\\arduino\\cores\\arduino**, **\# define SERIAL_BUFFER_SIZE 64** to **\# define SERIAL_BUFFER_SIZE 140**, If the version is 1.5.5 or later, open **HardwareSerial.h** file and do the same modifications.
@@ -627,7 +627,7 @@ Library Specification
 String to UCS2 encoding
 -----------------------
 
-You can download the softeware "CharCoder"to transform the string to UCS2 encoding. Very easy! ![800px](image/TEL0089_pinOut_ucs_code.png "wikilink")
+You can download the softeware "CharCoder"to transform the string to UCS2 encoding. Very easy! ![800px](image/tel0089_pinout_ucs_code.png "wikilink")
 
 Download Source
 ---------------

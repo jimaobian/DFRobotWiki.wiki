@@ -1,5 +1,5 @@
 
-![MPU6050(SKU:DFR0001)](image/MPU6050.jpg "wikilink")
+![MPU6050(SKU:DFR0001)](image/mpu6050.jpg "wikilink")
 
 Introduction
 ------------
@@ -87,7 +87,7 @@ void loop() {
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [6 DOF Sensor-MPU6050(SKU:SEN0142)](http://www.dfrobot.com/index.php?route=product/product&filter_name=MPU6050&product_id=880#.UYxZqtb8nK0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [6 dof sensor-mpu6050(sku:sen0142)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mpu6050&product_id=880#.uyxZqtb8nK0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

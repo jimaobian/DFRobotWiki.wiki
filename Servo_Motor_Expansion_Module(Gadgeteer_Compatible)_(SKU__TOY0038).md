@@ -1,5 +1,5 @@
 
-![](image/DSC024.jpg "wikilink")
+![](image/dsc024.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,9 +26,9 @@ Specification
 dimension figure
 ----------------
 
-![](image/TOY0038.jpg "wikilink")
+![](image/toy0038.jpg "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Servo Motor Expansion Module (SKU:TOY0038)](http://www.dfrobot.com/index.php?route=product/product&path=144&product_id=973#.UvnoXflyDFK)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [servo motor expansion module (sku:toy0038)](http://www.dfrobot.com/index.php?route=product/product&path=144&product_id=973#.uvnoXflyDFK)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

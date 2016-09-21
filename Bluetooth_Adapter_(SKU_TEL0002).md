@@ -1,5 +1,5 @@
 
-![Bluetooth Adapter (SKU:TEL0002)](image/Bluetooth_Adapter.jpg "wikilink")
+![Bluetooth Adapter (SKU:TEL0002)](image/bluetooth_adapter.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,6 +29,6 @@ Specifications
 -   PC: Bluetooth wireless printing
 -   PC / Mac: Bluetooth Human Interface (Bluetooth mouse and Bluetooth keyboard) \* Bluetooth serial port with the computer, microcontroller, Basic Stamp 2, DF-Bluetooth Bluetooth module, Roboduino or Arduino controller connection, to achieve Bluetooth wireless remote control.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Bluetooth Adapter (SKU:TEL0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0002&category_id=0&description=1&model=1&product_id=288)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [bluetooth adapter (sku:tel0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=TEL0002&category_id=0&description=1&model=1&product_id=288)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink")

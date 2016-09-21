@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Pan and Tilt Kit (Black Anodized) (no servos) (SKU:FIT0004)](image/Pan_and_Tilt_Kit.jpg "wikilink") Pan and Tilt assembly for horizontal surface mount. Made using two DFRobot servo brackets. Perfect for your small remote piloted robot! Includes hardware.
+![Pan and Tilt Kit (Black Anodized) (no servos) (SKU:FIT0004)](image/pan_and_tilt_kit.jpg "wikilink") pan and tilt assembly for horizontal surface mount. made using two dfrobot servo brackets. perfect for your small remote piloted robot! Includes hardware.
 
 It supports
 
@@ -17,8 +17,8 @@ It supports
 Specifications
 --------------
 
-![400px](image/Speci_Pan_and_Tilt_Kit.jpg "wikilink")
+![400px](image/speci_pan_and_tilt_kit.jpg "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Pan and Tilt Kit (Black Anodized) (no servos) (SKU:FIT0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit0004&category_id=48&description=1&model=1&product_id=340)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [pan and tilt kit (black anodized) (no servos) (sku:fit0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=fit0004&category_id=48&description=1&model=1&product_id=340)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

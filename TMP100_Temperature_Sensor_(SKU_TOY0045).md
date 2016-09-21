@@ -1,5 +1,5 @@
 
-![](image/TOY004501.jpg "wikilink")
+![](image/toy004501.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Documents
 Diagram
 -------
 
-![TOY0045 diagram](image/TOY0045.png "wikilink")
+![TOY0045 diagram](image/toy0045.png "wikilink")
 
 ### More details
 
@@ -53,23 +53,23 @@ TMP100 Rsgister Introduction
 2.  Change the short current cap on the board according to the table
 3.  Power the whole system again once change the address
 
-![Address Pins and Slave Addresses](image/TOY0045_Address.png "wikilink")
+![Address Pins and Slave Addresses](image/toy0045_address.png "wikilink")
 
 ### Pointer Register introduction
 
-![Pointer Register Type](image/TOY0045_Pointer.png "wikilink")
+![Pointer Register Type](image/toy0045_pointer.png "wikilink")
 
 ### Resolution of the TMP100
 
-![Resolution of the TMP100](image/TOY0045_Resolution_(2).png "wikilink")
+![Resolution of the TMP100](image/toy0045_resolution_(2).png "wikilink")
 
 ### Configuration Register Format
 
-![Configuration Register Format](image/TOY0045_configure_temp.png "wikilink") For the TMP100,Shutdown Mode is enabled when the SD bit is 1. The device will shutdown once the current conversion is completed. For SD equal to 0, the device will maintain continuous conversion. The power-up/reset value of the Configuration Register is all bits equal to 0. The OS/ALERT bit will read as 1 after power-up/reset.
+![Configuration Register Format](image/toy0045_configure_temp.png "wikilink") for the tmp100,shutdown mode is enabled when the sd bit is 1. the device will shutdown once the current conversion is completed. for sd equal to 0, the device will maintain continuous conversion. the power-up/reset value of the configuration register is all bits equal to 0. the OS/ALERT bit will read as 1 after power-up/reset.
 
 ### Byte of Temperature Register
 
-![Byte of Temperature Register](image/TOY0045_Byte_of_temperature.png "wikilink")
+![Byte of Temperature Register](image/toy0045_byte_of_temperature.png "wikilink")
 
 Sample Code
 -----------
@@ -126,7 +126,7 @@ void SetResolution(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [TMP100 Temperature Sensor (SKU:TOY0045)](http://www.dfrobot.com/index.php?route=product/product&product_id=835)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [tmp100 temperature sensor (sku:toy0045)](http://www.dfrobot.com/index.php?route=product/product&product_id=835)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

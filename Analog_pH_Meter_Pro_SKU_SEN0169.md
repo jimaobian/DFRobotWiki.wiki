@@ -28,14 +28,14 @@ pH Electrode Characteristics
 ----------------------------
 
 The output of pH electrode is Millivolts,and the pH value of the relationship is shown as follows (25 ℃):
-![left](image/Ph-mv.jpg "wikilink")
+![left](image/ph-mv.jpg "wikilink")
 Use the pH Meter
 ------------
 
 
 ### Connecting Diagram
 
-![700px](image/PH_meter_connection1_(1).png "wikilink")
+![700px](image/ph_meter_connection1_(1).png "wikilink")
 
 ### Step to Use the pH Meter
 

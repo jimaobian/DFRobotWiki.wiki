@@ -1,5 +1,5 @@
 
-![right](image/TOY000.jpg "wikilink")
+![right](image/toy000.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Specification
 Overview
 --------
 
-![](image/TOY0008_svg_cn.png "wikilink")
+![](image/toy0008_svg_cn.png "wikilink")
 
 -   Interface:
 
@@ -335,4 +335,4 @@ More
 [SVG file](https://github.com/Arduinolibrary/DFRobot_DFRduino_Player/raw/master/mp3_front.svg)
 [CAD file](https://github.com/Arduinolibrary/DFRobot_DFRduino_Player/raw/master/ATS2513_UART_CTL_V1.1_20151226.dwg)
 [V2.0 handbook](http://wiki.dfrobot.com.cn/index.php/(SKU:TOY0008)DFRduino_Player_V2.0(.NET_Gadgeteer_Compatible)MP3%E6%92%AD%E6%94%BE%E6%A8%A1%E5%9D%97)
-:![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=853&search=TOY0008&description=true#.V5cQV_mqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+:![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=853&search=toy0008&description=true#.v5cqv_mqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

@@ -1,12 +1,12 @@
 
-![Heart Rate Sensor SKU: SEN0203](image/SEN0203_view_whole.jpg "wikilink")
+![Heart Rate Sensor SKU: SEN0203](image/sen0203_view_whole.jpg "wikilink")
 
 Introduction
 ------------
 
 The **DFRobot Heart Rate Sensor** is used to measure the Heart Rate by testing the [Oxygen saturation (medicine), read on Wikipedia](https://en.wikipedia.org/wiki/Oxygen_saturation_(medicine)). And we design it with two working mode: Digital/ Analog, hence that you could switch it for your project easily.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| **Please Note: This product is NOT a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** |}
+:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| **please note: this product is not a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** |}
 
 Specification
 -------------
@@ -21,7 +21,7 @@ Board Overview
 --------------
 
 
-![border](image/SEN0203_overall.png "wikilink")
+![border](image/sen0203_overall.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: The switch is to set the working mode, it will change the signal type to be Digital or Analog. If it was NOT set as consistent as the code or wiring, i.e. the switch was set as "A", but you write your code as digitalRead and(or) you wire the module onto Arduino digital pin, in this case, you will fail to get any readings, vice versa. |}
 
@@ -60,7 +60,7 @@ Once you opened the box, you could find the black belt inside of the package. Th
 The sample code could be found in the [download library](https://github.com/lfwag/Heartrate), open the example "Heartrate", modify the line to adapt to the working mode: Digital/ Analog as shown below.
 
 
-![border](image/SEN0203_open_sketch_lib.png "wikilink")
+![border](image/sen0203_open_sketch_lib.png "wikilink")
 
 ### Analog Mode
 
@@ -81,9 +81,9 @@ The sample code could be found in the [download library](https://github.com/lfwa
 **Expected results:**
 
 
-![right](image/SEN0203_flashing_as_heart_beats.gif "wikilink")
+![right](image/sen0203_flashing_as_heart_beats.gif "wikilink")
 
-![<File:SEN0203> serial reading a.png](image/SEN0203_serial_reading_a.png "wikilink")
+![<File:SEN0203> serial reading a.png](image/sen0203_serial_reading_a.png "wikilink")
 
 #### Digital Mode
 
@@ -98,7 +98,7 @@ Heartrate heartrate(DIGITAL_MODE); ///< ANALOG_MODE or DIGITAL_MODE
 **Expected results:**
 
 
-![border](image/SEN0203_serial_reading_d.png "wikilink")
+![border](image/sen0203_serial_reading_d.png "wikilink")
 
 ### Draw the [ECG (Electrocardiography)](https://en.wikipedia.org/wiki/Electrocardiography)
 
@@ -111,7 +111,7 @@ Heartrate heartrate(DIGITAL_MODE); ///< ANALOG_MODE or DIGITAL_MODE
 
 
 
-![Open "Serial Plotter"](image/Arduino_Serial_Plotter.png "wikilink")
+![Open "Serial Plotter"](image/arduino_serial_plotter.png "wikilink")
 
 :{|style="400px;" |style="padding: 20px;"|
 
@@ -149,7 +149,7 @@ void loop() {
 
 
 
-![border](image/SEN0203_plotter_digital.png "wikilink")
+![border](image/sen0203_plotter_digital.png "wikilink")
 
 #### Analog Mode
 
@@ -191,7 +191,7 @@ void loop() {
 
 
 
-![border](image/SEN0203_plotter_Analog.png "wikilink")
+![border](image/sen0203_plotter_analog.png "wikilink")
 
 ### Use it with [LCD12864 shield](http://www.dfrobot.com/index.php?route=product/product&product_id=1084&search=DFR0287&description=true)
 
@@ -319,5 +319,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

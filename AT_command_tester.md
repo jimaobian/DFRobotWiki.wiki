@@ -13,12 +13,12 @@ How to use AT Command Tester with the GPRS Shield
 AT Command Tester need to communicate directly with the SIM908 module.
 1. Download the sketch under the section 'How to drive the GSM Mode via USB port' from above to you arduino board.
 2. Press the 'RST' button on the SIM908 shield. Make sure that only the 'PWR' LED is turned on red. The 'STAT' and 'NET' LED should be OFF.
-3. On the AT Command Tester, press the 'Find Ports' button. It should list the port that your Arduino board is connected to. Then select the right baud rate. The default rate for the shield is set to 9600. Then press 'Connect' button. If a successful connection is established, AT Command Tester should get device info as shown below. Now you can send supported AT commands in the 'Command' tab or exercise any other features from the other tabs. ![<File:Port> connect.PNG](image/Port_connect.PNG "wikilink")
+3. On the AT Command Tester, press the 'Find Ports' button. It should list the port that your Arduino board is connected to. Then select the right baud rate. The default rate for the shield is set to 9600. Then press 'Connect' button. If a successful connection is established, AT Command Tester should get device info as shown below. Now you can send supported AT commands in the 'Command' tab or exercise any other features from the other tabs. ![<File:Port> connect.PNG](image/port_connect.png "wikilink")
 
 ### Send batch of AT Commands
 
 Under the 'Script Mode' tab, you can send batch of AT commands. You can create your own script and store it on your local computer.
-![<File:Script_mode.PNG>](image/Script_mode.PNG "wikilink")
+![<File:Script_mode.PNG>](image/script_mode.png "wikilink")
 
 ### Modem Diagnostics
 
@@ -78,7 +78,7 @@ SIM is ready.
 ### Set up voice call
 
 You can test incoming and outgoing voice calls with AT Command Tester.For outgoing calls, simply enter the calling number and press dial. For incoming, call the modem from an external phone. AT Command Tester will automatically detect the incoming call and provide a prompt.
-![<File:Voice> call.PNG](image/Voice_call.PNG "wikilink")
+![<File:Voice> call.PNG](image/voice_call.png "wikilink")
 The AT command sequence for outgoing call is shown below, Checking registration status... AT+CREG? +CREG: 0,1 OK
 The device is registered in home network. Dialing number 858xxxxxxx
 
@@ -99,7 +99,7 @@ Call sucessfully dis-connected..
 ### Data Call
 
 To set up a data call, you need to activate a PDP context which has information about the data connection parameters such as carrier APN, type of IP connection etc. You can create/edit/delete PDP contexts using the AT Command Tester application. to setup a data call, select the PDP Context and simply connect. AT Command Tester will check whether the modem is registered in the network before setting up the data connection.
-![<File:Data_call.PNG>](image/Data_call.PNG "wikilink")
+![<File:Data_call.PNG>](image/data_call.png "wikilink")
 [AT+CGDCONT?](http://m2msupport.net/m2msupport/atcgdcont-define-pdp-context/)
 
 +CGDCONT: 1,"IP","epc.tmobile.com","0.0.0.0",0,0
@@ -143,7 +143,7 @@ Connect Sucessful
 ### SMS
 
 AT Command Tester can also test SMS send/receive function of the SIM908 GPRS shield. Under the 'SMS' tab, you can list/view/delete all the stored SMS messages. You can also send SMS message to a mobile number.
-![<File:Sms.PNG>](image/Sms.PNG "wikilink")
+![<File:Sms.PNG>](image/sms.png "wikilink")
 Here is the sequence of AT commands to send SMS message,
 
 Checking registration status...
@@ -167,7 +167,7 @@ SMS Send successful
 ### Network Selection
 
 Network selection is a feature that enables the user to manually select from the available networks.
-![<File:Network_selection.PNG>](image/Network_selection.PNG "wikilink")
+![<File:Network_selection.PNG>](image/network_selection.png "wikilink")
 Here are the commands for Network Selection,
 
 Finding Networks. Please wait..
@@ -182,7 +182,7 @@ Networks found
 ### Phonebook
 
 Phonebook feature enables user to add/delete/read/ phonebook entries stored on the SIM.
-![<File:Phonebook.PNG>](image/Phonebook.PNG "wikilink")
+![<File:Phonebook.PNG>](image/phonebook.png "wikilink")
 Getting phonebook entries..
 
 [AT+CPBR=1,99](http://m2msupport.net/m2msupport/atcpbr-read-phonebook-entries/)
@@ -199,7 +199,7 @@ OK
 
 HTTP functions of SIM908 can be tested with the AT Command Tester.
 
-![<File:Http.PNG>](image/Http.PNG "wikilink")
+![<File:Http.PNG>](image/http.png "wikilink")
 
 Getting Bearer profiles..
 
@@ -289,7 +289,7 @@ OK
 
 FTP With the AT Command Tester, you can tester FTP get and put functions of SIM908 module.
 
-![<File:Ftp.PNG>](image/Ftp.PNG "wikilink")
+![<File:Ftp.PNG>](image/ftp.png "wikilink")
 
 Checking registration status...
 
@@ -370,7 +370,7 @@ FTP session end
 ### TCP
 
 SIM908 has internal TCP/UDP stack which can be used to send data to remote server. TCP function can be tested with AT Command Tester as shown below,
-![<File:Tcp.PNG>](image/Tcp.PNG "wikilink")
+![<File:Tcp.PNG>](image/tcp.png "wikilink")
 
 Checking registration status...
 

@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![NEW A4WD Mobile Robot with encoder (SKU:ROB0025)](image/A4WD_Mobile_Robot_with_encoder.jpg "wikilink") The DFRobot 4WD Arduino-Compatible Platform w/Encoders is widely used on the world's self-developed control panel platform. This drive method has a strong obstacle and climbing ability with high strength aluminum alloy body. It features thick acrylic material to eliminate the heavy, fragile thin acrylic material defects. The powerful motor performance, flexible and rapid movement is especially suitable for outdoor grass, gravel, sand, or slope pavement.
+![NEW A4WD Mobile Robot with encoder (SKU:ROB0025)](image/a4wd_mobile_robot_with_encoder.jpg "wikilink") the dfrobot 4wd arduino-compatible platform w/encoders is widely used on the world's self-developed control panel platform. this drive method has a strong obstacle and climbing ability with high strength aluminum alloy body. it features thick acrylic material to eliminate the heavy, fragile thin acrylic material defects. the powerful motor performance, flexible and rapid movement is especially suitable for outdoor grass, gravel, sand, or slope pavement.
 
 It is very useful for robot competitions and other research projects. It's car mounting holes is compatible with a variety of sensors. There is enough space within the car to install the battery. It is made with the consideration to facilitate the future expansion of PTZ cameras or more degrees of freedom manipulator. This platform comes with two sets of encoder can be precise control of the car trip, and the closed-loop PID control.
 
@@ -40,6 +40,6 @@ Documents
 -   [A Review for A4WD Mobile Robot](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
 -   [Assembly tutorial (Video)](http://www.youtube.com/watch?v=H_OThKDM44Q)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [NEW A4WD Mobile Robot with encoder (SKU:ROB0025)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0025&category_id=0&description=1&model=1&product_id=261)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [new a4wd mobile robot with encoder (sku:rob0025)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0025&category_id=0&description=1&model=1&product_id=261)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

@@ -1,5 +1,5 @@
 
-![Flash DFRobot BLE device by CC Debugger(TI)](image/DFRobot_BLE.png "wikilink")
+![Flash DFRobot BLE device by CC Debugger(TI)](image/dfrobot_ble.png "wikilink")
 
 Introduction
 ------------
@@ -39,7 +39,7 @@ Requirements
 Steps
 -----
 
-![Make sure the driver installed](image/DFRobot_BLE_debugger_driver_ok.png "wikilink")
+![Make sure the driver installed](image/dfrobot_ble_debugger_driver_ok.png "wikilink")
 
 |                                                                                                                                                                                                                 |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -58,7 +58,7 @@ There are basically 3 parts to finish the activation, that is **1. Flash Bootloa
 
 ------------------------------------------------------------------------
 
-![Download interface pin definition of Bluno Mega2560](image/DFRobot_BLE_Pin_definition_2560.png "wikilink") ![Connect Bluno Mega2560 with CC Debugger](image/DFRobot_BLE_connection_MAGE2560_CC.png "wikilink") **Please look up the schematic of the BLE card you have**, and find the **Download interface pin definition** in it. Here, the picture in right is Bluno Mega2560's. (BLE micro & Bluno Nano 's CC2540 download interface are different, Bluno's is the same)
+![Download interface pin definition of Bluno Mega2560](image/dfrobot_ble_pin_definition_2560.png "wikilink") ![connect bluno mega2560 with cc debugger](image/dfrobot_ble_connection_mage2560_cc.png "wikilink") **please look up the schematic of the ble card you have**, and find the **download interface pin definition** in it. here, the picture in right is bluno mega2560's. (bLE micro & Bluno Nano 's CC2540 download interface are different, Bluno's is the same)
 
 Then Connect Bluno Mega2560 with CC Debugger according to this picture. i.e.
 
@@ -69,43 +69,43 @@ Then Connect Bluno Mega2560 with CC Debugger according to this picture. i.e.
 -   Reset-Reset
 
 
-[600px|thumb|center|*You can access to ![CC Debugger usage, by TI®](http://www.ti.com/lit/ug/swru197h/swru197h.pdf) for more details, here we perform it according to the Page.9, i.e. **6.2.1 Minimum Connection for Debugging**.*](image/DFRobot_BLE_how_to_connect_ccD_with_ble.png "wikilink")
+[600px|thumb|center|*You can access to ![CC Debugger usage, by TI®](http://www.ti.com/lit/ug/swru197h/swru197h.pdf) for more details, here we perform it according to the Page.9, i.e. **6.2.1 Minimum Connection for Debugging**.*](image/dfrobot_ble_how_to_connect_ccd_with_ble.png "wikilink")
 
 '''Step 2. Detect Chip CC2540 '''
 
 ------------------------------------------------------------------------
 
-![Power for both devices](image/DFRobot_BLE_power1.jpg "wikilink") ![Press Button Reset to detect the CC2540 chip](image/DFRobot_BLE_power2_reset.jpg "wikilink")
+![Power for both devices](image/dfrobot_ble_power1.jpg "wikilink") ![press button reset to detect the cc2540 chip](image/dfrobot_ble_power2_reset.jpg "wikilink")
 
 Supply power for CC Debugger **and Bluno Mega2560** at the same time, then Press the button **Reset** on CC Debugger, the LED would turn from red to yellow if you have wired them correctly.
 
 And then, open the **Flash Programmer**, it will recognize the target chip CC2540. If not, check above to see if you have overlooked anything.
 
 
-![600px](image/DFRobot_BLE_prog_cc_set_and_go.png "wikilink")
+![600px](image/dfrobot_ble_prog_cc_set_and_go.png "wikilink")
 
 '''Step 3. Setting and Flash '''
 
 ------------------------------------------------------------------------
 
-![](image/DFRobot_BLE_flash_regul_blm.png "wikilink")
+![](image/dfrobot_ble_flash_regul_blm.png "wikilink")
 
 Setting the panel according to the picture below, and select the file **SBL_BootloarderV2.0.hex**, then click **Perform Action**. It will be done in a few seconds and the two LEDs on Bluno Mega2560, that is LINK&PAIR, start to flash regularly. Then go to next part.
 
 
-![600px](image/DFRobot_BLE_prog_detect_cc.png "wikilink")
+![600px](image/dfrobot_ble_prog_detect_cc.png "wikilink")
 
 ### Flash Firmware
 
 Open **blunoFWDownloader** and select suitable firmware for your card, here is **SBL_Blemega2560V1.9.bin** for Bluno Mega2560, and click the downward arrow to perform the action. After about half a minute, it will be done. You can also visit [Update BLE Firmware on Bluno](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Update_BLE_Firmware_on_Bluno.EF.BC.88AT.2BVERSION_to_check_the_version.EF.BC.89) for more details.
 
 
-![image:DFRobot BLE fwd set2 .png ](image/DFRobot_BLE_fwd_set2.png "wikilink")
+![image:DFRobot BLE fwd set2 .png ](image/dfrobot_ble_fwd_set2.png "wikilink")
 
 <!-- -->
 
 
-![image:DFRobot BLE fwd done2.png ](image/DFRobot_BLE_fwd_done2.png "wikilink")
+![image:DFRobot BLE fwd done2.png ](image/dfrobot_ble_fwd_done2.png "wikilink")
 
 ### Decrypt Firmware
 
@@ -119,7 +119,7 @@ The device could be uploaded skecth, but the BLE will fail to find the device on
 6.  Re-supply power for Bluno Mega2560, and check if the decryption was successful using **AT+SN=?**, ON is Ok while OFF failed.
 
 
-![image:DFRobot BLE Decryption.png](image/DFRobot_BLE_Decryption.png "wikilink")
+![image:DFRobot BLE Decryption.png](image/dfrobot_ble_decryption.png "wikilink")
 
 ### Use BLE feature freely
 
@@ -145,5 +145,5 @@ No question about this product yet. Any question or suggestion is appreciated to
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get BLE products from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=common/store_home) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get ble products from [**dfrobot store**](http://www.dfrobot.com/index.php?route=common/store_home) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

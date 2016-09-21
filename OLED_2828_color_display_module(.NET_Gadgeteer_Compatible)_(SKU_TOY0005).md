@@ -1,5 +1,5 @@
 
-![OLED 2828 color display module(.NET Gadgeteer Compatible) (SKU:TOY0005)](image/300px-OLED2828-1.jpg "wikilink")
+![OLED 2828 color display module(.NET Gadgeteer Compatible) (SKU:TOY0005)](image/300px-oled2828-1.jpg "wikilink")
 
 Instruction
 ===========
@@ -67,12 +67,12 @@ PIN10:G
 Product Size
 ============
 
-![Product Size](image/500px-OLED2828_3.png "wikilink")
+![Product Size](image/500px-oled2828_3.png "wikilink")
 
 SPI Sequence Diagram
 ====================
 
-![Sequence Diagram](image/OLED2828_4.png "wikilink")
+![Sequence Diagram](image/oled2828_4.png "wikilink")
 
 Commands List
 =============
@@ -95,7 +95,7 @@ The address of rows and columns and the display mode can be changed by setting c
 
 With different mode, there are different bits for each pixel data as you can see below (refer to SSD1351.pdf **Page 21,22**）
 **For example**: if written A\[7:6\]=01b to choose 65K color mode，we use 2 8-bit data to determine a pixel in which C0~C4 represents R、B0~B5 represents G，A0~A4 represents B.
-![center](image/OLED2828_5.png "wikilink")
+![center](image/oled2828_5.png "wikilink")
 
 **A\[2\]** **Set Color Sequence**
 
@@ -174,5 +174,5 @@ void loop(void) {
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [OLED 2828 color display module](http://www.dfrobot.com/index.php?route=product/product&product_id=1269&search=TOY0005&description=true#.VqC8rhWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [oled 2828 color display module](http://www.dfrobot.com/index.php?route=product/product&product_id=1269&search=toy0005&description=true#.vqc8rhwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

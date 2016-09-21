@@ -1,5 +1,5 @@
 
-![](image/IMGP4272.JPG "wikilink")
+![](image/imgp4272.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,11 +29,11 @@ TTL mode
 
 ### Connection Diagram
 
-![Connection Diagram for TTL use](image/Connect_SEN0003_URM05.png "wikilink")
+![Connection Diagram for TTL use](image/connect_sen0003_urm05.png "wikilink")
 
 ### Technical Notes
 
-![PWM Mode Timing Diagram](image/TTL.png "wikilink")
+![PWM Mode Timing Diagram](image/ttl.png "wikilink")
 
 PWM mode information
 VDC: 5v power supply @ Max 2A
@@ -84,7 +84,7 @@ RS485 Mode
 
 ### Connection Diagram
 
-![](image/SEN0003_URM05_CD.png "wikilink") NOTE: You may also use [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink") to simplify the connection.
+![](image/sen0003_urm05_cd.png "wikilink") NOTE: You may also use [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](IO_Expansion_Shield_For_Arduino(V5)_(SKU__DFR0088) "wikilink") to simplify the connection.
 
 ### Technical Notes
 
@@ -168,7 +168,7 @@ Return:
 0x55 0xAA 0x11 0x02 0x02 0x08 0x1A 36 (The distance value is 207.4cm. \[0x08\*256+0x1A=2074\])
 
 ##  Sensor Networking Diagram
- ![center](image/SEN0003_URM05_CD2.png "wikilink")
+ ![center](image/sen0003_urm05_cd2.png "wikilink")
 
 ### Sample Code
 
@@ -453,5 +453,5 @@ void ValidateCmd(byte cmd[]){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot High Power Ultrasonic Range Finder](http://www.dfrobot.com/index.php?route=product/category&path=36_55)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot high power ultrasonic range finder](http://www.dfrobot.com/index.php?route=product/category&path=36_55)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

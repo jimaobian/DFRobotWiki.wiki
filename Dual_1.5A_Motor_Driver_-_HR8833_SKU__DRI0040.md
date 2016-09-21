@@ -1,5 +1,5 @@
 
-![HR8833 Dual DC Motor Driver](image/DRI0040_Motor_Driver.jpg "wikilink")
+![HR8833 Dual DC Motor Driver](image/dri0040_motor_driver.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Pin-out
 
 |                                                            |                                                                 |
 |------------------------------------------------------------|-----------------------------------------------------------------|
-| ![center](image/200px-DRI0040_HR8833.png "wikilink") | |           |          |                                      |
+| ![center](image/200px-dri0040_hr8833.png "wikilink") | |           |          |                                      |
                                                               |-----------|----------|--------------------------------------|
                                                               | **Grade** | **name** | **Functional Description**           |
                                                               | 1         | VCC      | Power 3.3V-5V or IO port output high |
@@ -53,7 +53,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Arduino Connection](image/800px-DRI0040_Arduino_Connection.png "wikilink")
+![Arduino Connection](image/800px-dri0040_arduino_connection.png "wikilink")
 IA1&lt;——&gt;10
 IA2&lt;——&gt;12
 IB1&lt;——&gt;11
@@ -156,4 +156,4 @@ More
 [SVG file](https://github.com/Arduinolibrary/DFRobot_DC_Motor_Driver_2x1.5A_HR8833/raw/master/DRI0040.svg)
 [Github Repository](https://github.com/Arduinolibrary/DFRobot_DC_Motor_Driver_2x1.5A_HR8833)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1492&search=HR8833&description=true#.V4iZVfmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1492&search=hr8833&description=true#.v4izvfmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

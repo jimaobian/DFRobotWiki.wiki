@@ -1,5 +1,5 @@
 
-![center](image/DSCF6252.JPG "wikilink")
+![center](image/dscf6252.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,6 +24,6 @@ Documentation
 ------------
  [Getting started with the ethernet shield](http://arduino.cc/en/Guide/ArduinoEthernetShield)
 [Ethernet library reference](http://arduino.cc/en/Reference/Ethernet)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Ethernet Shield For Arudino (SKU:DFR0006)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0006&category_id=0&description=1&model=1&product_id=52)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ethernet shield for arudino (sku:dfr0006)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0006&category_id=0&description=1&model=1&product_id=52)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

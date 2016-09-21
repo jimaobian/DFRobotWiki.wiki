@@ -1,5 +1,5 @@
 
-![Analog Grayscale Sensor V2](image/DFR0022_pic.JPG "wikilink")
+![Analog Grayscale Sensor V2](image/dfr0022_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -16,7 +16,7 @@ Specification
 Connection Diagram
 ------------------
 
-![Analog Grayscale Sensor Diagram](image/DFR0022_Diagram.png "wikilink")
+![Analog Grayscale Sensor Diagram](image/dfr0022_diagram.png "wikilink")
 
 Sample Code
 ------------
@@ -40,7 +40,7 @@ Version History
 ---------------
 
 [Analog Grayscale Sensor(SKU:DFR0022)](http://www.dfrobot.com/wiki/index.php?title=DFRobot_Grayscale_Sensor_(SKU:DFR0022))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Grayscale Sensor V2](http://www.dfrobot.com/index.php?route=product/product&product_id=81#.UoQ0NfmVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog grayscale sensor v2](http://www.dfrobot.com/index.php?route=product/product&product_id=81#.uoq0NfmVNU0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

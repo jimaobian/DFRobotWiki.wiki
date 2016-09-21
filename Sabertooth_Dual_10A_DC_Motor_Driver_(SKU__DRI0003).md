@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Sabertooth Dual 10A DC Motor Driver (SKU: DRI0003)](image/Sabertooth_Dual_10A_DC_Motor_Driver.jpg "wikilink")
+![Sabertooth Dual 10A DC Motor Driver (SKU: DRI0003)](image/sabertooth_dual_10a_dc_motor_driver.jpg "wikilink")
 
 The **Sabertooth 2X10** is one of the most versatile, efficient and easy to use dual motor drivers on the market. It is suitable for medium powered robots - up to 30lbs in combat or 100lbs for general purpose robotics.
 
@@ -46,6 +46,6 @@ Documents
 -   [Motor driver efficiency comparison](http://dimensionengineering.com/datasheets/Regenerative_comparison/regenerative_comparison.htm)
 -   [Sample RPM versus throttle graph](http://dimensionengineering.com/datasheets/RPMvsInput.jpg)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sabertooth Dual 10A DC Motor Driver (SKU: DRI0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0003&category_id=0&description=1&model=1&product_id=304)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sabertooth dual 10a dc motor driver (sku: dri0003)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0003&category_id=0&description=1&model=1&product_id=304)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink")

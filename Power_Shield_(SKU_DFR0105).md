@@ -18,7 +18,7 @@ Specification
 
 PinOut
 ------------
- ![1000px](image/DFR0105_Pinout_diagram_NEW.png "wikilink")
+ ![1000px](image/dfr0105_pinout_diagram_new.png "wikilink")
 
 Tutorial
 --------
@@ -97,6 +97,6 @@ More
 ------------
  [Libary installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0105&product_id=378) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0105&product_id=378) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category:source](/category:source "wikilink")

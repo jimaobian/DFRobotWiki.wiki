@@ -1,5 +1,5 @@
 
-![right](image/FIT0466.jpg "wikilink")
+![right](image/fit0466.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Board Overview
 |-------------------------------------------------------|-------------------------------------------------------------|
 | |                                                   |
  |---------------------------------------------------|
- | ![right](image/FIT0466-LINE.png "wikilink") |  | |                                                         |
+ | ![right](image/fit0466-line.png "wikilink") |  | |                                                         |
                                                          |---------------------------------------------------------|
                                                          | |                                                     |
                                                           |-----------------------------------------------------|
@@ -52,7 +52,7 @@ This tutorial will describe you how to use the Battery Capacity Indicator.
 |------------------------|
 | ### Connection Diagram |
 
-![center](image/FIT0466-CONNET.png "wikilink")
+![center](image/fit0466-connet.png "wikilink")
 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
@@ -102,5 +102,5 @@ More Documents
 
 [Battery_Capacity_Indicator GITHUB](https://github.com/nxcosa/Battery_Capacity_Indicator)
 [Battery_Capacity_Indicator Schematic.PDF](https://raw.githubusercontent.com/nxcosa/Battery_Capacity_Indicator/master/Battery%20Display%20v1.0%20Schematic.pdf)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from \[StoreLink **DFRobot Store**\]
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") Get it from \[StoreLink **DFRobot Store**\]
 

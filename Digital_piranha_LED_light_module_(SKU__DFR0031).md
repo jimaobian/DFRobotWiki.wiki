@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Digital piranha LED light module (SKU: DFR0031)](image/Digital_piranha_LED_light_module_DFR0031.jpg "wikilink") *Piranha LED light module*, and special sensors Arduino board and ambient light sensor extension combination, can be used in the interaction with the light works.
+![Digital piranha LED light module (SKU: DFR0031)](image/digital_piranha_led_light_module_dfr0031.jpg "wikilink") *Piranha LED light module*, and special sensors Arduino board and ambient light sensor extension combination, can be used in the interaction with the light works.
 
 When the LED light module connected to Arduino, the digital pin (LOW on, HIGH off) is used to control it. The brightness of LED can be controller via PWM output.
 
@@ -23,12 +23,12 @@ LED module pin definition :
 
 :\#GND
 
-![digital input module](image/DISensor_PD.jpg "wikilink")
+![digital input module](image/disensor_pd.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/DigitalSensor_CD.jpg "wikilink")
+![Digital module connection diagram](image/digitalsensor_cd.jpg "wikilink")
 
 Sample Code
 -----------
@@ -53,6 +53,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital piranha LED light module (SKU: DFR0031)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0031&category_id=0&description=1&model=1&product_id=232)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital piranha led light module (sku: dfr0031)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0031&category_id=0&description=1&model=1&product_id=232)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Components](/category:_Components "wikilink") [category: source](/category:_source "wikilink")

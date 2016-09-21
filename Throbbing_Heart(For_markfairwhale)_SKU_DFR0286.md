@@ -25,16 +25,16 @@ Function
 --------
 
 **1. USB Interface**
-![500px](image/USBinterface.jpg "wikilink")
+![500px](image/usbinterface.jpg "wikilink")
 After plugging with the USB cable, it will automatically charge the battery (red light), automatically stop when charged done (green light), while lit LED dot matrix. At this time, you can also use Mind+ or Arduino IDE to program,for making your own personality patterns!
 **2. Touch Button**
-![500px](image/Button.jpg "wikilink")
+![500px](image/button.jpg "wikilink")
 Touch once to change the speed of the heartbeat. Press and hold to flash quickly from small to large.
 **3. Power Switch**
-![500px](image/Switch1.jpg "wikilink")
+![500px](image/switch1.jpg "wikilink")
 Dial it up, the power is turned on. Dial it down, the power is turned off.
 **4.Vibration Sensor**
-![500px](image/Throb.jpg "wikilink")
+![500px](image/throb.jpg "wikilink")
 When shake the electronic heart intensely, the built-in vibration sensor will response and change the pattern from buttom to top.
 
 
@@ -48,12 +48,12 @@ When done, please connect the electronic heart to your computer with the USB cab
 **Basic knowledge of Mind+:**
 ![600px](image/connectingblocks_principle.jpg "wikilink")
 **Programming steps of Mind+:**
-![600px](image/ENfinal40010.jpg "wikilink")
+![600px](image/enfinal40010.jpg "wikilink")
 ![800px](image/20140519140443.jpg "wikilink")
-![790px](image/Heart-pic.jpg "wikilink")
+![790px](image/heart-pic.jpg "wikilink")
 When finished the connection,click the gear on the top left of the workspace,choose the board Arduino Leonardo and the serial port, then click the Upload. You will see a beating heart.
 ![600px](image/20140519133621.jpg "wikilink")
-![700px](image/ENfinal40011.jpg "wikilink")
+![700px](image/enfinal40011.jpg "wikilink")
 More interesting courses and details:<http://www.mindplus.cc/?page_id=2233>
 
 ### Arduino IDE

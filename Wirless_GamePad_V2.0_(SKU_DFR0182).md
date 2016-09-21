@@ -35,11 +35,11 @@ Specification
 
 PinOut
 ------------
- ![Fig1:GamePad v2.0 Pin Out](image/GamePad_v2.0_pinout.png "wikilink")
+ ![Fig1:GamePad v2.0 Pin Out](image/gamepad_v2.0_pinout.png "wikilink")
 
 Programming Connection
 ------------
- ![Fig2:Programming Connection](image/GamePad_Programming_connection.jpg "wikilink")
+ ![Fig2:Programming Connection](image/gamepad_programming_connection.jpg "wikilink")
 
 Pin mapping
 ------------
@@ -212,5 +212,5 @@ More
 -   [Schematic](http://www.dfrobot.com/image/data/DFR0182/V2.0/Wireless%20JoyStick%20V2.2%20sch.pdf)
 -   [Arduino Sketch](http://www.dfrobot.com/image/data/DFR0182/V2.0/WirelessJoystickSample2.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Wireless GamePad V2.0 for Arduino](http://www.dfrobot.com/index.php?route=product/product&filter_name=gamepad&product_id=858)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wireless gamepad v2.0 for arduino](http://www.dfrobot.com/index.php?route=product/product&filter_name=gamepad&product_id=858)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

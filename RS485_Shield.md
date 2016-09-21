@@ -1,5 +1,5 @@
 
-![RS485 Shield V1.0](image/DSC1058.JPG "wikilink")
+![RS485 Shield V1.0](image/dsc1058.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Specification
 Pin Definition
 --------------
 
-![RS485 Shield (SKU:DFR0259)](image/RS485-EN.png "wikilink")
+![RS485 Shield (SKU:DFR0259)](image/rs485-en.png "wikilink")
 **Operation and programming mode switch**: To OFF, you can download the program for the Arduino controller. To ON , the shield will convert the UART to the RS485.
 **Transceiver mode switch**: To AUTO, the shield is automatically sending and receiving data, so you do not care about operation timing; To MANU, the shield is in manual transceiver status, and the enable end is the 2nd digital IO port. Enabling high-side power Ping to sending state while the low level of the receiving state.
 
@@ -33,7 +33,7 @@ Simple Application
 ### Use Setups
 
 When the RS485 shield is installed on your Arduino controller, and then you will wire the RS485 shiled with USB-RS485 converter to connect terminals, namely: A pair of A, B on B, GND on GND, then download the following sample code (Note: Downloading code, run / program mode switch must hit the OFF position, otherwise it will lead to the download fails. When downloaded,it is complete to ON, and the shield to normal use). Open serial monitor of Arduino IDE, find USB-RS485 converter corresponding serial port, send characters "V", you can see the LED status may change, and reply "OK".
-![500px](image/DSC1093-2.jpg "wikilink")![290px](image/20130924141707.jpg "wikilink")
+![500px](image/dsc1093-2.jpg "wikilink")![290px](image/20130924141707.jpg "wikilink")
 
 ### Sample Code
 
@@ -114,4 +114,4 @@ Related Products
 [URM04 v2.0 Ultrasonic Sensor(SKU: SEN0002)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0002&product_id=101#.UlOPv1A9I2g)
 [URM04 v2.0 USB to RS422/RS485 Cable(SKU: FIT0272)](http://www.dfrobot.com/index.php?route=product/product&filter_name=RS485&product_id=774#.UlOQlFA9I2g)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RS485 Shield (SKU: DFR0259)](http://www.dfrobot.com/index.php?route=product/product&filter_name=RS485&product_id=1024#.UlOODlA9I2g)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rs485 shield (sku: dfr0259)](http://www.dfrobot.com/index.php?route=product/product&filter_name=rs485&product_id=1024#.uloODlA9I2g)

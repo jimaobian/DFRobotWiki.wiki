@@ -1,5 +1,5 @@
 
-![WiFi Shield V2.2 For Arduino (SKU:TEL0047)](image/TEL0047_WIFI_SHIELD_v2_2_PHOTO.jpg "wikilink")
+![WiFi Shield V2.2 For Arduino (SKU:TEL0047)](image/tel0047_wifi_shield_v2_2_photo.jpg "wikilink")
 
 Introduction
 ------------
@@ -31,7 +31,7 @@ Although the chip WizFi210 working voltage is 3.3V, we have made it compatible w
 Pinout Diagram
 --------------
 
-![Wifi shield v2.2 Pin Out](image/TEL0047_Wifi_Shield_V2.2_For_Arduino(802.11_bgn)_-_Lauren.png "wikilink")
+![Wifi shield v2.2 Pin Out](image/tel0047_wifi_shield_v2.2_for_arduino(802.11_bgn)_-_lauren.png "wikilink")
 
 Get Started with Wifi sheild
 ------------
@@ -60,21 +60,21 @@ Get Started with Wifi sheild
 We need a serial monitor for configuring the WIFI shield setting in this part. There're lots of good tools like putty, CoolTerm and Arduino serial monitor. In this case, we choose the Serial monitor included in Arduino IDE. Please set the baud rate to **115200** bps and **Both NL&CR**.
 
 1.  Open the com port of your Arduino UNO. Enter "at" to test the communication between WIFI shield and the USB port.
-2.  Enter "AT+WS" command to scan the network and get the list of found networks like the picture(Fig1) shown.![ Fig1: Monitor Configuration](image/TEL0047_Fig1_Scan_network.PNG "wikilink")
-3.  Setting the WIFI shield according to the router information. List the sample command below(Fig2).![ Fig2: WiFi shield Setting](image/TEL0047_Fig2_Network_setting.PNG "wikilink")
+2.  Enter "AT+WS" command to scan the network and get the list of found networks like the picture(Fig1) shown.![ Fig1: Monitor Configuration](image/tel0047_fig1_scan_network.png "wikilink")
+3.  Setting the WIFI shield according to the router information. List the sample command below(Fig2).![ Fig2: WiFi shield Setting](image/tel0047_fig2_network_setting.png "wikilink")
     -   **Note**
         -   The SSID,password and the security setting depends on the your router setting. So please check the router first.Otherwise,if the setting isn't correct,the wifi shield can't connect the router properly.
         -   The gateway of my router is "192.168.0.1". But usually it's "192.168.1.1".So please check the setting of your network also. And set the right IP address for your WIFI shield.
 
-4.  Then save the setting(Fig3). Otherwise all the setting above will be cleared after resetting.![ Fig3: Save & Connect](image/TEL0047_Fig3_saving_connection.PNG "wikilink")
+4.  Then save the setting(Fig3). Otherwise all the setting above will be cleared after resetting.![ Fig3: Save & Connect](image/tel0047_fig3_saving_connection.png "wikilink")
 5.  After getting the feedback from WiFi shield correctly, we finish the setting for the WiFi shield and create a TCP server in the local network.And the indicator LEDs(marked "STW" and "ASSOC")will turn on to indicate the connection with the router.
 6.  Then let's start to create a client and send message to our WiFi shield. \\(≧▽≦)/
 
 ### Connect to the TCP server from WiFi shield
 
-In this section, I choose [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to work as an TCP client and send commands to the WIFI shield. ![ Fig4: config putty](image/TEL0047_Fig4_Putty_config.PNG "wikilink")
+In this section, I choose [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to work as an TCP client and send commands to the WIFI shield. ![ Fig4: config putty](image/tel0047_fig4_putty_config.png "wikilink")
 
-1.  Config the Host Name and Port.Set the connection type to Raw and Press open! Then you will connect to the server created by WIFI shield![ Fig5: send testing commands](image/TEL0047_Fig5_Putty_testing.PNG "wikilink")
+1.  Config the Host Name and Port.Set the connection type to Raw and Press open! Then you will connect to the server created by WIFI shield![ Fig5: send testing commands](image/tel0047_fig5_putty_testing.png "wikilink")
 2.  Now you could send commands via the TCP client simulated by putty to the WIFI shield. And putty will receive the strings sent from the Serial monitor also.
 
 Documents
@@ -89,5 +89,5 @@ Related links
 [Gateway address](http://en.wikipedia.org/wiki/Gateway_address)
 [WIFI shield V2.1 wiki page](http://www.dfrobot.com/wiki/index.php/WiFi_Shield_V2.1_For_Arduino_(SKU:TEL0047))
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Wifi shield v2.2](http://www.dfrobot.com/index.php?route=product/product&filter_name=tel0047&product_id=548#.UNAx8E09ha0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wifi shield v2.2](http://www.dfrobot.com/index.php?route=product/product&filter_name=tel0047&product_id=548#.unax8E09ha0)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: TEL_Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

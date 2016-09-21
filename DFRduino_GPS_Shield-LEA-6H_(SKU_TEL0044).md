@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![DFRduino GPS Shield-LEA-6H (SKU:TEL0044)](image/TEL0044.jpg "wikilink") The LEA-6H is a high performance stand-alone GPS and GALILEO receiver module designed to allow easy, straightforward migration from its LEA-4 predecessors. It features u-blox' KickStart weak signal acquisition technology, as well as flexible connectivity options. The LEA-6H comes with built-in Flash memory that enables firmware updates and the storage of specific configuration settings in a non-volatile RAM. The built-in antenna supervisor supports external and active antennas, such as u-blox' ANN high performance GPS antenna.
+![DFRduino GPS Shield-LEA-6H (SKU:TEL0044)](image/tel0044.jpg "wikilink") the lea-6h is a high performance stand-alone gps and galileo receiver module designed to allow easy, straightforward migration from its lea-4 predecessors. it features u-blox' kickstart weak signal acquisition technology, as well as flexible connectivity options. the lea-6h comes with built-in flash memory that enables firmware updates and the storage of specific configuration settings in a non-volatile ram. the built-in antenna supervisor supports external and active antennas, such as u-blox' ANN high performance GPS antenna.
 
 u-blox KickStart provides accelerated startup at weak signals, and our featured SuperSense® Indoor GPS is capable of tracking and acquiring even extremely weak signals. This makes the LEA-6H suitable for solutions using small or covert antennas.
 
@@ -316,5 +316,5 @@ void loop()
 
 Notice:When you use above code.Please unplug the jumper caps before you upload the code to Arduino.And when it has been finished, don't forget to plug it back.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRduino GPS Shield For Arduino (SKU:TEL0044)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0044&product_id=481)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrduino gps shield for arduino (sku:tel0044)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0044&product_id=481)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: TEL_Series](/category:_TEL_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: shields](/category:_shields "wikilink") [category: source](/category:_source "wikilink")

@@ -1,5 +1,5 @@
 
-![Arduino Ethernet Shield (SKU: DFR0084)](image/Arduino_Ethernet_Shield.jpg "wikilink")
+![Arduino Ethernet Shield (SKU: DFR0084)](image/arduino_ethernet_shield.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,6 +35,6 @@ Documents
 
 -   [Ethernet Library Reference](http://arduino.cc/en/Reference/Ethernet)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Ethernet Shield (SKU: DFR0084)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0084&category_id=0&description=1&model=1&product_id=169)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino ethernet shield (sku: dfr0084)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0084&category_id=0&description=1&model=1&product_id=169)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

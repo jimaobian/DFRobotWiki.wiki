@@ -1,5 +1,5 @@
 
-|![right](image/DSC0410.jpg "wikilink")
+|![right](image/dsc0410.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Specification
 Pinout
 ------
 
-![center](image/DFR0009-PIN2.png "wikilink")
+![center](image/dfr0009-pin2.png "wikilink")
 
 Library Explanation
 -------------------
@@ -194,7 +194,7 @@ GND(black) -- GND
 
 #### Connction Diagram
 
-![center](image/DFR0009+LM35.png "wikilink")
+![center](image/dfr0009+lm35.png "wikilink")
 
 #### Sample code
 
@@ -245,7 +245,7 @@ void loop(){
 
 #### Result
 
-![center](image/DFR0009+TEM.jpg "wikilink")
+![center](image/dfr0009+tem.jpg "wikilink")
 
 Trouble shooting
 ----------------
@@ -267,7 +267,7 @@ void setup() {
 
 ```
 
-![For A2. Pin mapping on schematic](image/DFR0009LCD_KeyPad_Shield_mapping.png "wikilink")
+![For A2. Pin mapping on schematic](image/dfr0009lcd_keypad_shield_mapping.png "wikilink")
 
 |                                                                                                                                                     |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -294,6 +294,6 @@ More
 -   Old version: [LCD Keypad Shield Old Wiki Doc](http://www.dfrobot.com/wiki/index.php/Arduino_LCD_KeyPad_Shield_(SKU:_DFR0009))
 -   [LCDKeypad Shield Schematics V1.0](http://www.dfrobot.com/image/data/DFR0009/LCDKeypad%20Shield%20V1.0%20SCH.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0009&category_id=0&description=1&model=1&product_id=51)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0009&category_id=0&description=1&model=1&product_id=51)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: LCDs](/category:_LCDs "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

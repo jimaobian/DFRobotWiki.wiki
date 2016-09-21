@@ -1,5 +1,5 @@
 
-![Self-Locking Switch](image/Name_DFR0423.jpg "wikilink")
+![Self-Locking Switch](image/name_dfr0423.jpg "wikilink")
 
 Introduction
 ------------
@@ -17,7 +17,7 @@ Specification
 Pinouts
 -------
 
-![center](image/DFRXXXXXX.png "wikilink")
+![center](image/dfrxxxxxx.png "wikilink")
 
 Tutorial
 --------
@@ -36,7 +36,7 @@ This is a simple test code that will test if the button is pressed or not.
 ## Wiring Diagram
 
 
-![连线图](image/Self-Locking_Switch连线图.png "wikilink")
+![连线图](image/self-locking_switch连线图.png "wikilink")
 
 ### Sample Code:
 
@@ -93,4 +93,4 @@ More
 [layout](https://github.com/Arduinolibrary/DFRobot_Digital_Self_Locking_Switch/raw/master/Self-Locking_Switch%20layout.pdf)
 [SVG file](https://github.com/Arduinolibrary/DFRobot_Digital_Self_Locking_Switch/raw/master/Self-Locking_Switch.svg)
 
-:![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1456&sort=p.date_added&order=DESC#.V5G2I_mqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+:![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1456&sort=p.date_added&order=desc#.v5g2i_mqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

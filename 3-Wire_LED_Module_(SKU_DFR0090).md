@@ -1,5 +1,5 @@
 
-![](image/DFR0090.jpg "wikilink")
+![](image/dfr0090.jpg "wikilink")
 
 Introduction
 ------------
@@ -14,7 +14,7 @@ This module is linked to interface shield via IDC6 cables. Make sure that the fi
 Pinout Diagram
 --------------
 
-![400px](image/DFR0090_Pinout.jpg "wikilink")
+![400px](image/dfr0090_pinout.jpg "wikilink")
 
 Sample Code
 -----------
@@ -157,5 +157,5 @@ Seven Segment display Wiki [Pattern tables](http://en.wikipedia.org/wiki/Seven-s
     48  0 //This is why we subtract 48 for the first element in the number array
     97  a //This is why we subtract 97 for the first element in the alphabet array
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [3-Wire LED Module (SKU:DFR0090)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0090&product_id=374)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [3-wire led module (sku:dfr0090)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0090&product_id=374)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

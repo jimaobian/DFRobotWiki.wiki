@@ -1,5 +1,5 @@
 
-![right](image/DFR0327_Product.jpg "wikilink")
+![right](image/dfr0327_product.jpg "wikilink")
 
 Introduction
 ------------
@@ -54,7 +54,7 @@ Features
 Raspberry Pi B+ Meet Arduino Shield Pinout
 ------------------------------------------
 
-![ Fig1: Pi Meet Arduino Pinout](image/DFR0327_v1_Pinout.png "wikilink")
+![ Fig1: Pi Meet Arduino Pinout](image/dfr0327_v1_pinout.png "wikilink")
 
 |                                                                                                                                                                                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -62,7 +62,7 @@ Raspberry Pi B+ Meet Arduino Shield Pinout
 
 ### Feature Introduction Diagram
 
-![ Fig2: Feature Introduction](image/DFR0311_v1_FeatureIntroduction.png "wikilink")
+![ Fig2: Feature Introduction](image/dfr0311_v1_featureintroduction.png "wikilink")
 
 Get Started with Raspberry Pi B+ Meet Arduino Shield
 ----------------------------------------------------
@@ -89,14 +89,14 @@ root@raspberrypi:/home/pi# sudo apt-get install python-rpi.gpio
 
 ### Hardware Connection
 
-![ Fig3: Relay CD](image/DFR0327_v1_RelayCD.png "wikilink")
+![ Fig3: Relay CD](image/dfr0327_v1_relaycd.png "wikilink")
 
 ### Step by Step tutorial
 
 **1.**Plug the Pi Meet Arduino shield to the Raspberry Pi B+, Which connected with the power and Ethernet.
 **2.**Connect the Relay module(or LED module) to your Pi as the hardware connection shown.
 **3.**Login in your Pi by [Putty](http://www.putty.org/).
-![ Fig4: Login SSH](image/DFR0311_Login_Page.PNG "wikilink")
+![ Fig4: Login SSH](image/dfr0311_login_page.png "wikilink")
 **4.**Create a Python example code using nano.
 
 ``` java
@@ -158,7 +158,7 @@ root@raspberrypi:/home/pi# sudo apt-get install arduino
 root@raspberrypi:/home/pi# sudo vncserver
 ```
 
-**3.**Log in the remote desktop to Pi using TightVNC Viewer. **4.**Launch your Arduino IDE. Open the blink sample sketch. Choose the leonardo as the board connected and open the right port as the picture shown. ![ Fig2: Arduino IDE and program the shield](image/DFR0311_ArduinoIDE.png "wikilink") **5.**Click "Upload" to program it.
+**3.**Log in the remote desktop to Pi using TightVNC Viewer. **4.**Launch your Arduino IDE. Open the blink sample sketch. Choose the leonardo as the board connected and open the right port as the picture shown. ![ Fig2: Arduino IDE and program the shield](image/dfr0311_arduinoide.png "wikilink") **5.**click "Upload" to program it.
 
 FAQ
 ---
@@ -186,6 +186,6 @@ More
 
 -   Usage sharing:[How to use BLE link on expansion shield for Raspberry Pi?](http://www.dfrobot.com/forum/viewtopic.php?f=18&t=1683&p=8035#p8035)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Expansion Shield for Raspberry Pi](http://www.dfrobot.com/index.php?route=product/product&product_id=1211&search=Raspberry&description=true&category_id=48)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino expansion shield for raspberry pi](http://www.dfrobot.com/index.php?route=product/product&product_id=1211&search=Raspberry&description=true&category_id=48)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: source](/category:_source "wikilink")

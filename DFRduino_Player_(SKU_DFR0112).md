@@ -2,14 +2,14 @@
 Introduction
 ------------
 
-![DFRduino Player (SKU:DFR0112)](image/DFR0112.jpg "wikilink") The Player is able to play MP3/WAV/Midi sound track on SD card. It supports two interface UART/I2C which lets other microcontroller to talk to the player.
+![DFRduino Player (SKU:DFR0112)](image/dfr0112.jpg "wikilink") the player is able to play mp3/wav/midi sound track on sd card. it supports two interface UART/I2C which lets other microcontroller to talk to the player.
 
 The player support both I2C and UART interface (via jumper). The play is thus able to controled by PC. A TTL/USB converter is required.
 
 Specification
 -------------
 
-![300px](image/DFR0112-4.jpg "wikilink")
+![300px](image/dfr0112-4.jpg "wikilink")
 
 -   Supply Voltage:5V
 -   Current:1000mA
@@ -26,7 +26,7 @@ Specification
 UART/I2C Mode Switch
 --------------------
 
-![300px](image/DFR0112_(2).jpg "wikilink") The interface mode of Player can be switched via the jumper.
+![300px](image/dfr0112_(2).jpg "wikilink") The interface mode of Player can be switched via the jumper.
 
 The green led will flash once which means the player is under UART(Serial) mode when the player startup. The green led will flash twice which means the player is under I2C mode. Once the Player is ready the green LED will stay lit
 
@@ -65,7 +65,7 @@ Support Commands
 
 Connection Diagram
 ------------
- ![DFR0112 connection diagram---IIC](image/AudioPlayer.jpg "wikilink") ![DFR0112 connection diagram---UART](image/DFRduino_Player_UART.jpg "wikilink")
+ ![DFR0112 connection diagram---IIC](image/audioplayer.jpg "wikilink") ![dfr0112 connection diagram---uart](image/dfrduino_player_uart.jpg "wikilink")
 
 Sample
 ------
@@ -161,7 +161,7 @@ Start: 5C 3A 73 0D 0A
 Volume set: 5C 3A 76 20 (32 35 35) 0D 0A
 Change the volume as your wish. (Notation: 32 35 35 is ASCII HEX code of "255", you can change it from 0-255. However, we suggest range from 200 to 255 since the sound is quite low under 200.) Song choice mode: 5C (...) 0D 0A.
 We can play any song in SD card if you know the song name.(...) should be replaced by HEX code of song name. For example, if the song name is 'sky', (...) can be replaced by 73 6B 79.)
-![ Screenshot of window terminal](image/Player_UART_test.png "wikilink")
+![ Screenshot of window terminal](image/player_uart_test.png "wikilink")
 \*Arduino serial monitor:
 Next song: \\:n
 Previous song: \\:u
@@ -186,6 +186,6 @@ This is a link to a VB.Net GUI for the DFRduino player.
 [Player GUI](http://www.dfrobot.com/image/data/DFR0112/DFR0112ver1_01.zip) -contributed by user: mtrethowan
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`DFRduino` `player`](http://www.dfrobot.com/index.php?route=product/product&filter_name=player&product_id=446)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`dfrduino` `player`](http://www.dfrobot.com/index.php?route=product/product&filter_name=player&product_id=446)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

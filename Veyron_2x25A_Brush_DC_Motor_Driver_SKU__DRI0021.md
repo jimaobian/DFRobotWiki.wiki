@@ -8,7 +8,7 @@ Veyron serial Motor Driver is the latest intelligent motor driver devices produc
 
 |                                               |                                                                                                                                                                                                                                                                                                     |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | Serial port here means Arduino Serial which only accept TTL data instead of RS232/RS485. To use the Serial communication feature, you need to have an **Arduino card** or a [**FTDI adapetr**](http://www.dfrobot.com/index.php?route=product/product&product_id=147&search=ftdi&description=true). |
+| ![center](image/warning_yellow.png "wikilink") | serial port here means arduino serial which only accept ttl data instead of rs232/rs485. to use the serial communication feature, you need to have an **arduino card** or a [**ftdi adapetr**](http://www.dfrobot.com/index.php?route=product/product&product_id=147&search=ftdi&description=true). |
 
 Electrical specification
 ------------------------
@@ -163,7 +163,7 @@ Wire up all devices as follow picture.
 
 **NOTE:The Arrow in the picture(Bluno nano) is available when you need to set some paramenters, but when you need to control the motors(M1/M2), the S1/S2 interfaces are for the signal input.**
 
-![center](image/Veyron_2x12A_analogwire.jpg "wikilink")
+![center](image/veyron_2x12a_analogwire.jpg "wikilink")
 
 **3). Auto-Set PID in SET mode**
 
@@ -171,7 +171,7 @@ Wire up all devices as follow picture.
 
 On Veyron, there is a button named KEY.Use something to press it, so you can switch the working mode from UART to SET Mode. After that, Veyron will set PID paramenters automatically.If you want to set the PID paramenters by yourself, you can set them with Instructions in UART mode.
 
-![center](image/Veyron_2x25A_drivertoset.jpg "wikilink")
+![center](image/veyron_2x25a_drivertoset.jpg "wikilink")
 
 **4). Set Other Paramenters**
 
@@ -180,7 +180,7 @@ On Veyron, there is a button named KEY.Use something to press it, so you can swi
 Power on, open Arduino IDE, choose the correspond "Board" and "Serial Port", then open the Serial Monitor and set **Newline**/ **Both NL&CR** and **57600** bps. [More clear steps on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2134&p=9709#p9709)
 
 Send “1,RCONFIG”，all the paramenters about Veyron will display in the window in a seconds.If not, please check all the steps.(you could try to exchange the sequence of TX/RX)
-![center](image/Veyron_2x25A_set2.jpg "wikilink")
+![center](image/veyron_2x25a_set2.jpg "wikilink")
 Send “1,SER,13,1”，to set the Ecoder Resolution of M1/M2 as 13/1; Send “1,SGR,51.00,1.00”，to set the Gear Ratio of M1/M2 as 51.00 and 1.00; Send “1,RCONFIG” again, to confirm the modified paramenters.
 **5). Run in Analog mode**
 
@@ -198,7 +198,7 @@ In PPM Mode
 -----------
 
 PPM interface, a very important parameter is PPM extreme, there are two species way to set it.First, send instruction through UART interface; second, it is in Set set mode, while led Status1 and Status2 flashing, user using remote control model put the corresponding bar in its extreme location respectively stays about 3 seconds, the drive will automatically recognize threshold value. In this process, if S1 and S2 have already hold right PWM input, Drive will calculate reliable limits according to the signals, if there is only one correct PWM input, then the drive will use this signal as an final limit values. Certainly, you can also send PWM signals of the two limit positions through AVR, regardless of which method you use, PPM limit value shall not exceed the scope 500us-2500us. Since the use of PPM interface, any other configuration parameters can be set directly apart from PPM extreme, if you do need to set up the relevant parameters, you must configure them using UART interface. All the fault messages, it should be checked with above 1.10 table in Protection. In addition, both in open-loop or closed-loop control mode, the relationship between PPM signal and motor speed are described as the figure below (Note: when the signal is below the minimum limit value or above the maximum limit value, the drive will not respond).
-![center](image/Veyron_2x12A_PPM_speed_relationship.jpg "wikilink")
+![center](image/veyron_2x12a_ppm_speed_relationship.jpg "wikilink")
 
 In this example, the PPM signal is created by a program, you could copy that from this passage below into Arduino IDE.
 Note: If you need to set or read some parameters, please refer to the **“In Analog Mode”**.
@@ -212,10 +212,10 @@ Preparation
 6.  Jumper wire, DuPont Line some
 7.  USB cable x 1
 
-Wire Wire all devices up like in the picture below: ![center](image/Veyron_2x12A_PPM_wire.jpg "wikilink")
+Wire Wire all devices up like in the picture below: ![center](image/veyron_2x12a_ppm_wire.jpg "wikilink")
 Auto-Set PID in SET mode
 
-On Veyron, there is a button named KEY. Use something to press it, so you can switch the working mode into SET Mode. After that, wait for a while. Veyron will set PID parameters automatically.If you want to set the PID parameters by yourself, you can set them with Directives in UART mode. ![center](image/Veyron_2x25A_drivertoset.jpg "wikilink")
+On Veyron, there is a button named KEY. Use something to press it, so you can switch the working mode into SET Mode. After that, wait for a while. Veyron will set PID parameters automatically.If you want to set the PID parameters by yourself, you can set them with Directives in UART mode. ![center](image/veyron_2x25a_drivertoset.jpg "wikilink")
 Sample Code Open Arduino IDE, copy the code blow, then Upload it. (Note: Pin9 connected with S1). Press KEY to enter PPM mode. The motor will run in this way:
 co-rotating for 5 seconds ---stop for 5 seconds---reverse running for 5 seconds.
 It will loop this.Try to change some parameters to contorl the motor.
@@ -260,24 +260,24 @@ Preparation
 6.  Jumper wire, DuPont Line some
 7.  USB cable x 1
 
-Wire Wire all devices up like in the picture below: ![center](image/Veyron_2x12A_uart_wire.jpg "wikilink")
+Wire Wire all devices up like in the picture below: ![center](image/veyron_2x12a_uart_wire.jpg "wikilink")
 
 Download needed program Please go to [Github](https://github.com/DFRobot/DFRobotVeyronBrushed), download the needed program, unzip the file-Zip and put them in the folder of Arduino IDE library. As showed below:
-![center](image/Veyron_2x12A_43125_download_program.png "wikilink")
-![center](image/Veyron_2x12A_43125_put_program_in_library.png "wikilink")
+![center](image/veyron_2x12a_43125_download_program.png "wikilink")
+![center](image/veyron_2x12a_43125_put_program_in_library.png "wikilink")
 Then, open Arduino IDE, you could find the needed program.
-![center](image/Veyron_2x12A_43125_find_ide_program.jpg "wikilink")
+![center](image/veyron_2x12a_43125_find_ide_program.jpg "wikilink")
 Auto-Set PID in SET mode
 
-On Veyron, there is a button named KEY. Use something to press it, so you can switch the working mode into SET Mode. After that, wait for a while. Veyron will set PID parameters automatically.If you want to set the PID parameters by yourself, you can set them with Directives in UART mode. ![center](image/Veyron_2x25A_drivertoset.jpg "wikilink")
+On Veyron, there is a button named KEY. Use something to press it, so you can switch the working mode into SET Mode. After that, wait for a while. Veyron will set PID parameters automatically.If you want to set the PID parameters by yourself, you can set them with Directives in UART mode. ![center](image/veyron_2x25a_drivertoset.jpg "wikilink")
 
 Check Serial connected
 Once you power on, the indicator will light up, what dose it mean? Please take a look at “1.5 Indicator definitions” . Press the KEY to go into UART mode, then checking some basic info like**”Serial Port”, “Board”(here, it’s Leonardo), “Baud rate”(57600).**
-![center](image/Veyron_2x25A_serialportche.jpg "wikilink")
+![center](image/veyron_2x25a_serialportche.jpg "wikilink")
 Open the “C_CheckSerial”, and upload it to the Leonardo.
-![center](image/Veyron_2x25A_openprogeam.jpg "wikilink")
+![center](image/veyron_2x25a_openprogeam.jpg "wikilink")
 Then open the Port Window. If you receive the “BDC, Connection Good! ”, then you can go on. If not, check the wire or other steps.
-![center](image/Veyron_2x25A_bdcok.jpg "wikilink")
+![center](image/veyron_2x25a_bdcok.jpg "wikilink")
 Upload the “A_Configuration ” This step is to set some parameters ”encoder line” and ”gear ratio”, you can find them in the program.
 
 Upload the“B_RunMotor” Once you upload the example, the motor will run in this way: co-rotating for 2 seconds ---stop for 2 seconds---reverse running for 2 seconds--- stop for 2 seconds. It will loop this.
@@ -551,7 +551,7 @@ Output real-time speed (ID,OUT,\* \\r\\n) Real-time speed of motor output is mai
 FAQ
 ===
 
-![For A1.1](image/Motor_interface_bad_connection_on_connector.png "wikilink")
+![For A1.1](image/motor_interface_bad_connection_on_connector.png "wikilink")
 
 |                                                                                                                                                                                                                                 |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -564,7 +564,7 @@ FAQ
 -   Tx and Rx connected wrong. Generally, the connection should be Tx-Rx, Rx-Tx (Device A - Device B), but some product is designed for special purpose that the lable Tx on PCB is Rx actually, if so, you would better check its schematic to see if it's ture and exchange the Tx, Rx connection.
 -   If you connect the wires + and - of power supply in reverse way.
 
-![For A2 2.2](image/Command_format_bt_57600.png "wikilink") ![For A2 3](image/DRI0021_uart_led.png "wikilink")
+![For A2 2.2](image/command_format_bt_57600.png "wikilink") ![for a2 3](image/dri0021_uart_led.png "wikilink")
 
 |                                                                                                                          |
 |--------------------------------------------------------------------------------------------------------------------------|

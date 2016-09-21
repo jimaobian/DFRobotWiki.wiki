@@ -6,7 +6,7 @@ Introduction
 
 B. Do not use this device for military or medical purpose as they are not designed to.''
 
-![ Sensor/Motor Drive Board - Version 2.3](image/sdb_v2.2_1.png "wikilink") This Sensor/Motor Drive Board (Cortex M3 CPU) is the integration of multiple communication interfaces that quickly build robotic systems. This board (Cortex M3 CPU) features the SPI Interface and works as a bridge between the whole system. There are many types of sensors on the board such as I2C bus communication protocol sensors, Ultrasonic sensors, SP03 TTS, CMP03 electronic compass, RS485-bus sensors, analog output sensors, infrared distance sensors, gyro sensors, acceleration sensors, and light sensors etc. The RS23 serial port is used to send signals to the host PC or other embedded systems. At the same time SDB plates with two-way DC motor-driven, two-way rotary encoder interface and a PID motor control algorithms which can be controlled through the serial port. The mounting hole structure is compatible with PC104.
+![ Sensor/Motor Drive Board - Version 2.3](image/sdb_v2.2_1.png "wikilink") this sensor/motor drive board (cortex m3 cpu) is the integration of multiple communication interfaces that quickly build robotic systems. this board (cortex m3 cpu) features the spi interface and works as a bridge between the whole system. there are many types of sensors on the board such as i2c bus communication protocol sensors, ultrasonic sensors, sp03 tts, cmp03 electronic compass, rs485-bus sensors, analog output sensors, infrared distance sensors, gyro sensors, acceleration sensors, and light sensors etc. the rs23 serial port is used to send signals to the host pc or other embedded systems. at the same time sdb plates with two-way dc motor-driven, two-way rotary encoder interface and a pid motor control algorithms which can be controlled through the serial port. the mounting hole structure is compatible with PC104.
 
 Specification
 -------------
@@ -33,11 +33,11 @@ Pin out diagram
 
 ### Applying Power
 
-![right](image/sdb_v2.2_4.png "wikilink") To power the SDB boards, simply connect the ground wire from your supply to the screw terminal labeled “GND”, and then connect the positive wire from your power supply unit to the screw terminal labeled “+12V”. *NOTE: DO NOT apply voltage over 15V DC.*
+![right](image/sdb_v2.2_4.png "wikilink") to power the sdb boards, simply connect the ground wire from your supply to the screw terminal labeled “gnd”, and then connect the positive wire from your power supply unit to the screw terminal labeled “+12v”. *nOTE: DO NOT apply voltage over 15V DC.*
 
 ### Serial hardware configuration
 
-![RS232/TTL Selection Jumpers](image/sdb_v2.2_5.png "wikilink") The SDB board supports RS232/TTL interface. The RS232/TTL output mode is selected by jumpers.
+![RS232/TTL Selection Jumpers](image/sdb_v2.2_5.png "wikilink") the sdb board supports rs232/ttl interface. the RS232/TTL output mode is selected by jumpers.
 
 ## Command Sets
 
@@ -738,6 +738,6 @@ Version History
 
 [Sensor/Motor Drive Board - Version 2.2 (SKU:DFR0057)](Sensor/Motor_Drive_Board_-_Version_2.2_(SKU_DFR0057) "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sensor/Motor Drive Board - Version 2.2 (SKU:DFR0057)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0057&category_id=0&description=1&model=1&product_id=99)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sensor/motor drive board - version 2.2 (sku:dfr0057)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0057&category_id=0&description=1&model=1&product_id=99)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink")

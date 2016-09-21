@@ -1,5 +1,5 @@
 
-![LED Keypad Shield V1.0 SKU:DFR0382](image/DFR0382.jpg "wikilink")
+![LED Keypad Shield V1.0 SKU:DFR0382](image/dfr0382.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Pin Definition
 
 |                                         |                                                                                                                                                                                                                                                                                                                          |
 |-----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/DRF0382.png "wikilink") | |              |                                     |              |                                                                                                   |         |                                    |         |                                                                       |     |       |
+| ![center](image/drf0382.png "wikilink") | |              |                                     |              |                                                                                                   |         |                                    |         |                                                                       |     |       |
                                            |--------------|-------------------------------------|--------------|---------------------------------------------------------------------------------------------------|---------|------------------------------------|---------|-----------------------------------------------------------------------|-----|-------|
                                            | **PIN Name** | **Description** |- align = "center" | Analog Pin 0 | Button (select, top, right, bottom, left) |- style="background-color:\#B7DDE8; " align = "center" | SCL(A5) | I2C clock line |- align = "center" | SDA(A4) | I2C data line |- style="background-color:\#B7DDE8; " align = "center" | RST | Reset |  |
 
@@ -129,5 +129,5 @@ More
 -   [LED Keypad Arduino Library](https://github.com/Arduinolibrary/DFRobot_LED_Keypad_Shield/raw/master/LedKeypad.zip)
 -   [Schematic](https://github.com/Arduinolibrary/DFRobot_LED_Keypad_Shield/raw/master/LED%20Keypad%20shield%20V1.0.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1407&sort=p.date_added&order=DESC#.V5G5X_mqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1407&sort=p.date_added&order=desc#.v5g5x_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

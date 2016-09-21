@@ -1,5 +1,5 @@
 
-![](image/TEL0030_wiki.jpg "wikilink")
+![](image/tel0030_wiki.jpg "wikilink")
 
 Introduction
 ------------
@@ -9,7 +9,7 @@ Specification
 ------------
 
 
-1.  Outdoor line-of-sight range up to 2800meters (9600bps) ![APC802](image/TEL0030_wiki(2).png "wikilink")
+1.  Outdoor line-of-sight range up to 2800meters (9600bps) ![APC802](image/tel0030_wiki(2).png "wikilink")
 2.  Frequency range 418-455MHz or 470-510MHz
 3.  0.2MHz channel spacing
 4.  Output power:500mW(adjustable)
@@ -24,5 +24,5 @@ Specification
 13. Operating temperature:-30℃to85℃
 14. Size:50\*31.9\*7.0(mm)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [APC802 Radio Communication Module (2800 meters) (SKU:TEL0030)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0030&product_id=375)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [apc802 radio communication module (2800 meters) (sku:tel0030)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0030&product_id=375)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Modules](/category:_Modules "wikilink")

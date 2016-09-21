@@ -1,5 +1,5 @@
 
-![X-Board V2, DFR0162](image/DFR0162.JPG "wikilink")
+![X-Board V2, DFR0162](image/dfr0162.jpg "wikilink")
 
 Introduction
 ------------
@@ -37,7 +37,7 @@ Specifications
 Pinouts
 -------
 
-![Xboard v2 pinout](image/Xboard_v2_pinout_1024x586.png "wikilink")
+![Xboard v2 pinout](image/xboard_v2_pinout_1024x586.png "wikilink")
 
 Tutorial
 --------
@@ -55,7 +55,7 @@ Tutorial
 ### Wiring Diagram
 
 This connection diagram shows how to connect the FTDI programmer to the X-board for uploading an Arduino sketch.
-NOTE: Please select "arduino UNO" from the boards list in the Arduino IDE. ![X-Board Connection Diagram: How to connect FTDI programmer](image/XboardV2.png "wikilink")
+NOTE: Please select "arduino UNO" from the boards list in the Arduino IDE. ![X-Board Connection Diagram: How to connect FTDI programmer](image/xboardv2.png "wikilink")
 
 ### Sample code
 
@@ -219,7 +219,7 @@ The main differences between all 3 versions of the X-Board shown in the flowing 
 
 ![Version Difference Table](image/xb0ard.jpg "wikilink")
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=xboard&product_id=564) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=xboard&product_id=564) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")
 
 [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

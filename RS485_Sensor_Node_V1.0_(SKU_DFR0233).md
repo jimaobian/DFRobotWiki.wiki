@@ -1,5 +1,5 @@
 
-![RS485 Sensor Node V1.0](image/DFR0233_Pic.jpg "wikilink")
+![RS485 Sensor Node V1.0](image/dfr0233_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -39,9 +39,9 @@ Specification
 
 Pin Out
 ------------
- ![center](image/DFR0233pinout.png "wikilink")
+ ![center](image/dfr0233pinout.png "wikilink")
 ## More details
- ![Details for slave address setting](image/Slave_address_setting2.png "wikilink")
+ ![Details for slave address setting](image/slave_address_setting2.png "wikilink")
 
 **Auto or manual operation:**This bit is for setting the addresses of slave devices by software or hardware.
 
@@ -163,7 +163,7 @@ Return instruction:
 
 Connecting Diagram
 ------------
- ![RS485 Sensor Node V1.0 connecting diagram](image/DFR0233Dia.png "wikilink")
+ ![RS485 Sensor Node V1.0 connecting diagram](image/dfr0233dia.png "wikilink")
 
 Sample Code
 -----------
@@ -372,7 +372,7 @@ uint8_t getsum_add (uint8_t *buffer, uint8_t length) {
 /*******************************************************************************/
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [RS485 Sensor Node V1.0 (SKU:DFR0233)](http://www.dfrobot.com/index.php?route=product/product&product_id=886#.UVJYzxz-GeE)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rs485 sensor node v1.0 (sku:dfr0233)](http://www.dfrobot.com/index.php?route=product/product&product_id=886#.uvjYzxz-GeE)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

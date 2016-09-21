@@ -1,5 +1,5 @@
 
-![Mega Multi - Expansion shield](image/DFR0256_1.JPG "wikilink")
+![Mega Multi - Expansion shield](image/dfr0256_1.jpg "wikilink")
 
 Introduction
 ------------
@@ -17,7 +17,7 @@ Specification
 Pinout
 ------
 
-![Pinout](image/DFR0256_Pinout.PNG "wikilink")
+![Pinout](image/dfr0256_pinout.png "wikilink")
 
 Application
 -----------
@@ -31,7 +31,7 @@ Here is some example for reference
 4.  [A Power Shield (Arduino Compatible)](http://www.dfrobot.com/index.php?route=product/product&filter_name=power&product_id=378#.UfEBaY0wdvk)
 5.  [A mega multi-expansion shield](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=990#.UfEBmI0wdvk)
 
-![ A drafting instrument or a 3D printer](image/DFR0256_2.JPG "wikilink")
+![ A drafting instrument or a 3D printer](image/dfr0256_2.jpg "wikilink")
 **A 4WD robotic platform**
 
 1.  [A mega board (1280/2560/ADK)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=655#.UfEA0Y0wdvk)
@@ -40,7 +40,7 @@ Here is some example for reference
 4.  [A Xbee Shield For Arduino](http://www.dfrobot.com/index.php?route=product/product&filter_name=xbee&product_id=61#.UfEDsY0wdvk)
 5.  [A mega multi-expansion shield](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=990#.UfEBmI0wdvk)
 
-![A 4WD robotic platform](image/DFR0256_P3.JPG "wikilink")
+![A 4WD robotic platform](image/dfr0256_p3.jpg "wikilink")
 *' A simple smart home care robot*'
 
 1.  [A mega board (1280/2560/ADK)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=655#.UfEA0Y0wdvk)
@@ -50,8 +50,8 @@ Here is some example for reference
 5.  [A mega multi-expansion shield](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=990#.UfEBmI0wdvk)
 6.  [A light sensor and a humidity & temperature sensor](http://www.dfrobot.com/index.php?route=product/product&filter_name=humidity&product_id=80#.UfEFd40wdvk)
 
-![A simple smart home care robot](image/DFR0256_P4.JPG "wikilink")
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Mega Multi - Expansion shield (SKU:DFR0256)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=990#.UfEBmI0wdvk)
+![A simple smart home care robot](image/dfr0256_p4.jpg "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [mega multi - expansion shield (sku:dfr0256)](http://www.dfrobot.com/index.php?route=product/product&filter_name=mega2560&product_id=990#.ufeBmI0wdvk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

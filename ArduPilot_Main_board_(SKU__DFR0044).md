@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![ArduPilot Main board (SKU: DFR0044)](image/ArduPilot_Main_boar_DFR0044.jpg "wikilink") This is a Arduino-compatible autopilot board designed by Chris Anderson and Jordi Muñoz of DIY Drones using the new ATMega328. This board was used to win the annual autonomous vehicle competition put on by SparkFun.
+![ArduPilot Main board (SKU: DFR0044)](image/ardupilot_main_boar_dfr0044.jpg "wikilink") this is a arduino-compatible autopilot board designed by chris anderson and jordi muñoz of diy drones using the new atmega328. this board was used to win the annual autonomous vehicle competition put on by SparkFun.
 
 *ArduPilot* is a fully programmable autopilot that requires a GPS module and infrared XY and Z sensors to create a functioning Unmanned Aerial Vehicle (UAV). The autopilot handles both stabilization and navigation, eliminating the need for a separate stabilization system. It also supports a "fly-by-wire" mode that can stabilize an aircraft when flying manually under RC control, making it easier and safer to fly. The hardware and software are all open source. The board comes with all the surface-mount parts already soldered, but requires the user to solder on connectors. Firmware is already loaded, but the autopilot software must be downloaded and loaded onto the board by the user. It can be programmed with the Arduino IDE. All details and instructions can be found at the project's home page.
 
@@ -39,6 +39,6 @@ Document
 
 -   [Schematics](http://www.sparkfun.com/datasheets/GPS/EvalBoards/ArduPilot-v15.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [ArduPilot Main board (SKU: DFR0044)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0044&category_id=0&description=1&model=1&product_id=158)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ardupilot main board (sku: dfr0044)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0044&category_id=0&description=1&model=1&product_id=158)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

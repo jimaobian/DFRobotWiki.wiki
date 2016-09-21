@@ -20,7 +20,7 @@ Part List
 Connection Diagram
 ------------------
 
-![center](image/ArduinoStartKitLesson2CD.png "wikilink")
+![center](image/arduinostartkitlesson2cd.png "wikilink")
 
 
 Sample Code

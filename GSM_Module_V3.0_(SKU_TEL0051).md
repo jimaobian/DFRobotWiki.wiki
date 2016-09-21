@@ -1,5 +1,5 @@
 
-![GPS/GPRS/GSM Module V3.0 (SKU:TEL0051)](image/Tel0051_latest.png "wikilink")
+![GPS/GPRS/GSM Module V3.0 (SKU:TEL0051)](image/tel0051_latest.png "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Pin Out
 -------
 
 
-![550px](image/TEL0051ppinout.png "wikilink")
+![550px](image/tel0051ppinout.png "wikilink")
 
 <!-- -->
 
@@ -46,7 +46,7 @@ Pin Out
 
 Applying the Module Pin Jumpers(J10-J12) will allocate Pin 3,4,5 for driving the module. Removing the jumpers will release the above Pins, and you could connect the driver pins to the other digital pins on your board to avoid the pin conflict. [Read more](http://www.dfrobot.com/forum/index.php?topic=17186.msg21374#msg21374)
 
-![Switch logic](image/GSMGPSswitchdiagram.png "wikilink")'''
+![Switch logic](image/gsmgpsswitchdiagram.png "wikilink")'''
 
 
 2. **Switches**
@@ -277,7 +277,7 @@ image:USBgps.jpg|Corresponding answers to AT commands in GPS session image:TEL00
 
 
 
-![500px](image/USBsendmessage.jpg "wikilink")
+![500px](image/usbsendmessage.jpg "wikilink")
 
 **Ways to send Ctrl +Z in Coolterm**
 
@@ -286,7 +286,7 @@ image:USBgps.jpg|Corresponding answers to AT commands in GPS session image:TEL00
 
 '''Method 1. '''After typing the message text, press enter key, it will show:
 
-!['Enter' after text finished](image/Tel0051_Coolterm_send_message_step3.PNG "wikilink")
+!['Enter' after text finished](image/tel0051_coolterm_send_message_step3.png "wikilink")
 
 
 
@@ -298,7 +298,7 @@ Then, in the input area, pressing Ctrl+Z will send out the single CTRL character
 
 **Note**: This key shortcut depends on your version and configuration.
 
-![After press Ctrl+Z](image/Tel0051_Coolterm_send_message_step4.PNG "wikilink")
+![After press Ctrl+Z](image/tel0051_coolterm_send_message_step4.png "wikilink")
 
 
 '''Method 2. '''Ctrl characters can also be sent out in their hexadecimal, Ctrl+Z = '1A', this avoids problems with Coolterm version and configurations.
@@ -309,7 +309,7 @@ Then, in the input area, pressing Ctrl+Z will send out the single CTRL character
 
 This method can be used with other Serial softwares, e.g. [**DF Serial Debugger** by Lisper](https://github.com/leffhub/DFRobotSIM808_Leonardo_mainboard/raw/master/Software/DF%20Serial%20Debugger.exe)), [clike here to know more detals about how](http://www.dfrobot.com/wiki/index.php?title=SIM808_with_Leonardo_mainboard_SKU:DFR0355#Send_a_Message).
 
-![Sending Ctrl+Z with in hexadecimal format](image/Tel0051_Coolterm_ctrl_sending_3.PNG "wikilink")
+![Sending Ctrl+Z with in hexadecimal format](image/tel0051_coolterm_ctrl_sending_3.png "wikilink")
 
 #### How to Make a phone call
 
@@ -324,7 +324,7 @@ This method can be used with other Serial softwares, e.g. [**DF Serial Debugger*
     -   ATA : Answer the phone
 
 
-![500px](image/USBphonecall.jpg "wikilink")
+![500px](image/usbphonecall.jpg "wikilink")
 
 ### How to drive the module via Arduino board
 
@@ -393,7 +393,7 @@ void loop()
 
 You can see:
 
-![550px](image/Arduinosendmessage.jpg "wikilink")
+![550px](image/arduinosendmessage.jpg "wikilink")
 
 After several seconds, the receiver will get a message from this shield
 
@@ -552,7 +552,7 @@ void loop()
 }
 ```
 
-You can see: ![550px](image/Arduinophonecall.jpg "wikilink") After several seconds,the receiver will get a phone call from this shield
+You can see: ![550px](image/arduinophonecall.jpg "wikilink") After several seconds,the receiver will get a phone call from this shield
 
 #### How to drive the GPS Mode via Arduino board
 
@@ -565,7 +565,7 @@ You can see: ![550px](image/Arduinophonecall.jpg "wikilink") After several secon
 Project Sharing
 ---------------
 
-![GPS Sample Code](image/sim_gpsReceivedata.jpg "wikilink") This code will send GPS information to your phone via SMS. As the picture at right hand.
+![GPS Sample Code](image/sim_gpsreceivedata.jpg "wikilink") this code will send gps information to your phone via sms. as the picture at right hand.
 
 A more delicate guide on this trail could be found on DFRobot Forum, [GPS/GPRS/GSM Module V3.0 TEL0051 send message with GPS](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1932&p=8859#p8859).
 
@@ -643,7 +643,7 @@ To reboot the module (light up the State&Net LED), you can hit the button_Reset 
 <!-- -->
 
 
-![For Q8. Using Leonardo for GPS debug with AT command](image/TEL0051_Leonardo_ATArduino.jpg "wikilink")
+![For Q8. Using Leonardo for GPS debug with AT command](image/tel0051_leonardo_atarduino.jpg "wikilink")
 
 |                                                                                                                                                                                                                                                                                        |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -698,7 +698,7 @@ More
 -   [Download all the sample sketches used in this wiki](https://github.com/leffhub/GPS-GPRS-GSM-Module-V3.0-TEL0051/archive/master.zip)
 -   Version history:[GPS/GPRS/GSM Module V2.0 (SKU:TEL0051)](http://www.dfrobot.com/wiki/index.php/GPS/GPRS/GSM_Module_V2.0_(SKU:TEL0051))
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=gps&product_id=673) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=gps&product_id=673) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Shield](/category:_Shield "wikilink")
 

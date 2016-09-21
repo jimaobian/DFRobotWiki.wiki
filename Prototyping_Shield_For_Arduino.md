@@ -1,5 +1,5 @@
 
-![Prototyping Shield For Arduino (SKU: DFR0019)](image/Prototyping_Shield_DFR0019.jpg "wikilink")
+![Prototyping Shield For Arduino (SKU: DFR0019)](image/prototyping_shield_dfr0019.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,16 +28,16 @@ Specification
 Interface Ports
 ---------------
 
-![800px](image/DFR0019_ProtoShield7.png "wikilink")
+![800px](image/dfr0019_protoshield7.png "wikilink")
 
 Instructions
 ------------
 
-![500px](image/DFR0019_n1.png‎ "wikilink")
+![500px](image/dfr0019_n1.png‎ "wikilink")
 
-![500px](image/DFR0019_n2.png‎ "wikilink")
+![500px](image/dfr0019_n2.png‎ "wikilink")
 
-![600px](image/DFR0019_n3.png‎ "wikilink")
+![600px](image/dfr0019_n3.png‎ "wikilink")
 
 Trouble shooting
 ----------------
@@ -49,5 +49,5 @@ More
 
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0019&category_id=0&description=1&model=1&product_id=55)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0019&category_id=0&description=1&model=1&product_id=55)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

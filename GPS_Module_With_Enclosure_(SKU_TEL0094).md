@@ -1,5 +1,5 @@
 
-![](image/TEL0094_GPS_front.png "wikilink")
+![](image/tel0094_gps_front.png "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Aircraft Control
 Pinout
 ------
 
-![800px](image/GPS_1.png "wikilink")
+![800px](image/gps_1.png "wikilink")
 
 |              |           |                                                                                                               |
 |--------------|-----------|---------------------------------------------------------------------------------------------------------------|
@@ -99,7 +99,7 @@ GPS with LCD Module Sample
 
 ### Connection Diagram
 
-![](image/TEL0094_GPS_test.jpg "wikilink")
+![](image/tel0094_gps_test.jpg "wikilink")
 
 {|border="1" cellspacing="0" align="center" cellpanding="5" width="300px" |- |style="heighth:20px;width:40px;text-align:center"|**GPS** |style="heighth:20px;width:40px;text-align:center"|**Arduino** |- |align="center"|VCC |align="center"|VCC |- |align="center"|GND |align="center"|GND |- |align="center"|RX |align="center"|TX |- |align="center"|TX |align="center"|RX |}
 
@@ -204,6 +204,6 @@ More
 [VK2828U7G5LF datasheet](https://github.com/CainZ/V.KEL-GPS/raw/master/VK2828U7G5LF%20Data%20Sheet%2020150902.pdf)
 [VKEL GPS Test Assistant](https://github.com/CainZ/V.KEL-GPS/raw/master/u-centersetup_v8.12.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1302&search=TEL0094&description=true#.VbXyCR6Ppjs)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1302&search=tel0094&description=true#.vbxyCR6Ppjs)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink")

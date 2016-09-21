@@ -1,5 +1,5 @@
 
-![DHT11 Temperature and Humidity Sensor](image/Temperature_and_Humidity_Sensor.jpg "wikilink")
+![DHT11 Temperature and Humidity Sensor](image/temperature_and_humidity_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,7 +21,7 @@ Tutorial
 
 ### Connecting diagram
 
-![](image/DFR0067_diagram.png "wikilink")
+![](image/dfr0067_diagram.png "wikilink")
 
 ### Sample Code
 
@@ -84,6 +84,6 @@ More
 -   **Share**
     -   [Relative humidity to absolute humidity calculator](http://planetcalc.com/2167/)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0067&category_id=0&description=1&model=1&product_id=174) or [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0067&category_id=0&description=1&model=1&product_id=174) or [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

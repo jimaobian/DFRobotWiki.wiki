@@ -1,5 +1,5 @@
 
-![Gyro Breakout Board -ADXRS610](image/SEN0070.jpg "wikilink")
+![Gyro Breakout Board -ADXRS610](image/sen0070.jpg "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ The ADXRS MEMs gyroscope from Analog Devices is a great sensor. You can now use 
 Wiring Diagram
 --------------
 
-![Connection diagram for Gyro breakout board](image/SEN0070_diagram.png "wikilink")
+![Connection diagram for Gyro breakout board](image/sen0070_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -54,5 +54,5 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Gyro Breakout Board(SKU:SEN0070)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0070&product_id=642)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [gyro breakout board(sku:sen0070)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0070&product_id=642)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

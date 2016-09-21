@@ -1,5 +1,5 @@
 
-![right](image/DFR0174_V2.1.jpg "wikilink")
+![right](image/dfr0174_v2.1.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,5 +20,5 @@ Documents
 1.  [X-CTU Software](http://www.digi.com/support/kbase/kbaseresultdetl.jsp?kb=125)
 2.  [USB Drivers](http://www.dfrobot.com/image/data/DFR0174/atmega8u2%20usb%20driver(Windows).zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [(SKU:DFR0174)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0174&product_id=588r)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [(sku:dfr0174)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0174&product_id=588r)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")

@@ -1,5 +1,5 @@
 
-![Digital Infrared motion sensor (SKU:SEN0018)](image/DSC4819-600x600.jpg "wikilink")
+![Digital Infrared motion sensor (SKU:SEN0018)](image/dsc4819-600x600.jpg "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ Pinout
 
 |                                                      |                                                                                            |
 |------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| ![border](image/Infrared_Sensor_new1.jpg "wikilink") | |         |                                                                              |
+| ![border](image/infrared_sensor_new1.jpg "wikilink") | |         |                                                                              |
                                                         |---------|------------------------------------------------------------------------------|
                                                         | **Num** | **Label**                                                                    |
                                                         | 1       | Digital Signal Out                                                           |
@@ -49,7 +49,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Motion sensor Connection diagram](image/Connect_SEN0018_new.png "wikilink")
+![Motion sensor Connection diagram](image/connect_sen0018_new.png "wikilink")
 
 ### Sample Code
 
@@ -96,6 +96,6 @@ More
 
 -   [Schematic SEN0018](https://github.com/leffhub/Storage4Share/blob/master/DFRobot%20SEN0018%20PIR%20Motion%20sensor%20%20SCH.pdf)
 
-:![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0018&category_id=0&description=1&model=1&product_id=119) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+:![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0018&category_id=0&description=1&model=1&product_id=119) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![Devastator Tank Mobile Platform](image/Rob0112.jpg "wikilink")
+![Devastator Tank Mobile Platform](image/rob0112.jpg "wikilink")
 
 Introduction
 ------------
@@ -203,7 +203,7 @@ Conversely, turning right has the motor pins set like so:
     }
 
 Therefore, if you find that your Devastator's wheels are going in a direction you don't intend them to, try changing the motor pins signal. If they are going the wrong way and the direction pin is set to HIGH, try changing it to LOW, and vice versa. You can use the keyboard control program to debug and verify these settings.
-![center](image/ROB0112_run_Structure.jpg "wikilink")
+![center](image/rob0112_run_structure.jpg "wikilink")
 
 Using GoBLE Control
 -------------------
@@ -318,7 +318,7 @@ void carAdvance(int leftSpeed, int rightSpeed) {         //Move forward
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Devastator Tank Mobile Platform (SKU:ROB0112)](http://www.dfrobot.com/index.php?route=product/product&product_id=1219&search=rob0112&description=true#.VoocM1Iu8a0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [devastator tank mobile platform (sku:rob0112)](http://www.dfrobot.com/index.php?route=product/product&product_id=1219&search=rob0112&description=true#.voocM1Iu8a0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

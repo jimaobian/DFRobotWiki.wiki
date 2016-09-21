@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![ Tri-Axis Gyro Breakout-SD740](image/SD740Wiki.jpg "wikilink") This is a breakout board for the tri-axis SD740 gyroscope. The SD740 inertial module integrates a tri-axial micro machined gyroscope together with a signal conditioning ASIC in 0.18um CMOS technology. The ASIC provides configurable output filters allowing the user to customize both gain and bandwidth. Zero rate bias can be adjusted as well. The sensor elements are forced to a primary vibration. The gyro features a primary output with a +/-1024 degrees/s full scale range (digitally scalable down to +/-64 degrees/s). Gyroscope signal conditioning is fully performed in the digital domain ensuring superior signal stability and performance. The signal processing operates at high data rates resulting in a high output value refresh rate of less than 100us.
+![ Tri-Axis Gyro Breakout-SD740](image/sd740wiki.jpg "wikilink") this is a breakout board for the tri-axis sd740 gyroscope. the sd740 inertial module integrates a tri-axial micro machined gyroscope together with a signal conditioning asic in 0.18um cmos technology. the asic provides configurable output filters allowing the user to customize both gain and bandwidth. zero rate bias can be adjusted as well. the sensor elements are forced to a primary vibration. the gyro features a primary output with a +/-1024 degrees/s full scale range (digitally scalable down to +/-64 degrees/s). gyroscope signal conditioning is fully performed in the digital domain ensuring superior signal stability and performance. the signal processing operates at high data rates resulting in a high output value refresh rate of less than 100us.
 
 The module is designed to operate with 3 interfaces: 1. Digital SPI 2. Digital I2C 3. Analog Outputs Configuration pads allow the user to select the proper interface.
 
@@ -10,7 +10,7 @@ The module is designed to operate with 3 interfaces: 1. Digital SPI 2. Digital I
 
 ***Warning: Please only use 3.3v to supply power to the Gyroscope.***
 \* SD740 Triple Axis Gyroscope
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [(SKU:TEL0038)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0038&product_id=422)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [(sku:tel0038)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0038&product_id=422)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink")
 
 -   2.6V to 3.3V power supply, 5.2mA current consumption
@@ -27,17 +27,17 @@ The module is designed to operate with 3 interfaces: 1. Digital SPI 2. Digital I
 
 ### Schematic
 
-![SD740 Schematic](image/SD740_Schematic.jpg "wikilink")
+![SD740 Schematic](image/sd740_schematic.jpg "wikilink")
 
 Wiring Diagrams
 ---------------
 
 **I2C Connection**
-![I2C Connection](image/SD740_I2C_Mode_Connection.png "wikilink")
+![I2C Connection](image/sd740_i2c_mode_connection.png "wikilink")
 **SPI Connection**
-![SPI Connection](image/Spi_area_image.jpg "wikilink")
+![SPI Connection](image/spi_area_image.jpg "wikilink")
 **Analog Connection**
-![Analog Connection](image/Analog_area_imega.jpg "wikilink")
+![Analog Connection](image/analog_area_imega.jpg "wikilink")
 Sample Code
 ------------
 
@@ -333,5 +333,5 @@ Aditional files
 
 [RAR file](http://www.dfrobot.com/image/data/SEN0095/SEN0095.rar) with all sample codes, data sheets, and wiring diagrams.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [(SKU:SEN0095)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0095&product_id=517)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [(sku:sen0095)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0095&product_id=517)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink")

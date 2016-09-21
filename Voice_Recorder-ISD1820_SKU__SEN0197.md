@@ -1,5 +1,5 @@
 
-![Voice Recorder-ISD1820](image/Name_SEN0197.jpg "wikilink")
+![Voice Recorder-ISD1820](image/name_sen0197.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,7 +21,7 @@ Board Overview
 
 |                                                           |                                                              |
 |-----------------------------------------------------------|--------------------------------------------------------------|
-| ![center](image/SEN0197_board.jpg "wikilink") | |          |                                               |
+| ![center](image/sen0197_board.jpg "wikilink") | |          |                                               |
                                                              |----------|-----------------------------------------------|
                                                              | **Name** | **Features**                                  |
                                                              | SPK1     | Speaker (Supports 8Ω@3W speaker)              |
@@ -50,7 +50,7 @@ Arduino Control
 
 ### Connection Diagram
 
-![center](image/SEN0197_Voice_Record_connection.png "wikilink")
+![center](image/sen0197_voice_record_connection.png "wikilink")
 
 ### Sample Code
 
@@ -79,5 +79,5 @@ More Documents
 
 [Schematic](https://github.com/Arduinolibrary/DFRobot_Voice_Record_ISD1820/raw/master/Voice%20Recorder-ISD1820.pdf)
 [SVG files](https://github.com/Arduinolibrary/DFRobot_Voice_Record_ISD1820/raw/master/Voice_Recorder.svg)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1507&search=SEN0197&description=true#.V62YDvmqqAx) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1507&search=sen0197&description=true#.v62ydvmqqax) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

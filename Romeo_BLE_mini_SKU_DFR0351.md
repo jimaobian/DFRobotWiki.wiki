@@ -1,5 +1,5 @@
 
-![Romeo BLE mini SKU:DFR0351](image/Romeo_BLE_mini_SKU-DFR0351.jpg "wikilink")
+![Romeo BLE mini SKU:DFR0351](image/romeo_ble_mini_sku-dfr0351.jpg "wikilink")
 
 Introduction
 ------------
@@ -121,7 +121,7 @@ In this tutorial, you can control two motors by enter("a","b","c","d","e") in Se
 
 ### Connection Diagram
 
-![center](image/DFR0351+Motor.png "wikilink")
+![center](image/dfr0351+motor.png "wikilink")
 
 ### Sample Code
 
@@ -204,5 +204,5 @@ More
 [Romeo BLE mini Libraries](https://github.com/CainZ/Romeo-BLE-mini/blob/master/ROMEO_M.zip?raw=true)
 [Romeo BLE mini Schematics](https://github.com/CainZ/Romeo-BLE-mini/blob/master/Romeo%20BLE%20mini%20V1.1%20Schematics%20.pdf)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1367&search=DFR0351&description=true#.VqtPUhV96Uk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1367&search=dfr0351&description=true#.vqtpuhv96uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

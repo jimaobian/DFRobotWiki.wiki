@@ -1,5 +1,5 @@
 
-![CO2 Sensor (Arduino compatiable) SKU:SEN0159](image/SEN0159.JPG "wikilink")
+![CO2 Sensor (Arduino compatiable) SKU:SEN0159](image/sen0159.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Tutorial
 ### Connecting Diagram
 
 
-![CO2 Sensor Diagram](image/SEN0159_en_new.png "wikilink")
+![CO2 Sensor Diagram](image/sen0159_en_new.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: An external power supply <u>7~12V@&gt;500mA</u> is necessary to feed **Arduino card** to heat the CO2 Sensor to ensure the CO2 sensor could get enough heating power (3.3V - 6V @ &gt;500mA). Or it won't work properly! The external power is not showed in the diagram. |}
 
@@ -152,7 +152,7 @@ int  MGGetPercentage(float volts, float *pcurve) {
 
 After about one hour heating process, open Arduino IDE Serial monitor, you could get the stable readings about ambient CO2 density. Breathe to the sensor you could see the data changing. Read more in FAQ&gt;Q5 below.
 
-![center](image/Result_co2_density.png "wikilink")
+![center](image/result_co2_density.png "wikilink")
 
 FAQ
 ---
@@ -191,7 +191,7 @@ FAQ
 #define         REACTION_VOLTGAE             (0.039) //define the voltage drop of the sensor when move the sensor from air into 1000ppm CO2 (output was 4.21 tuned to .039)
 ```
 
-![For Q3. sensor connector](image/CO2_Sensor_SEN0159_PH2.0_connector.png "wikilink") ![For Q3. note sensor pins on back](image/CO2_Sensor_SEN0159_backpins.png "wikilink")
+![For Q3. sensor connector](image/co2_sensor_sen0159_ph2.0_connector.png "wikilink") ![for q3. note sensor pins on back](image/co2_sensor_sen0159_backpins.png "wikilink")
 
 |                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------|
@@ -231,7 +231,7 @@ FAQ
 
 '''A. ''' After the sensor was stored in Oxidizing condition for some time, the core part would be oxidized in different extent. So it would need some time for the sensor to go through the "heating process" to get real CO2 readings. The "heating process" may cost 0.5~48hrs.
 
-![For A6. the exponent of the pow function](image/CO2_Sensor_SEN0159_diag.png "wikilink")
+![For A6. the exponent of the pow function](image/co2_sensor_sen0159_diag.png "wikilink")
 
 |                                                                                                                 |
 |-----------------------------------------------------------------------------------------------------------------|
@@ -260,7 +260,7 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1023#.UkKJZoZi1GY) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1023#.ukkjzozi1gy) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Module](/category:_Module "wikilink")
 

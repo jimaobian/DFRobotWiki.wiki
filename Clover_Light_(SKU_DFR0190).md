@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Clover Light](image/Clover_light.jpg "wikilink") The clover light is a new RGB LED board from DFRobot. This board connects to PWM pins for control. By pulse-width-modulating the pins any color can be created by mixing different amounts of red, green, and blue. Running from a 5V source, these LEDs are very bright.
+![Clover Light](image/clover_light.jpg "wikilink") the clover light is a new rgb led board from dfrobot. this board connects to pwm pins for control. by pulse-width-modulating the pins any color can be created by mixing different amounts of red, green, and blue. running from a 5V source, these LEDs are very bright.
 
 Applications are unlimited: LED Video Screen array, Signage, PC Case Illumination, Bar/Club lighting, Festive Lighting, Garden Lighting, Arduino project application, and decorations.
 
@@ -21,7 +21,7 @@ Right Angle pin header 4p (1 unit)
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/Con-DFR0190-CLover_LEDs.png "wikilink")
+![Connection Diagram](image/con-dfr0190-clover_leds.png "wikilink")
 
 Sample Code
 -----------
@@ -142,5 +142,5 @@ void DiscLightUpHSV(int hue, int val, int sat){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Clover Light (SKU:DFR0190)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0190&product_id=635)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [clover light (sku:dfr0190)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0190&product_id=635)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -28,9 +28,9 @@ AX-12 CDS55xx Driver Board(1 unit)
 Connection Diagrams
 -------------------
 
-![Arduino connection diagram](image/Connect_DRI0016-CDS-Arduino.png "wikilink") Connect: GND-GND, Tx-Tx, Rx-Rx
+![Arduino connection diagram](image/connect_dri0016-cds-arduino.png "wikilink") Connect: GND-GND, Tx-Tx, Rx-Rx
 It is recommended that you use a 7.4V LiPo battery with this servo driver board. But you may also use a power adapter for stationary applications
-![FTDI Board connection to PC](image/Connect_DRI0016-CDS-PC.png "wikilink") Using an FTDI board it is possible to use the servo controller directly from your PC.
+![FTDI Board connection to PC](image/connect_dri0016-cds-pc.png "wikilink") Using an FTDI board it is possible to use the servo controller directly from your PC.
 Connect: GND-GND, Tx-TxO, Rx-RxI
 It is recommended that you use a 7.4V LiPo battery with this servo driver board. But you may also use a power adapter for stationary applications
 
@@ -41,5 +41,5 @@ Documents
 [CDS55xx Arduino Library](http://www.dfrobot.com/image/data/DRI0016/Arduino%20CDS55xx%20library.rar)
 [Software(Windows)](http://www.dfrobot.com/image/data/DRI0016/RobotServoTerminal2.1.10.402_Setup.exe)
 [CDS Servo product page](http://www.dfrobot.com/index.php?route=product/product&filter_name=cds&product_id=373)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [AX12 CDS55xx Driver Board(SKU:DRI0016)](http://www.dfrobot.com/index.php?route=product/product&product_id=579)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ax12 cds55xx driver board(sku:dri0016)](http://www.dfrobot.com/index.php?route=product/product&product_id=579)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink")

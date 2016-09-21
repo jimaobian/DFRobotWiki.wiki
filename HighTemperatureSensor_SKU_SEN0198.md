@@ -1,5 +1,5 @@
 
-![right](image/SEN0198.jpg "wikilink")
+![right](image/sen0198.jpg "wikilink")
 
 Introduction
 ------------
@@ -34,7 +34,7 @@ Board Overview
 |-------------------------------------------------|------------------------------------------------------------------|
 | |                                             |
  |---------------------------------------------|
- | ![right](image/SEN0198-LINE.png "wikilink") |  | |                                                              |
+ | ![right](image/sen0198-line.png "wikilink") |  | |                                                              |
                                                    |--------------------------------------------------------------|
                                                    | |                                                          |
                                                     |----------------------------------------------------------|
@@ -66,7 +66,7 @@ This tutorial will describe you how to use the high temperature sensor module an
 
 ### Connection Diagram
 
-![center](image/SEN0198-CON1.png "wikilink")
+![center](image/sen0198-con1.png "wikilink")
 
 ### Sample Code
 
@@ -74,7 +74,7 @@ This tutorial will describe you how to use the high temperature sensor module an
 
 |                                               |                                                                                                                                                                                                                                                                                                                                                                                                            |
 |-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | Before downloading the program, you must know the reference voltage of the analog port.If your board supply voltage is 3.3V, then you need change voltageRef which is in sample code from 5.000 rto 3.300,If your board supply voltage is 5.0V,then set voltageRef to 5.000。If you want a higher precision,Then you need to measure the voltage of the IOREF port and set that voltage to as voltageRef . |
+| ![center](image/warning_yellow.png "wikilink") | before downloading the program, you must know the reference voltage of the analog port.if your board supply voltage is 3.3v, then you need change voltageref which is in sample code from 5.000 rto 3.300,if your board supply voltage is 5.0v,then set voltageref to 5.000。If you want a higher precision,Then you need to measure the voltage of the IOREF port and set that voltage to as voltageRef . |
 
 ``` cpp
 /***************************************************
@@ -130,5 +130,5 @@ More Documents
 [SEN0198HighTemplatureSensorSCH.PDF](https://github.com/nxcosa/HighTemperatureSensor/raw/master/SEN0198HighTemplatureSensorSCH.PDF)
 [SEN0198HighTemplatureSensor.svg](https://github.com/nxcosa/HighTemperatureSensor/raw/master/SEN0198HighTemplatureSensorSCH.svg)
 [pt100%20Index%20table.xls](https://github.com/nxcosa/HighTemperatureSensor/raw/master/pt100%20Index%20table.xls)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1474&sort=p.date_added&order=DESC#.V5G0SvmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1474&sort=p.date_added&order=desc#.v5g0svmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

@@ -19,7 +19,7 @@ As for research purpose, Boston Dynamics develop a small version of the Big Dog,
 
 -   Some quadruped robot developed by other companies or institutions
 
-![<File:smalldog5.jpg>](image/smalldog5.jpg "wikilink") ![<File:smalldog6.jpg>](image/smalldog6.jpg "wikilink")
+![<File:smalldog5.jpg>](image/smalldog5.jpg "wikilink") ![<file:smalldog6.jpg>](image/smalldog6.jpg "wikilink")
 
 
 SmallDog from DFRobot
@@ -108,19 +108,19 @@ Assemble other three legs in the same way. Then what left is an easy task, to ma
 [smalldog25.jpg
 ](image/smalldog25.jpg "wikilink")
 
-Assemble the four legs on the four angels of the body, then the small dog come into being. ![<File:smalldog26.jpg>](image/smalldog26.jpg "wikilink") ![<File:smalldog27.jpg>](image/smalldog27.jpg "wikilink") ![<File:smalldog28.jpg>](image/smalldog28.jpg "wikilink")
+Assemble the four legs on the four angels of the body, then the small dog come into being. ![<File:smalldog26.jpg>](image/smalldog26.jpg "wikilink") ![<file:smalldog27.jpg>](image/smalldog27.jpg "wikilink") ![<file:smalldog28.jpg>](image/smalldog28.jpg "wikilink")
 
 
 Advanced Version
 ----------------
 
-![File: New_Version_Small_Dog.JPG‎](image/New_Version_Small_Dog.JPG‎ "wikilink") ![File: New_Version_Small_Dog_2.JPG‎](image/New_Version_Small_Dog_2.JPG‎ "wikilink") ![File: Zuo_Small_Dog.JPG‎](image/Zuo_Small_Dog.JPG‎ "wikilink") ![File: Pai_Small_Dog.JPG](image/Pai_Small_Dog.JPG "wikilink") ![File: Shou_Small_Dog.JPG](image/Shou_Small_Dog.JPG "wikilink")
+![File: New_Version_Small_Dog.JPG‎](image/new_version_small_dog.jpg‎ "wikilink") ![file: new_version_small_dog_2.jpg‎](image/new_version_small_dog_2.jpg‎ "wikilink") ![file: zuo_small_dog.jpg‎](image/zuo_small_dog.jpg‎ "wikilink") ![file: pai_small_dog.jpg](image/pai_small_dog.jpg "wikilink") ![file: shou_small_dog.jpg](image/shou_small_dog.jpg "wikilink")
 
 -   **Voice Recognition**
 
 For the advanced version, I add a Voice Recognition module. Based on this module, the advanced version of Small Dog could be controlled by human voice. The module is based on an Arduino Uno board, then the Voice Recognition board and on the top is an I/O Expansion shield, with a Xbee module on it.
 
-![<File:Voice> Recognition_Small Dog.JPG](image/Voice_Recognition_Small_Dog.JPG "wikilink")
+![<File:Voice> Recognition_Small Dog.JPG](image/voice_recognition_small_dog.jpg "wikilink")
 
 Now we have the following instructions to command the dog to behave in a certain way (all the instructions are spoken in Chinese Mandarin):
 
@@ -152,15 +152,15 @@ Now we have the following instructions to command the dog to behave in a certain
 
 -   **Distance Sensor**
 
-In order to realize its auto movements, we need a sensor to collect the distance between the robot and the surrounding obstacle. Here we use "URM05 High Power Ultrasonic Range Finder" and a servo to detect the distance in different directions. ![File: Sensor_Small_Dog.JPG](image/Sensor_Small_Dog.JPG "wikilink")
+In order to realize its auto movements, we need a sensor to collect the distance between the robot and the surrounding obstacle. Here we use "URM05 High Power Ultrasonic Range Finder" and a servo to detect the distance in different directions. ![File: Sensor_Small_Dog.JPG](image/sensor_small_dog.jpg "wikilink")
 
 -   **Mp3 Module**
 
-Our dog cannot be a mute, so we use a DFRduino Player and a loud speaker to enable the dog to bark. ![<File:Mp3_Module_Small_Dog.JPG>‎ ](image/Mp3_Module_Small_Dog.JPG‎_ "wikilink")
+Our dog cannot be a mute, so we use a DFRduino Player and a loud speaker to enable the dog to bark. ![<File:Mp3_Module_Small_Dog.JPG>‎ ](image/mp3_module_small_dog.jpg‎_ "wikilink")
 
 -   **Gamepad**
 
-Our Dog could be controlled by a gamepad. Here we use the left stick to control the direction and the right stick to control the speed. Other buttons are attributed different roles such as to present various behaviors. ![File: Gamepad_Small_Dog.JPG‎](image/Gamepad_Small_Dog.JPG‎ "wikilink")
+Our Dog could be controlled by a gamepad. Here we use the left stick to control the direction and the right stick to control the speed. Other buttons are attributed different roles such as to present various behaviors. ![File: Gamepad_Small_Dog.JPG‎](image/gamepad_small_dog.jpg‎ "wikilink")
 
 
 Existing Problems & Potential Solution

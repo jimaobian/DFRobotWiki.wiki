@@ -1,5 +1,5 @@
 
-![Herkulex DRS-0201_SER0033](image/SER0033.JPG "wikilink")
+![Herkulex DRS-0201_SER0033](image/ser0033.jpg "wikilink")
 
 Introduction
 ------------
@@ -49,7 +49,7 @@ Electrical specification
 Connection Diagram
 ------------------
 
-![HerkuleX on UNO](image/HerkuleX_UNO.jpg "wikilink") '''Tips: There is only one Hardware Serial port on UNO, so that Software Serial has to be used. However, the default baud rate of HerkuleX is up to 115200, which may be unstable when using the Software Serial. Thus it's recommended to change the baud rate of HerkuleX to 57600 first. '''
+![HerkuleX on UNO](image/herkulex_uno.jpg "wikilink") '''tips: there is only one hardware serial port on uno, so that software serial has to be used. however, the default baud rate of herkulex is up to 115200, which may be unstable when using the software serial. thus it's recommended to change the baud rate of herkulex to 57600 first. '''
 
 ### Servo Motor Pinout
 
@@ -60,7 +60,7 @@ Red :VDD(7.4V)
 Blue :TXD
 
 Yellow :RXD
-![HerkuleX on Mega](image/HerkuleX_Mega.jpg "wikilink")
+![HerkuleX on Mega](image/herkulex_mega.jpg "wikilink")
 
 Tips: There is no such problem as above with Mega as it has several Hardware Serial port.
 
@@ -149,7 +149,7 @@ Documents
 -   [Arduino library Manual](http://robottini.altervista.org/dongbu-herkulex-arduino-library-2)
 -   [Datasheet](http://www.dfrobot.com.cn/download/%5BENG%5DHerkulexManual_Ver.1.10_20120725.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DRS-0201_SKU:SER0033](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=964#.UniLCZH7k8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [drs-0201_sku:ser0033](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=964#.uniLCZH7k8M)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

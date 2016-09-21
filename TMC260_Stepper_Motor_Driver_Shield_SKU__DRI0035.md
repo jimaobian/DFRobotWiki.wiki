@@ -294,5 +294,5 @@ More
 [TMC260 Driver Libraries](https://raw.githubusercontent.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/master/TMC26XStepper%20Libraries.zip)
 |}
 
-![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=DRI0035&description=true#.Vkazj_mqqAw>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=DRI0035&description=true#.Vkazj_mqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=DRI0035&description=true#.Vkazj_mqqAw>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=dri0035&description=true#.vkazj_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

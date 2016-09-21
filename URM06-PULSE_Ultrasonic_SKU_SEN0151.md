@@ -1,5 +1,5 @@
 
-![URM06-PULSE Ultrasonic](image/URM06-Analog.JPG "wikilink")
+![URM06-PULSE Ultrasonic](image/urm06-analog.jpg "wikilink")
 
 Introduction
 ------------
@@ -13,7 +13,7 @@ The URM06 series sensors are the best ultrasonic sensor available in the market 
 Specification
 -------------
 
-![center](image/URM05_2.png "wikilink")
+![center](image/urm05_2.png "wikilink")
 
 -   Working Voltage: 6V-12V (5V is acceptable but not recommended)
 -   Rated Current: 16mA
@@ -39,7 +39,7 @@ Applications
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/URM06_PULSE.png "wikilink")
+![Connection Diagram](image/urm06_pulse.png "wikilink")
 
 Pin Definition
 --------------
@@ -49,7 +49,7 @@ Pin Definition
 -   Trig: Measurement trigger pin - Low level pulse over 50us triggers one distance measurement. Holding this pin LOW will repeats the measurement every 100ms.
 -   ECHO: Pulse signal output pin – 1us high level pulse equals 1mm in distance. If error occurs in detection, a 15000us high level pulse will be generated.
 
-![Timing Diagram](image/TTL.png "wikilink")
+![Timing Diagram](image/ttl.png "wikilink")
 
 Sample Code
 -----------
@@ -96,7 +96,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM06-PULSE Ultrasonic_SKU:SEN0151](http://www.dfrobot.com/index.php?route=product/product&product_id=1033#.UniJUpH7k8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm06-pulse ultrasonic_sku:sen0151](http://www.dfrobot.com/index.php?route=product/product&product_id=1033#.uniJUpH7k8M)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![Quad Motor Driver Shield](image/DRI0039.jpg "wikilink")
+![Quad Motor Driver Shield](image/dri0039.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Board Overview
 
 |                                                     |                                                                                          |
 |-----------------------------------------------------|------------------------------------------------------------------------------------------|
-| ![name](image/QuadMotorDriverShield.png "wikilink") | |           |               |             |              |           |                 |
+| ![name](image/quadmotordrivershield.png "wikilink") | |           |               |             |              |           |                 |
                                                        |-----------|---------------|-------------|--------------|-----------|-----------------|
                                                        | **Motor** | **Direction** | **Forward** | **Backward** | **Speed** | **Speed range** |
                                                        ||
@@ -47,7 +47,7 @@ Tutorial
 
 ### Connection Diagram
 
-![name](image/QuadMotorDriverShield.png "wikilink")
+![name](image/quadmotordrivershield.png "wikilink")
 
 ### Sample Code
 
@@ -159,5 +159,5 @@ More
 [TB6612 Datasheet](https://github.com/Arduinolibrary/DFRobot_Quad_Motor_Driver_Shield/raw/master/TB6612FNG.pdf)
 [SVG files](https://github.com/Arduinolibrary/DFRobot_Quad_Motor_Driver_Shield/raw/master/QuadMotorDriverShield.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1513&sort=p.date_added&order=DESC) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1513&sort=p.date_added&order=desc) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

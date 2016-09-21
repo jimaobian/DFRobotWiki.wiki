@@ -1,5 +1,5 @@
 
-![MicroSD](image/DFR0299_new.jpg "wikilink")
+![MicroSD](image/dfr0299_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Tutorial
 
 |                                                        |                                 |
 |--------------------------------------------------------|---------------------------------|
-| ![thumb](image/DFR0299_DIA.png "wikilink") | |               |             |
+| ![thumb](image/dfr0299_dia.png "wikilink") | |               |             |
                                                           |:-------------:|:-----------:|
                                                           |  **SDmodule** | **Arduino** |
                                                           |      MISO     |     D12     |
@@ -178,5 +178,5 @@ Trouble shooting
 More
 ----
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1121&search=DFR0299&description=true#.Vc2tnibvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1121&search=dfr0299&description=true#.vc2tnibvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

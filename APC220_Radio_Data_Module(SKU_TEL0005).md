@@ -1,5 +1,5 @@
 
-![ APC220 Radio Data Module(SKU:TEL0005)](image/APC220_thumb.png "wikilink")
+![ APC220 Radio Data Module(SKU:TEL0005)](image/apc220_thumb.png "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Pin Definitions
 
 |                                                      |                                                                                                   |
 |------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| ![left](image/APC220_pinNumber17new1.jpg "wikilink") | |         |                |                                                                    |
+| ![left](image/apc220_pinnumber17new1.jpg "wikilink") | |         |                |                                                                    |
                                                         |:-------:|:--------------:|:------------------------------------------------------------------:|
                                                         | **Pin** | **Definition** |                             **Detail**                             |
                                                         |    1    |       SET      |                        Set parameters (low)                        |
@@ -88,7 +88,7 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
 
 1 Screw in the antenna to the APC220 and plug it in to the USB-TTL converter, and then plug the converter in to your computer.
 
-![center](image/APC220assemble.jpg "wikilink")
+![center](image/apc220assemble.jpg "wikilink")
 
 
 2 Download and install the driver for the USB-TTL converter.[Go to Silicon Labs to download for your system](http://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
@@ -98,12 +98,12 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
 
 3 Check the serial port in the Device Manager if your driver was installed. Here, it's **COM8**.
 
-![center](image/checkserialAPC220.png "wikilink")
+![center](image/checkserialapc220.png "wikilink")
 
 
 4 Run the **APC22X_V12A.exe** ( i.e. RF-magic ) **as Administrator** if your system is not Windows XP. [How to avoid to Run as Administrator every time](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1496#p7591)
 
-![center](image/APC220RunAPCSTART.png "wikilink")
+![center](image/apc220runapcstart.png "wikilink")
 
 ::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 5px;"|**NOTE**: The software will recognize the APC220 module and open the serial port COM8 automatically once opened. If it fails, please try to revise the COM port in the device manager to **COM1** and restart the software. |}
 
@@ -187,6 +187,6 @@ More
 -   [Communication between two Arduino boards.](http://www.dfrobot.com/forum/viewtopic.php?f=5&t=1497&p=7596&hilit=apc220#p7596)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=57&search=apc220&description=true) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=57&search=apc220&description=true) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category:Product Manual](/category:Product_Manual "wikilink") [category:TEL Series](/category:TEL_Series "wikilink") [category:Wireless](/category:Wireless "wikilink")

@@ -1,5 +1,5 @@
 
-![right](image/DFR0370-EN.jpg "wikilink")
+![right](image/dfr0370-en.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Specification
 Board Overview
 --------------
 
-![center](image/DFR0370-BUS.jpg "wikilink")
+![center](image/dfr0370-bus.jpg "wikilink")
 
 <table>
 <tbody>
@@ -181,7 +181,7 @@ Parameter:
 -   ext: if "ext=0", it means the message acceptance filter receive standard data frame message only; if "ext=1", it means the message acceptance filter receive extended data frame message only.
 -   Data: Filtered message ID. Only the data frame with filtered id can be received by CAN controller. So an upcoming data frame whether can be received depends the value in MCP_RXM0/MCP_RXM1 in **init_Mask()** function, the value in MCP_RXF0 registers in **init_Filter()** function and upcoming message identifier ID. These three value can be looked up on Table 4-2. If every true result is received, then the message will be received by the CAN controller. Otherwise, it will be discarded.
 
-![Table 4-2](image/CAN-4.2.png "wikilink") E.g.
+![Table 4-2](image/can-4.2.png "wikilink") E.g.
 If you configure MCP_RXM0 with 0x7ff with **init_Mask(MCP_RXM0, 0, 0x7ff)**, it means it will mask the 11 bit of the standard frame. Meanwhile the init_Filter(MCP_RXF0, 0, 0x20) function will configure MCP_RXF0 register as 0x20 (000 0010 0000), filter with 0x7ff (111 1111 1111). if every value is true, the ID will be received. But if there is a false value, this ID will be discarded. In this case, MCP2515 can receive the message with ID 0x20 only. And you can also modify **init_Mask(MCP_RXM0, 0, 0x7ff)** to **init_Mask(MCP_RXM0, 0, 0x7DF)**, it also support 0x20 ID.
 Return: "CAN_OK" means reading successfully; Contrarily, return "MCP_FA".
 Example:
@@ -255,7 +255,7 @@ Tutorial
 
 #### Connection Diagram
 
-|} ![center](image/DFR0370-TWO.png "wikilink")
+|} ![center](image/dfr0370-two.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -374,7 +374,7 @@ void loop()
 #### Result
 
 |} Receiver: output in the serial port
-![center](image/DFR0370-5-1.png "wikilink")
+![center](image/dfr0370-5-1.png "wikilink")
 
 |                                                                          |
 |--------------------------------------------------------------------------|
@@ -385,7 +385,7 @@ In this section we will test basic CAN BUS receiving and sending functions in th
 
 #### Connection Diagram
 
-|} ![center](image/DFR0370-TWO.png "wikilink")
+|} ![center](image/dfr0370-two.png "wikilink")
 
 |                  |
 |------------------|
@@ -528,7 +528,7 @@ In this section we will test basic CAN BUS receiving and sending functions in th
 #### Result
 
 |} Receiver: output in the serial port
-![center](image/DFR0370-5-1.png "wikilink")
+![center](image/dfr0370-5-1.png "wikilink")
 
 |                                                                           |
 |---------------------------------------------------------------------------|
@@ -539,7 +539,7 @@ This test is to specify the data frame of the ID when the CAN module is initiali
 
 #### Connection Diagram
 
-|} ![center](image/DFR0370-TWO.png "wikilink")
+|} ![center](image/dfr0370-two.png "wikilink")
 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
@@ -697,7 +697,7 @@ This test is to specify the data frame of the ID when the CAN module is initiali
 #### Result
 
 |} Receiver: output in the serial port
-![center](image/DFR0370-5-3.png "wikilink")
+![center](image/dfr0370-5-3.png "wikilink")
 The received data frame has no data from ID 0x06,0x00,0x01 or 0x02 which not matched with the ID which is set by Data acceptance filter. This shows that the filter can be a single job, or a few filters working at the same time, or all of the filters working at the same time. When all filters are not in use then can receive any data.
 
 |                                  |
@@ -712,7 +712,7 @@ Node 3 only receives data frames form ID 0x08 and only send data form ID 0x09 wh
 
 #### Connection Diagram
 
-|} ![center](image/DFR0370-THREE.png "wikilink")
+|} ![center](image/dfr0370-three.png "wikilink")
 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
@@ -993,7 +993,7 @@ Node 3 only receives data frames form ID 0x08 and only send data form ID 0x09 wh
 #### Result
 
 |} Output in the each serial port
-![center](image/DFR0370-5-4.png "wikilink")
+![center](image/dfr0370-5-4.png "wikilink")
 COM10 is running Node 3 code, which only receives the ID 0x08 data frame. COM12 is running Node 2 code, which only receives the ID 0x09 data frame. COM21 is running Node 1 code, which receives the ID 0x09 and 0x08 data frame.
 
 |                            |
@@ -1005,7 +1005,7 @@ The purpose of this experimental is receiving node receives the ten data from th
 
 #### Connection Diagram
 
-|} ![center](image/DFR0370-TWO.png "wikilink")
+|} ![center](image/dfr0370-two.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -1202,7 +1202,7 @@ void loop()
 #### Result
 
 |} Receiver: output in the serial port
-![center](image/DFR0370-5-5.png "wikilink")
+![center](image/dfr0370-5-5.png "wikilink")
 Experimental phenomenon analysis: the receiving node receives the data frame from ID 0x60, and deposits it in a file named Node0x60.text file. Then it closes the file. Finally, it opens the file, and reads the data and prints it through the serial port.
 
 Protocol/Library Explanation
@@ -1225,5 +1225,5 @@ More
 [MCP2515 datasheet](https://github.com/DFRobot/CAN_BUS/raw/master/MCP2515datasheet.pdf)
 [SVG files](https://github.com/DFRobot/CAN_BUS/raw/master/can%20bus.svg)
 [Github Respository](https://github.com/DFRobot/CAN_BUS)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1444&sort=p.date_added&order=DESC#.V5G34vmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1444&sort=p.date_added&order=desc#.v5g34vmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

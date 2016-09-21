@@ -1,5 +1,5 @@
 
-![center](image/Inkscape_Logo.png "wikilink")
+![center](image/inkscape_logo.png "wikilink")
 
 Xin che jian Vector Graphics Class
 ----------------------------------
@@ -20,5 +20,5 @@ While there are many uses for vector graphics, we will be concentrating on two a
 1. Picture tracing to learn how to use inkScape
 ![An SVG trace of me](image/hector.jpg "wikilink")
 2. Creating PCB "breadboard view" drawings
-![A prototype for a MEGA Shield](image/MEGA_IO_EXpV2F.png "wikilink") ![The Outline for MEGA Shield](image/MEG_IO_EXP_V2Outline.png "wikilink")
-Other examples of vector graphics: ![](image/The_3_Amigos.png "wikilink") ![](image/RomeoDiagram.png "wikilink")
+![A prototype for a MEGA Shield](image/mega_io_expv2f.png "wikilink") ![the outline for mega shield](image/meg_io_exp_v2outline.png "wikilink")
+Other examples of vector graphics: ![](image/the_3_amigos.png "wikilink") ![](image/romeodiagram.png "wikilink")

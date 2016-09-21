@@ -1,5 +1,5 @@
 
-![SRF05 Ultrasonic sensor (SKU:SEN0006)](image/SRF05_Ultrasonic_sensor_1.png "wikilink")
+![SRF05 Ultrasonic sensor (SKU:SEN0006)](image/srf05_ultrasonic_sensor_1.png "wikilink")
 
 Introduction
 ------------
@@ -9,13 +9,13 @@ The SRF05 is an evolutionary step from the SRF04, and has been designed to incre
 Mode 1 - SRF04 compatible - Separate Trigger and Echo
 -----------------------------------------------------
 
-This mode uses separate trigger and echo pins, and is the simplest mode to use. All code examples for the SRF04 will work for the SRF05 in this mode. To use this mode, just leave the mode pin unconnected - the SRF05 has an internal pull up resistor on this pin. ![Connections for 2-pin Trigger/Echo Mode (SRF04 compatible)](image/SRF05_Ultrasonic_sensor_3.png "wikilink")
-![Connections for 2-pin Trigger/Echo Mode (SRF04 compatible)](image/SRF05_Ultrasonic_sensor_4.png "wikilink")
+This mode uses separate trigger and echo pins, and is the simplest mode to use. All code examples for the SRF04 will work for the SRF05 in this mode. To use this mode, just leave the mode pin unconnected - the SRF05 has an internal pull up resistor on this pin. ![Connections for 2-pin Trigger/Echo Mode (SRF04 compatible)](image/srf05_ultrasonic_sensor_3.png "wikilink")
+![Connections for 2-pin Trigger/Echo Mode (SRF04 compatible)](image/srf05_ultrasonic_sensor_4.png "wikilink")
 
 Mode 2 - Single pin for both Trigger and Echo
 ---------------------------------------------
 
-This mode uses a single pin for both Trigger and Echo signals, and is designed to save valuable pins on embedded controllers. To use this mode, connect the mode pin to the 0v Ground pin. The echo signal will appear on the same pin as the trigger signal. The SRF05 will not raise the echo line until 700uS after the end of the trigger signal. You have that long to turn the trigger pin around and make it an input and to have your pulse measuring code ready. The PULSIN command found on many popular controllers does this automatically. ![Connections for single pin Trigger/Echo Mode](image/SRF05_Ultrasonic_sensor_5.png "wikilink") ![Connections for 2-pin Trigger/Echo Mode (SRF04 compatible)](image/SRF05_Ultrasonic_sensor_6.png "wikilink")
+This mode uses a single pin for both Trigger and Echo signals, and is designed to save valuable pins on embedded controllers. To use this mode, connect the mode pin to the 0v Ground pin. The echo signal will appear on the same pin as the trigger signal. The SRF05 will not raise the echo line until 700uS after the end of the trigger signal. You have that long to turn the trigger pin around and make it an input and to have your pulse measuring code ready. The PULSIN command found on many popular controllers does this automatically. ![Connections for single pin Trigger/Echo Mode](image/srf05_ultrasonic_sensor_5.png "wikilink") ![connections for 2-pin trigger/echo mode (srf04 compatible)](image/srf05_ultrasonic_sensor_6.png "wikilink")
 
 To use mode 2 with the Basic Stamp BS2, you simply use PULSOUT and PULSIN on the same pin, like this:
 
@@ -41,13 +41,13 @@ The other set of 5 pins
 
 The 5 pins marked "programming pins" are used once only during manufacture to program the Flash memory on the PIC16F630 chip. The PIC16F630's programming pins are also used for other functions on the SRF05, so make sure you don't connect anything to these pins, or you will disrupt the modules operation.
 
-![400px](image/SRF05_Ultrasonic_sensor_7.png "wikilink")
+![400px](image/srf05_ultrasonic_sensor_7.png "wikilink")
 
 Changing beam pattern and beam width
 ------------------------------------
 
 You can't! This is a question which crops up regularly, however there is no easy way to reduce or change the beam width that I'm aware of. The beam pattern of the SRF05 is conical with the width of the beam being a function of the surface area of the transducers and is fixed. The beam pattern of the transducers used on the SRF05, taken from the manufacturers data sheet, is shown below.
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SRF05 Ultrasonic sensor (SKU:SEN0006)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0006&product_id=333)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [srf05 ultrasonic sensor (sku:sen0006)](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0006&product_id=333)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 

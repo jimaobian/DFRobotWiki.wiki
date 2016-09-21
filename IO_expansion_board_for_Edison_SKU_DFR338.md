@@ -1,5 +1,5 @@
 
-![IO expansion board for Edison](image/DFR0338.JPG "wikilink")
+![IO expansion board for Edison](image/dfr0338.jpg "wikilink")
 
 Introduction
 ------------
@@ -19,7 +19,7 @@ Application
 Pinout Diagram
 --------------
 
-![IO expansion board for Edison Controller](image/DFR0338_pinout.png "wikilink")
+![IO expansion board for Edison Controller](image/dfr0338_pinout.png "wikilink")
 
 Tutorial
 ------------
@@ -38,7 +38,7 @@ Part List:
 
 ##### Hardware Connection Diagram
 
-![Hardware Connection Diagram](image/DFR0338_PC_connection1.jpg "wikilink")
+![Hardware Connection Diagram](image/dfr0338_pc_connection1.jpg "wikilink")
 
 #### The Construction of the Software Environment
 
@@ -56,34 +56,34 @@ Extract to your local folder.
 
     NOTE: There is a bug with Edison Arduion IDE, you have to change your PC location to U.S to avoid IDE FC.
 
-Control Panel--&gt;Change data, time or number formats--&gt;Format--&gt;English(United States) ![center](image/DFR0331_Postition.png "wikilink")
+Control Panel--&gt;Change data, time or number formats--&gt;Format--&gt;English(United States) ![center](image/dfr0331_postition.png "wikilink")
 
 Open Edison Arduion IDE
 **B.Install Driver**
 Download [FTDI drivers](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.10.00%20WHQL%20Certified.exe)
-Install CDM v2.10.00 WHQL Certified.exe ![center](image/DFR0331_driver1.png "wikilink")
-![center](image/DFR0331_driver2.png "wikilink")
+Install CDM v2.10.00 WHQL Certified.exe ![center](image/dfr0331_driver1.png "wikilink")
+![center](image/dfr0331_driver2.png "wikilink")
 
-Download [Intel Edison Drivers](https://communities.intel.com/docs/DOC-23242) ![center](image/DFR0331_Edison_driver.png "wikilink")
+Download [Intel Edison Drivers](https://communities.intel.com/docs/DOC-23242) ![center](image/dfr0331_edison_driver.png "wikilink")
 
 Install Edison Driver
 
-![center](image/DFR0331_Edison_driver1.png "wikilink")
-![center](image/DFR0331_Edison_driver2.png "wikilink")
-![center](image/DFR0331_Edison_driver3.png "wikilink")
-Open the Device Manager, and check Device Driver ![center](image/DFR0331_Edison_Device_Manager.png "wikilink")
+![center](image/dfr0331_edison_driver1.png "wikilink")
+![center](image/dfr0331_edison_driver2.png "wikilink")
+![center](image/dfr0331_edison_driver3.png "wikilink")
+Open the Device Manager, and check Device Driver ![center](image/dfr0331_edison_device_manager.png "wikilink")
 **C.Quick test with the module**
 Open Edison Arduino IDE and open a sample code "Blink"
-![center](image/DFR0331_Edison_Quicktest_Blink.png "wikilink")
+![center](image/dfr0331_edison_quicktest_blink.png "wikilink")
 Select Tools--&gt;Board--&gt;Intel Edison
 Select Tools--&gt;Serial Port--&gt;COM xx
-![center](image/DFR0331_Edison_Quicktest_Board.png "wikilink")
+![center](image/dfr0331_edison_quicktest_board.png "wikilink")
 When the uploading has been finished, the LED will be flashing once a second.
 
-![center](image/DFR0338_IO_expansion_shield_For_Edison_Quicktest_Board_Blink.jpg "wikilink")
+![center](image/dfr0338_io_expansion_shield_for_edison_quicktest_board_blink.jpg "wikilink")
 More
 ------------
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1244&search=DFR0338&description=true#.VqX6PRWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1244&search=dfr0338&description=true#.vqx6prwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

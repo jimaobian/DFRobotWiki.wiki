@@ -21,7 +21,7 @@ Specification
 Diagram
 -------
 
-![300px](image/Solar_Charger_dig.png "wikilink")
+![300px](image/solar_charger_dig.png "wikilink")
 **Port Description:**
 
 -   PWR IN:4.4~6V power input terminal. You should connect it to a solar battery. The maximum output voltage of the solar battery should be in the range of 4.4V to 6V.
@@ -48,7 +48,7 @@ Application
 \*[Solar Panel (5v 260mA)](http://www.dfrobot.com/index.php?route=product/product&filter_name=solar&product_id=996#.U3Mhm_mSyCk)
 \*\[Solar Charger\]
 \*[3.7V Polymer Lithium Ion Battery - 1000mAh](http://www.dfrobot.com/index.php?route=product/product&filter_name=3.7&product_id=437#.U3Mh7fmSyCk)
-![400px](image/DSC0301.JPG "wikilink")
+![400px](image/dsc0301.jpg "wikilink")
 
 
 Documents

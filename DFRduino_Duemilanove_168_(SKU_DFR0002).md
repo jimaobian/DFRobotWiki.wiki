@@ -9,7 +9,7 @@ This product has been discontinued
 Introduction
 ------------
 
-![DFRduino Duemilanove 168 (SKU:DFR0002)](image/DFR0002.jpg "wikilink")
+![DFRduino Duemilanove 168 (SKU:DFR0002)](image/dfr0002.jpg "wikilink")
 
 -   Based on the single chip ATmega168
 -   DFRduino microcontroller module with USB connection

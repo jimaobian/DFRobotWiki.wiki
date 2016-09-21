@@ -1,5 +1,5 @@
 
-![Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: SEN0148)](image/IGP0526.jpg "wikilink")
+![Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: SEN0148)](image/igp0526.jpg "wikilink")
 
 Introduction
 ------------
@@ -45,7 +45,7 @@ Connecting diagram
 
 <span style="color: red; ">Caution: the line to the ground is blue instead of black.</span>
 
-![](image/Temperature_and_humidity_sensor_(FIT0320).png "wikilink")
+![](image/temperature_and_humidity_sensor_(fit0320).png "wikilink")
 
 Sample Code
 -----------
@@ -99,6 +99,6 @@ Documents
 -   [Arduino Library](http://www.dfrobot.com.cn/download/SHT1x.zip)
 -   [Sensirion home page](http://www.sensirion.com)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Temperature and Humidity sensor (With Stainless Steel Probe) _SKU:SEN0148](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=912#.UniMMJH7k8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [temperature and humidity sensor (with stainless steel probe) _sku:sen0148](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=912#.uniMMJH7k8M)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: FIT_Series](/category:_FIT_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![right](image/IPS.jpg "wikilink") So you have a Raspberry Pi, a MK802 series or a Cubieboard? Cool. You hacked it and had it working as a mini pc? Cooler. But wait, a computer has a screen, literally. Why not try a beatutiful 7" diagonal-1280x800IPS HDMI/VGA/AV display? Connect a HDMI cable or pluging in directly the MK802(shown in picture) can make it work quickly.
+![right](image/ips.jpg "wikilink") so you have a raspberry pi, a mk802 series or a cubieboard? cool. you hacked it and had it working as a mini pc? cooler. but wait, a computer has a screen, literally. why not try a beatutiful 7" diagonal-1280x800IPS HDMI/VGA/AV display? Connect a HDMI cable or pluging in directly the MK802(shown in picture) can make it work quickly.
 
 A power adapter is needed for this cute monitor.It could be 5~24V(2A will be better). Whatsmore, the driver board can drive screens between 4.3" and 15", the singal will take the full screen when the resolution ratio is 1280X720. And if you still havn't got any friendly monitor for your project,just try it!
 
@@ -29,7 +29,7 @@ Specification
 Connection Diagram
 ------------------
 
-![7" Diagonal - 1280x800 IPS HDMI/VGA/AV Display](image/7IPSconnection.png "wikilink")
+![7" Diagonal - 1280x800 IPS HDMI/VGA/AV Display](image/7ipsconnection.png "wikilink")
 
 [Video tutorial, getting started](http://youtu.be/Rw6JxclEpMA)
 
@@ -40,6 +40,6 @@ More
 -   [Source for the STL files of the case](http://www.thingiverse.com/thing:512405)
 -   [Untouchable PAD](http://www.instructables.com/id/Untouchable-PAD/)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=993#.Ug2WKZJ9eo1) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=993#.ug2wkzj9eo1) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

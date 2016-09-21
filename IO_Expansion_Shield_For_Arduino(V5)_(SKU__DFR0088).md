@@ -1,5 +1,5 @@
 
-![IO Expansion Shield For Arduino(V5) SKU: DFR0088](image/DFR0088.jpg "wikilink") ![IO Expansion Shield For Arduino(V6) SKU:DFR0219](image/DFR0219oVERALL.jpg "wikilink")
+![IO Expansion Shield For Arduino(V5) SKU: DFR0088](image/dfr0088.jpg "wikilink") ![io expansion shield for arduino(v6) sku:dfr0219](image/dfr0219overall.jpg "wikilink")
 
 Overview
 --------
@@ -50,12 +50,12 @@ So, to transmit data from Arduino Digital Pin 1 you need to take Digital pin 2 h
 Pin Out
 -------
 
-![IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](image/DFR0088_PinOut_V11.png "wikilink")
+![IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](image/dfr0088_pinout_v11.png "wikilink")
 
 Shield functions & pins usage
 -----------------------------
 
-![Shield pin usage](image/DFR0088_Shield_functions_and_pin_used.png "wikilink")
+![Shield pin usage](image/dfr0088_shield_functions_and_pin_used.png "wikilink")
 
 Sample Code
 -----------
@@ -122,6 +122,6 @@ Documents
 -   [Schematics](http://www.dfrobot.com/image/data/DFR0088/Arduino%20Expansion%20V5%20SCH.pdf)
 -   [Shield diagram](http://www.shieldlist.org/dfrobot/ioexpansion-v5)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [IO Expansion Shield For Arduino(V5) (SKU: DFR0088)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0088&category_id=0&description=1&model=1&product_id=264)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [io expansion shield for arduino(v5) (sku: dfr0088)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0088&category_id=0&description=1&model=1&product_id=264)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: source](/category:_source "wikilink")

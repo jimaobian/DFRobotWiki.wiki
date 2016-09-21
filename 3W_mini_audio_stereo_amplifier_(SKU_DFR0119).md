@@ -1,5 +1,5 @@
 
-![](image/DFR0119new.JPG "wikilink")
+![](image/dfr0119new.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,7 +18,7 @@ Specifications
 Connection Diagram
 ------------------
 
-![](image/DFR0119Connection.PNG "wikilink")
+![](image/dfr0119connection.png "wikilink")
 
 Sleep Mode:
 When the "SW" PIN is low(0V), it will turn off the amplifier's bias circuitry. and enter the sleeping mode.
@@ -31,6 +31,6 @@ Documents
 
 [PAM8403 Datasheet](http://www.dfrobot.com/image/data/DFR0119/pam8403.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [3W mini audio stereo amplifier](http://www.dfrobot.com/index.php?route=product/product&filter_name=3W%20mini%20audio%20stereo%20amplifier&product_id=423#.U6EXgPlyDFJ)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [3w mini audio stereo amplifier](http://www.dfrobot.com/index.php?route=product/product&filter_name=3w%20mini%20audio%20stereo%20amplifier&product_id=423#.u6eXgPlyDFJ)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")

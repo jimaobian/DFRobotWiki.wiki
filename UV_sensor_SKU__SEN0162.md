@@ -1,5 +1,5 @@
 
-![](image/SEN0162.jpg "wikilink")
+![](image/sen0162.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,8 +28,8 @@ Specification
 Diagram
 -------
 
-![SEN0162 Connection diagram](image/SEN0162_UV_Arduino_Connection.png "wikilink")
-![UV index](image/UV_index.png "wikilink")
+![SEN0162 Connection diagram](image/sen0162_uv_arduino_connection.png "wikilink")
+![UV index](image/uv_index.png "wikilink")
 
 ### Sample Code
 
@@ -63,7 +63,7 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [UV Sensor (SKU:SEN0162)](http://www.dfrobot.com/index.php?route=product/product&product_id=1273&search=SEN0162&description=true#.VqC8FhWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uv sensor (sku:sen0162)](http://www.dfrobot.com/index.php?route=product/product&product_id=1273&search=sen0162&description=true#.vqc8FhWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![MD1.3 2A Dual Motor Controller (SKU: DRI0002)](image/MD1.3_2A_Dual_Motor_Controller.jpg "wikilink")
+![MD1.3 2A Dual Motor Controller (SKU: DRI0002)](image/md1.3_2a_dual_motor_controller.jpg "wikilink")
 
 This is a 4.8-46V, 2A Dual Motor Controller which is the revised version of the DF-MDV1.0. Its performance has been improved greatly. It can bear larger current due to the increased haetsink dissipation. It is easy to control, using LGS's outstanding high-power motor driver chip, the L298N. This chip allows for direct drive of two bi-directional DC motors, and incorporates high-speed short diodes for protection. Drive current up to 2A per motor output. The driver uses a broad-brush design to reduce wire resistance.
 
@@ -25,12 +25,12 @@ Specifications
 Pin Out
 -------
 
-![500px](image/Dfrobot-dual-motor-controller-specifications-B.jpg "wikilink")
+![500px](image/dfrobot-dual-motor-controller-specifications-b.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![600px](image/DRI0002_CD.jpg "wikilink") NOTE: Ensure you have a ground wire running between Arduino GND and motor controller GND where battery power GND is connected.
+![600px](image/dri0002_cd.jpg "wikilink") NOTE: Ensure you have a ground wire running between Arduino GND and motor controller GND where battery power GND is connected.
 
 Sample Code
 -----------
@@ -87,6 +87,6 @@ void loop()
 Documents
 ---------
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [MD1.3 2A Dual Motor Controller (SKU: DRI0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [md1.3 2a dual motor controller (sku: dri0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0002&category_id=0&description=1&model=1&product_id=66)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

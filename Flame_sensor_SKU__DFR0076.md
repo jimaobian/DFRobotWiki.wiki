@@ -1,5 +1,5 @@
 
-![Flame sensor V2](image/Flame_sensor_v2.jpg "wikilink")
+![Flame sensor V2](image/flame_sensor_v2.jpg "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Tutorial
 
 ### Connection Diagram
 
-![connection diagram](image/DFR0076_Diagram_en.png "wikilink")
+![connection diagram](image/dfr0076_diagram_en.png "wikilink")
 
 ### Sample Code
 
@@ -91,6 +91,6 @@ More
 ----
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0076&product_id=195#.UiBZuNL8n0N) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0076&product_id=195#.uibzunl8n0n) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

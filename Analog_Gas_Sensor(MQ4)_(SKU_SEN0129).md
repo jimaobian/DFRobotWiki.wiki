@@ -23,7 +23,7 @@ Pin Definition
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/Analoginputsensor.jpg "wikilink")
+![Analog Sensor Pin Definition](image/analoginputsensor.jpg "wikilink")
 
 Potentiometer
 =============
@@ -37,7 +37,7 @@ Potentiometer is used to calibrate the readings from this sensor as stated on th
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Connect_DFR0049.png "wikilink")
+![Analog sensor connection diagram](image/connect_dfr0049.png "wikilink")
 
 Sample Code
 -----------
@@ -58,6 +58,6 @@ delay(100);
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Analog Gas Sensor(MQ4) (SKU:DFR0129)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gas&product_id=683)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [analog gas sensor(mq4) (sku:dfr0129)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gas&product_id=683)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

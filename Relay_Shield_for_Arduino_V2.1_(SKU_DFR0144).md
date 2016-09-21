@@ -1,5 +1,5 @@
 
-![Relay Shield for Arduino V2.1](image/DFR0144_pic.jpg "wikilink")
+![Relay Shield for Arduino V2.1](image/dfr0144_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -36,7 +36,7 @@ PinOut
 
 |                                                |                                                                                                                   |
 |------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| ![400px](image/DFR0144_pin_out.png "wikilink") | |                                               |                               |                               |
+| ![400px](image/dfr0144_pin_out.png "wikilink") | |                                               |                               |                               |
                                                   |-----------------------------------------------|-------------------------------|-------------------------------|
                                                   | **Pin**                                       | **Pin State:HIGH**            | **Pin State:LOW**             |
                                                   | Digital 2                                     | NC1 is disconnected with COM1 | NC1 is connected with COM1    |
@@ -69,14 +69,14 @@ Tutorial
 
 In this sample connection diagram it shows how LED can be controlled via relays, while this is a bit of overkill for controlling LEDs its only meant to be an example. These relays can be used to control lamps, or some other mid-voltage range appliances.
 
-![Figure1:Controlling LEDs with one relay](image/G9173.png "wikilink")
+![Figure1:Controlling LEDs with one relay](image/g9173.png "wikilink")
 
 ### Plugging in an appliance
  We will use "NO" for our example, using "NC" will simply reverse the logic, as explained above.
 
 We recommend using a swappable cable to do this with, as using a relay requires you to perform some minor surgery on the appliance's cable. To plug in an appliance such as a lamp: Cut and strip a portion of the positive wire so that you end up with two ends of the wire as shown in Figure 2.
 
-The relay should have the positive wire of the device being used connected to "COM" and to "NO" as shown in figure 2, and any digital signal pin on the arduino end (For example pin 13). Sending a digital high or a "1" will trigger the relay. Sending a digital low or "0" will disable the relay. ![Figure2:Lamp Demo](image/Lamp_demo.png "wikilink")
+The relay should have the positive wire of the device being used connected to "COM" and to "NO" as shown in figure 2, and any digital signal pin on the arduino end (For example pin 13). Sending a digital high or a "1" will trigger the relay. Sending a digital low or "0" will disable the relay. ![Figure2:Lamp Demo](image/lamp_demo.png "wikilink")
 {|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 Please be vary carful not to play with live circuits! 120V or 220V should not be taken lightly. Make sure the appliance to be tinckered with is unplugged from mains. DO NOT CONNECT IT TO THE WALL WHILE MESSING WITH THE CABLE!
@@ -216,7 +216,7 @@ FAQ
 
 '''A3. ''' It's easy to make it just by removing the jumper on the board and then connect the pin of Relay1 to any Digital pin you need, read more on [DFRobot Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1562#p7848)
 
-![For A4. Xbee pin attached with Relay control pin](image/Relay_Shield_DFR0144_sch_for_xbee.png "wikilink")
+![For A4. Xbee pin attached with Relay control pin](image/relay_shield_dfr0144_sch_for_xbee.png "wikilink")
 
 |                                                                                                                                                     |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -243,5 +243,5 @@ More
 -   \[<http://www.dfrobot.com/wiki/index.php/Xbee>| Xbee tutorial\]
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0144&product_id=496) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0144&product_id=496) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shield](/category:_Shield "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![Connection](image/DFR0314_CCD_product.png "wikilink")
+![Connection](image/dfr0314_ccd_product.png "wikilink")
 
 Introduction
 ------------
@@ -29,10 +29,10 @@ Specification
 
 Pinout 
 ------------
- ![Decoder Data Output](image/DecoderDataOutput.jpg "wikilink")
+ ![Decoder Data Output](image/decoderdataoutput.jpg "wikilink")
 
 
-![image:Db9Female.jpg](image/Db9Female.jpg "wikilink")
+![image:Db9Female.jpg](image/db9female.jpg "wikilink")
 
 Trigger Button
 --------------
@@ -78,10 +78,10 @@ void loop() {
 Example
 -------
 
-![Connection](image/DFR0314_CCD_connection.JPG "wikilink") ![Scan a barcode](image/DFR0314_CCD_SCAN.JPG "wikilink") By using a [RS232-TTL converter](http://www.dfrobot.com/index.php?route=product/product&product_id=1029&search=RS232&description=true) with the module and Arduino, and please upload the sketch above to Arduino card. Then you can open your serial monitor, choosing 9600bps, and then scan a barcode, you will see the barcode info in the serial monitor.
+![Connection](image/dfr0314_ccd_connection.jpg "wikilink") ![scan a barcode](image/dfr0314_ccd_scan.jpg "wikilink") by using a [rs232-ttl converter](http://www.dfrobot.com/index.php?route=product/product&product_id=1029&search=rs232&description=true) with the module and arduino, and please upload the sketch above to arduino card. then you can open your serial monitor, choosing 9600bps, and then scan a barcode, you will see the barcode info in the serial monitor.
 
 
-![image:DFR0314 CCD check serial monitor.png](image/DFR0314_CCD_check_serial_monitor.png "wikilink")
+![image:DFR0314 CCD check serial monitor.png](image/dfr0314_ccd_check_serial_monitor.png "wikilink")
 
 Documents
 ---------
@@ -93,7 +93,7 @@ Documents
 FAQ
 ---
 
-![For A1, please power it throught a USB cable](image/Barcode_DFR0314_power_by_USB.jpg "wikilink")
+![For A1, please power it throught a USB cable](image/barcode_dfr0314_power_by_usb.jpg "wikilink")
 
 |                                                                                                      |
 |------------------------------------------------------------------------------------------------------|
@@ -102,5 +102,5 @@ FAQ
 
 '''A1. '''sorry that there was no LED as an power indicator on the module, but a buzzer which will make a sound when it gets powered on. And by pressing the yellow button, the camera will scan a barcode while making a sound and the camera will flash a red light.
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1135&search=DFR0314&description=true) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1135&search=dfr0314&description=true) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Light&Imaging](/category:_Light&Imaging "wikilink")

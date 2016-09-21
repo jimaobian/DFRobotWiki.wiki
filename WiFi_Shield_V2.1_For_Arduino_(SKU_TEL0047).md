@@ -1,5 +1,5 @@
 
-![](image/Tel0047.JPG "wikilink")
+![](image/tel0047.jpg "wikilink")
 
 Introduction
 ------------
@@ -74,9 +74,9 @@ To enter AT Mode set the jumpers to "USB" and the switch to "RUN" use a terminal
 ### Configuring PuTTy
  Before you open a PuTTy session you should configure PuTTy to display your input and the module's output.
 Step 1:
-![Set local Echo](image/Wifi2Putty2.jpg "wikilink")
+![Set local Echo](image/wifi2putty2.jpg "wikilink")
 Step 2:
-![configure com port](image/Wifi2Putty1.jpg "wikilink")
+![configure com port](image/wifi2putty1.jpg "wikilink")
 Please change the com port value to your Arduino's com port. You can check this in the Arduino's IDE.
 ## AT Commands
  The following AT commands are a quick review of the essentials needed to get your Wifi Shield connected to your network with a UDP server running on port 4000. This is not meant to be an all encompassing tutorial. If you would like to make a more complex setup please refer to the WizFi datasheet provided in the documents section of this wiki for a complete list of AT commands and their description.
@@ -143,5 +143,5 @@ V2.2 Improvements:
 1.  Run/Prog Communicate with the Wifi / Disconnect the TTL pins from Wifi for programming Arduino
 2.  USB/Arduino Drive the wifi direcly via USB communication / Drive the wifi module via Arduino TTL
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [WiFi Shield V2.2 For Arduino (SKU:TEL0047)](http://www.dfrobot.com/index.php?route=product/product&filter_name=wifi&product_id=548)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [wifi shield v2.2 for arduino (sku:tel0047)](http://www.dfrobot.com/index.php?route=product/product&filter_name=wifi&product_id=548)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: TEL_Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Shields](/category:_Shields "wikilink") [category: Source](/category:_Source "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

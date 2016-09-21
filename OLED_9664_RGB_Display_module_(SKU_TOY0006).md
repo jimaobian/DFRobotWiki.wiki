@@ -1,5 +1,5 @@
 
-![OLED 9664 RGB Display module](image/Toy0006_pic.jpg "wikilink")
+![OLED 9664 RGB Display module](image/toy0006_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -24,7 +24,7 @@ Specification
 Connecting Digram
 -----------------
 
-![center](image/TOY0006_Dia.jpg "wikilink")
+![center](image/toy0006_dia.jpg "wikilink")
 {|border="1" |- |align="center"|OLED 9664 module |align="center"|Arduino Uno |- |align="center"|3.3V |align="center"|3.3V |- |align="center"|5V |align="center"|5V |- |align="center"|G |align="center"|GND |- |align="center"|RST |align="center"|D6 |- |align="center"|SCK |align="center"|D13 |- |align="center"|SI |align="center"|D11 |- |align="center"|CS |align="center"|D10 |- |align="center"|DC |align="center"|D7
 
 |}

@@ -1,5 +1,5 @@
 
-![DFRduino Bluetooth Bee (SKU:TEL0023)](image/TEL0023_overallpic.png "wikilink")
+![DFRduino Bluetooth Bee (SKU:TEL0023)](image/tel0023_overallpic.png "wikilink")
 
 Introduction
 ------------
@@ -33,7 +33,7 @@ Specifications
 Pin out
 -------
 
-![image:BLUETOOHBEESKU_TEL0023_overall.jpg](image/BLUETOOHBEESKU_TEL0023_overall.jpg "wikilink")
+![image:BLUETOOHBEESKU_TEL0023_overall.jpg](image/bluetoohbeesku_tel0023_overall.jpg "wikilink")
 
 Tutorial
 --------
@@ -152,6 +152,6 @@ More
 -   **Sharing**
     -   [How to control Arduino wirelessl/ bluetooth by phone](http://www.dfrobot.com/forum/viewtopic.php?f=5&t=1659)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") Go shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0023&product_id=193) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") go shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=tel0023&product_id=193) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: Modules](/category:_Modules "wikilink")

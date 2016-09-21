@@ -1,5 +1,5 @@
 
-![Arduino Mega (SKU: DFR0083)](image/Arduino_Mega.jpg "wikilink")
+![Arduino Mega (SKU: DFR0083)](image/arduino_mega.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,6 +18,6 @@ Documents
 -   [Arduino Forum](http://www.arduino.cc/cgi-bin/yabb2/YaBB.pl)
 -   [ATMega1280 Datasheet](http://www.sparkfun.com/datasheets/Components/ATMega1280.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Mega (SKU: DFR0083)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0083&category_id=0&description=1&model=1&product_id=171)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino mega (sku: dfr0083)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0083&category_id=0&description=1&model=1&product_id=171)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

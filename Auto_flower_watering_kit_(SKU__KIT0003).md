@@ -1,5 +1,5 @@
 
-![Free Life V1.0](image/KIT0003_P1.jpg "wikilink")
+![Free Life V1.0](image/kit0003_p1.jpg "wikilink")
 
 Introduction
 ------------
@@ -51,7 +51,7 @@ Specification
 Diagram
 -------
 
-![Overall diagram](image/KIT0003_Diam.png "wikilink")
+![Overall diagram](image/kit0003_diam.png "wikilink")
 
 ### Connection introdutions
 
@@ -257,9 +257,9 @@ FAQ
 | '''Q.What the datas mean in serial monitor ? ''' |
 
 
-'''A.![Sb](image/Sb2.png "wikilink") '''
+'''A.![Sb](image/sb2.png "wikilink") '''
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Auto flower watering kit V2 (SKU:KIT0003)](http://www.dfrobot.com/index.php?route=product/product&filter_name=kit0003&product_id=641)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [auto flower watering kit v2 (sku:kit0003)](http://www.dfrobot.com/index.php?route=product/product&filter_name=kit0003&product_id=641)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

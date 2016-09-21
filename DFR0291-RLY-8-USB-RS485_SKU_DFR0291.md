@@ -35,7 +35,7 @@ How To Use
 
 ### Connection Diagram
 
-![center](image/first_DRU.png "wikilink")
+![center](image/first_dru.png "wikilink")
 
 ### Device Instructions
 
@@ -48,7 +48,7 @@ How To Use
 3) Open the serial port and input relay address (Default: 0x11). Click “Read the relay status”.
 ![center](image/readstate.png "wikilink")
 4)Click “Open” and “Close” to control relay.
-![center](image/state_OF8.png "wikilink")
+![center](image/state_of8.png "wikilink")
 
 ### Change Device Address
 

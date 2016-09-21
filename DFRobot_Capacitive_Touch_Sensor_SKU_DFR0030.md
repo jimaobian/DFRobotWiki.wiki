@@ -1,5 +1,5 @@
 
-![DFRobot Capacitive Touch Sensor](image/Capacitive_Touch_Sensor.jpg "wikilink")
+![DFRobot Capacitive Touch Sensor](image/capacitive_touch_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Tutorial
 
 ### Connection Diagram
 
-![connection diagram](image/Touch_Sensor_Connection_Diagram.png "wikilink")
+![connection diagram](image/touch_sensor_connection_diagram.png "wikilink")
 
 ### Sample Code
 
@@ -68,5 +68,5 @@ Version History
 
 -   [DFRobot Capacitive Touch Sensor(SKU:DFR0030)](http://www.dfrobot.com/wiki/index.php/DFRobot_Capacitive_Touch_Sensor_(SKU:DFR0030))
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0030&category_id=0&description=1&model=1&product_id=78)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0030&category_id=0&description=1&model=1&product_id=78)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

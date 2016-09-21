@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRobot Grayscale Sensor](image/sensors_for_arduino6.png "wikilink") The *DFRobot Grayscale Sensor* is an analog sensor. It is a special sensor with arduino expansion boards. The Gray-scale sensor interface uses PH 2.0 socket. The power supply needs the same controller, typically for 3.3V or 5V.
+![DFRobot Grayscale Sensor](image/sensors_for_arduino6.png "wikilink") the *dfrobot grayscale sensor* is an analog sensor. it is a special sensor with arduino expansion boards. the gray-scale sensor interface uses ph 2.0 socket. the power supply needs the same controller, typically for 3.3v or 5V.
 
 Specification
 -------------
@@ -20,12 +20,12 @@ The definition of gray-scale sensor pin is
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/Analoginputsensor.jpg "wikilink")
+![Analog Sensor Pin Definition](image/analoginputsensor.jpg "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/Analogsensor_CD.jpg "wikilink")
+![Analog sensor connection diagram](image/analogsensor_cd.jpg "wikilink")
 
 Sample Code
 -----------
@@ -44,6 +44,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Grayscale Sensor (SKU:DFR0022)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0022&category_id=0&description=1&model=1&product_id=81)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot grayscale sensor (sku:dfr0022)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0022&category_id=0&description=1&model=1&product_id=81)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

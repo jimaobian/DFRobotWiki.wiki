@@ -1,12 +1,12 @@
 
-![URM04 V2.0](image/URM04_V2.0.png "wikilink") ![Figure 1: URM04 Beam Width 60 degree](image/URM04_V2.0_1.png "wikilink")
+![URM04 V2.0](image/urm04_v2.0.png "wikilink") ![figure 1: urm04 beam width 60 degree](image/urm04_v2.0_1.png "wikilink")
 
 Introduction
 ------------
 
 |                                               |                                        |                                                                                                                                                          |
 |-----------------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![center](image/warning_yellow.png "wikilink") | style="float:left; margin-left: 10px;" | A. Please read this mannual carefully before power on the device. B. Do not use this device for military or medical purpose as they are not designed to. |
+| ![center](image/warning_yellow.png "wikilink") | style="float:left; margin-left: 10px;" | a. please read this mannual carefully before power on the device. b. do not use this device for military or medical purpose as they are not designed to. |
 
 URM04 is developed based upon our popular URM37 ultrasonic sensor. The RS485 interface allows a number of sensors working together. Up to 32 URM04 may be connected together in a network.
 
@@ -193,20 +193,20 @@ As the sensor uses RS485 interface which can not be connected directly to the MC
 
 For PC users, either a USB-RS485 or RS232-RS485 converter will bridge the gap. A diagram is depicted in Figure 5 and 6.
 
-![Figure 4 Connect Sensor to MCU via MAX485](image/URM04_V2.0_4.png "wikilink")
+![Figure 4 Connect Sensor to MCU via MAX485](image/urm04_v2.0_4.png "wikilink")
 
-![Figure 5 Connect Sensor to PC via USB-RS485 converter](image/URM04_V2.0_5.png "wikilink")
+![Figure 5 Connect Sensor to PC via USB-RS485 converter](image/urm04_v2.0_5.png "wikilink")
 
-![Figure 6 Connect Sensor to PC via RS232-RS485 Converter](image/URM04_V2.0_6.png "wikilink")
+![Figure 6 Connect Sensor to PC via RS232-RS485 Converter](image/urm04_v2.0_6.png "wikilink")
 
-![Figure 7 Connect Sensor to Arduino Via MAX485 IC](image/URM04-Con.png "wikilink")
+![Figure 7 Connect Sensor to Arduino Via MAX485 IC](image/urm04-con.png "wikilink")
 
 Sensor Networking
 -----------------
 
 Upto 32 URM04 sensors are able to join a network. Simply serially connect the sensors uses twisted pair cables. A diagram is illustrated in Figure 7.
 
-![Figure 7 URM04 Networking](image/URM04_V2.0_7.png "wikilink")
+![Figure 7 URM04 Networking](image/urm04_v2.0_7.png "wikilink")
 
 Arduino sketch for driving one URM04 sensor
 -------------------------------------------
@@ -527,6 +527,6 @@ Documents
 -   [Arduino Sample code](http://www.dfrobot.com/image/data/SEN0002/URM04Sample.rar)
 -   [Test Software(Window version)](http://www.dfrobot.com/image/data/SEN0002/URMV4HelpMate.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM04 V2.0 (SKU:SEN0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0002&category_id=0&description=1&model=1&product_id=101)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm04 v2.0 (sku:sen0002)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0002&category_id=0&description=1&model=1&product_id=101)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink")

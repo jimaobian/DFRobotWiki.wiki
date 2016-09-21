@@ -1,5 +1,5 @@
 
-![](image/Veyron_Servo_Driver.png "wikilink")
+![](image/veyron_servo_driver.png "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ Specifications
 Pin Definitions
 ---------------
 
-![center](image/DRI0029Pindefine.PNG "wikilink")
+![center](image/dri0029pindefine.png "wikilink")
 
 Install Driver
 --------------
@@ -42,19 +42,19 @@ It requires to install the driver, when you use it for the first time.
 ## Windows OS Driver
  [Windows Driver Download](https://github.com/DFRobot/Visual-Servo-Controller/blob/master/drivers/mapleDrv.rar?raw=true)
 1) Connect Veyron Servo Driver 24-Channel to a computer via USB port(USB2.0 is better).And Open your PC Device Manager.
-![](image/Windows_driver_1.PNG "wikilink")
+![](image/windows_driver_1.png "wikilink")
 2) Press the "reset" button, the blue light will flash six times fast, then slow blink several times.
 3) Press the "reset" button again, and then press to hold "BOOTO" button during blue lights flashing rapidly, until the light starts blinking slowly. The blue light will keep flashing. Now you can install the driver.
-![](image/Windows_driver_2.PNG "wikilink")
+![](image/windows_driver_2.png "wikilink")
 4) Windows will prompt you for a driver, manually locate the directory, select mapleDrv --&gt;dfu_x64/dfu_x32(Please select your OS bit: 64-bits or 32-bits) in the folder. Next install a virtual serial port driver:
-![](image/Windows_driver_3.PNG "wikilink")
+![](image/windows_driver_3.png "wikilink")
 5) Reset Veyron Servo Driver 24-Channel with RET button, wait for the blue light stops flashing. At this point Windows will prompt to install the driver, too. Please manually locate the directory, select mapleDrv --&gt;serial in the folder. Until now, the driver has been installed
-![](image/Windows_driver_4.PNG "wikilink")
+![](image/windows_driver_4.png "wikilink")
 
 Relationship between Steering Angle and PWM Signal
 --------------------------------------------------
 
-![](image/PWM&angel.PNG "wikilink")
+![](image/pwm&angel.png "wikilink")
 
 Formula
 -------
@@ -85,11 +85,11 @@ Device List:
 In this section, we will use Arduino IDE as a Serial port communication tool to control the servo. And, you also could use other Serial port software, like putty, CoolTerm etc.
 Connect Micro USB cable to the Veyron Servo Driver 24-Channel, then the power indicator LED will be on. Connect an external 5V power to the VS and GND. Then switch the DIP 3 at SERIAL, USB has been defaulted to 57600 baudrate (cannot be changed), should be consistent with software.
 Open you Arduino IDE, click "Tools", select your board Serial port, and open the Serial monitor.
-Select "Carriage return",and the right baudrate. ![](image/DRI0029_USB.PNG "wikilink")
+Select "Carriage return",and the right baudrate. ![](image/dri0029_usb.png "wikilink")
 
 ### How to drive the board from Arduino
 
-![](image/DRI0029_Arduino.PNG "wikilink")
+![](image/dri0029_arduino.png "wikilink")
 
 #### Sample Code
 
@@ -197,7 +197,7 @@ The return value is one byte (binary), which means the servo current pulse width
 ### How to drive the board from the DFServo
 
 We have made a special software--DFServo to drive Veyron.
-![](image/DRI0029_DFServo.PNG "wikilink")
+![](image/dri0029_dfservo.png "wikilink")
 You could click here to check [DFServo tutorial](http://www.dfrobot.com/wiki/index.php/Visual_Servo_Controller).
 
 ### Veyron Servo Driver Wireless Communication
@@ -225,11 +225,11 @@ void loop() {
 
 #### Xbee Wireless Communication
 
-![](image/DRI0029_xbee.PNG "wikilink")
+![](image/dri0029_xbee.png "wikilink")
 
 #### APC220 Wireless Communication
 
-![](image/DRI0029_APC220.PNG "wikilink")
+![](image/dri0029_apc220.png "wikilink")
 
 Trouble Shooting
 ----------------
@@ -259,7 +259,7 @@ More
 -   **Share**
     -   [Arduino STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki), this method can help you install all the drivers you need, besides, it could allow you to program it using Arduino IDE if you'd like to. [Read the warning](https://www.dfrobot.com/wiki/index.php?title=Veyron_Servo_Driver_%2824-Channel%29_%28SKU:DRI0029%29#Introduction)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=DRI0029&product_id=1145#.U7pQkPlyDFI) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dri0029&product_id=1145#.u7pqkplydfi) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Shield](/category:_Shield "wikilink")
 

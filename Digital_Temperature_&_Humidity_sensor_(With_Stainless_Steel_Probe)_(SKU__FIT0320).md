@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](image/SHT1x_Humidity_and_Temperature_Sensor.jpg "wikilink")
+![SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](image/sht1x_humidity_and_temperature_sensor.jpg "wikilink")
 
 This is uses *SHT1x sensor*. SHT1x is individually calibrated in a precision humidity chamber. The calibration coefficients are programmed into an OTP memory on the chip. These coefficients are used to internally calibrate the signals from the sensors. The 2-wire serial interface and internal voltage regulation allows for easy and fast system integration. The tiny size and low power consumption makes SHT1x the ultimate choice for even the most demanding applications.
 
@@ -35,7 +35,7 @@ Applications
 
 connecting diagram
 ------------
- ![](image/Temperature_and_humidity_sensor_(FIT0320).png "wikilink")
+ ![](image/temperature_and_humidity_sensor_(fit0320).png "wikilink")
 
 Sample Code
 -----------
@@ -91,6 +91,6 @@ Documents
 -   [Calibration Certificate](http://www.sensirion.com/images/getFile?id=11)
 -   [Application Notes](http://www.sensirion.com/en/02_sensors/03_humidity/00_humidity_temperature_sensor/03_humidity_sensor_sht15.htm)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0066&category_id=0&description=1&model=1&product_id=80)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sht1x humidity and temperature sensor (sku: dfr0066)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0066&category_id=0&description=1&model=1&product_id=80)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: FIT_Series](/category:_FIT_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![ Bluno Beetle Shield V1.0](image/DFR0357_SVG.png "wikilink")
+![ Bluno Beetle Shield V1.0](image/dfr0357_svg.png "wikilink")
 
 Introduction
 ------------
@@ -16,21 +16,21 @@ Features
 -   Mounting holes x4 (3mm diameter)
 
 ## Pinouts
- ![600px](image/DFR0356_Pinouts.png "wikilink")
+ ![600px](image/dfr0356_pinouts.png "wikilink")
 
 ### Caution
 
 -   <big>1. If you plan to use the serial port or I2C interface you will need to solder leads to the solder pads on the back of the Beetle, as pictured: </big>
 
-![center](image/Bluno_beetle.png "wikilink")
+![center](image/bluno_beetle.png "wikilink")
 
 -   <big>2. When soldering the Beetle to the Shield, make sure the orientation of the Beetle is correct so as to avoid connecting the wrong pins. The beetle should sit on the shield as pictured:</big>
 
-![center](image/Bluno_beetle_orientation.png‎ "wikilink")
+![center](image/bluno_beetle_orientation.png‎ "wikilink")
 
 -   <big>3. Please note that the Vcc pins for analog expansion pins is fixed at 5v. The Vcc pins for digital expansion pins is dependent on your power supply (5-8v DC)</big>
 
-![600px](image/DFR0356_analogdigitalvoltage.png "wikilink")
+![600px](image/dfr0356_analogdigitalvoltage.png "wikilink")
 
 FAQ
 ---
@@ -44,4 +44,4 @@ There are no questions about this product yet. If you have any problems or sugge
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from the \[StoreLink **DFRobot Store**\] or a [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from the \[storelink **dfrobot store**\] or a [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).

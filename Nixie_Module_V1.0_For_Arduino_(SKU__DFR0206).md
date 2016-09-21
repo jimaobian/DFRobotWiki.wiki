@@ -1,5 +1,5 @@
 
-![](image/Dfr0206.jpg "wikilink")
+![](image/dfr0206.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ This Nixie module for Arduino makes it prossible to drive the Nixie tube directl
 Connection Diagram
 ------------------
 
-![Nixi tube Connection diagram](image/DFR0206_CD.png "wikilink")
+![Nixi tube Connection diagram](image/dfr0206_cd.png "wikilink")
 
 Sample Code
 -----------
@@ -107,7 +107,7 @@ More Link
 -   [Professor PAUL's First Impression of Nixie](http://blog.cravenfamily.com/2012/09/arduino-nixie-tube.html)
 -   [Hack A Day](http://hackaday.com/2012/09/09/it-was-only-a-matter-of-time-before-we-saw-nixie-modules-for-the-arduino/)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Nixie Module -Limited (Arduino Compatible)](http://www.dfrobot.com/index.php?route=product/product&product_id=738)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [nixie module -limited (arduino compatible)](http://www.dfrobot.com/index.php?route=product/product&product_id=738)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")
 
 [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRobot Tilt Sensor](image/sensors_for_arduino10.png "wikilink") The *DFRobot Tilt Sensor* is a digital mercury-based tilt switch that is either closed, disconnected or open. The module is based on the number of mercury switches. The mercury flows to the low-lying and could therefore be used as a simple tilt sensor. The dedicated sensor expansion boards with the Arduino, in combination, can achieve very interesting and an interactive work.
+![DFRobot Tilt Sensor](image/sensors_for_arduino10.png "wikilink") the *dfrobot tilt sensor* is a digital mercury-based tilt switch that is either closed, disconnected or open. the module is based on the number of mercury switches. the mercury flows to the low-lying and could therefore be used as a simple tilt sensor. the dedicated sensor expansion boards with the Arduino, in combination, can achieve very interesting and an interactive work.
 
 *Note: Mercury is a toxic substance, please be careful to avoid breaking the glass case.*
 
@@ -23,12 +23,12 @@ Touch Sensor module pin definition :
 
 :\#GND
 
-![digital input module](image/Tilt_Sensor.png "wikilink")
+![digital input module](image/tilt_sensor.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Tilt_Sensor_Connection_Diagram.png "wikilink")
+![Digital module connection diagram](image/tilt_sensor_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -57,6 +57,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Tilt Sensor (SKU:DFR0028)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0028&category_id=0&description=1&model=1&product_id=77)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot tilt sensor (sku:dfr0028)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0028&category_id=0&description=1&model=1&product_id=77)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

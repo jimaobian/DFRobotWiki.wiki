@@ -1,5 +1,5 @@
 
-![Micro DC Geared Motor w/Encoder-SJ01 SKU: FIT0450](image/W4A9932.JPG "wikilink")
+![Micro DC Geared Motor w/Encoder-SJ01 SKU: FIT0450](image/w4a9932.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Pin Description
 
 |                                                    |                                                                                                                         |
 |----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ![<FILE:FIT0450.png>](image/FIT0450.png "wikilink") | |           |                          |                                                                              |
+| ![<FILE:FIT0450.png>](image/fit0450.png "wikilink") | |           |                          |                                                                              |
                                                       |-----------|--------------------------|------------------------------------------------------------------------------|
                                                       | **Grade** | **Name**                 | **Functional Description**                                                   |
                                                       | 1         | Motor power supply pin + | 3-7.5V，Rated voltage6V                                                      |
@@ -53,13 +53,13 @@ Tutorial
 
 |                                                            |     |
 |------------------------------------------------------------|-----|
-| ![<FILE:FIT0450+UNO.png>](image/FIT0450+UNO.png "wikilink") |     |
+| ![<FILE:FIT0450+UNO.png>](image/fit0450+uno.png "wikilink") |     |
 
 This tutorial is intended to use the encoder, Select D2 pin and D3 pin, Wherein D2 as an interrupt port, D3 as an input pin.. In practice, two pins need to ensure that one of pins must be an interrupt pin, and the other definable (see the interrupt port with different board).
 
 ====***Interrupt Port with Different Board====***
 
-***Notcie:***attachInterrupt() ![center](image/interrupt.png "wikilink") For example,with UNO board, you want to use interrupt port 0(int.0). You should connect digital pin 2 with the board. So, the following code is only used in UNO and Mega2560. If you want to use Leonardo or Romeo, you should change digital pin 3 instead of digital pin 2.
+***Notcie:***attachInterrupt() ![center](image/interrupt.png "wikilink") for example,with uno board, you want to use interrupt port 0(int.0). you should connect digital pin 2 with the board. so, the following code is only used in uno and mega2560. if you want to use Leonardo or Romeo, you should change digital pin 3 instead of digital pin 2.
 
 ***See the link for details <http://arduino.cc/en/Reference/AttachInterrupt>***
 
@@ -119,7 +119,7 @@ void wheelSpeed()
 
 **Code 1 phenomenon:** Explanation: The data output from the serial, when the motor forward, the output value&gt; 0, when the motor reverse rotation, digital output &lt;0. And The faster the motor speed, the greater the absolute value of number.
 
-![<FILE:FIT04500458> data out+.png](image/FIT04500458_data_out+.png "wikilink") ![<FILE:FIT04500458> data out-.png](image/FIT04500458_data_out-.png "wikilink")
+![<FILE:FIT04500458> data out+.png](image/fit04500458_data_out+.png "wikilink") ![<file:fit04500458> data out-.png](image/fit04500458_data_out-.png "wikilink")
 
 ### Encoder Sample Code2
 

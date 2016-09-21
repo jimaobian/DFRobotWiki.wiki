@@ -1,5 +1,5 @@
 
-![Weather Station](image/SEN0186.jpg "wikilink")
+![Weather Station](image/sen0186.jpg "wikilink")
 
 Introduction
 ------------
@@ -62,7 +62,7 @@ Link LED: flash with Data output
 Connection Diagram
 ------------------
 
-![ Sensor connection](image/SEN0186_connection_diagram.png "wikilink")
+![ Sensor connection](image/sen0186_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -190,7 +190,7 @@ void loop()
 }
 ```
 
-![center](image/SEN0186_result.png "wikilink") **There is no wind inside, so every parameter about "wind" will be zero.**
+![center](image/sen0186_result.png "wikilink") **There is no wind inside, so every parameter about "wind" will be zero.**
 
 FAQ
 ---
@@ -219,7 +219,7 @@ FAQ
 <!-- -->
 
 
-![For A4, Anemometer was connected to Wind vane module](image/Weather_Station_SEN0186_install_CB.png "wikilink")
+![For A4, Anemometer was connected to Wind vane module](image/weather_station_sen0186_install_cb.png "wikilink")
 
 |                                                                                                                                                                                                                                                                         |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -233,7 +233,7 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1308&search=SEN0186&description=true) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1308&search=sen0186&description=true) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 

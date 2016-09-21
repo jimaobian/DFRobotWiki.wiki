@@ -1,5 +1,5 @@
 
-![TELEMATICS 3.5" TFT Touch LCD Shield](image/Name_DFR0387.jpg "wikilink")
+![TELEMATICS 3.5" TFT Touch LCD Shield](image/name_dfr0387.jpg "wikilink")
 
 Introduction
 ------------
@@ -7,7 +7,7 @@ Introduction
 For beginners to Arduino it can be daunting and risky to wire LCD driver circuits - one wrong connection and your component can be damaged. This LCD expansion board removes all the complications and risks.
 The TELEMATICS 3.5" TFT Touch LCD Shield is an Arduino compatible display designed by DFRobot, with a resolution of 320x480, three serial ports and one IIC interface. It is perfectly compatible with Arduino DUE, Mega1280/2560, and Bluno Mega1280/2560. There is an on-board voltage switch which supports changing the output voltage between 3.3V and 5V to ensure that it won't damage your DUE. In addition, the LCD shield comes with a MicroSD card slot on the back that can be used for data storage up to a maximum of 32GB. We also offer a variety of driver packages to help you implement different features.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") | Note: Since the operating voltage of DUE and MEGA are different, the backlight brightness will change if you replace your Arduino platform. Please adjust the D8 PWM signal to control the brightness of the backlight |}
+:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") | note: since the operating voltage of due and mega are different, the backlight brightness will change if you replace your arduino platform. please adjust the D8 PWM signal to control the brightness of the backlight |}
 
 Specification
 -------------
@@ -296,5 +296,5 @@ More
 [Github Repository](https://github.com/Arduinolibrary/DFRobot_TELEMATICS_3.5-_TFT_Touch_LCD_Shield)
 [Arduino libraries](https://github.com/Arduinolibrary/DFRobot_TELEMATICS_3.5-_TFT_Touch_LCD_Shield/raw/master/Arduino%20Libraries.zip)
 [Schematic](https://github.com/Arduinolibrary/DFRobot_TELEMATICS_3.5-_TFT_Touch_LCD_Shield/raw/master/DFR0387%20%20OBD-II%20LCD%20Shield(V1.0).pdf)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1500&search=DFR0387&description=true#.V7azQ_mqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1500&search=dfr0387&description=true#.v7azq_mqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

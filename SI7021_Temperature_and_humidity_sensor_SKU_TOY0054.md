@@ -1,5 +1,5 @@
 
-![right](image/Si702.jpg "wikilink")
+![right](image/si702.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Specifications
 PINOUT
 ------
 
-![300px](image/Si7021_pin.png "wikilink")
+![300px](image/si7021_pin.png "wikilink")
 
 Soldering pad with 2.5mm spacing:
 
@@ -49,7 +49,7 @@ Gadgeteer Socket："I" x2
 Connection Diagram
 ------------------
 
-![500px](image/Si7021_connect.png "wikilink")
+![500px](image/si7021_connect.png "wikilink")
 
 Sample Code
 -----------
@@ -133,8 +133,8 @@ void loop()
 
 -   Open "Serial Monitor" of Arduino, the temperature and humidity will be displayed:
 
-![300px](image/TOY0054_exampleresult.png "wikilink")
+![300px](image/toy0054_exampleresult.png "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SI7021 Temperature and humidity sensor(SKU: TOY0054)](http://www.dfrobot.com/index.php?route=product/product&product_id=1181&search=toy0054&description=true)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [si7021 temperature and humidity sensor(sku: toy0054)](http://www.dfrobot.com/index.php?route=product/product&product_id=1181&search=toy0054&description=true)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

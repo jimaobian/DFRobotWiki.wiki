@@ -1,5 +1,5 @@
 
-![The Micro Vibration Module](image/Vibration_Module.jpg "wikilink")
+![The Micro Vibration Module](image/vibration_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -18,7 +18,7 @@ Board Overview
 
 |                                                              |                                                |
 |--------------------------------------------------------------|------------------------------------------------|
-| ![Pinout](image/Vibration.png "wikilink") | |         |           |                      |
+| ![Pinout](image/vibration.png "wikilink") | |         |           |                      |
                                                                 |---------|-----------|----------------------|
                                                                 | **Num** | **Label** | **Description**      |
                                                                 | 1       | Signal    | Control signal input |
@@ -51,7 +51,7 @@ The vibration module uses the vibration motor as exciting vibration source, a se
 
 ### Contorl the Module by the Switch
 
-![push button control diagram](image/Vibration1.png "wikilink")
+![push button control diagram](image/vibration1.png "wikilink")
 
 ``` cpp
 /***************************************************
@@ -94,7 +94,7 @@ Results: when the button of 8 pin is pressed, the vibration module can work for 
 
 ### Control the Module Amplitude
 
-![PWM comtrol diagram](image/Vibration2.png "wikilink")
+![PWM comtrol diagram](image/vibration2.png "wikilink")
 
 ``` cpp
 //Arduino Sample Code for Vibration Module
@@ -134,5 +134,5 @@ More
 [Schematic](http://www.dfrobot.com.cn/images/upload/File/DFR0440/20160825134838j6knyo.pdf)
 [Layout](http://www.dfrobot.com.cn/images/upload/File/DFR0440/20160825134947kcjzmk.pdf)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

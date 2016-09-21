@@ -1,5 +1,5 @@
 
-![](image/SEN0187.jpg "wikilink")
+![](image/sen0187.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,7 +21,7 @@ Layout
 
 |                                                                                                 |                                                                                               |
 |:-----------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
-| ![RGB and Gesture Sensor OPSITIVE](image/SEN0187-PIN_Positive.png "wikilink") | ![RGB and Gesture Sensor REVERSE](image/SEN0187-PIN_reverse.png "wikilink") |
+| ![RGB and Gesture Sensor OPSITIVE](image/sen0187-pin_positive.png "wikilink") | ![rgb and gesture sensor reverse](image/sen0187-pin_reverse.png "wikilink") |
 
 |          |                  |
 |----------|------------------|
@@ -52,7 +52,7 @@ We will use a simple example to teach you how to use the gesture Sensor. Our goa
 |------------------------|
 | ### Connection Diagram |
 
-![center](image/SEN0187-CONNECT.png "wikilink")
+![center](image/sen0187-connect.png "wikilink")
 
 {|border="1" |- |align="center" |**Sensor Pin** |align="center" |**UNO Pin** |- |align="center"| VCC |align="center"| 5V |- |align="center"| GND |align="center"| GND |- |align="center"| SCL |align="center"| SCL |- |align="center"| SDA |align="center"| SDA |- |align="center"| INT |align="center"| 2 |- |}
 
@@ -180,5 +180,5 @@ More
 [Schematic](https://github.com/CainZ/RGB-and--Gesture-Sensor/blob/master/RGB%20and%20Gesture%20Sensor.pdf)
 [APDS9960 DataSheet](https://github.com/CainZ/RGB-and--Gesture-Sensor/blob/master/apds9960%20datasheet.pdf)
 [Arduino library](https://github.com/Arduinolibrary/DFRobot_RGB_and_gesture_sensor/)
-![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.VkAPzvmqqAw>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.VkAPzvmqqAw) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.VkAPzvmqqAw>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.vkapzvmqqaw) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

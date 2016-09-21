@@ -1,5 +1,5 @@
 
-![RLY-8-POE Relay Controller](image/Relay-8-POE.jpg "wikilink")
+![RLY-8-POE Relay Controller](image/relay-8-poe.jpg "wikilink")
 
 Introduction
 ------------
@@ -65,7 +65,7 @@ This tutorial will teach you how to configure and use RLY-8-POE Relay Controller
 
 |} We have two ways for the connection, one is through the cable, the other is through the USB, of course, you can use them the same time.
 
-![800px](image/DFR0289-CON1.png "wikilink")
+![800px](image/dfr0289-con1.png "wikilink")
 
 |                                                                                                                                                                                               |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -79,13 +79,13 @@ This tutorial will teach you how to configure and use RLY-8-POE Relay Controller
 
 #### Open the Software
 
-![500px](image/DFR0290-EXE1.png "wikilink")
+![500px](image/dfr0290-exe1.png "wikilink")
 
 #### Enter control panel
 
 Select the network, and then select the Network Control button, enter the network control interface
 
-![500px](image/DFR0290-EXE2.png "wikilink")
+![500px](image/dfr0290-exe2.png "wikilink")
 
 |                                                                                                                                                      |
 |------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -93,7 +93,7 @@ Select the network, and then select the Network Control button, enter the networ
 
 ### Control the POE relay with network
 
-![500px](image/DFR0290-EXE3.png "wikilink")
+![500px](image/dfr0290-exe3.png "wikilink")
 
 |                                                                                                                         |
 |-------------------------------------------------------------------------------------------------------------------------|
@@ -103,8 +103,8 @@ Select the network, and then select the Network Control button, enter the networ
 
 
 RLY-8 is using STM32 MCU, please install the driver first!
-![500px](image/DFR0290-EXE5.png "wikilink")
-![500px](image/DFR0290-EXE4.png "wikilink")
+![500px](image/dfr0290-exe5.png "wikilink")
+![500px](image/dfr0290-exe4.png "wikilink")
 
 #### Reset and Restore Factory Settings
 
@@ -115,8 +115,8 @@ On the device has a Reset button, Keep holding, when the lights began to flash,H
 ### Reasult
 
 |}
-![600px](image/RLY-8-reasult.png "wikilink")
-![600px](image/RLY-8-reasult1.jpg "wikilink")
+![600px](image/rly-8-reasult.png "wikilink")
+![600px](image/rly-8-reasult1.jpg "wikilink")
 
 FAQ
 ---
@@ -132,5 +132,5 @@ More
 -   [USB/RS485 and JSON Communication protocol](https://github.com/nxcosa/RLY-8-Relay-Controller/raw/master/RELY-8-POE-EN.pdf)
 -   [Relay-8 Github](https://github.com/nxcosa/RLY-8-Relay-Controller)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping online from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1218&search=DFR0289&description=true) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1218&search=dfr0289&description=true) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

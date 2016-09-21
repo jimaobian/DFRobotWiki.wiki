@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Cherokey 4WD mobile platform](image/Rob0102hole.jpg "wikilink") The Cherokey 4WD is a versatile mobile robot that is compatible with popular microcontrollers such as the UNO, MEGA2560, Romeo, etc.
+![Cherokey 4WD mobile platform](image/rob0102hole.jpg "wikilink") The Cherokey 4WD is a versatile mobile robot that is compatible with popular microcontrollers such as the UNO, MEGA2560, Romeo, etc.
 
 The Cherokey PCB is embedded with a L298P motor driver chip which allows it to drive two 6-12v DC motors with a maximum of 2A current. The integrated 2 way DC motor driver and XBee & APC220 socket allows you to start your project immediately without the need for an additional motor driver or wireless shield.
 
@@ -22,7 +22,7 @@ The "brain" of this robot is the **RoMeo BLE microcontroller**, hereafter referr
 
 The microcontroller needs to be mounted to the Cherokey's PCB like so:
 
-![Romeo BLE mounted on Cherokey](image/RCNJ_11.png "wikilink")
+![Romeo BLE mounted on Cherokey](image/rcnj_11.png "wikilink")
 
 When the chassis is assembled and the microcontroller is mounted on the PCB, you are nearly ready to make it move!
 
@@ -35,7 +35,7 @@ Connections
 After mounting the RoMeo BLE on the Cherokey PCB, connect the logic pins using F-F jumper wires. The diagram below shows the motors and logic connections that need to be made. The necessary connections are conveniently listed on the Cherokey PCB.
 Also connect the Cherokey PCB to +5v and GND on your microcontroller so that it can be powered from the same source.
 {| style="width:100px; height:100px; " align = "left" |-style="background-color:\#63B7CE;" align = "left" |style="text-align:left;"|**RoMeo BLE**||**Cherokey PCB** |- |style="text-align:left;"|RX||RX |- style="background-color:\#B7DDE8; " |style="text-align:left;"|TX||TX |- |style="text-align:left;"|D4||D4 |- style="background-color:\#B7DDE8;" |style="text-align:left;"|D5||D5 |- |style="text-align:left;"|D6||D6 |- style="background-color:\#B7DDE8;" |style="text-align:left;"|D7||D7 |- |style="text-align:left;"|5v||5v |- style="background-color:\#B7DDE8;" |style="text-align:left;"|GND||GND |}
-![RoMeo BLE/Cherokey PCB Connections](image/cherokey_RomeoBLE.png "wikilink")
+![RoMeo BLE/Cherokey PCB Connections](image/cherokey_romeoble.png "wikilink")
 
 #### Motor Terminals
 
@@ -327,9 +327,9 @@ For this section, it is recommended you remove the microcontroller from the Cher
 
 #### Connections
 
-![center](image/URM37+Servo.png "wikilink")
+![center](image/urm37+servo.png "wikilink")
 
-![center](image/cherokey_RomeoBLE6.png "wikilink")
+![center](image/cherokey_romeoble6.png "wikilink")
 
 {| style="width:300px; height:100px; " align = "left" |-style="background-color:\#63B7CE;" align = "left" |style="text-align:left;"|**RoMeo BLE**||**URM Sensor** |- |style="text-align:left;"|D3||Echo (URM V4.0)/PWM (URM v3.2) |- style="background-color:\#B7DDE8; " |style="text-align:left;"|D10||Comp/Trig |- |style="text-align:left;"|+5v||+5v |- style="background-color:\#B7DDE8; " |style="text-align:left;"|GND||GND |}
 The servo connects to digital pin 9. It will need power and ground connections as well. You can simply connect it to the row of male header pins on the microcontroller at digital pin 9. Make sure your power, ground and signal connections are the correct way around or it will not work! +5v is red, GND is black and signal is green.
@@ -614,7 +614,7 @@ There is lots of room for different modules on the Cherokey expansion plate. Why
 
 If you have any cool ideas to share, drop us a message on the DF Forum.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Cherokey 4WD (SKU:ROB0117)](http://www.dfrobot.com/index.php?route=product/product&product_id=1233&search=cherokey&description=true#.VoTtvlIu8a0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [cherokey 4wd (sku:rob0117)](http://www.dfrobot.com/index.php?route=product/product&product_id=1233&search=cherokey&description=true#.vottvlIu8a0)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

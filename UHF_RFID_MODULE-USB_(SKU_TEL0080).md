@@ -1,5 +1,5 @@
 
-![UHF RFI Module (SKU:TEL0080)](image/500px-UHF_RFID_MODULE.jpg "wikilink")
+![UHF RFI Module (SKU:TEL0080)](image/500px-uhf_rfid_module.jpg "wikilink")
 
 Introduction
 ------------
@@ -92,9 +92,9 @@ For example,you can stop the card-reading by send a data through the serial port
 Application
 -----------
 
-This sample shows that use PC to setting the module. ![center](image/Tel0080_app.JPG "wikilink") In this application, we use serial monitor to help us more convenient to send and receive commands .By reading the tag command ,we can find out that RFID module do the response and return the tag name .Then we continue to try using other commands . ![center](image/Tag_read_EN.png "wikilink")
+This sample shows that use PC to setting the module. ![center](image/tel0080_app.jpg "wikilink") in this application, we use serial monitor to help us more convenient to send and receive commands .by reading the tag command ,we can find out that rfid module do the response and return the tag name .then we continue to try using other commands . ![center](image/tag_read_en.png "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [UHF RFID MODULE-USB](http://www.dfrobot.com/index.php?route=product/product&product_id=1245&search=TEL0080&description=true#.VqX9SBWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uhf rfid module-usb](http://www.dfrobot.com/index.php?route=product/product&product_id=1245&search=tel0080&description=true#.vqx9SBWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

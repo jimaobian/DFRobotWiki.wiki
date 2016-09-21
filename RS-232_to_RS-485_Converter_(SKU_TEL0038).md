@@ -1,5 +1,5 @@
 
-![](image/TElL0038.jpg "wikilink")
+![](image/tell0038.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,5 +27,5 @@ Specification
 10. Net Weight: 36g
 11. CE/FCC/Rohs Compliant
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [(SKU:TEL0038)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0038&product_id=422)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [(sku:tel0038)](http://www.dfrobot.com/index.php?route=product/product&filter_name=TEL0038&product_id=422)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Components](/category:_Components "wikilink")

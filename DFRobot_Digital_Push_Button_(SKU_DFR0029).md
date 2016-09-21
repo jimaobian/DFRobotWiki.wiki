@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRobot Digital Push Button](image/sensors_for_arduino9.png "wikilink") This is a big button which gives the first touch of the physical world. Simply plug to IO expansion board to finish your first taste of Arduino.
+![DFRobot Digital Push Button](image/sensors_for_arduino9.png "wikilink") this is a big button which gives the first touch of the physical world. simply plug to IO expansion board to finish your first taste of Arduino.
 
 Features
 --------
@@ -25,7 +25,7 @@ Big button module pin definition :
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Connect_DFR0029.png "wikilink")
+![Digital module connection diagram](image/connect_dfr0029.png "wikilink")
 
 Sample Code
 -----------
@@ -53,6 +53,6 @@ Sample Code
       }
     }
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Digital Push Button (SKU:DFR0029)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0029&category_id=0&description=1&model=1&product_id=73)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot digital push button (sku:dfr0029)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0029&category_id=0&description=1&model=1&product_id=73)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

@@ -1,5 +1,5 @@
 
-![RS232 Shield V1.0](image/DSC0040.JPG "wikilink")
+![RS232 Shield V1.0](image/dsc0040.jpg "wikilink")
 
 Introduction
 ------------
@@ -31,7 +31,7 @@ Applications
 PinOut
 ------
 
-![RS232 Shield (SKU:DFR0259)](image/RS232_-_EN.png "wikilink")
+![RS232 Shield (SKU:DFR0259)](image/rs232_-_en.png "wikilink")
 {|border="1" cellspacing="0" align="center" cellpanding="5" width="500px" |- |align="center" colspan=2|DB9母头接口定义 |- |align="center" |pin 2 |align="center"|TXD |- |align="center"|pin 3 |align="center"|RXD |- |align="center"|pin 5 |align="center"|GND |}
 {|border="1" cellspacing="0" align="center" cellpanding="5" width="500px" |- |align="center" colspan=2|Operation/programming mode switch |- |align="center" style="width:80px"|OFF |align="center"|download the program for the Arduino controller |- |align="center" style="width:80px"|ON |align="center"|convert the UART to the RS232 |- |}
 
@@ -41,7 +41,7 @@ Tutorial
 ### Connection Diagram
 
 When you install the RS232 shield on your Arduino board, and connect the USB-RS232 converter(DB9 male) with the RS232 shield(DB9 female).Then download the following sample code (Note: Downloading code,operation/programming mode switch must hit the OFF position, otherwise it will lead to the download fails. When downloaded,it is complete to ON, and the shield to normal use).
-![center](image/DSC0037.JPG "wikilink")
+![center](image/dsc0037.jpg "wikilink")
 
 ### Sample Code
 
@@ -90,5 +90,5 @@ More
 -   [MAX3232 datasheet](http://www.dfrobot.com/image/data/DFR0258/max3232%20datasheet.pdf)
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&filter_name=RS232&product_id=1030#.UmTPHvk9I2g)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&filter_name=rs232&product_id=1030#.umtPHvk9I2g)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

@@ -1,5 +1,5 @@
 
-![Devastator Tank Mobile Platform](image/Rob0114.jpg "wikilink")
+![Devastator Tank Mobile Platform](image/rob0114.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Specification
 Installation steps
 ------------------
 
-![Installation Graph](image/InstallationGraph.png "wikilink")
+![Installation Graph](image/installationgraph.png "wikilink")
 
 **Step 1**: Locate two side rails and four crossbars (all black metal), 4 yellow motors, and the bags containing long bolts, washers and lock washers, and medium short machine screws.
 

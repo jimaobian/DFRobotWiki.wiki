@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Triple Axis Accelerometer MMA7260 (SKU: DFR0068)](image/Triple_Axis_Accelerometer_MMA7260.jpg "wikilink")
+![Triple Axis Accelerometer MMA7260 (SKU: DFR0068)](image/triple_axis_accelerometer_mma7260.jpg "wikilink")
 
 The MMA7361 from Freescale is a very nice sensor with easy analog interface. The MMA7361 is a 3.3V part and outputs an analog voltage for each of the three outputs. This voltage is in ratio to the measured acceleration and to the supply voltage (ratiometric). It has selectable sensitivity by dip switch. You will need some extra hardware to convert this analog signal to a usable digital one. The Arduino is really good option for it. This break board is especially designed for Arduino which has 3 JST connector that can be easily plug into our IO/Sensor expansion board.
 
@@ -21,7 +21,7 @@ Specification
 Wiring Diagram
 --------------
 
-![MMA7260 Connection Diagram](image/DFR0068_CD.jpg "wikilink")
+![MMA7260 Connection Diagram](image/dfr0068_cd.jpg "wikilink")
 
 The diagram consist of the following items:
 
@@ -45,7 +45,7 @@ g-Selection Pin Description
 As we can see from the above(choose g-range 1.5g),each axis turns out to be 1.65V when it is @0g.It is to say that this axis is level at this moment.When the axis is on the direction of earth's gravity field,it is affected by the gravity of 1g(max).It turns to be 2.45V.Also it turns to be 0.85V when on the against direction.
 1. analogRead(x)--&gt;(2)vol_x(v)
 The working voltage we set for MMA is 5V which will show as 1024 in the serial monitor.So we should convert the analog to voltage.vol_x=analog_x\*5/1024.
-![connection diagram for Romeo](image/DFR0143_Userguide1.jpg "wikilink") ![connection diagram for Romeo](image/DFR0143_Userguide2.jpg "wikilink") 2. vol_x--&gt;add_x(v)
+![connection diagram for Romeo](image/dfr0143_userguide1.jpg "wikilink") ![connection diagram for romeo](image/dfr0143_userguide2.jpg "wikilink") 2. vol_x--&gt;add_x(v)
 When the axis is level,it turns to be 1.65v.So we need to subtract this amount to get the added gravity.add_x=vol_x-1.65.
 3. add_x--&gt;g_x
 We choose g-range 1.5g for MMA.To the g-range table,its sensitivity is 800mv/g.So we just need to make a division.g_x=add_x/0.8.
@@ -168,6 +168,6 @@ Reference
 -   [Datasheet](http://www.dfrobot.com/image/data/DFR0068/MMA7260QT.pdf)
 -   [Tom Igoe's online tutorial using the MMA7260Q](http://itp.nyu.edu/physcomp/sensors/Reports/MMA7260Q)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Triple Axis Accelerometer MMA7361 (SKU: DFR0143)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0143&product_id=507)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [triple axis accelerometer mma7361 (sku: dfr0143)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0143&product_id=507)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink")

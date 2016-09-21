@@ -1,5 +1,5 @@
 
-![Laser Photoelectric Switch (SKU:FIT0319)](image/Laser_Photoelectric_Switch.jpg "wikilink")
+![Laser Photoelectric Switch (SKU:FIT0319)](image/laser_photoelectric_switch.jpg "wikilink")
 
 Introduction
 ------------
@@ -71,6 +71,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Laser Photoelectric Switch(SKU:FIT0319)](http://www.dfrobot.com/index.php?route=product/product&filter_name=FIT0319&product_id=934#.UYhlpSOS2M8)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [laser photoelectric switch(sku:fit0319)](http://www.dfrobot.com/index.php?route=product/product&filter_name=fit0319&product_id=934#.uyhlpSOS2M8)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Prototyping Shield For Arduino (SKU: DFR0019)](image/Prototyping_Shield_DFR0019.jpg "wikilink")
+![Prototyping Shield For Arduino (SKU: DFR0019)](image/prototyping_shield_dfr0019.jpg "wikilink")
 
 -   PCB used for Arduino Prototyping
 -   Multilayer PCB design
@@ -26,6 +26,6 @@ Features
 -   Reset button brought to top level
 
 [Shield diagram](http://www.shieldlist.org/dfrobot/prototyping)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Prototyping Shield For Arduino (SKU: DFR0019)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0019&category_id=0&description=1&model=1&product_id=55)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [prototyping shield for arduino (sku: dfr0019)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0019&category_id=0&description=1&model=1&product_id=55)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

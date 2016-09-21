@@ -23,13 +23,13 @@ Specification
 Connection Diagram
 ------------------
 
-**Connection Diagram 1:** ![LED Current Meter 1(SKU:DFR0245)](image/LED_Current_Meter_50A(SKU:DFR0245)Connection_Diagram_1.png "wikilink")
+**Connection Diagram 1:** ![LED Current Meter 1(SKU:DFR0245)](image/led_current_meter_50a(sku:dfr0245)connection_diagram_1.png "wikilink")
 
-**Connection Diagram 2:** ![LED Current Meter 2(SKU:DFR0245)](image/LED_Current_Meter_50A(SKU:DFR0245)Connection_Diagram_2.png "wikilink")
+**Connection Diagram 2:** ![LED Current Meter 2(SKU:DFR0245)](image/led_current_meter_50a(sku:dfr0245)connection_diagram_2.png "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LED Current Meter 10A(SKU:DFR0244-G)](http://www.dfrobot.com/index.php?route=product/category&path=53_133)\]
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [led current meter 10a(sku:dfr0244-g)](http://www.dfrobot.com/index.php?route=product/category&path=53_133)\]
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LED Current Meter 10A(SKU:DFR0244-R)](http://www.dfrobot.com/index.php?route=product/category&path=53_133)\]
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [led current meter 10a(sku:dfr0244-r)](http://www.dfrobot.com/index.php?route=product/category&path=53_133)\]
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

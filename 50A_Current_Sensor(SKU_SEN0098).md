@@ -1,5 +1,5 @@
 
-![50A Current Sensor](image/IMGP4611.png "wikilink")
+![50A Current Sensor](image/imgp4611.png "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Specifications
 PinOut
 ------
 
-![thumb](image/SEN0098_Pinout.png "wikilink")
+![thumb](image/sen0098_pinout.png "wikilink")
 
 Tutorial
 ------------
@@ -34,7 +34,7 @@ Tutorial
 
 |                                                      |                                                                                                                                                                                                                                                                    |
 |------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![400px](image/SEN0098_current_sensor.png "wikilink") | ![left](image/warning_yellow.png "wikilink")
+| ![400px](image/sen0098_current_sensor.png "wikilink") | ![left](image/warning_yellow.png "wikilink")
 
                                                         |                                                                                                                                                                                                                                                                |
                                                         |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -155,7 +155,7 @@ void loop() {
 
 I tested with a lamp @220V~, and got the result shown below: [Read more about the experiment](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1502#p7651).
 
-![450px](image/Result_of_AC_current.png "wikilink")
+![450px](image/result_of_ac_current.png "wikilink")
 
 Look at the data, it's a Sine wave data described the effective AC current, and you can read the extreme data which are the maxmum value 0.27 and the minimum value -0.34, use the maxmum absolute one as the ( Effective) AC current.
 
@@ -175,6 +175,6 @@ More
 ----
 
 [ACS758 datasheet](http://www.dfrobot.com/image/data/SEN0098/ACS758%20datasheet.pdf)
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=580&search=SEN0098&description=true) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=580&search=sen0098&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") |}

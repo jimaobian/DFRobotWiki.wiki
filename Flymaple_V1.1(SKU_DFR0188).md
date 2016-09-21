@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![](image/DFR0188_FlyMaple.jpg "wikilink") Flymaple is a Quadcopter controller board, based on the Maple Project. The FlyMaple embeds a STM32F103RET6 (ARM Cortex-M3) as it's main MCU. It integrates a 3-Axis accelerometer,a 3-Axis gyroscope,a 3-Axis compass and a barometric pressure sensor. By using the 10 dgrees of freedom IMUs and powerful 72MHz high-performation microcontroller, flymaple is powerful enough to handle a complex algorithm and manage a robot motion system at the same time.
+![](image/dfr0188_flymaple.jpg "wikilink") flymaple is a quadcopter controller board, based on the maple project. the flymaple embeds a stm32f103ret6 (arm cortex-m3) as it's main mcu. it integrates a 3-axis accelerometer,a 3-axis gyroscope,a 3-axis compass and a barometric pressure sensor. by using the 10 dgrees of freedom IMUs and powerful 72MHz high-performation microcontroller, flymaple is powerful enough to handle a complex algorithm and manage a robot motion system at the same time.
 The design of flymaple is based on the maple, which is an arduino sytle ARM processor. The Maple IDE will make Processing/Arduino programmers feel right at home. If you're familiar with Arduino then you can get started with the Maple IDE quite easily.
 Flymaple is aimed to run on the balancing robots,mobile platform,helicopters and quadcopters which require IMUs and high performance real time controllers. It has an amazing scalability, because it's compatible with the Arduino shields. FlyMaple extends 6 PWM channels and 8 channels for GPIO for controlling ESC/Servo and capturing RC receiver input.
 ## Applications
@@ -75,7 +75,7 @@ To load any program:
 Diagram
 -------
 
-![FlyeMaple](image/FlyMaple_PinOut.png "wikilink")
+![FlyeMaple](image/flymaple_pinout.png "wikilink")
 
 Sample Code
 -----------
@@ -234,5 +234,5 @@ Documentation
 -   [IDE and Driver installation](http://leaflabs.com/docs/maple-ide-install.html)
 -   [OpenDrone](http://www.open-drone.org/flymaple)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Flymaple V1.1(SKU:DFR0188)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0188&product_id=739#.UDyAkdbib3E)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [flymaple v1.1(sku:dfr0188)](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0188&product_id=739#.udyAkdbib3E)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

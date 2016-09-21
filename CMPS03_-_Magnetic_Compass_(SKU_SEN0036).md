@@ -1,5 +1,5 @@
 
-![CMPS03 - Magnetic Compass (SKU:SEN0036)](image/SEN0036.jpg "wikilink")
+![CMPS03 - Magnetic Compass (SKU:SEN0036)](image/sen0036.jpg "wikilink")
 
 Overview
 --------
@@ -23,7 +23,7 @@ Pin 6 is one of two ways to calibrate the compass, the other is writing 255 (0xF
 Pins 7 and 8 are currently unused. They have on-board pull-up resistors and should be left unconnected.
 
 Pin 9 is the 0v power supply.
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [CMPS03 - Magnetic Compass (SKU:SEN0036)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0036&category_id=0&description=1&model=1&product_id=176)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [cmps03 - magnetic compass (sku:sen0036)](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0036&category_id=0&description=1&model=1&product_id=176)
 Original Links: <http://www.robot-electronics.co.uk/htm/cmps3tech.htm>
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Modules](/category:_Modules "wikilink")

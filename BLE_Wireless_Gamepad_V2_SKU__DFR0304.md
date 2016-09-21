@@ -1,5 +1,5 @@
 
-![BLE Wireless Gamepad V2.0](image/DFR0304_V2.JPG "wikilink")
+![BLE Wireless Gamepad V2.0](image/dfr0304_v2.jpg "wikilink")
 
 Introduction
 ------------
@@ -31,7 +31,7 @@ Gamepad Buttons
 
 |                                                                              |                                       |
 |------------------------------------------------------------------------------|---------------------------------------|
-| ![Gamepad Overview](image/DFR0304_Buttons.png "wikilink") | |         |          |              |
+| ![Gamepad Overview](image/dfr0304_buttons.png "wikilink") | |         |          |              |
                                                                                 |---------|----------|--------------|
                                                                                 | **No.** | **Name** | **HID Mode** |
                                                                                 | 1       | A        | a            |
@@ -145,7 +145,7 @@ In this section, we use DFRobot Bluno with gamepad as an example. Set Bluno as t
        }
      }                                                                      |
 
-![Data_Output](image/DFR0304_Serial_output.png "wikilink")
+![Data_Output](image/dfr0304_serial_output.png "wikilink")
 
 Data Format
 -----------
@@ -172,7 +172,7 @@ When any button is pressed, the command byte will become 01 and send correspondi
 
 ### Digital Buttons
 
-![Gamepad Buttons](image/DFR0304_Buttons.png "wikilink") The 14 digital buttons takes 2 bytes in the whole array. First byte outputs two push buttons on the joystick and 4 buttons on the front, the second byte represents 8 number buttons. ![Truth Table](image/DFR0304_Truth_Table.png "wikilink")
+![Gamepad Buttons](image/dfr0304_buttons.png "wikilink") the 14 digital buttons takes 2 bytes in the whole array. first byte outputs two push buttons on the joystick and 4 buttons on the front, the second byte represents 8 number buttons. ![truth table](image/dfr0304_truth_table.png "wikilink")
 
 |                                                                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -195,8 +195,8 @@ Notice: Due to hardware scan problem, R2, R1 and right joystick push button cann
 
 **Analog Buttons** has 4 bytes in all, represents two joystick X&Y-axis data.
 
-![Analog_BUtton](image/DFR0304_Analog_Button_Map.png "wikilink")
-![Analog_Truth_Value](image/DFR0304_Analog_Truth_Table.png "wikilink")
+![Analog_BUtton](image/dfr0304_analog_button_map.png "wikilink")
+![Analog_Truth_Value](image/dfr0304_analog_truth_table.png "wikilink")
 
 |                                                                                                                                                                                               |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -244,7 +244,7 @@ Now have everything clear about the gamepad? Now let us do something interest.
     -   Arduino IDE, [Download Arduino IDE](https://www.arduino.cc/en/Main/Software)
     -   [BLE Wireless Gamepad library (Gitbub)](https://github.com/DFRobot/DFRobotBLEGamepad)
 
-![](image/BLE_Wireless_Gamepad_Library_Download.png "wikilink") Click "Download" button to download the Arduino library. \[<https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0>| How to install Libraries in Arduino IDE\]
+![](image/ble_wireless_gamepad_library_download.png "wikilink") click "download" button to download the arduino library. \[<https://www.arduino.cc/en/guide/libraries#.uxu8mdzF9H0>| How to install Libraries in Arduino IDE\]
 
 How to Use AT command
 ---------------------
@@ -263,7 +263,7 @@ How to Use AT command
 
 6. If the BLE is successfully configured , you will receive "OK"（⑤） from it.
 
-![Fig1: enter the AT command，remember selectting the Both NL & CR](image/BlunoATcommand_2.png "wikilink")
+![Fig1: enter the AT command，remember selectting the Both NL & CR](image/blunoatcommand_2.png "wikilink")
 
 7. If received "ERROR CMD" instead, try sending it again or you should check whether the command is correct or not.
 
@@ -375,4 +375,4 @@ More
 [Schematic_Part2](https://github.com/Arduinolibrary/DFRobot_Wireless_Gamepad/raw/master/DFR0304%20BLE%20Wireless%20Gamepad%20V2.0%20Part2.PDF)
 [BLE Wireless Firmware](https://github.com/Arduinolibrary/DFRobot_Wireless_Gamepad/raw/master/BLE%20Wireless%20Gamepad%20V5.0.bin)
 [History Version](http://www.dfrobot.com/wiki/index.php?title=BLE_Wireless_Gamepad_(SKU:DFR0304))
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1170&search=DFR0304&description=true#.V33JbPmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1170&search=dfr0304&description=true#.v33jbpmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

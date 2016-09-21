@@ -1,5 +1,5 @@
 
-![IO Expansion Shield for Arduino V7](image/DFR0265.JPG "wikilink")
+![IO Expansion Shield for Arduino V7](image/dfr0265.jpg "wikilink")
 
 Introduction
 ------------
@@ -19,22 +19,22 @@ Application
 ------------
  [Digital Sensor](http://wiki.dfrobot.com.cn/index.php/(SKU:DFR0030)%E6%95%B0%E5%AD%97%E8%A7%A6%E6%91%B8%E4%BC%A0%E6%84%9F%E5%99%A8)
 
-![Digital Sensor](image/DFR0030_Diagram.png "wikilink")
+![Digital Sensor](image/dfr0030_diagram.png "wikilink")
 
 [Analog Sensor](http://wiki.dfrobot.com.cn/index.php/(SKU:DFR0076)Flame_sensor%E7%81%AB%E7%84%B0%E4%BC%A0%E6%84%9F%E5%99%A8_V2)
 
-![Analog Sensor](image/DFR0076_Diagram1.png "wikilink")
+![Analog Sensor](image/dfr0076_diagram1.png "wikilink")
 
 [Wireless Modules](http://wiki.dfrobot.com.cn/index.php/(SKU:TEL0026)DF-BluetoothV3%E8%93%9D%E7%89%99%E4%B8%B2%E5%8F%A3%E6%A8%A1%E5%9D%97)
 
-![APC220/Bluetooth socket](image/BlueToot11.jpg "wikilink")
+![APC220/Bluetooth socket](image/bluetoot11.jpg "wikilink")
 
-![ Bee/XBee Bluetooth socket](image/BlueTootV3.jpg "wikilink")
+![ Bee/XBee Bluetooth socket](image/bluetootv3.jpg "wikilink")
 
 PinOut
 ------
 
-![IO Expansion Shield for Arduino V7_Pinout](image/DFR0265_Pinout.png "wikilink")
+![IO Expansion Shield for Arduino V7_Pinout](image/dfr0265_pinout.png "wikilink")
 
 ## Introduction for Digital pins
 
@@ -70,7 +70,7 @@ More
 
 |}
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1009#.Ui0468Ywceo) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1009#.ui0468ywceo) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Module](/category:_Module "wikilink")
 

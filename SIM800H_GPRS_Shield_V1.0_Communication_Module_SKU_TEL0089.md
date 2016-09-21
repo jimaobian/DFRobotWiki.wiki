@@ -1,5 +1,5 @@
 
-![SIM800H GPRS Shield](image/TEL0089_frontpage.jpg "wikilink")
+![SIM800H GPRS Shield](image/tel0089_frontpage.jpg "wikilink")
 
 Introduction
 ------------
@@ -36,7 +36,7 @@ Specifications
 
 Pin out
 ------------
- ![center](image/TEL0089_pinOut_DSCcri.png "wikilink")
+ ![center](image/tel0089_pinout_dsccri.png "wikilink")
 
 **Specification:**
 
@@ -125,7 +125,7 @@ void loop() {
 4.  Wait for the NET led to blink as finding net, then you could send some AT commands.
     -   Otherwise please check the external power supply/ SIM card/ switch position, and then RESET the module.
 
-![500px](image/TEL0089_ATmode_moniU.png "wikilink")
+![500px](image/tel0089_atmode_moniu.png "wikilink")
 
 ### Typical AT Command list
 
@@ -249,7 +249,7 @@ The sketches showing in the chapter are included in the library.
 <!-- -->
 
 
-![thumb All sketch are in the library](image/TEL0089_sample_sketch.png "wikilink")
+![thumb All sketch are in the library](image/tel0089_sample_sketch.png "wikilink")
 
 ## Make a call
  Open the sketch "Examples\\sim800program\\MakeVoiceCall" in Arduino IDE.
@@ -371,7 +371,7 @@ AT+CMGS="00310038003600310036003300360036003500340037"\\r\\n
 1.  the text message cannot be longer than 20 characters, or saying 80 UCS2 encoding.
 2.  here need to convert string to UCS2 encoding, you can download the softeware "[CharCoder](https://github.com/Arduinolibrary/DFRobot_SIM800H_GSM_Shield/raw/master/CharCoder.rar)"to transform the string to UCS2 encoding, ps: UCS2-BIG.
 
-![800px](image/TEL0089_pinOut_ucs_code.png "wikilink")
+![800px](image/tel0089_pinout_ucs_code.png "wikilink")
 
 ### Integrated Application
 
@@ -517,5 +517,5 @@ Download Source
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [SIM800H GPRS Shield V1.0 Communication Module](http://www.dfrobot.com/index.php?route=product/product&product_id=1288&search=TEL0089&description=true#.VqC6vxWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [sim800h gprs shield v1.0 communication module](http://www.dfrobot.com/index.php?route=product/product&product_id=1288&search=tel0089&description=true#.vqc6vxwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

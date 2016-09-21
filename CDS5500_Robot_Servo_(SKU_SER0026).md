@@ -1,5 +1,5 @@
 
-![CDS55xx Robot Servo](image/SER26-3_version.jpg "wikilink")
+![CDS55xx Robot Servo](image/ser26-3_version.jpg "wikilink")
 
 Introduction
 ------------
@@ -131,5 +131,5 @@ delay(1500);
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [CDS5500 Robot Servo (SKU:SER0026)](http://www.dfrobot.com/index.php?route=product/product&filter_name=ser0026&product_id=373)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [cds5500 robot servo (sku:ser0026)](http://www.dfrobot.com/index.php?route=product/product&filter_name=ser0026&product_id=373)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SER Series](/category:_SER_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink") [category: source](/category:_source "wikilink")

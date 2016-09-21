@@ -1,5 +1,5 @@
 
-![right](image/DFR0321.jpg "wikilink")
+![right](image/dfr0321.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Application
 PinOut
 ------
 
-![ Fig1: Wido Pin Out](image/DFR0321_Pinout.png "wikilink")
+![ Fig1: Wido Pin Out](image/dfr0321_pinout.png "wikilink")
 
 Tutorial
 --------
@@ -47,9 +47,9 @@ Tutorial
 
 1. Install the [Arduino library](https://github.com/Lauren-ED209/Adafruit_CC3000_Library/archive/master.zip) to your Arduino IDE. This library for Wido is forked from Adafruit. They've finished an awesome project for this CC3000 development. Based on this library, we updated the pin configuration and extended some application sample codes. [For more details from Github](https://github.com/Lauren-ED209/Adafruit_CC3000_Library)
 
-2. Open the sample code, which is named buildtest. ![ Fig2: buildtest](image/DFR0321_buildtestSample.PNG "wikilink")
+2. Open the sample code, which is named buildtest. ![ Fig2: buildtest](image/dfr0321_buildtestsample.png "wikilink")
 
-3. Upload the sample code to Wido and check the Serial monitor after programming. ![ Fig3: Scan the Routers](image/DFR0321_ScanRouter.PNG "wikilink")
+3. Upload the sample code to Wido and check the Serial monitor after programming. ![ Fig3: Scan the Routers](image/dfr0321_scanrouter.png "wikilink")
 
 You will see the information printed including the MAC address and local router information detected by Wido.
 
@@ -61,7 +61,7 @@ You will see the information printed including the MAC address and local router 
 #define WLAN_PASS       "myPassword"
 ```
 
-5. Then upload the sample sketch again. And after several seconds. You will see the effect, like the picture attached. ![ Fig4: Ping bing.com](image/DFR0321_Ping.JPG "wikilink")
+5. Then upload the sample sketch again. And after several seconds. You will see the effect, like the picture attached. ![ Fig4: Ping bing.com](image/dfr0321_ping.jpg "wikilink")
 
 ### Tutorial 2
 
@@ -71,7 +71,7 @@ You will see the information printed including the MAC address and local router 
 
 #### Step 2
 
-1. Open the Tool above. Config the port number, and click listening to wait for the client connection. ![ Fig1: Open TCP Server](image/DFR0321_CreateTcpServer.PNG "wikilink")
+1. Open the Tool above. Config the port number, and click listening to wait for the client connection. ![ Fig1: Open TCP Server](image/dfr0321_createtcpserver.png "wikilink")
 
 2. Open the sketch named "Wido2LocalTcpServer", and config the TCP server address and port according to your tool setup.
 
@@ -180,7 +180,7 @@ void loop(){
 
 3. Open the serial monitor. After connecting the router, your Wido will start to upload data to the TCP server tool!
 
-![ Fig1: Open TCP Server](image/DFR0321_2wayTcpComm.PNG "wikilink")
+![ Fig1: Open TCP Server](image/dfr0321_2waytcpcomm.png "wikilink")
 
 '''Finish the local server connection and communication now. ''' **You get the access to build a WIFI controlled robot with Wido or some local cloud service project.** **But it's not enough for most of WIFI application!**
 
@@ -190,9 +190,9 @@ Xively (formerly Cosm) is a Platform as a Service that provides everything you n
 
 #### Step 1
 
-1. Create your own Xively account and login the develop page. Create the a new device. [xively.com](https://xively.com/) ![ Fig1: Create Xively Account](image/DFR0321_Xively_Login.PNG "wikilink")
+1. Create your own Xively account and login the develop page. Create the a new device. [xively.com](https://xively.com/) ![ Fig1: Create Xively Account](image/dfr0321_xively_login.png "wikilink")
 
-2. Click and enter your device. ![ Fig2: Open the device page](image/DFR0321_Xively_DevicePage.PNG "wikilink")
+2. Click and enter your device. ![ Fig2: Open the device page](image/dfr0321_xively_devicepage.png "wikilink")
 
 3. Open the example code named "Wido2Xively" included in the Arduino library. Modify the info below in the sample code according to the device information from the step 2.
 
@@ -445,5 +445,5 @@ More
 -   [Github](https://github.com/Lauren-ED209/Wido-OpenSource-IOT-Node)
 -   [Arduino library](https://github.com/Lauren-ED209/Adafruit_CC3000_Library)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1159&search=DFR0321&description=true#.VcLDRfnvPDc)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1159&search=dfr0321&description=true#.vclDRfnvPDc)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")

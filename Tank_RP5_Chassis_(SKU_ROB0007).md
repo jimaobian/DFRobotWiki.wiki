@@ -1,5 +1,5 @@
 
-![Tank RP5 Chassis](image/Tank_RP5_Chassis_1.png "wikilink")
+![Tank RP5 Chassis](image/tank_rp5_chassis_1.png "wikilink")
 
 Introduction
 ------------
@@ -30,6 +30,6 @@ Specification
 -   Nominal Load：&gt;7.5KG
 -   Dim:173×125.5×55(MM)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Tank RP5 Chassis (SKU:ROB0007)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0007&category_id=0&description=1&model=1&product_id=96)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [tank rp5 chassis (sku:rob0007)](http://www.dfrobot.com/index.php?route=product/product&keyword=ROB0007&category_id=0&description=1&model=1&product_id=96)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

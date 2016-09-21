@@ -5,7 +5,7 @@
 Introduction
 ------------
 
-![18B20 Temperature Sensor (SKU: DFR0024)](image/18B20_Temperature_Sensor.jpg "wikilink") 
+![18B20 Temperature Sensor (SKU: DFR0024)](image/18b20_temperature_sensor.jpg "wikilink") 
 
 The *DS18B20* is a very small thermometer which can be easily hooked into the Arduino MCU through any digital input! It requires very little in the way of additional support, a couple of resistors and some hookup cables and you're set to go.
 
@@ -44,13 +44,13 @@ The definition of 18B20 Temperature sensor pin is
 
 :\#GND
 
-![digital input module](image/DISensor_PD.jpg "wikilink")
+![digital input module](image/disensor_pd.jpg "wikilink")
 
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/DigitalSensor_CD.jpg "wikilink")
+![Digital module connection diagram](image/digitalsensor_cd.jpg "wikilink")
 
 
 Sample Code
@@ -92,6 +92,6 @@ Link
 
 -   [milesburton.com](http://milesburton.com/Dallas_Temperature_Control_Library)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [18B20 Temerature Sensor](http://www.dfrobot.com/index.php?route=product/product&filter_name=18b20&product_id=164)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [18b20 temerature sensor](http://www.dfrobot.com/index.php?route=product/product&filter_name=18b20&product_id=164)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

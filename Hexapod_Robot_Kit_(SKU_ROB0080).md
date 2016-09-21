@@ -1,5 +1,5 @@
 
-![](image/DSC_0145.JPG "wikilink")
+![](image/dsc_0145.jpg "wikilink")
 
 Please read through this guide carefully before assembling your Hexapod
 
@@ -55,7 +55,7 @@ It is possible to power the whole robot with only one 7.4v battery for the Ardui
 Wiring Diagram
 --------------
 
-![Wiring diagram for servos](image/HexapodConnection.jpg "wikilink")
+![Wiring diagram for servos](image/hexapodconnection.jpg "wikilink")
 
 
 Sample Code
@@ -135,6 +135,6 @@ void walk(){
 [Sample code and libraries](http://www.dfrobot.com/image/data/ROB0080/ROB0080_SAMPLE_CODE.rar)
 [Zip file includes all Documents, sample code, libraries, and servo testing program](http://www.dfrobot.com/image/data/ROB0080/ROB0080_Resources.rar)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Hexapod Robot Kit (SKU:ROB0080)](http://www.dfrobot.com/index.php?route=product/product&filter_name=ROB0080&product_id=515)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [hexapod robot kit (sku:rob0080)](http://www.dfrobot.com/index.php?route=product/product&filter_name=ROB0080&product_id=515)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

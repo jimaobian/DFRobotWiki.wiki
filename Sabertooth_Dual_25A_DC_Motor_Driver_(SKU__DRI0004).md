@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Sabertooth Dual 25A DC Motor Driver (SKU: DRI0004)](image/Sabertooth_Dual_25A_DC_Motor_Driver.jpg "wikilink") The Sabertooth 2X25 is one of the most versatile, efficient and easy to use dual motor drivers on the market. It is suitable for high powered robots - up to 100lbs in combat or 300lbs for general purpose robotics.
+![Sabertooth Dual 25A DC Motor Driver (SKU: DRI0004)](image/sabertooth_dual_25a_dc_motor_driver.jpg "wikilink") the sabertooth 2x25 is one of the most versatile, efficient and easy to use dual motor drivers on the market. it is suitable for high powered robots - up to 100lbs in combat or 300lbs for general purpose robotics.
 
 Out of the box, the Sabertooth can supply two DC brushed motors with up to 25A each. Peak currents of 50A per channel are achievable for a few seconds.
 
@@ -49,6 +49,6 @@ Documents
 -   [Motor driver efficiency comparison](http://dimensionengineering.com/datasheets/Regenerative_comparison/regenerative_comparison.htm)
 -   [Sample RPM versus throttle graph](http://dimensionengineering.com/datasheets/RPMvsInput.jpg)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sabertooth Dual 25A DC Motor Driver (SKU: DRI0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0004&category_id=0&description=1&model=1&product_id=307)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sabertooth dual 25a dc motor driver (sku: dri0004)](http://www.dfrobot.com/index.php?route=product/product&keyword=DRI0004&category_id=0&description=1&model=1&product_id=307)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Motor Controllers](/category:_Motor_Controllers "wikilink")

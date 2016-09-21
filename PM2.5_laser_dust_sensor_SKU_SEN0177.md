@@ -1,5 +1,5 @@
 
-![ pm2.5 laser dust Sensor](image/SEN0177_pic.jpg "wikilink")
+![ pm2.5 laser dust Sensor](image/sen0177_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -9,7 +9,7 @@ PM2.5 laser dust sensor is a digital universal particle concentration sensor，i
 How it works?
 -------------
 
-The sensor uses a laser scattering theory. And namely the scattering of laser irradiation in the air suspended particles, while collecting the scattered light at a specific angle, to obtain the scattering intensity versus with time curve. After the microprocessor data collection, get the relationship between the time domain and frequency domain by Fourier transform, and then through a series of complex algorithms to obtain the number of particles in the equivalent particle size and volume units of different size. Each functional block diagram of the sensor portion as shown: ![ sensor structure diagram](image/PM2.5-EN.jpg "wikilink")
+The sensor uses a laser scattering theory. And namely the scattering of laser irradiation in the air suspended particles, while collecting the scattered light at a specific angle, to obtain the scattering intensity versus with time curve. After the microprocessor data collection, get the relationship between the time domain and frequency domain by Fourier transform, and then through a series of complex algorithms to obtain the number of particles in the equivalent particle size and volume units of different size. Each functional block diagram of the sensor portion as shown: ![ sensor structure diagram](image/pm2.5-en.jpg "wikilink")
 
 Specification
 ------------
@@ -45,7 +45,7 @@ Connection
 
 |                                               |                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------|
-| ![450px](image/PMwai2_update1.png "wikilink") | |                |                 |                                           |
+| ![450px](image/pmwai2_update1.png "wikilink") | |                |                 |                                           |
                                                  |----------------|-----------------|-------------------------------------------|
                                                  | **Sensor Pin** | **Arduino Pin** | **Function Description**                  |
                                                  | Pin 1          | VCC             | Positive Power                            |
@@ -195,7 +195,7 @@ int transmitPM10(unsigned char *thebuf)
 
 ### Result
 
-![PM2.5_Result](image/PM2.5_Result2.png "wikilink")
+![PM2.5_Result](image/pm2.5_result2.png "wikilink")
 
 Communication protocol
 ----------------------
@@ -225,11 +225,11 @@ Serial port baudrate: 9600; Parity: None; Stop Bits: 1; packet length is fixed a
 Dimensions
 ----------
 
-![center](image/PMdimensions.jpg "wikilink")
+![center](image/pmdimensions.jpg "wikilink")
 
 More Documents
 --------------
 
 [Datasheet](https://github.com/Arduinolibrary/DFRobot_PM2.5_Sensor_module/raw/master/HK-A5%20Laser%20PM2.5%20Sensor%20V1.0.pdf)
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [PM2.5 laser dust sensor](http://www.dfrobot.com/index.php?route=product/product&product_id=1272&search=SEN0177&description=true) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [pm2.5 laser dust sensor](http://www.dfrobot.com/index.php?route=product/product&product_id=1272&search=sen0177&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

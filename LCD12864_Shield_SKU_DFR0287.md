@@ -1,5 +1,5 @@
 
-![18B20 Temperature Sensor V2 SKU:DFR0024](image/DFR0287_pic.JPG "wikilink")
+![18B20 Temperature Sensor V2 SKU:DFR0024](image/dfr0287_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Specification
 
 Pin Out
 ------------
- ![LCD12864 Shield Pin Out](image/DFR0287pinout.png "wikilink")
+ ![LCD12864 Shield Pin Out](image/dfr0287pinout.png "wikilink")
 
 **Note:**
 
@@ -88,7 +88,7 @@ Documents
 -   [u8glib userreference](https://code.google.com/p/u8glib/wiki/userreference#setPrintPos)
 -   [U8glib library](http://u8glib.googlecode.com/files/u8glib_arduino_v1.14.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [LCD12864 Shield For Arduino SKU:DFR0287](http://www.dfrobot.com/index.php?route=product/product&product_id=1084#.UtYvifQW2LA)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [lcd12864 shield for arduino sku:dfr0287](http://www.dfrobot.com/index.php?route=product/product&product_id=1084#.utyvifQW2LA)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

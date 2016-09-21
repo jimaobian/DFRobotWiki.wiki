@@ -1,5 +1,5 @@
 
-![Gravity: 130 DC Motor](image/DFR0411.JPG "wikilink")
+![Gravity: 130 DC Motor](image/dfr0411.jpg "wikilink")
 
 Introduction
 ------------
@@ -38,7 +38,7 @@ We will use Arduino to control module speed.
 
 |}
 
-![connection diagram](image/DFR0411_Connection.png "wikilink")
+![connection diagram](image/dfr0411_connection.png "wikilink")
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample code
@@ -88,5 +88,5 @@ More
 [Schematic](https://github.com/Arduinolibrary/DFRobot_130_DC_module/raw/master/130%20DC%20Motor%20Module.pdf)
 [SVG file](https://github.com/Arduinolibrary/DFRobot_130_DC_module/blob/master/Connection%20diagram.zip)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1427&sort=p.date_added&order=DESC#.V5G5AfmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1427&sort=p.date_added&order=desc#.v5g5afmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

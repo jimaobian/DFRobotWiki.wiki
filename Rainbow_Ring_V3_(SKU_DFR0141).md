@@ -1,5 +1,5 @@
 
-![](image/IMGP4358.jpg "wikilink")
+![](image/imgp4358.jpg "wikilink")
 
 Introduction
 ------------
@@ -44,25 +44,25 @@ Preparatory Work
 
 step1: Once it's downloaded, unzip the files as normal.You will see the following list.
 
-![center](image/Rianbow1.jpg "wikilink")
+![center](image/rianbow1.jpg "wikilink")
 
 
 
 step2: Open ***boards and programmers-arduino / boards***.
 
-![center](image/Rianbow3.jpg "wikilink")
+![center](image/rianbow3.jpg "wikilink")
 
 
 
 step3: Meanwhile,open Arduino 0023 ***Arduino 0023 / hardware / arduino***.
 
-![center](image/Rianbow4.jpg "wikilink")
+![center](image/rianbow4.jpg "wikilink")
 
 
 
 step4: Put the file ***boards*** of step2 instead of the one ***boards*** of step3. Then re-open Arduino 0023 and select: ***\[Optiboot\] Lilypad Arduino w/Atmega 168***
 
-![center](image/Rianbow5.jpg "wikilink")
+![center](image/rianbow5.jpg "wikilink")
 
 Method of Use
 -------------
@@ -73,7 +73,7 @@ The following picture is the connection diagram.Now,you can use code *RGB_Ring_V
 
 **NOTICE:** *Because of the libary, setting the baud rate is need for double in the serial monitor than in the code.*
 
-![center](image/Rianbow6.jpg "wikilink")
+![center](image/rianbow6.jpg "wikilink")
 
 ### 2.I2C Connection Instructions
 
@@ -664,5 +664,5 @@ Please study the sketch, it has been commented to give you a better idea of the 
 
 rotate CW = 1, CCW= 2
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Rainbow Ring V3](http://www.dfrobot.com/index.php?route=product/product&filter_name=rainbow&product_id=487)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [rainbow ring v3](http://www.dfrobot.com/index.php?route=product/product&filter_name=rainbow&product_id=487)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

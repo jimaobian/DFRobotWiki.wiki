@@ -34,7 +34,7 @@ Specification
 Pinout Diagram
 --------------
 
-![300px](image/DFR0095_pinout.png "wikilink")
+![300px](image/dfr0095_pinout.png "wikilink")
 
 -   GND:power negative
 -   VCC:power positive
@@ -59,7 +59,7 @@ c) Software List
 
 -   [Arduino IDE](http://arduino.cc/en/Main/Software)
 
-d) Connect Diagram ![500px](image/DFR0095_Diagram.png "wikilink")
+d) Connect Diagram ![500px](image/dfr0095_diagram.png "wikilink")
 
 e) Step by Step
 
@@ -162,4 +162,4 @@ e) Step by Step
 
 f) Result The "L" LED of the shield connected with IR Receiver will blink when IR Receiver faces to IR Transmitter.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DIGITAL IR Transmitter Module (SKU:DFR0095)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0095&product_id=355) [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital ir transmitter module (sku:dfr0095)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0095&product_id=355) [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

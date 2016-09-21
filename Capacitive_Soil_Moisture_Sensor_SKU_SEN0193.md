@@ -1,5 +1,5 @@
 
-![Capacitive Soil Moisture Sensor](image/SEN0193.jpg "wikilink")
+![Capacitive Soil Moisture Sensor](image/sen0193.jpg "wikilink")
 
 Introduction
 ------------
@@ -40,7 +40,7 @@ Tutorial
 ### Connection Diagram
 
 |}
-![Ambient Light Sensor Diagram](image/SEN0193-line.png "wikilink")
+![Ambient Light Sensor Diagram](image/sen0193-line.png "wikilink")
 
 {|style="width:100%;background-color:\#F9E3B8;" |
 
@@ -64,7 +64,7 @@ Tutorial
 
 #### Calibration Range
 
-![center](image/SEN0193-test.png "wikilink")
+![center](image/sen0193-test.png "wikilink")
 \#Open the serial port monitor and set the baud rate to 9600
 \#Record the sensor value when the probe is exposed to the air as "Value 1". This is the boundary value of dry soil “Humidity: 0%RH”
 
@@ -154,5 +154,5 @@ More
 -   **Share**
     -   [Relative humidity to absolute humidity calculator](http://planetcalc.com/2167/)
 
-![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1385&search=sen0193&description=true#.VnJZsvmqqAw>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1385&search=sen0193&description=true#.VnJZsvmqqAw) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1385&search=sen0193&description=true#.VnJZsvmqqAw>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1385&search=sen0193&description=true#.vnjzsvmqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

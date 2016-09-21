@@ -1,5 +1,5 @@
 
-![Digital RGB LED(SKU: FIT0401)](image/FIT0401_Digitial_RGB_LED.jpg "wikilink")
+![Digital RGB LED(SKU: FIT0401)](image/fit0401_digitial_rgb_led.jpg "wikilink")
 
 Introduction
 ------------
@@ -38,7 +38,7 @@ Specification
 Pin Defination
 --------------
 
-![center](image/FIT0401_Pins.jpg "wikilink") 1 DIN
+![center](image/fit0401_pins.jpg "wikilink") 1 DIN
 2 VDD
 3 GND
 4 DOUT
@@ -48,7 +48,7 @@ Tutorial
 
 ### Connection Diagram
 
-![center](image/FIT0401_Connection.png "wikilink")
+![center](image/fit0401_connection.png "wikilink")
 
 ### Sample Code
 
@@ -134,4 +134,4 @@ Please download the related Arduino library: [Adafruit_NeoPixel](https://github.
 
     }
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shiopping [Digital RGB LED (SKU:FIT0401)](http://www.dfrobot.com/index.php?route=product/product&product_id=1267&search=FIT0401&description=true#.VqDD6BWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shiopping [digital rgb led (sku:fit0401)](http://www.dfrobot.com/index.php?route=product/product&product_id=1267&search=fit0401&description=true#.vqdD6BWF6Uk)

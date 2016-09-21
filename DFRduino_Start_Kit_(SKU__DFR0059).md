@@ -5,7 +5,7 @@
 This product has been discontinued
 Introduction
 ------------
- ![DFRduino Start Kit (SKU: DFR0059)](image/DFRduino_Start_Kit.jpg "wikilink") The *DFRduino Starter Kit (Arduino Compatible)* is a great raw parts re-fill for beginners and weathered professionals alike. Included is a multitude of inputs, outputs, and sensors to get your workbench back up to par. If you're just getting started with Arduino.
+ ![DFRduino Start Kit (SKU: DFR0059)](image/dfrduino_start_kit.jpg "wikilink") the *dfrduino starter kit (arduino compatible)* is a great raw parts re-fill for beginners and weathered professionals alike. included is a multitude of inputs, outputs, and sensors to get your workbench back up to par. if you're just getting started with Arduino.
 
 What is included
 ----------------

@@ -1,5 +1,5 @@
 
-![](image/DFR0095.jpg "wikilink")
+![](image/dfr0095.jpg "wikilink")
 
 Introduction
 ------------
@@ -15,7 +15,7 @@ IR Transmitter Module is designed for IR communication when paired with[IR recei
 connection diagram
 ------------------
 
-![IR Transmitter Connection Diagram](image/Connect_DFR0095.png "wikilink")
+![IR Transmitter Connection Diagram](image/connect_dfr0095.png "wikilink")
 
 Sample code and library
 -----------------------
@@ -50,5 +50,5 @@ void loop() {
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [IR Transmitter module](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0095&product_id=355)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ir transmitter module](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0095&product_id=355)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

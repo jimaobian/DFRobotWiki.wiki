@@ -1,5 +1,5 @@
 
-![Interface Shield For Arduino (SKU: DFR0074)](image/Interface_Shield_For_Arduino.jpg "wikilink")
+![Interface Shield For Arduino (SKU: DFR0074)](image/interface_shield_for_arduino.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Pin Usage
 -   SD:Digital 10,11,12,13
 -   IIC:Analog 4,5
 
-![Interface Shield For Arduino Pin Out](image/DFR0074_Pinout.png "wikilink")
+![Interface Shield For Arduino Pin Out](image/dfr0074_pinout.png "wikilink")
 Documents
 ------------
 
@@ -31,6 +31,6 @@ Documents
 -   [Fat Library](http://www.dfrobot.com/image/data/DFR0074/FAT.rar)
 -   [TLC Library](http://www.dfrobot.com/image/data/DFR0074/Tlc5940.zip)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Interface Shield For Arduino (SKU: DFR0074)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0074&category_id=0&description=1&model=1&product_id=166)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [interface shield for arduino (sku: dfr0074)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0074&category_id=0&description=1&model=1&product_id=166)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

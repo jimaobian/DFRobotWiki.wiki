@@ -13,7 +13,7 @@ Please make sure that your sensor cable complies with the pin arrangement on the
 -   VCC
 -   GND
 
-![Sensor Cable](image/Sensor_connector_cable.jpg "wikilink")
+![Sensor Cable](image/sensor_connector_cable.jpg "wikilink")
 
 The white plug which connects with the sensor has the following order of colored wires (looking at the sensor from the front side with socket facing up):
 
@@ -21,7 +21,7 @@ The white plug which connects with the sensor has the following order of colored
 -   BLACK
 -   BLUE
 
-![Sensor Cable](image/Sensor_cable.jpg "wikilink")
+![Sensor Cable](image/sensor_cable.jpg "wikilink")
 
 Sample Code
 -----------

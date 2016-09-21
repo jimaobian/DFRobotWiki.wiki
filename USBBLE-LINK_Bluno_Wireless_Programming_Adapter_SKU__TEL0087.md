@@ -1,5 +1,5 @@
 
-![USBBLE-LINK](image/USBBLE-Link.jpg "wikilink")
+![USBBLE-LINK](image/usbble-link.jpg "wikilink")
 
 Introduction
 ------------
@@ -90,7 +90,7 @@ FAQ
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"|For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1220&search=USB-BLE+link&description=true#.V0_GLnqEC-V) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1220&search=usb-ble+link&description=true#.v0_glnqec-v) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

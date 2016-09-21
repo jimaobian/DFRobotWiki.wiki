@@ -1,5 +1,5 @@
 
-![XSP](image/DFR0360_overview.png "wikilink")
+![XSP](image/dfr0360_overview.png "wikilink")
 
 
 Introduction
@@ -7,7 +7,7 @@ Introduction
 
 XSP Programmer is designed for Arduino/AVR device. Support both ISP and FTDI. No driver software is required. It could provide both 5V and 3.3V power output or shutdown power output. Support Xbee socket and auto-match ISP clock frequency. It will be your good friend, when you make some stuffs based on Arduino/AVR. It could work with [eClip programming Fixture](http://www.dfrobot.com/index.php?route=product/product&product_id=1307&search=eclip&description=true#.VePV__mqqAw) together.
 
-![XSP](image/DFR0360_equal.png "wikilink")
+![XSP](image/dfr0360_equal.png "wikilink")
 
 (XSP is designed by Maker "LeoYan", sold on DFRobot store. A portion of this sale will given back to Arduino by LeoYan.)
 
@@ -57,11 +57,11 @@ XSP modules
 
 XSP consists of 3 parts, you could use them according to your application.
 
-![XSP Kit](image/DFR0360_struct.png "wikilink")
+![XSP Kit](image/dfr0360_struct.png "wikilink")
 
 ### Programmer
 
-![Programmer](image/DFR0360_programmer.png "wikilink")
+![Programmer](image/dfr0360_programmer.png "wikilink")
 
 -   Socket Pinout
 
@@ -80,13 +80,13 @@ XSP consists of 3 parts, you could use them according to your application.
 
 FTDI to XBee interface, ISP bonding pad reserved
 
-![adaptor](image/DFR0360_adaptor.png "wikilink")
+![adaptor](image/dfr0360_adaptor.png "wikilink")
 
 :{|style="background-color:\#78CDF8;color:\#000000;" |**Note**： FTDI doesn't include CTS signal, it is not used in Arduino. |}
 
 ### Cable
 
-Connect Programmer, Adapter, eClip .etc. ![Cable](image/DFR0360_cable.png "wikilink")
+Connect Programmer, Adapter, eClip .etc. ![Cable](image/dfr0360_cable.png "wikilink")
 
 
 Configuration
@@ -104,19 +104,19 @@ XSP could be configured by any COM debug tool. We will using Arduino IDE as our 
 
 -   Plug XSP into PC usb port, select COM port (Here is a MAC screen capture, different OS has different UI.)
 
-![Cable](image/DFR0360_config1.png "wikilink")
+![Cable](image/dfr0360_config1.png "wikilink")
 
 -   Open Serial monitor, Select “Both NL & CR” (Red), press “Enter” keypad or click "Send" icon to enter configuration mode. (Don't input any character before this step, or it will go into work mode);
 
-![Cable](image/DFR0360_config2.png "wikilink")
+![Cable](image/dfr0360_config2.png "wikilink")
 
 -   Input “help”, config its parameter according to the help instruction;
 
-![Cable](image/DFR0360_config3.png "wikilink")
+![Cable](image/dfr0360_config3.png "wikilink")
 
 -   For example, if you want to set it as ISP mode, just input "mode=isp", and watch XSP indicator LED, when it is light, it means it has entered ISP mode. (There is no reply in the serial console);
 
-![Cable](image/DFR0360_config4.png "wikilink")
+![Cable](image/dfr0360_config4.png "wikilink")
 
 -   Then, you could check the configuration by **<font color=red>"show"</font>** command;
 -   Using **<font color=red>“save” </font>** command to save the configuration parameter to EEPROM, so it will keep the configuration after power down. If you only need a temporary use, just not save, and using "quit" command to exit the configuration mode, than the configuration takes effect before it is power down;
@@ -213,8 +213,8 @@ Usage
 
 ### ISP@Arduino
 
-![XSP Kit](image/DFR0360_ispadruino.png "wikilink")
-![Hardware connection](image/DFR0360connection.jpg "wikilink")
+![XSP Kit](image/dfr0360_ispadruino.png "wikilink")
+![Hardware connection](image/dfr0360connection.jpg "wikilink")
 
 1.  Connect XSP programmer to your target board, and plug XSP to your PC USB port;
 2.  Open Ardino IDE -&gt; Tools -&gt; Board, Select the board type;
@@ -243,4 +243,4 @@ More
 -   [XSP_base Schematic](https://github.com/Arduinolibrary/XSP-programmer/raw/master/xsp_base_sch.pdf)
 -   [XSP_Adapter Schematic](https://github.com/Arduinolibrary/XSP-programmer/raw/master/adaptor_sch.pdf)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1323&search=DFR0360&description=true#.VqdNbBWF6Uk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1323&search=dfr0360&description=true#.vqdnbbwf6uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

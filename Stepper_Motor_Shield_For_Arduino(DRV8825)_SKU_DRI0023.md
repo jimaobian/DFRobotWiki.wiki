@@ -25,7 +25,7 @@ Specification
 Pin Out& Diagram
 ----------------
 
-![Stepper Motor Shield For Arduino(DRV8825)](image/DRI0023_DRV8825_layout.png "wikilink")
+![Stepper Motor Shield For Arduino(DRV8825)](image/dri0023_drv8825_layout.png "wikilink")
 \*Wireless program switch:
 
 -   -   **RUN:** Turn the Switch here to use the Xbee module
@@ -47,7 +47,7 @@ Pin Out& Diagram
 
 -   -   Change the the position of the jumper cap according to your Main board operating voltage.
 
-\*More details ![center](image/DRI0023_connector1.png "wikilink")
+\*More details ![center](image/dri0023_connector1.png "wikilink")
 
 -   Squeeze connector makes connection easily and quickly.
 -   The other form of connector for XH2.54 or female headers
@@ -108,4 +108,4 @@ More
 -   [Schematic](https://github.com/Arduinolibrary/DFRobot_Stepper_Motor_Driver_DRV8825/raw/master/Stepper%20Motor%20Shield%20V2.0.pdf)
 -   [Historical version: Stepper Motor Shield for Arduino (A4988)](http://www.dfrobot.com/wiki/index.php/Stepper_Motor_Shield_For_Arduino_(SKU:DRI0023))
 
-![image:DFshopping_car1.png](image/DFshopping_car1.png "wikilink") Go Shopping [Dual Bipolar Stepper Motor Shield for Arduino (DRV8825) (SKU:DRI0023)](http://www.dfrobot.com/index.php?route=product/product&product_id=1060&search=4988&description=true#.V6GO_PmqqAw)
+![image:DFshopping_car1.png](image/dfshopping_car1.png "wikilink") go shopping [dual bipolar stepper motor shield for arduino (drv8825) (sku:dri0023)](http://www.dfrobot.com/index.php?route=product/product&product_id=1060&search=4988&description=true#.v6gO_PmqqAw)

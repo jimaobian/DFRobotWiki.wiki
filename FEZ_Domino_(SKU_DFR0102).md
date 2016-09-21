@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![FEZ Domino (SKU:DFR0102)](image/DFR0102.jpg "wikilink") FEZ (Freakin' Easy!) is a tiny open-source board running [Microsoft .NET Micro Framework](http://www.microsoft.com/netmf/default.mspx). This means, you can write code with much more efficiency using C\# programming language under free Microsoft Visual C\# express. Build your next projects in minutes by connecting FEZ Domino to one of the shields or the many available components. Includes USB cable.
+![FEZ Domino (SKU:DFR0102)](image/dfr0102.jpg "wikilink") fez (freakin' easy!) is a tiny open-source board running [microsoft .net micro framework](http://www.microsoft.com/netmf/default.mspx). this means, you can write code with much more efficiency using c\# programming language under free microsoft visual c\# express. build your next projects in minutes by connecting fez domino to one of the shields or the many available components. includes USB cable.
 
 You can see that FEZ Domino's outline looks similar to Arduino Duemilanove. The reason for this compatibility is that many shields already exist for the Arduino board. TinyCLR.com offers several shields (Ethernet, Display, Motor Driver, etc.) that are fully tested and supported with FEZ Domino. Furthermore, with the FEZ Domino Expansion shield and onboard extension header, the user can easily add extensions and components. This allows FEZ Domino to remain simple yet extremely flexible, making it one of the easiest devices to use in the embedded market.
 
@@ -66,6 +66,6 @@ Reference
 -   [Schematics](http://www.tinyclr.com/downloads/Domino/FEZDomino_sch.pdf)
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`FEZ` `Domino`](http://www.dfrobot.com/index.php?route=product/product&filter_name=fez&product_id=342)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`fez` `domino`](http://www.dfrobot.com/index.php?route=product/product&filter_name=fez&product_id=342)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

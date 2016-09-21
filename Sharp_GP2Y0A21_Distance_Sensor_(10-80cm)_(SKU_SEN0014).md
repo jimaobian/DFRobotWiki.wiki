@@ -1,5 +1,5 @@
 
-![Sharp GP2y0a21 IR Ranger Sensor (SKU:SEN0014)](image/Sharp_GP2D12_IR_Ranger_Sensor_1.png "wikilink")
+![Sharp GP2y0a21 IR Ranger Sensor (SKU:SEN0014)](image/sharp_gp2d12_ir_ranger_sensor_1.png "wikilink")
 
 Introduction
 ------------
@@ -71,5 +71,5 @@ Documents
 
 [Datasheet](http://www.dfrobot.com/image/data/SEN0014/gp2y0a21yk0f.pdf)
 [Reference(See examples of similar sharp distance sensor.)](http://www.dfrobot.com/wiki/index.php?title=Sharp_GP2Y0A710K_Distance_Sensor_(100-550cm)_(SKU:sen0085))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Sharp GP2Y0A21 Distance Sensor (10-80cm) (SKU:SEN0014)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0014&product_id=328)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sharp gp2y0a21 distance sensor (10-80cm) (sku:sen0014)](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0014&product_id=328)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

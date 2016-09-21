@@ -1,5 +1,5 @@
 
-![SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](image/SHT1x_Humidity_and_Temperature_Sensor.jpg "wikilink")
+![SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](image/sht1x_humidity_and_temperature_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -36,7 +36,7 @@ Applications
 
 connecting diagram
 ------------
- ![](image/SHT1x_z.png "wikilink")
+ ![](image/sht1x_z.png "wikilink")
 
 Sample Code
 ------------
@@ -94,6 +94,6 @@ Documents
 -   [Calibration Certificate](http://www.sensirion.com/images/getFile?id=11)
 -   [Application Notes](http://www.sensirion.com/en/02_sensors/03_humidity/00_humidity_temperature_sensor/03_humidity_sensor_sht15.htm)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [SHT1x Humidity and Temperature Sensor (SKU: DFR0066)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0066&category_id=0&description=1&model=1&product_id=80)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [sht1x humidity and temperature sensor (sku: dfr0066)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0066&category_id=0&description=1&model=1&product_id=80)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

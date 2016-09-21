@@ -3,8 +3,8 @@
 Introduction
 ------------
 
-![DFRduino Beginner Kit For Arduino (SKU:DFR0100)](image/DFRduino_Beginner_Kit_For_Arduino.jpg "wikilink") This *beginner kit* is just designed for newbie in Arduino. It gives you a basic introduction to the Arduino world. Starts from basic LED control to more advanced IR remote control. You can enjoy lots of fun from it.
-==What is included?== ![600px](image/DFRduino_Beginner_Kit_For_Arduino1.jpg "wikilink")
+![DFRduino Beginner Kit For Arduino (SKU:DFR0100)](image/dfrduino_beginner_kit_for_arduino.jpg "wikilink") this *beginner kit* is just designed for newbie in arduino. it gives you a basic introduction to the arduino world. starts from basic led control to more advanced ir remote control. you can enjoy lots of fun from it.
+==What is included?== ![600px](image/dfrduino_beginner_kit_for_arduino1.jpg "wikilink")
 
 -   1x [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
 -   1x [Prototyping Shield For Arduino (SKU: DFR0019)](Prototyping_Shield_For_Arduino_(SKU__DFR0019) "wikilink")
@@ -38,7 +38,7 @@ LED Control Tutorial
 
 ### Connection Diagram
 
-![Connect 1 LED to Ardunio](image/ArduinoLED.png "wikilink")
+![Connect 1 LED to Ardunio](image/arduinoled.png "wikilink")
 
 
     //LED 1 Sample Code
@@ -66,7 +66,7 @@ LED 2 Control Tutorial
 
 ### Connection Diagram
 
-![Connect 6 LEDs to Ardunio](image/Arduino6LED.png "wikilink")
+![Connect 6 LEDs to Ardunio](image/arduino6led.png "wikilink")
 
 
     //LED 2 Sample Code
@@ -174,6 +174,6 @@ LED 2 Control Tutorial
       flash();
     }
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRduino Beginner Kit For Arduino (SKU:DFR0100)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0100&category_id=0&description=1&model=1&product_id=345)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrduino beginner kit for arduino (sku:dfr0100)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0100&category_id=0&description=1&model=1&product_id=345)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")

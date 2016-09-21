@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Weight Sensor Module(SKU:SEN0160)](image/DSC1120.jpg "wikilink") Weight Sensor Module is based on HX711,which is a precision 24-bit analog-to-digital convertor designed for weigh scale and industrial control applications to interface directly with a bridge sensor.Compared with other chips, HX711 not only has a few basic function,also contains high integration,fast response,immunity,and other features.The chip lowedrs the cost of the electronic scale,at the same time,improving the performance and reliability.
+![Weight Sensor Module(SKU:SEN0160)](image/dsc1120.jpg "wikilink") weight sensor module is based on hx711,which is a precision 24-bit analog-to-digital convertor designed for weigh scale and industrial control applications to interface directly with a bridge sensor.compared with other chips, hx711 not only has a few basic function,also contains high integration,fast response,immunity,and other features.the chip lowedrs the cost of the electronic scale,at the same time,improving the performance and reliability.
 
 The input interface of this weight sensor module is used sensor interface,which is compatible with Arduino I/O port.The output adopts compact terminal that makes weight sensor module easier to connect the weight sensor.It's the best choose for electronic enthusiast to do some tiny home scale.
 
@@ -21,15 +21,15 @@ Note:The framework will be made by yourself according to the weight sensor machi
 Fixing framework figure
 -----------------------
 
-![450px](image/Picture_1.jpg "wikilink")
-![450px](image/Picture_2.jpg "wikilink") The figure can be combined with the following connection diagram.
+![450px](image/picture_1.jpg "wikilink")
+![450px](image/picture_2.jpg "wikilink") The figure can be combined with the following connection diagram.
 
     NOTE: Some batch will have an opposite arrow, if you find the data is very large and not correct, just put arrow up.
 
 Connection Diagram
 ------------------
 
-![650px](image/HX711_4.png "wikilink")
+![650px](image/hx711_4.png "wikilink")
 
 Physical Picture
 ----------------
@@ -86,9 +86,9 @@ Additional information
 
 Answer: For calibrate the sensor for fixing the feedback floating from different sensor, need to set the Scale using the function named "setScale". Default status: void setScale(float scale = 1992.f)
 \*The structure of the weight sensor
-![450px](image/Internal_structure_of_the_sensor.png "wikilink")
+![450px](image/internal_structure_of_the_sensor.png "wikilink")
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Weight Sensor Module(SKU:SEN0160)](http://http://www.dfrobot.com/index.php?route=product/product&product_id=1031#.UpVcQMZpl8d)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [weight sensor module(sku:sen0160)](http://http://www.dfrobot.com/index.php?route=product/product&product_id=1031#.upvcQMZpl8d)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

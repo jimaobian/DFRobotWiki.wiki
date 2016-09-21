@@ -1,5 +1,5 @@
 
-![Digital magnetic sensor SKU: DFR0033](image/DFR0033.JPG "wikilink")
+![Digital magnetic sensor SKU: DFR0033](image/dfr0033.jpg "wikilink")
 
 Introduction
 ------------
@@ -16,7 +16,7 @@ Specification
 
 Connection Diagram
 ------------
- ![ Digital magnetic sensor Diagram](image/DFR0033_Diagram.png "wikilink")
+ ![ Digital magnetic sensor Diagram](image/dfr0033_diagram.png "wikilink")
 
 Sample Code
 ------------
@@ -40,7 +40,7 @@ void loop(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Digital magnetic sensor SKU: DFR0033](http://www.dfrobot.com/index.php?route=product/product&product_id=233&search=DFR0033&description=true#.VqC-rRWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [digital magnetic sensor sku: dfr0033](http://www.dfrobot.com/index.php?route=product/product&product_id=233&search=dfr0033&description=true#.vqc-rRWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![Bluetooth Audio Receiver Module](image/TEL0108.jpg "wikilink")
+![Bluetooth Audio Receiver Module](image/tel0108.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Board Overview
 
 |                                                     |                                                                                    |
 |-----------------------------------------------------|------------------------------------------------------------------------------------|
-| ![center](image/TEL0107_Layout.png "wikilink") | |         |                      |                                               |
+| ![center](image/tel0107_layout.png "wikilink") | |         |                      |                                               |
                                                        |---------|----------------------|-----------------------------------------------|
                                                        | **No.** | **Name**             | **Description**                               |
                                                        | 1       | MicroUSB             | 5V DC (Power Only)                            |
@@ -51,5 +51,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](https://www.dfrobot.com/index.php?route=product/product&search=tel0108&description=true&product_id=1532) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](https://www.dfrobot.com/index.php?route=product/product&search=tel0108&description=true&product_id=1532) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

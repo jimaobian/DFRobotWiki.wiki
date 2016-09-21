@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRobot Ambient Light Sensor](image/sensors_for_arduino3.png "wikilink") The *DFRobot Ambient Light Sensor* works with Cds Photoresistor and allows you to have a DC Voltage output depending on the brightness of lights. Dark has a low value. The sensor can be used to detect the intensity of ambient light.
+![DFRobot Ambient Light Sensor](image/sensors_for_arduino3.png "wikilink") the *dfrobot ambient light sensor* works with cds photoresistor and allows you to have a dc voltage output depending on the brightness of lights. dark has a low value. the sensor can be used to detect the intensity of ambient light.
 
 Specification
 -------------
@@ -26,12 +26,12 @@ The definition of ambient light sensor pin is
 2.  GND
 3.  Power
 
-![Analog Sensor Pin Definition](image/DFRobot_Ambient_Light_Sensor.png "wikilink")
+![Analog Sensor Pin Definition](image/dfrobot_ambient_light_sensor.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Analog sensor connection diagram](image/DFRobot_Ambient_Light_Sensor_Connection_Diagram.png "wikilink")
+![Analog sensor connection diagram](image/dfrobot_ambient_light_sensor_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -50,6 +50,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Ambient Light Sensor (SKU:DFR0026 )](http://www.dfrobot.com/index.php?route=product/product&keyword=DFRobotAmbientLightSensor&category_id=0&product_id=74)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot ambient light sensor (sku:dfr0026 )](http://www.dfrobot.com/index.php?route=product/product&keyword=DFRobotAmbientLightSensor&category_id=0&product_id=74)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

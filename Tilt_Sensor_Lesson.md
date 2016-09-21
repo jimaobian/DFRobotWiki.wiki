@@ -7,7 +7,7 @@ Introduction
 Connection Diagram
 ------------------
 
-![center](image/Lesson_5_B.png "wikilink")
+![center](image/lesson_5_b.png "wikilink")
 
 
 Sample Code

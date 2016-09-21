@@ -1,5 +1,5 @@
 
-![Joystick Module For Arduino](image/DFR0061_Pic.JPG "wikilink")
+![Joystick Module For Arduino](image/dfr0061_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -26,7 +26,7 @@ Tutorial
 
 ### Connection Diagram
 
-![oystick Module For Arduino Diagram](image/DFR0061_new.png "wikilink")
+![oystick Module For Arduino Diagram](image/dfr0061_new.png "wikilink")
 {|border="1" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center" colspan=3|**连线图说明** |- |align="center" colspan=3|**Pin X** |- |align="center"| S——A1 |align="center"| GND——GND |align="center"| VCC——VCC |- |align="center" colspan=3|**Pin Y** |- |align="center"| S——A0 |align="center"| GND——GND |align="center"| VCC——VCC |- |align="center" colspan=3|**Pin Z** |- |align="center"| DATA——D3 |align="center"| VCC——VCC |align="center"| GND——VCC |- |}
 
 ### Sample Code
@@ -84,8 +84,8 @@ More question and cool idea,[visit DFRobot Forum](http://www.dfrobot.com/index.p
 More
 ----
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.phproute=product/product&product_id=349#.UoGN9fmVNU0)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.phproute=product/product&product_id=349#.uogN9fmVNU0)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

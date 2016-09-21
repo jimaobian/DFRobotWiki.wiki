@@ -27,7 +27,7 @@ Tutorial
 
 ### Connection Diagram
 
-![center](image/SEN0019_Sensor_Switch_Connection_Diagram_greenGND.png "wikilink")
+![center](image/sen0019_sensor_switch_connection_diagram_greengnd.png "wikilink")
 
 ### Sample Code
 
@@ -55,7 +55,7 @@ void loop()
 ```
 
 ## Result
- Cover the sensor head with your hand, the LED(Pin13) on board will light up, hold it toward an open area, the LED will be off. Open Arduino IDE serial monitor, you can also get the Infrared sensor status. ![center](image/Sen0019_result.png "wikilink")
+ Cover the sensor head with your hand, the LED(Pin13) on board will light up, hold it toward an open area, the LED will be off. Open Arduino IDE serial monitor, you can also get the Infrared sensor status. ![center](image/sen0019_result.png "wikilink")
 Trouble shooting
 ------------
 
@@ -89,6 +89,6 @@ Trouble shooting
 
 Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0019&category_id=0&description=1&model=1&product_id=114) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&keyword=sen0019&category_id=0&description=1&model=1&product_id=114) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![center](image/Lesson4_Experiment.jpg "wikilink")
+![center](image/lesson4_experiment.jpg "wikilink")
 
 Part List
 ---------
@@ -18,7 +18,7 @@ Part List
 Connection Diagram
 ------------------
 
-![center](image/Lesson_4-1_B_CD.png "wikilink")
+![center](image/lesson_4-1_b_cd.png "wikilink")
 
 Sample Code
 -----------

@@ -1,5 +1,5 @@
 
-![DFPlayer Mini](image/DFR0299-600x600.jpg "wikilink")
+![DFPlayer Mini](image/dfr0299-600x600.jpg "wikilink")
 
 Introduction
 ------------
@@ -119,7 +119,7 @@ Tutorial
 
 ### Connection Diagram
 
-![DFPlayer_Mini_Pin](image/playerMini_EN.png "wikilink")
+![DFPlayer_Mini_Pin](image/playermini_en.png "wikilink")
 
 ### Sample Code
 
@@ -250,7 +250,7 @@ FAQ
 <!-- -->
 
 
-![600px](image/MP3-1.png "wikilink")
+![600px](image/mp3-1.png "wikilink")
 
 <!-- -->
 
@@ -261,7 +261,7 @@ FAQ
 <!-- -->
 
 
-![600px](image/MP3-2.png "wikilink")
+![600px](image/mp3-2.png "wikilink")
 
 |                                                                                                                                                                                                                                              |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -279,5 +279,5 @@ FAQ
 
 {|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"| For any questions and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1121#.U05yx_mSwWk) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1121#.u05yx_mswwk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

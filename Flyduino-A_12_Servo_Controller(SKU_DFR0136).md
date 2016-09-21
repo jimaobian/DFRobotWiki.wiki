@@ -1,5 +1,5 @@
 
-![center](image/DFR0136.jpg "wikilink")
+![center](image/dfr0136.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Warning: The controller is working under 3.3V, please do not program it with a 5
 Pin Diagram
 -----------
 
-![Pin Diagram for DFlyduino](image/FlyDuino_Diagram.png "wikilink")
+![Pin Diagram for DFlyduino](image/flyduino_diagram.png "wikilink")
 
     NOTE: Pin "RX" and pin "TX" are on the left side, FTDI interface
 
@@ -55,5 +55,5 @@ void loop()
 ```
 
 It can be used as a standard mini Arduino board and can control up to 12 servos.For more information, check the Arduino library. <http://arduino.cc/playground/Code/MegaServo>
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Flyduino-A 12 Servo Controller(SKU:DFR0136)](http://www.dfrobot.com/index.php?route=product/product&filter_name=flydruino&product_id=505)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [flyduino-a 12 servo controller(sku:dfr0136)](http://www.dfrobot.com/index.php?route=product/product&filter_name=flydruino&product_id=505)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Motors-Servos](/category:_Motors-Servos "wikilink") [category: source](/category:_source "wikilink")

@@ -20,7 +20,7 @@ This is a kind of chip_inside LED strip, so you can control each LED individuall
 **Connection**
 --------------
 
-![<file:WS2812connectguide01.png>](image/WS2812connectguide01.png "wikilink")
+![<file:WS2812connectguide01.png>](image/ws2812connectguide01.png "wikilink")
 As the LED strip needs about over 1A current, so the power should be able to supply 5V@1A. Also we can make our Arduino work use this source. And the image upon shows how to use a 5V power to feed our Arduino.
 
 

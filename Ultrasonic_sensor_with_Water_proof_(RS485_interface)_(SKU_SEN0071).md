@@ -1,5 +1,5 @@
 
-![Ultrasonic sensor with Water proof (RS485 interface) (SKU:SEN0071)](image/Ultrasonic_sensor_with_Water_proof.jpg "wikilink")
+![Ultrasonic sensor with Water proof (RS485 interface) (SKU:SEN0071)](image/ultrasonic_sensor_with_water_proof.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,6 +25,6 @@ Documents
 
 -   [Technical Data](http://www.robot-electronics.co.uk/acatalog/Whoops.html)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Ultrasonic sensor with Water proof (RS485 interface) (SKU:SEN0071)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0071&category_id=0&description=1&model=1&product_id=136)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [ultrasonic sensor with water proof (rs485 interface) (sku:sen0071)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0071&category_id=0&description=1&model=1&product_id=136)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")

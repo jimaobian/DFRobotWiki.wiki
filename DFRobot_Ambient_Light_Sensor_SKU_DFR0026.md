@@ -1,5 +1,5 @@
 
-![Ambient Light Sensor V2 SKU:DFR0026](image/DFR0026.JPG "wikilink")
+![Ambient Light Sensor V2 SKU:DFR0026](image/dfr0026.jpg "wikilink")
 
 Introduction
 ------------
@@ -23,7 +23,7 @@ Application
 PinOut
 ------
 
-![center](image/DFR0026_Diagram.png "wikilink")
+![center](image/dfr0026_diagram.png "wikilink")
 
 |           |         |
 |:---------:|:-------:|
@@ -38,7 +38,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Ambient Light Sensor Diagram](image/DFR0026_Diagram_new.png "wikilink")
+![Ambient Light Sensor Diagram](image/dfr0026_diagram_new.png "wikilink")
 {|border="1" |- |align="center"|**Arduino** |align="center"|**Sensor** |- |align="center"| A0 |align="center"| GREEN |- |align="center"| 5V |align="center"| RED |- |align="center"| GND |align="center"| GRAY |- |}
 
 ### Sample Code
@@ -85,7 +85,7 @@ More
 
 -   [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=1004#.Uh7KRunpfQ)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=1004#.uh7KRunpfQ)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

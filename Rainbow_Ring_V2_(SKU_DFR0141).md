@@ -1,5 +1,5 @@
 
-![](image/IMGP4358.jpg "wikilink")
+![](image/imgp4358.jpg "wikilink")
 
 Rainbow Ring V2 Guide (SKU:DFR0141)
 -----------------------------------
@@ -44,7 +44,7 @@ The Rainbow Ring ships with no pin headers. This gives you the option to solder 
 
 ### FTDI connection instructions
 
-![FTDI Connection](image/Rgb_ringFTDI.png "wikilink")
+![FTDI Connection](image/rgb_ringftdi.png "wikilink")
 
 After soldering your pin headers, connect your Rainbow Ring to the FTDI board and power it using the two aditional power pins behind LED D4.
 
@@ -56,7 +56,7 @@ Now you should be able to program your Rainbow Ring via the Arduino IDE. You may
 
 ### I2C connection instructions
 
-![I2C connection](image/RGBRing_I2C.png "wikilink")
+![I2C connection](image/rgbring_i2c.png "wikilink")
 
 Connect your Arduino to the Rainbow Ring. Since we are providing power from the FTDI board do not plug in the 5V Vcc to the I2C side of the Rainbow Ring. The only two wires you need to connect are the SDA to pin 4 and SCL to pin 5.
 
@@ -127,6 +127,6 @@ Color intensity ranges from 0-64
 -   NOTE: These sketches are provided as a guide to demonstrate the functionality of the Rainbow Ring. Please feel free to modify it or make your own sketches to interact with the Rainbow Ring.
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Rainbow` `Ring` `V2`](http://www.dfrobot.com/index.php?route=product/product&filter_name=rainbow&product_id=487)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`rainbow` `ring` `v2`](http://www.dfrobot.com/index.php?route=product/product&filter_name=rainbow&product_id=487)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink")

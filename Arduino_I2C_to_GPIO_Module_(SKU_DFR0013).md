@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![Arduino I2C to GPIO Module (SKU:DFR0013)](image/DFR0013.jpg "wikilink") When Arduino is used for robots or interactive media, digital IO port is always found not enough? IIC now turn I / O modules to help you solve the problem, Arduino only two data lines (SCL-Analog PIN5, SDA-Analog PIN4) and IIC can transfer I / O module communication, to convert the 16 digital IO ports, read-write. 8 simultaneous parallel modules, each module can be set to address.
+![Arduino I2C to GPIO Module (SKU:DFR0013)](image/dfr0013.jpg "wikilink") when arduino is used for robots or interactive media, digital io port is always found not enough? iic now turn i / o modules to help you solve the problem, arduino only two data lines (scl-analog pin5, sda-analog pin4) and iic can transfer i / o module communication, to convert the 16 digital io ports, read-write. 8 simultaneous parallel modules, each module can be set to address.
 
 ### Specification
 
@@ -116,7 +116,7 @@ Advanced application
 ------------
  Let's see a practical example: Driving a [4\*4 button pad](http://www.dfrobot.com/wiki/index.php?title=Sealed_Membrane_4*4_button_pad_with_sticker_(SKU:FIT0129)) with GPIO.
 ## Connecting diagram
- ![center](image/keypad&GPIO.Connection.png "wikilink")
+ ![center](image/keypad&gpio.connection.png "wikilink")
 
 Sample code
 -----------
@@ -289,5 +289,5 @@ Discussion
 
 [Forum Discussion](http://www.dfrobot.com/forum/index.php?topic=35.0)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino I2C to GPIO Module (SKU:DFR0013)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gpio&product_id=294)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino i2c to gpio module (sku:dfr0013)](http://www.dfrobot.com/index.php?route=product/product&filter_name=gpio&product_id=294)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

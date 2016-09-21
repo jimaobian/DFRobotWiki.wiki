@@ -1,5 +1,5 @@
 
-![Arduino Duemilanove 328 (SKU: DFR0082)](image/Arduino_Duemilanove_328.jpg "wikilink")
+![Arduino Duemilanove 328 (SKU: DFR0082)](image/arduino_duemilanove_328.jpg "wikilink")
 
 Introduction
 ------------

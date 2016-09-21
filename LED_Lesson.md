@@ -21,7 +21,7 @@ Part List
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/Lesson_1-1_CD.png "wikilink")
+![Connection Diagram](image/lesson_1-1_cd.png "wikilink")
 
 Sample Code
 -----------

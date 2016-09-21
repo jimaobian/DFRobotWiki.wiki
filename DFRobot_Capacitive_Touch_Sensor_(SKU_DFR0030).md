@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![DFRobot Capacitive Touch Sensor ( left:Front, right:Back)](image/sensors_for_arduino4.png "wikilink") This is the *DFRobot Capacitive Touch Sensor*. This sensor can sense the human body and metal, when they touch the sensor. In addition to this, the detection works even when separated by plastic, glass and other materials. In combination with arduino boards, the sensors can be used to create very interesting and interactive projects.
+![DFRobot Capacitive Touch Sensor ( left:Front, right:Back)](image/sensors_for_arduino4.png "wikilink") this is the *dfrobot capacitive touch sensor*. this sensor can sense the human body and metal, when they touch the sensor. in addition to this, the detection works even when separated by plastic, glass and other materials. in combination with arduino boards, the sensors can be used to create very interesting and interactive projects.
 
 Specification
 -------------
@@ -33,12 +33,12 @@ It will output digital high,when you touch
 
 It will behave like a switch or button, touch once and it will be high until you touch it again
 
-![digital input module](image/Capacitive_Touch_Sensor.png "wikilink")
+![digital input module](image/capacitive_touch_sensor.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Capacitive_Touch_Sensor_Connection_Diagram.png "wikilink")
+![Digital module connection diagram](image/capacitive_touch_sensor_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -68,6 +68,6 @@ void loop()
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Capacitive Touch Sensor (SKU:DFR0030)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0030&category_id=0&description=1&model=1&product_id=78)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot capacitive touch sensor (sku:dfr0030)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0030&category_id=0&description=1&model=1&product_id=78)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

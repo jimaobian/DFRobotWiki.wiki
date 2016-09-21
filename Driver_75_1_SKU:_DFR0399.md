@@ -1,5 +1,5 @@
 
-![Micro Metal DC Geared Motor w/Driver](image/DFR0399.jpg "wikilink")
+![Micro Metal DC Geared Motor w/Driver](image/dfr0399.jpg "wikilink")
 
 Introduction
 ------------
@@ -29,7 +29,7 @@ Motor Overview
 
 |                                                               |                                            |
 |---------------------------------------------------------------|--------------------------------------------|
-| ![DFR0399](image/DFR0399_1.png "wikilink") | |         |           |                  |
+| ![DFR0399](image/dfr0399_1.png "wikilink") | |         |           |                  |
                                                                  |---------|-----------|------------------|
                                                                  | **No.** | **Label** | **Description**  |
                                                                  | 1       | Signal    | PWM signal input |
@@ -54,7 +54,7 @@ The motor works similar to a 360 degree rotation servo, using the servo library 
 ## Connection Diagram
 
 
-![Micro Metal DC Geared Motor w/Driver](image/DFR0399_connection.png "wikilink")
+![Micro Metal DC Geared Motor w/Driver](image/dfr0399_connection.png "wikilink")
 
 ### Sample Code
 
@@ -110,5 +110,5 @@ More
 
 \[Dimension\]
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from \[link **DFRobot Store**\] or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

@@ -1,5 +1,5 @@
 
-![Power Module (SKU:DFR0205)](image/DFR0205_new.jpg "wikilink")
+![Power Module (SKU:DFR0205)](image/dfr0205_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -30,7 +30,7 @@ Specification
 Board Overview
 --------------
 
-![Power Module diagram](image/DFR0205_diagram.png "wikilink")
+![Power Module diagram](image/dfr0205_diagram.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -43,5 +43,5 @@ More
 -   [GS2678 datasheet](http://www.dfrobot.com/image/data/DFR0205/GS2678%20datasheet.pdf)
 -   [Schematic](http://www.dfrobot.com/image/data/DFR0205/Power%20Module%20Schematic.pdf)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=752#.UFgCx43ib3E) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=752#.ufgcx43ib3e) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Modules](/category:_Modules "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

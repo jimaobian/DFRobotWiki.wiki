@@ -1,5 +1,5 @@
 
-![The TCS3200 Color Sensor](image/DSC_0211.JPG "wikilink")
+![The TCS3200 Color Sensor](image/dsc_0211.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ PinOut
 
 
 
-![350px](image/Color_Sensor_1.jpg "wikilink")
+![350px](image/color_sensor_1.jpg "wikilink")
 
 |                                |                    |                                                                          |
 |:------------------------------:|:------------------:|:------------------------------------------------------------------------:|
@@ -173,5 +173,5 @@ More
 -   [TCS3200 Schematic](http://www.dfrobot.com/image/data/SEN0101/TCS3200%20Sch.pdf)
 -   [TCS3200 Data Sheet](http://www.dfrobot.com/image/data/SEN0101/TCS3200%20TCS3210.pdf)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0101&product_id=540)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0101&product_id=540)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo) [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

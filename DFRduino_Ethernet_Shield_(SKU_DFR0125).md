@@ -1,5 +1,5 @@
 
-![DFRduino Ethernet Shield (SKU:DFR0125)](image/DFR0125.jpg "wikilink")
+![DFRduino Ethernet Shield (SKU:DFR0125)](image/dfr0125.jpg "wikilink")
 
 Introduction
 ------------
@@ -53,6 +53,6 @@ More
 
 -   [Shield diagram](http://www.shieldlist.org/dfrobot/ethernet)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0125&product_id=455) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0125&product_id=455) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

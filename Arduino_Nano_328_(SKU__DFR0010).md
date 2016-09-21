@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![Arduino Nano 328 (SKU: DFR0010)](image/Arduino_Nano_328.jpg "wikilink") The *DFRduino Nano USB Microcontroller V3 (ATMega 328)* is a breadboard ready version of the Arduino mini with integrated USB. The Nano has everything that the Diecimila has (electronically) with more analog input pins and an on-board +5V AREF jumper. The Nano automatically senses and switches to the higher power supply, so there is no need for a power select jumper.
+![Arduino Nano 328 (SKU: DFR0010)](image/arduino_nano_328.jpg "wikilink") the *dfrduino nano usb microcontroller v3 (atmega 328)* is a breadboard ready version of the arduino mini with integrated usb. the nano has everything that the diecimila has (electronically) with more analog input pins and an on-board +5v aref jumper. the Nano automatically senses and switches to the higher power supply, so there is no need for a power select jumper.
 
 The nano's pin layout works well with the Mini or the Basic Stamp (TX, RX, ATN, GND on one side, power and ground on the other). The DFRobot DFRduino Nano USB Microcontroller V3 (ATMega 328) can be powered via the mini-B USB connection, 6-20V unregulated external power supply (pin 30), or 5V regulated external power supply (pin 27). The power source is automatically selected to the highest voltage source.
 
@@ -98,6 +98,6 @@ Document
 -   [Arduino Nano Schematic](http://www.dfrobot.com/wiki/images/3/31/Arduino_Nano_Schematic.png)
 -   [Website of Arduino Board Nano.](http://www.arduino.cc/en/Main/ArduinoBoardNano)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Nano 328 (SKU: DFR0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0010&category_id=0&description=1&model=1&product_id=67)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino nano 328 (sku: dfr0010)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0010&category_id=0&description=1&model=1&product_id=67)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

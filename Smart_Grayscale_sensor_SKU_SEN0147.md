@@ -1,5 +1,5 @@
 
-![WiFi Bee V1.0 (SKU:SEN0147)](image/Smar_frayscale_sensor.JPG "wikilink")
+![WiFi Bee V1.0 (SKU:SEN0147)](image/smar_frayscale_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -35,7 +35,7 @@ Just short click the button and the mode will be changed between analog and digi
 
 ### Analog mode
 
-![ Grayscale Sensor Connection Diagram in analog mode](image/GreySensorConnection.png "wikilink")
+![ Grayscale Sensor Connection Diagram in analog mode](image/greysensorconnection.png "wikilink")
 
 In analog mode, the brighter the Sensor detects, the brighter LED will be. You can connect the sensor to analog pin to read the Grayscale from the sensor, just as the normal grayscale sensor.
 
@@ -78,11 +78,11 @@ In digital mode, you can set the logic of two different color by your own.
 
 9. This setting maintains even if the power is off, so for one purpose, one setting is enough.
 
-![LED gets dark when facing the black paper](image/BlackLight.png "wikilink")
+![LED gets dark when facing the black paper](image/blacklight.png "wikilink")
 
-![LED gets bright when facing the white paper](image/Light.png "wikilink")
+![LED gets bright when facing the white paper](image/light.png "wikilink")
 
-![Grayscale Sensor Connection Diagram in digital mode](image/DigitalGrayscale.png "wikilink")
+![Grayscale Sensor Connection Diagram in digital mode](image/digitalgrayscale.png "wikilink")
 
 Code Example:
 
@@ -115,5 +115,5 @@ Documents
 
 -   \[..... Datasheet\]
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping \[...... Smart Grayscale sensor_SKU:SER0147\]
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping \[...... smart Grayscale sensor_SKU:SER0147\]
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: SER_Series](/category:_SER_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

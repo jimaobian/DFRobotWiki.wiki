@@ -1,5 +1,5 @@
 
-![DFRobot LM35 Linear Temperature Sensor](image/sensors_for_DFR0023.jpg "wikilink")
+![DFRobot LM35 Linear Temperature Sensor](image/sensors_for_dfr0023.jpg "wikilink")
 
 Introduction
 ------------
@@ -20,7 +20,7 @@ Tutorial
 
 ### Connection Diagram
 
-![center](image/DFR0023_Diagram.png "wikilink")
+![center](image/dfr0023_diagram.png "wikilink")
 
 ### Sample Code1
 
@@ -77,7 +77,7 @@ More
 
 -   [Datasheet](http://www.dfrobot.com/image/data/DFR0023/DFR0023_Datasheet.pdf)
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0023&category_id=0&description=1&model=1&product_id=76)
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink")[click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0023&category_id=0&description=1&model=1&product_id=76)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

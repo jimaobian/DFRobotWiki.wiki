@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![](image/RTC_SD2403_Picture.jpg "wikilink") A real-time clock (RTC) is a computer clock (most often in the form of an integrated circuit) that keeps track of the current time.The term is used to avoid confusion with ordinary hardware clocks which are only signals that govern digital electronics, and do not count time in human units.
+![](image/rtc_sd2403_picture.jpg "wikilink") a real-time clock (rtc) is a computer clock (most often in the form of an integrated circuit) that keeps track of the current time.the term is used to avoid confusion with ordinary hardware clocks which are only signals that govern digital electronics, and do not count time in human units.
 
 Compared with the cheap RTC module in the market now, this SD2403 Real-time clock module is low power consumption and high accurate solution. The typical power consumption is about 1.0uA. It intgerated the crystal and it ensure the accuracy of clock is about 5ppm.That means even if keep running one year, the deviation of this RTC module should be less than 2.5 minutes without the calibration. It supplies the time data via I2C interface and the time format is configurable to be switched between 12 hours and 24 hours. However, another good feature is the time alarm function via interrupt event output. So this RTC solution should be worth to try.
 
@@ -29,7 +29,7 @@ Specification
 Connection Diagram
 ------------------
 
-![center](image/RTC_SD2403_CD_UNO.png "wikilink")
+![center](image/rtc_sd2403_cd_uno.png "wikilink")
 
 Example Code
 ------------
@@ -163,7 +163,7 @@ void Data_process(void)
 DataSheet
 ---------
 
-![Table of the RTC registers](image/Table_of_the_RTC_registers.png "wikilink")
+![Table of the RTC registers](image/table_of_the_rtc_registers.png "wikilink")
 
 These RTC (Real time clock) registers are stored as binary-coded decimal BCD format.
 

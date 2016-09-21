@@ -1,5 +1,5 @@
 
-![MiniQ 2WD Plus](image/DFR0302.jpg "wikilink")
+![MiniQ 2WD Plus](image/dfr0302.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Specification
 Pin Definition
 --------------
 
-![ Fig1: miniQ 2WD Plus](image/800px-MiniQ2wdplus_EN.jpg "wikilink")
+![ Fig1: miniQ 2WD Plus](image/800px-miniq2wdplus_en.jpg "wikilink")
 
 -   Power：USB supply or External power supply
 -   RGB light： integrate driver IC-WS2811，1-Wire Bus control
@@ -44,7 +44,7 @@ Tutorial
 ### Acceleration & gyroscope
 
 The data which accelerometer & gyroscope read comes through IIC, and output data is compared with the X, Y, and Z axis. If you want the angle to be relative to the coordinate, you need to do the conversion. Of course, because the accelerometers are too sensitive, I believe many of you faced such difficulties that a little shake comes a big fluctuation. There is a simple example as follow for acquiring the relatively stable angle data from gyroscope sensor with angle correction and software filtering. The experiment results can be observed by the serial monitor.
-![center](image/MiniQ_plus_accel.png "wikilink")
+![center](image/miniq_plus_accel.png "wikilink")
 
 #### Sample Code
 
@@ -251,7 +251,7 @@ The data which accelerometer & gyroscope read comes through IIC, and output data
 
 A RGB light WS2812B-4 has been put inside MiniQ 2WD plus with inner driver IC-WS2811. It can be controlled use one-wire communication method .
 The sample shows color changing and flicker.
-![center](image/DFR0302_light_test.png "wikilink")
+![center](image/dfr0302_light_test.png "wikilink")
 
 #### Sample Code
 
@@ -378,7 +378,7 @@ The sample shows color changing and flicker.
 **miniQ 2WD PLUS & miniQ 2WD**
 MiniQ 2WD and the PLUS were meant for each other.MiniQ 2WD PLUS and MiniQ 2WD use IIC to communication, and they are connected by the Gadgteer interface . MiniQ 2WD PLUS is the host, and MiniQ 2WD works as the slave, MiniQ 2WD PLUS receives command data by wireless, then analyzes and sents it through the IIC to make command MiniQ 2WD do corresponding action.
 **Notes：**There are 4 models in the "movement function": "patrol line model", " light hunter model", "Obstacle avoidance model”, and "remote control model". The parameters of the sensor in **line hunter mode** can be adjusted, that is to say, the car can adapt to each different scenes. The specific operation is as follows, when entering the patrol line mode, the car did not work directly. It needs regulation first (adjusting using three buttons, KEY1、 KEY2、 KEY3, on the front of 2WD). Press KEY1, then you can adjust the first (from left to right) sensor .Then continue to pressing KEY2 until the RGB light becomes red. (If then press KEY3, RGB light will turn green again) Press KEY1 to determine and continue to regulate the next one. Note: After the middle sensor into red, press KEY3 to change it back to green, because you need this sensor to follow the black line.) Repeat five times to regulate all the sensors. Of course, when you in the regulation of time, you need put it on the line. After five sensors adjustment, continue to press the KEY1 . 2WD will exit regulation mode, and enter working mode. Press the KEY1 if you want to adjust again. **Remote control mode** uses the remote controller attached in MiniQ 2WD kits, using "SWITCH", "VOL+","VOL-", "SLOW", "SKIP" key to represent the "stop", "go forward", "go back", "turn left", "turn right".
-![500px](image/DFR0302_+2wd.jpg "wikilink") There is a sample code as follow , the entire application also need [**"LCD12864 Shield for Arduino"**](https://www.dfrobot.com/index.php?route=product/product&product_id=1084&search=DFR0287&description=true) as a display and a controller with the integrated rocker .This sample demonstrates a MiniQ common 2WD functions: buzzer, light, line patrol, light hunting, avoidance, remote control function.
+![500px](image/dfr0302_+2wd.jpg "wikilink") there is a sample code as follow , the entire application also need [**"lcd12864 shield for arduino"**](https://www.dfrobot.com/index.php?route=product/product&product_id=1084&search=dfr0287&description=true) as a display and a controller with the integrated rocker .this sample demonstrates a MiniQ common 2WD functions: buzzer, light, line patrol, light hunting, avoidance, remote control function.
 **Note: the program is divided into two parts which need upload in the miniQ 2WD Plus and the car respectively.**
 ### sample code for PLUS
  Please download [LCD library](https://github.com/CainZ/DFR0302/blob/master/JLX12864G.zip?raw=true) first.
@@ -1468,7 +1468,7 @@ MiniQ 2WD and the PLUS were meant for each other.MiniQ 2WD PLUS and MiniQ 2WD us
       }
     }
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [MiniQ 2WD Plus SKU:DFR0302](http://www.dfrobot.com/index.php?route=product/product&product_id=1232&search=DFR0302&description=true#.VqX-iRWF6Uk)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [miniq 2wd plus sku:dfr0302](http://www.dfrobot.com/index.php?route=product/product&product_id=1232&search=dfr0302&description=true#.vqx-iRWF6Uk)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink")
 
 [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

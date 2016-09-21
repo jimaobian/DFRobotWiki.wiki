@@ -1,5 +1,5 @@
 
-![18B20 Temperature Sensor](image/18B20_Temperature_Sensor.jpg "wikilink")
+![18B20 Temperature Sensor](image/18b20_temperature_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -34,12 +34,12 @@ Temperature Sensor pin definition :
 
 :\#GND
 
-![digital input module](image/18B20_Temerature_Sensor.png "wikilink")
+![digital input module](image/18b20_temerature_sensor.png "wikilink")
 
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/18B20_Temerature_Sensor_connection_diagram.png "wikilink")
+![Digital module connection diagram](image/18b20_temerature_sensor_connection_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -114,5 +114,5 @@ float getTemp(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [18B20 Temerature Sensor (SKU:DFR0024)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0024&product_id=164)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [18b20 temerature sensor (sku:dfr0024)](http://www.dfrobot.com/index.php?route=product/product&filter_name=DFR0024&product_id=164)
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![URM06-RS485 Ultrasonic](image/URM06-Analog.JPG "wikilink")
+![URM06-RS485 Ultrasonic](image/urm06-analog.jpg "wikilink")
 
 Introduction
 ------------
@@ -13,7 +13,7 @@ The URM06 series sensors are the best ultrasonic sensor available in the market 
 Specification
 -------------
 
-![center](image/URM05_2.png "wikilink")
+![center](image/urm05_2.png "wikilink")
 
 -   Working Voltage: 6V-12V (5V is acceptable but not recommended)
 -   Rated Current: 16mA
@@ -39,7 +39,7 @@ Applications
 Connection Diagram
 ------------------
 
-![Connection Diagram](image/URM06_RS485.png "wikilink")
+![Connection Diagram](image/urm06_rs485.png "wikilink")
 
 Pin Definition
 --------------
@@ -501,7 +501,7 @@ Documents
 -   [URM485 library](http://www.dfrobot.com.cn/download/URM_RS485.zip)
 -   [URM_RS485 library on github](https://github.com/DFRobot/URM/tree/master/URM_RS485)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM06-RS485 Ultrasonic_SKU:SEN0149](http://www.dfrobot.com/index.php?route=product/product&product_id=1038#.UniIVJH7k8M)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm06-rs485 ultrasonic_sku:sen0149](http://www.dfrobot.com/index.php?route=product/product&product_id=1038#.uniIVJH7k8M)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: source](/category:_source "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

@@ -1,5 +1,5 @@
 
-![Non-contact Liquid Level Sensor SKU: SEN0204](image/SEN0204.jpg "wikilink")
+![Non-contact Liquid Level Sensor SKU: SEN0204](image/sen0204.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,14 +28,14 @@ Pin Description
 
 |                                                                                                              |                                                                                                                                                                                         |
 |--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Non-contact Liquid Level Sensor probe XKC-Y25-T12V](image/SEN0204_probe.jpg "wikilink") | |            |          |                                                                                                                                                             |
+| ![Non-contact Liquid Level Sensor probe XKC-Y25-T12V](image/sen0204_probe.jpg "wikilink") | |            |          |                                                                                                                                                             |
                                                                                                                 |------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
                                                                                                                 | **Num.**   | **Name** | **Description**                                                                                                                                             |
                                                                                                                 | 1 (Brown)  | VCC      | InVCC (range: +5V~+24V)                                                                                                                                     |
                                                                                                                 | 2 (Yellow) | OUT      | Liquid level sensor signal output                                                                                                                           |
                                                                                                                 | 3 (Blue)   | GND      | GND                                                                                                                                                         |
                                                                                                                 | 4 (Black)  | ADJ      | Sensor sensitivity adjusting switch (Adjust the sensor sensitivity, 4 modes in all. Click the **SET** button on the adapter to set the sensor sensitivity.) |  |
-| ![Non-contact Liquid Level Sensor Adapter](image/SEN0204_adapter.jpg "wikilink")          | |          |          |                                                                                                                                                             |
+| ![Non-contact Liquid Level Sensor Adapter](image/sen0204_adapter.jpg "wikilink")          | |          |          |                                                                                                                                                             |
                                                                                                                 |----------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
                                                                                                                 | **Num.** | **Name** | **Description**                                                                                                                                             |
                                                                                                                 | Left_1  | VCC      | InVCC (range: +5V~+24V)                                                                                                                                     |
@@ -59,7 +59,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Non-contact Liquid Level Sensor-XKC-Y25-T12V Installation Instruction (Nonmetal)](image/XKC-Y25-T12V_Installation_Instruction.jpg "wikilink") ![Non-contact Liquid Level Sensor-XKC-Y25-T12V Installation Instruction (metal surface)](image/XKC-Y25-T12V_metal_Installation_Instruction.jpg "wikilink") ![Non_contact Liquid Level Sensor-XKC-Y25-T12V Connection diagram](image/Liquid_Level_Sensor-XKC-Y25-T12V_connection.png "wikilink")
+![Non-contact Liquid Level Sensor-XKC-Y25-T12V Installation Instruction (Nonmetal)](image/xkc-y25-t12v_installation_instruction.jpg "wikilink") ![non-contact liquid level sensor-xkc-y25-t12v installation instruction (metal surface)](image/xkc-y25-t12v_metal_installation_instruction.jpg "wikilink") ![non_contact liquid level sensor-xkc-y25-t12v connection diagram](image/liquid_level_sensor-xkc-y25-t12v_connection.png "wikilink")
 
 ### Sample Code
 
@@ -116,5 +116,5 @@ More
 [SVG files](https://github.com/Arduinolibrary/DFRobot_Non-contact_Liquid_Level_Sensor_XKC-Y25-T12V/raw/master/SEN0204-SVG.svg)
 
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1493&sort=p.date_added&order=DESC#.V5Gx_fmqqAw) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1493&sort=p.date_added&order=desc#.v5gx_fmqqaw) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

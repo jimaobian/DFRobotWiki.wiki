@@ -1,5 +1,5 @@
 
-![Mega IO Expansion Shield For Arduino Mega V1.1 (SKU: DFR0093)](image/Mega_IO_Expansion_Shield.jpg "wikilink")
+![Mega IO Expansion Shield For Arduino Mega V1.1 (SKU: DFR0093)](image/mega_io_expansion_shield.jpg "wikilink")
 
 Introduction
 ------------
@@ -21,6 +21,6 @@ Diagram
 -------
 
 [See reference](http://www.dfrobot.com/wiki/index.php?title=Mega_IO_Expansion_Shield_For_Arduino_Mega_(SKU:_DFR0035))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Mega IO Expansion Shield For Arduino Mega V1.2 (SKU: DFR0093)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0093&category_id=0&description=1&model=1&product_id=339)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [mega io expansion shield for arduino mega v1.2 (sku: dfr0093)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0093&category_id=0&description=1&model=1&product_id=339)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

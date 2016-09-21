@@ -1,5 +1,5 @@
 
-![Analog Sound Sensor SKU:DFR0034](image/DFR0034.JPG "wikilink")
+![Analog Sound Sensor SKU:DFR0034](image/dfr0034.jpg "wikilink")
 
 Introduction
 ------------
@@ -27,7 +27,7 @@ Specification
 PinOut
 ------
 
-![center](image/Pinout_DFR0034new.jpg "wikilink")
+![center](image/pinout_dfr0034new.jpg "wikilink")
 
 Blue：Analog signal output
 
@@ -40,7 +40,7 @@ Tutorial
 
 ### Connection Diagram
 
-![ Digital magnetic sensor Diagram](image/DFR0034_CONNECT_new.png "wikilink")
+![ Digital magnetic sensor Diagram](image/dfr0034_connect_new.png "wikilink")
 
 ### Sample Code
 
@@ -62,7 +62,7 @@ void loop()
 
 Open the Serial monitor, Baud rate: 9600.
 
-![center](image/Result_DFR0034_new.png "wikilink")
+![center](image/result_dfr0034_new.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -75,7 +75,7 @@ More
 -   Version History
 
 [Analog Sound Sensor (SKU: DFR0034)](http://www.dfrobot.com/wiki/index.php?title=Analog_Sound_Sensor_(SKU:_DFR0034))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0034&product_id=83#.UiBNNRunpfQ)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&filter_name=dfr0034&product_id=83#.uibNNRunpfQ)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

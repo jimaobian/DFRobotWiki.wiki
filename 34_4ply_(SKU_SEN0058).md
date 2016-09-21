@@ -1,5 +1,5 @@
 
-![Conductive Thread - 234/34 4ply (SKU:SEN0058)](image/Conductive_Thread_SEN0058.jpg "wikilink")
+![Conductive Thread - 234/34 4ply (SKU:SEN0058)](image/conductive_thread_sen0058.jpg "wikilink")
 
 Introduction
 ------------
@@ -10,6 +10,6 @@ We have worked with our supplier to change how to thread is manufactured to decr
 
 This is a thicker thread with a lower resistance that can be used with hand sewing. Resistance is about 14 Ohms per foot. Spool contains 1oz of thread, about 75 yards.
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Conductive Thread - 234/34 4ply (SKU:SEN0058)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0058&category_id=0&description=1&model=1&product_id=235)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [conductive thread - 234/34 4ply (sku:sen0058)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0058&category_id=0&description=1&model=1&product_id=235)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Hardware-Mechanical](/category:_Hardware-Mechanical "wikilink")

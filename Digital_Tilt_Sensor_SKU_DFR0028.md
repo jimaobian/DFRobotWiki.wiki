@@ -1,5 +1,5 @@
 
-![Digital Tilt Sensor](image/DFR0028_pic.JPG "wikilink")
+![Digital Tilt Sensor](image/dfr0028_pic.jpg "wikilink")
 
 Introduction
 ------------
@@ -16,7 +16,7 @@ Specification
 Connection Diagram
 ------------------
 
-![Digital module connection diagram](image/Tilt_Sensor_Connection_Diagram.png "wikilink")
+![Digital module connection diagram](image/tilt_sensor_connection_diagram.png "wikilink")
 
 ### Sample Code
 
@@ -51,6 +51,6 @@ Version histoy
 --------------
 
 [DFRobot Tilt Sensor_SKU:DFR0028](http://www.dfrobot.com/wiki/index.php?title=DFRobot_Tilt_Sensor_(SKU:DFR0028))
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Tilt Sensor (SKU:DFR0028)](http://www.dfrobot.com/index.php?route=product/product&product_id=77#.UoQ0MvmVNU0)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot tilt sensor (sku:dfr0028)](http://www.dfrobot.com/index.php?route=product/product&product_id=77#.uoq0MvmVNU0)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

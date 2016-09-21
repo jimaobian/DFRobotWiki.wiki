@@ -1,5 +1,5 @@
 
-![Analog Gas Sensor(MQ2) SKU：SEN0127](image/Sen0127_new.JPG "wikilink")
+![Analog Gas Sensor(MQ2) SKU：SEN0127](image/sen0127_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -22,7 +22,7 @@ Tutorial
 
 ### Connecting Diagram
 
-![Analog Gas Sensor](image/SEN0127_Dia.png "wikilink")
+![Analog Gas Sensor](image/sen0127_dia.png "wikilink")
 
 ### Sample Code
 
@@ -43,7 +43,7 @@ delay(100);
 
 ### Result
 
-![800px](image/Sen0127_result_pic.png "wikilink")
+![800px](image/sen0127_result_pic.png "wikilink")
 
 Trouble shooting
 ----------------
@@ -55,7 +55,7 @@ More
 
 -   Version history: [Analog Gas Sensor(MQ2) V1](http://www.dfrobot.com/wiki/index.php/Analog_Gas_Sensor(MQ2)_(SKU:SEN0127))
 
-![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0127&product_id=681#.UsUBdfSVNU0) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.png](image/nextredirectltr.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&filter_name=sen0127&product_id=681#.usubdfsvnu0) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensor](/category:_Sensor "wikilink")
 

@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![URM37 V3.2 Ultrasonic Sensor Manual - Rev 2.2](image/URM37_V3.2_Ultrasonic_Sensor1.png "wikilink") URM37 V3.2 Ultrasonic Sensor uses an industrial level AVR processor as the main processing unit. It comes with a temperature correction which is very unique in its class.
+![URM37 V3.2 Ultrasonic Sensor Manual - Rev 2.2](image/urm37_v3.2_ultrasonic_sensor1.png "wikilink") urm37 v3.2 ultrasonic sensor uses an industrial level avr processor as the main processing unit. it comes with a temperature correction which is very unique in its class.
 
 Specification
 -------------
@@ -19,9 +19,9 @@ Specification
 -   Size: 22mm × 51 mm
 -   Weight: 30g
 
-![Figure 1: URM37 V3.2 Beam Width](image/URM37_V3.2_Ultrasonic_Sensor2.png "wikilink")
+![Figure 1: URM37 V3.2 Beam Width](image/urm37_v3.2_ultrasonic_sensor2.png "wikilink")
 
-![Figure 2: URM37 V3.2 Pin Definition](image/URM37_V3.2_Ultrasonic_Sensor3.png "wikilink") 1. **+VCC** - +5V Power
+![Figure 2: URM37 V3.2 Pin Definition](image/urm37_v3.2_ultrasonic_sensor3.png "wikilink") 1. **+VCC** - +5V Power
 2. **GND** - Ground
 3. **RST** - Reset
 4. **PWM** - PWM Output 0－25000US，Every 50US represent 1cm
@@ -65,17 +65,17 @@ Under this mode, the sensor is always waiting for command from serial port. Ever
 #### Jumper setting for RS232 and TTL output
 
 The selection of RS232 or TTL output level is switched by changing three jumpers (J1, J2, J3). A diagram below illustrates the setting:
-![RS232 Mode](image/URM37_V3.2_Ultrasonic_Sensor4.png "wikilink")![TTL Mode](image/URM37_V3.2_Ultrasonic_Sensor5.png "wikilink")
+![RS232 Mode](image/urm37_v3.2_ultrasonic_sensor4.png "wikilink")![ttl mode](image/urm37_v3.2_ultrasonic_sensor5.png "wikilink")
 *Warning: Do not connect to TTL MCU when the output mode is set to RS232, doing so will permanently damage the unit.*
 
 This feature is only available for Rev2 and after. If there are no jumpers on the back of the sensor, the sensor is Rev1 and hence not supporting this feature.
 
-![TTL Mode Connection Diagram](image/URM37_ConnectionDiagram.png "wikilink")
-![RS232 Mode Connection Diagram](image/URM37tors232.png "wikilink")
+![TTL Mode Connection Diagram](image/urm37_connectiondiagram.png "wikilink")
+![RS232 Mode Connection Diagram](image/urm37tors232.png "wikilink")
 
 #### Module test
 
-After you have connected the module according to the diagram,you can use our "[URMV3.2HelpMate](http://www.dfrobot.com/image/data/SEN0001/URMV3.2HelpMate.rar)" to test the module online ![URMV3.2HelpMate](image/URM37testing.jpg "wikilink") The usage of the software is very simple: ensure that there is no other software on the computer takes up the serial port, and then running mate, select the COM Port, and choose the parameter what you want to measure,and choose the "Continuous Reading ".Click "Measure" it will measure the temperature and the distance.
+After you have connected the module according to the diagram,you can use our "[URMV3.2HelpMate](http://www.dfrobot.com/image/data/SEN0001/URMV3.2HelpMate.rar)" to test the module online ![URMV3.2HelpMate](image/urm37testing.jpg "wikilink") the usage of the software is very simple: ensure that there is no other software on the computer takes up the serial port, and then running mate, select the com port, and choose the parameter what you want to measure,and choose the "continuous reading ".click "Measure" it will measure the temperature and the distance.
 
 #### Mode 2: Autonomous trigger mode
 
@@ -141,7 +141,7 @@ void A_Mode_Setup(){
 
 <b> Remember to unplug the serial pins from Arduino before uploading your code.
 
-After the code is uploaded, press reset on your Arduino board to confirm it is written on the module. Then you can connect your sensor with the following wiring system. And just read the pin for changes, when the threshold distance is reached. ![TTL Mode Connection Diagram](image/UNO-URM37-trigger_wiring.png‎ "wikilink")
+After the code is uploaded, press reset on your Arduino board to confirm it is written on the module. Then you can connect your sensor with the following wiring system. And just read the pin for changes, when the threshold distance is reached. ![TTL Mode Connection Diagram](image/uno-urm37-trigger_wiring.png‎ "wikilink")
 
 ``` cpp
 
@@ -238,7 +238,7 @@ void PWM_Mode()
 }
 ```
 
-![PWM Mode Connection Diagram](image/URM37_Connection.jpg "wikilink")
+![PWM Mode Connection Diagram](image/urm37_connection.jpg "wikilink")
 
 Serial control protocol
 -----------------------
@@ -316,7 +316,7 @@ Servo control command reference table:
 |   HEX  |  20 |  21 |  22 |  23 |  24 |  25 |  26 |  27 |  28 |  29 |  2A |  2B |  2C |  2D |  2E |     |
 | Degree | 188 | 194 | 200 | 206 | 211 | 217 | 223 | 229 | 235 | 241 | 247 | 252 | 258 | 264 | 270 |     |
 
-![Figure UMRV3.2 control a servo provides 270 degree scanning area](image/URM37_V3.2_Ultrasonic_Sensor7.png "wikilink")
+![Figure UMRV3.2 control a servo provides 270 degree scanning area](image/urm37_v3.2_ultrasonic_sensor7.png "wikilink")
 **V3.2 Help Mate Download:**
 
 Arduino Sketch
@@ -421,7 +421,7 @@ void PWM_Mode(){                                     // a low pull on pin COMP/T
 }
 ```
 
-![The distance measured](image/The_distance_measured.png "wikilink")
+![The distance measured](image/the_distance_measured.png "wikilink")
 
 Resources
 ---------
@@ -429,6 +429,6 @@ Resources
 -   [Arduino Library from milesburton(IDE 0023 and below)](http://milesburton.com/URM37_Ultrasonic_Distance_Measurement_Library)
 -   [Arduino Library from Lauren(Only Arduino IDE 1.0)](http://www.dfrobot.com/image/data/SEN0001/URM37%20library%20for%20Arduino%20IDE%201.0.rar)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [URM37 V3.2 Ultrasonic Sensor Manual - Rev 2.2 (SKU:SEN0001)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0001&category_id=0&description=1&model=1&product_id=53)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [urm37 v3.2 ultrasonic sensor manual - rev 2.2 (sku:sen0001)](http://www.dfrobot.com/index.php?route=product/product&keyword=SEN0001&category_id=0&description=1&model=1&product_id=53)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink")

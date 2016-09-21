@@ -1,5 +1,5 @@
 
-![NFC Module for Arduino](image/IGP9864.jpg "wikilink")
+![NFC Module for Arduino](image/igp9864.jpg "wikilink")
 
 Introduction
 ------------
@@ -226,7 +226,7 @@ Funny project
 
 [NFC+Arduino UNO+LCD](http://www.dfrobot.com/forum/index.php?topic=18928.msg24573#msg24573)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [NFC Module for arduino(SKU:DFR0231)](http://www.dfrobot.com/index.php?route=product/product&filter_name=0231&product_id=892#.UW-tp8ouUl8)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [nfc module for arduino(sku:dfr0231)](http://www.dfrobot.com/index.php?route=product/product&filter_name=0231&product_id=892#.uw-tp8ouUl8)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DRI Series](/category:_DRI_Series "wikilink") [category: Module](/category:_Module "wikilink")
 
 [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

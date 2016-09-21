@@ -1,5 +1,5 @@
 
-![Editing Light Sensor](image/sen0097.JPG "wikilink")
+![Editing Light Sensor](image/sen0097.jpg "wikilink")
 
 Introduction
 ------------
@@ -25,7 +25,7 @@ Small measurement variation (+/- 20%)
 Size: 0.85\*0.63\*0.13"(21\*16\*3.3mm)
 Wiring Diagram
 ------------
- ![Light Sensor Wiring diagram](image/LightSensor.jpg "wikilink")
+ ![Light Sensor Wiring diagram](image/lightsensor.jpg "wikilink")
 Please note that the "add" Pin is to assign a different I2C address to the sensor. For our sample code this pin is not used. For more information about I2C protocol, go to [Wikipedia I2C](http://en.wikipedia.org/wiki/I%C2%B2C)
 
 Sample Code
@@ -102,6 +102,6 @@ Additional Documentation
 [RAR file](http://www.dfrobot.com/image/data/SEN0097/BH1750_Sample.rar) with sample code, data sheet, and wiring diagram
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Light` `Sensor` `(SKU:SEN0097)`](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=531)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`light` `sensor` `(sku:sen0097)`](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=531)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![7A Dual DC Motor Driver SKU: DRI0041](image/DFR0041_sample.JPG "wikilink")
+![7A Dual DC Motor Driver SKU: DRI0041](image/dfr0041_sample.jpg "wikilink")
 
 Introduction
 ------------
@@ -10,7 +10,7 @@ Specification
 -------------
 
 
-![Dimension](image/DFR0041_dimension_hole.png "wikilink")
+![Dimension](image/dfr0041_dimension_hole.png "wikilink")
 
 -   Voltage supply: DC 7 ~ 24 V
 -   Voltage supply limit: 6.5 ~ 27 V
@@ -32,7 +32,7 @@ Board Overview
 --------------
 
 
-![500px](image/DFR0041_overall.png "wikilink")
+![500px](image/dfr0041_overall.png "wikilink")
 
 :{| style="width:500px; height:440px; " |-style="background-color:\#D8F6FF;"
 
@@ -92,11 +92,11 @@ This tutorial will cover how to use PWM to control a motor using the shield. Do 
 ### Connection Diagram
 
 
-![650px](image/DFR0041_conection_with_mc.png "wikilink")
+![650px](image/dfr0041_conection_with_mc.png "wikilink")
 
 |                                             |                                                                                                                                                                                                                                                                                                                                                   |
 |---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![left](image/warning_yellow.png "wikilink") | ![Back view, conductive layer](image/DFR0041_conductive_layer_backside.jpg "wikilink")
+| ![left](image/warning_yellow.png "wikilink") | ![back view, conductive layer](image/dfr0041_conductive_layer_backside.jpg "wikilink")
 
                                                -   **Facility Safety and the Personal Safety:**
                                                    -   Please add a fuse@20A between the Power source and this shield.
@@ -113,7 +113,7 @@ This tutorial will cover how to use PWM to control a motor using the shield. Do 
 You may find that the connector is designed as pluggable type to adapt with Male or Female wires.
 
 
-![pluggable connector](image/DRI0042_pluggable_connector.jpg "wikilink")
+![pluggable connector](image/dri0042_pluggable_connector.jpg "wikilink")
 
 ### Sample Code
 
@@ -214,5 +214,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=DESC#.V7alabh96Uk) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=desc#.v7alabh96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

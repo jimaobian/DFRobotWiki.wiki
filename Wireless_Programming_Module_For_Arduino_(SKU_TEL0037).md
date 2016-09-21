@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-![300px](image/Arduino_wireless_download_Module_front.jpg "wikilink") The wireless programming module (WPM) is designed for wireless upload skectch/codes to Arduino. With up-to 5 meters range, you can bring your laptop and do a wireless programming for your already deployed Arduino based devices which is hard to open. Cut the wire, and try this superb communication module.
+![300px](image/arduino_wireless_download_module_front.jpg "wikilink") the wireless programming module (wpm) is designed for wireless upload skectch/codes to arduino. with up-to 5 meters range, you can bring your laptop and do a wireless programming for your already deployed arduino based devices which is hard to open. cut the wire, and try this superb communication module.
 
 This module can also be used as a standard bidirectional wireless communication module with up to 20 meters range and 115200 bps speed(line in sight). When uses as communication modules, it exchanges data as a transparent serial port. Only Tx/Rx will be required to do the transmission.
 
@@ -26,7 +26,7 @@ Specification
 Pin Out Diagram
 ---------------
 
-![600px](image/Arduino_wireless_download_Module_Pinout.jpg "wikilink")
+![600px](image/arduino_wireless_download_module_pinout.jpg "wikilink")
 
 Configuration Tools
 -------------------
@@ -50,9 +50,9 @@ The [configuration tools](http://www.dfrobot.com/image/data/TEL0037/WirelessProg
 -   Step 7:Click "Apply Setting" button
 -   Step 8:Wait for the module to restart, once the module information(in the right window) has changed, the module is ready to do wireless programming
 
-![Fig1:Step3 to Step5](image/Configuration.jpg "wikilink")
+![Fig1:Step3 to Step5](image/configuration.jpg "wikilink")
 
-![Fig2:Apply Setting for Arduino UNO](image/Arduino_Uno.jpg "wikilink")
+![Fig2:Apply Setting for Arduino UNO](image/arduino_uno.jpg "wikilink")
 
 Application with an Arduino board
 ---------------------------------
@@ -206,7 +206,7 @@ Function: Display the module setting
 
 *Return:*
 
-![center](image/Return.jpg "wikilink")
+![center](image/return.jpg "wikilink")
 
 -   **ATEXIT\\r\\n**
 

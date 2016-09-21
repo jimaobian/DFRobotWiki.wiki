@@ -1,5 +1,5 @@
 
-![Turbidity sensor](image/SEN0189.jpg "wikilink")
+![Turbidity sensor](image/sen0189.jpg "wikilink")
 
 Introduction
 ------------
@@ -8,7 +8,7 @@ The turbidity sensor detects water quality by measuring the levels of turbidity.
 Turbidity sensors are used to measure water quality in rivers and streams, wastewater and effluent measurements, control instrumentation for settling ponds, sediment transport research and laboratory measurements.
 This sensor provides analog and digital signal output modes. The threshold is adjustable when in digital signal mode. You can select the mode according to your MCU.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") | Note: The top of probe is not waterproof. |}
+:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") | note: the top of probe is not waterproof. |}
 
 Specification
 -------------
@@ -28,7 +28,7 @@ Specification
 Connection Diagram
 ------------------
 
-![center](image/SEN0189_connection.png "wikilink")
+![center](image/sen0189_connection.png "wikilink")
 
 **Interface Description:**
 
@@ -79,7 +79,7 @@ Example 2 uses Digital output mode
 This is a reference chart for the mapping from the output voltage to the NTU according to different temperature. e.g. If you leave the sensor in the pure water, that is NTU &lt; 0.5, it should output “4.1±0.3V” when temperature is 10~50℃.
 
 
-![characteristic curve “Voltage ----Temperature](image/SEN0189_sensor_probe.png "wikilink")
+![characteristic curve “Voltage ----Temperature](image/sen0189_sensor_probe.png "wikilink")
 
 :{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Note**: In the diagram, the unit measuring turbidity is shown as NTU, also it is known as JTU (Jackson Turbidity Unit), 1JTU = 1NTU = 1 mg/L. Refer to [Turbidity wikipedia](https://en.wikipedia.org/wiki/Turbidity) |}
 
@@ -98,5 +98,5 @@ More
 [Schematic](https://github.com/Arduinolibrary/DFRobot_Turbidity_sensor/raw/master/SEN0189%20Turbidity%20sensor(V1.0)%20schematic.pdf)
 [Probe_Dimension](https://github.com/Arduinolibrary/DFRobot_Turbidity_sensor/raw/master/Probe_Dimension.png)
 [Adapter_Dimension](https://github.com/Arduinolibrary/DFRobot_Turbidity_sensor/raw/master/Adapter_Dimension.png)
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1394&search=SEN0189&description=true) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1394&search=sen0189&description=true) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

@@ -12,9 +12,9 @@ Look in your parts bag for eight long screws. These are used to fix and secure t
 
 Please note that washers and gaskets are also included in the parts bag. Washers can be used to increase friction, which helps fasten the motors into place. The gaskets help prevent the screw nuts from loosening and falling off due to the Pirate’s movements and collisions.
 
-![center](image/Assemble_Mobile_Platform_STEP1_1.png "wikilink")
+![center](image/assemble_mobile_platform_step1_1.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP1_2.png "wikilink")
+![center](image/assemble_mobile_platform_step1_2.png "wikilink")
 
 **2.Soldering the Cables**
 
@@ -26,23 +26,23 @@ Take the black and red wires out of the parts bag. Attach one black and one red 
 
 image:Assemble Mobile Platform STEP2_1.png|1 image:Assemble Mobile Platform STEP2_2.jpg|2
 
-![center](image/Assemble_Mobile_Platform_STEP1_3.png "wikilink")
+![center](image/assemble_mobile_platform_step1_3.png "wikilink")
 
 **3.Assemble the Romeo BLE controller**
 
 Look in your parts bag for three copper supports. Those 1cm-long supports are used to fasten the Romeo controller board. As shown in the picture below, there are three holes in the controller board. Place the three copper supports into the holes, then fasten them into place with the appropriate screws.
 
-![center](image/Assemble_Mobile_Platform_STEP3_1.png "wikilink")
+![center](image/assemble_mobile_platform_step3_1.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP3_2.png "wikilink")
+![center](image/assemble_mobile_platform_step3_2.png "wikilink")
 
 **4.Assemble the Battery Box**
 
 Take out two countersunk screws (their heads are flat). Then follow the steps shown in the picture below and affix the battery to the car base.
 
-![center](image/Assemble_Mobile_Platform_STEP4_1.png "wikilink")
+![center](image/assemble_mobile_platform_step4_1.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP4_2.png "wikilink")
+![center](image/assemble_mobile_platform_step4_2.png "wikilink")
 
 **5.Crafting the Power Switch**
 
@@ -50,29 +50,29 @@ Batteries are the essential lifeblood of robots. To control power usage, we need
 
 Please pay attention to the sequence of the gaskets and screw nuts when assembling the switch.
 
-![center](image/Assemble_Mobile_Platform_STEP5_1.png "wikilink")
+![center](image/assemble_mobile_platform_step5_1.png "wikilink")
 
 After assembling the switch, we want to start soldering its wires. Take some of the remaining wire leftover from before. Strip the wiring off both ends of the cables so that the inside of the wire is exposed (same process as with the motors before). We want to solder the exposed end of the wires to the pins on the switch. When soldering, it’s very important that we note the position of the switch’s pins.
 
-![center](image/Assemble_Mobile_Platform_STEP5_2.png "wikilink")
+![center](image/assemble_mobile_platform_step5_2.png "wikilink")
 
 Let’s do this step by step. a)Connect the switch to the battery charger. Pay attention to the exact location of both items.
 
-![center](image/Assemble_Mobile_Platform_STEP5_3.png "wikilink")
+![center](image/assemble_mobile_platform_step5_3.png "wikilink")
 
 b)Solder the red cables connecting the switch with the battery charger as shown in the picture below.
 
-![center](image/Assemble_Mobile_Platform_STEP5_4.png "wikilink")
+![center](image/assemble_mobile_platform_step5_4.png "wikilink")
 
 Here’s another picture to make things clearer.
 
-![center](image/Assemble_Mobile_Platform_STEP5_5.png "wikilink")
+![center](image/assemble_mobile_platform_step5_5.png "wikilink")
 
 c)Finally, take one red cable and one black cable. Attach one end of one cable to the negative pole of the battery charger and one end of the other cable to the positive pole of the battery charger. Then attach the other ends of both cables to the Romeo BLE controller.
 
-![center](image/Assemble_Mobile_Platform_STEP5_6.png "wikilink")
+![center](image/assemble_mobile_platform_step5_6.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP5_7.png "wikilink")
+![center](image/assemble_mobile_platform_step5_7.png "wikilink")
 
 Looking at this enlarged picture should give you a better idea of how the wires should be connected. After soldering, make sure to check and see if your wiring between the battery and Romeo controller is consistent from start to finish and matches with the above pictures.
 
@@ -84,13 +84,13 @@ Using eight M3x6mm screws, attach the side plates to the front and back bumper p
 | ---------------------------------------- |
 | **Note**: When tightening the screws during this step, make sure not to fully tighten the screws at first — this way, we can easily detach the top board in later steps should we need to make adjustments. |
 
-![center](image/Assemble_Mobile_Platform_STEP6_1.png "wikilink")
+![center](image/assemble_mobile_platform_step6_1.png "wikilink")
 
 Then, re-attach the base plate to the body of the car as shown in the picture below.
 
-![center](image/Assemble_Mobile_Platform_STEP6_2.png "wikilink")
+![center](image/assemble_mobile_platform_step6_2.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP6_3.png "wikilink")
+![center](image/assemble_mobile_platform_step6_3.png "wikilink")
 
 **This is what the car base should like after it’s been assembled — remember to install the battery pack!**
 
@@ -102,29 +102,29 @@ Now we need to the motors with the microcontroller board. Carefully follow the f
 | ---------------------------------------- |
 | **Note**: Make sure the wires from one motor (i.e. the left motor) are soldered into the motor port. (i.e. the M2 port on the diagram below — do not solder one motor’s wires into two separate ports.) |
 
-![center](image/Assemble_Mobile_Platform_STEP7_1.png "wikilink")
+![center](image/assemble_mobile_platform_step7_1.png "wikilink")
 
 After soldering the motor wires to the microcontroller board, we’re ready to attach the top plate to the base of the car. Before we attach the top plate, you have the option of attaching a sensor plate (see diagram below) — if you don’t plan to use sensors just yet, you can skip this extra step.
 
-![center](image/Assemble_Mobile_Platform_STEP7_2.png "wikilink")
+![center](image/assemble_mobile_platform_step7_2.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP7_3.png "wikilink")
+![center](image/assemble_mobile_platform_step7_3.png "wikilink")
 
 After attaching the top plate, your Pirate should resemble the picture below.
 
-![center](image/Assemble_Mobile_Platform_STEP7_4.png "wikilink")
+![center](image/assemble_mobile_platform_step7_4.png "wikilink")
 
 **8.Attach an extra level to the Pirate**
 
 Find the four holes on the base’s top plate. Screw in the four M3x60mm Copper Standoffs, then attach the additional top plate as shown in the diagram below — use M3x6mm screws to affix the plate to the copper standoffs.
 
-![center](image/Assemble_Mobile_Platform_STEP8_1.png "wikilink")
+![center](image/assemble_mobile_platform_step8_1.png "wikilink")
 
 Toss some wheels on your Pirate and you’re ready to let it whip!
 
-![center](image/Assemble_Mobile_Platform_STEP8_2.png "wikilink")
+![center](image/assemble_mobile_platform_step8_2.png "wikilink")
 
-![center](image/Assemble_Mobile_Platform_STEP8_3.png "wikilink")
+![center](image/assemble_mobile_platform_step8_3.png "wikilink")
 
 ### STEP2: Debug Motor
 
@@ -192,15 +192,15 @@ Please see the [Installation Manual](http://www.dfrobot.com.cn/images/upload/Fil
 
 **2. Fixed Servo Position**
 
-![center](image/ROB0022_PIC17.png "wikilink")
+![center](image/rob0022_pic17.png "wikilink")
 
-![center](image/ROB0022_PIC18.png "wikilink")
+![center](image/rob0022_pic18.png "wikilink")
 
 === STEP4: Debug Ultrasonic Sensor and Servo ===
 
 **1. Hardware Connection**
 
-![center](image/ROB0022_PIC19.png "wikilink")
+![center](image/rob0022_pic19.png "wikilink")
 
 **2. Upload Code**
 
@@ -287,7 +287,7 @@ Method 2: Adapt your code accordingly
 
 **1. Fix the expansion board**
 
-![center](image/ROB0022_PIC20.png "wikilink")
+![center](image/rob0022_pic20.png "wikilink")
 
 **Uplpad the code**
 
@@ -451,5 +451,5 @@ FAQ
 More
 ----
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Get it from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=116&search=ROB0022&description=true#.VqX8NxWF6Uk) or [**DFRobot Distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=116&search=rob0022&description=true#.vqx8nxwf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
 

@@ -1,5 +1,5 @@
 
-![Digital Buzzer Module V2](image/DFR0032_new.JPG "wikilink")
+![Digital Buzzer Module V2](image/dfr0032_new.jpg "wikilink")
 
 Introduction
 ------------
@@ -19,7 +19,7 @@ Tutorial
 
 ### Diagram
 
-![Digital module connection diagram](image/Digital_Buzzer_Module_Connection_Diagram_new.png "wikilink")
+![Digital module connection diagram](image/digital_buzzer_module_connection_diagram_new.png "wikilink")
 
 ### Sample Code
 
@@ -49,7 +49,7 @@ More question and cool idea, visit [DFRobot Forum](http://www.dfrobot.com/index.
 More
 ----
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot商城购买链接](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0032&category_id=0&description=1&model=1&product_id=84)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot商城购买链接](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0032&category_id=0&description=1&model=1&product_id=84)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

@@ -1,5 +1,5 @@
 
-![](image/DFR0374.jpg "wikilink")
+![](image/dfr0374.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ Layout
 
 |                                                         |                                        |
 |---------------------------------------------------------|----------------------------------------|
-| ![800px](image/DFR0374-PIC.png "wikilink") | :{|style="width:100%; height:300px; "  |
+| ![800px](image/dfr0374-pic.png "wikilink") | :{|style="width:100%; height:300px; "  |
 | Pin                                                     | Function                               |
 | ANALOG A0                                               | BUTTON (SELECT, UP, RIGHT, DOWN，LEFT) |
 | DIGITAL 4                                               | DB4                                    |
@@ -177,4 +177,4 @@ More
 |----------------------------------------------------------------------------------------------------------------------------|
 | If you have any questions or more cool ideas to share, please visit [**the DFRobot Forum**](http://www.dfrobot.com/forum/) |
 
-![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1363&search=DFR0374&description=true) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1363&search=dfr0374&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)

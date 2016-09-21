@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![OBDII image (SKU: TEL0067)](image/OBDII-340x340.jpg‎ "wikilink")
+![OBDII image (SKU: TEL0067)](image/obdii-340x340.jpg‎ "wikilink")
 
 The Arduino OBD-II Adapter works as a vehicle OBD-II data bridge for Arduino with open-source Arduino library provided. Besides providing OBD-II data access, it also provides power supply (converted and regulated from OBD-II port) for Arduino and its attached devices.
 
@@ -58,8 +58,8 @@ Download code and Forum link
 -   [ArduinoOBD Github](https://github.com/stanleyhuangyc/ArduinoOBD)
 -   [Forum discussion link](http://www.dfrobot.com/forum/index.php?topic=996.msg4725) Search more in the forums for more information
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [OBDII TTL Adapter (Arduino Compatible)(SKU:TEL0066)](http://www.dfrobot.com/index.php?route=product/product&product_id=857)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [obdii ttl adapter (arduino compatible)(sku:tel0066)](http://www.dfrobot.com/index.php?route=product/product&product_id=857)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [OBDII TTL Adapter - Accelerometer and GYRO (Arduino Compatible)(SKU:TEL0068)](http://www.dfrobot.com/index.php?route=product/product&product_id=960)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [obdii ttl adapter - accelerometer and gyro (arduino compatible)(sku:tel0068)](http://www.dfrobot.com/index.php?route=product/product&product_id=960)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: TEL Series](/category:_TEL_Series "wikilink") [category: Modules](/category:_Modules "wikilink")

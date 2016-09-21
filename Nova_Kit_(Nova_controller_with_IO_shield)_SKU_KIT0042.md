@@ -2,7 +2,7 @@
 Introduction
 ------------
 
-Nova uses MEGA32U4 as its main processing unit, so it resembles Arduino Leonardo but more portable. And because of its small size, it can be easily used in toys, installation art, virtual reality and game peripherals. It's so convenient to us that it uses 3.7V lithium battery which was supplied free for source supply，and you can use Micro USB for battery charging. ![Nova](image/Nova.png "wikilink")
+Nova uses MEGA32U4 as its main processing unit, so it resembles Arduino Leonardo but more portable. And because of its small size, it can be easily used in toys, installation art, virtual reality and game peripherals. It's so convenient to us that it uses 3.7V lithium battery which was supplied free for source supply，and you can use Micro USB for battery charging. ![Nova](image/nova.png "wikilink")
 
 Specification
 -------------
@@ -18,7 +18,7 @@ Specification
 
 Ports
 ------------
- ![Nova](image/Port.png "wikilink") The ports can be clearly distinguished as the picture performanced. And once you have gotten a Nova, you can easily know which port is D13 and which one is A0, etc.
+ ![Nova](image/port.png "wikilink") the ports can be clearly distinguished as the picture performanced. and once you have gotten a Nova, you can easily know which port is D13 and which one is A0, etc.
 
 What you can do with this moudle
 --------------------------------
@@ -32,7 +32,7 @@ The small size means less limitation, why not put it in your pocket or on your d
 Main control panel
 ------------------
 
-You can get the pin out in the right image, and the way to use this module is as the same as Leonardo but be care that not all the pins were given for you because of the limitation of its small size. Before you use this product, you can look up the website <http://arduino.cc/en/Main/ArduinoBoardLeonardo> for details of the function of the pin you need. ![Nova (SKU:Unknown)](image/Novatopview1.png "wikilink") ![Nova (SKU:Unknown)](image/Nova_led_acceleration.png "wikilink")
+You can get the pin out in the right image, and the way to use this module is as the same as Leonardo but be care that not all the pins were given for you because of the limitation of its small size. Before you use this product, you can look up the website <http://arduino.cc/en/Main/ArduinoBoardLeonardo> for details of the function of the pin you need. ![Nova (SKU:Unknown)](image/novatopview1.png "wikilink") ![nova (sku:unknown)](image/nova_led_acceleration.png "wikilink")
 
 Sample Code
 -----------
@@ -177,7 +177,7 @@ void readFrom(byte address, int num, byte _buff[]) {
 }
 ```
 
-![Nova](image/Valueget.png "wikilink")
+![Nova](image/valueget.png "wikilink")
 
 Troubleshooting
 ---------------
@@ -192,4 +192,4 @@ Other resources
 -   [Forum pcb development discussion](http://www.dfrobot.com/forum/index.php?topic=18441.0)
 
 [How to Use a Three-Axis Accelerometer for Tilt Sensing.](https://www.dfrobot.com/wiki/index.php?title=How_to_Use_a_Three-Axis_Accelerometer_for_Tilt_Sensing#Introduction)
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Nova Basic Kit (a coin sized Arduino Compatible Controller) (SKU: KIT0042)](http://www.dfrobot.com/index.php?route=product/product&filter_name=nova&product_id=1003)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [nova basic kit (a coin sized arduino compatible controller) (sku: kit0042)](http://www.dfrobot.com/index.php?route=product/product&filter_name=nova&product_id=1003)

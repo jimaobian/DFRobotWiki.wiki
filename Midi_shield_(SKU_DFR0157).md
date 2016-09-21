@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![DFRobot Midi Shield](image/DSCF6499.JPG "wikilink")
+![DFRobot Midi Shield](image/dscf6499.jpg "wikilink")
 The MIDI Shield board gives your Arduino access to the powerful MIDI communication protocol, so you can control synthesizers, sequencers, and other musical devices. The MIDI protocol shares many similarities with standard asynchronous serial interfaces, so you can use the UART pins of your Arduino to send and receive MIDI's event messages.
 The MIDI Shield provides an opto-isolated MIDI-IN port as well as a MIDI-OUT port. The MIDI Shield can be mounted directly on top of an Arduino, connecting the MIDI-IN to the Arduino's hardware RX pin and the MIDI-OUT to TX. Potentiometers are connected to analog pins 0 and 1, and can be used to control volume, pitch, tone or anything else you'd like. Also connected on the shield are three momentary push buttons (connected to D2-4), a reset button, and green and red stat LEDs. The RUN/PROG switch allows you to program the Arduino over serial without having to remove the shield.
 ## Specifications
@@ -160,6 +160,6 @@ char button(char button_num)
 ```
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`Midi` `Shield`](http://www.dfrobot.com/index.php?route=product/product&filter_name=midi&product_id=526)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`midi` `shield`](http://www.dfrobot.com/index.php?route=product/product&filter_name=midi&product_id=526)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink") [category: source](/category:_source "wikilink")

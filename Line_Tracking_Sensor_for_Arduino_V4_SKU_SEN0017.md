@@ -1,5 +1,5 @@
 
-![Line Tracking Sensor for Arduino (SKU:SEN0017)](image/Sen0017.JPG "wikilink")
+![Line Tracking Sensor for Arduino (SKU:SEN0017)](image/sen0017.jpg "wikilink")
 
 Introduction
 ------------
@@ -28,7 +28,7 @@ Tutorial
 
 ### Connection Diagram
 
-![Line Tracking Sensor connection](image/SKU_SEN0017_connectionD.png "wikilink")
+![Line Tracking Sensor connection](image/sku_sen0017_connectiond.png "wikilink")
 
 ### Sample Code
 
@@ -49,8 +49,8 @@ void loop()
 More
 ----
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Click to buy on DFRobot Store](http://www.dfrobot.com/index.php?route=product/product&product_id=85&search=SEN0017&description=true#.VcR)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [click to buy on dfrobot store](http://www.dfrobot.com/index.php?route=product/product&product_id=85&search=sen0017&description=true#.vcr)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DFRobot Distributor List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dfrobot distributor list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: source](/category:_source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

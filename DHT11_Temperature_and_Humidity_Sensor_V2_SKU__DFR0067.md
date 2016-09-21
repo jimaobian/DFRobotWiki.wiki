@@ -1,5 +1,5 @@
 
-![DHT11 Temperature and Humidity Sensor](image/Temperature_and_Humidity_Sensor.jpg "wikilink")
+![DHT11 Temperature and Humidity Sensor](image/temperature_and_humidity_sensor.jpg "wikilink")
 
 Introduction
 ------------
@@ -19,7 +19,7 @@ Specification
 Connecting diagram
 ------------------
 
-![](image/DFR0067_diagram.png "wikilink")
+![](image/dfr0067_diagram.png "wikilink")
 
 Sample Code
 -----------
@@ -72,6 +72,6 @@ Document
 
 -   [DataSheet](http://www.dfrobot.com/image/data/DFR0067/DFR0067_DS_10.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [DHT11 Temperature and Humidity Sensor (SKU: DFR0067)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0067&category_id=0&description=1&model=1&product_id=174)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [dht11 temperature and humidity sensor (sku: dfr0067)](http://www.dfrobot.com/index.php?route=product/product&keyword=dfr0067&category_id=0&description=1&model=1&product_id=174)
 
 [category: Product_Manual](/category:_Product_Manual "wikilink") [category: DFR_Series](/category:_DFR_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category:source](/category:source "wikilink") [category:Diagram](/category:Diagram "wikilink")

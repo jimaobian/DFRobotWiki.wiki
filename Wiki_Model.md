@@ -2,7 +2,7 @@
 **Introduction**
 ----------------
 
-![Image_Example1: Put the image on the right side(with a title)](image/McDull1.jpg "wikilink")
+![Image_Example1: Put the image on the right side(with a title)](image/mcdull1.jpg "wikilink")
 
 McDull is a male pig who can be distinguished by a birthmark on his right eye. He has a heart of gold, but he isn't very smart and ordinary in every way; nevertheless, he has many dreams. However, every time he tries, he fails; he is disappointed, but tries again, exploring other dreams. In this way he creates his own colourful world. He lives his life simply and naturally. He is not perfect, but his attitude towards life, namely of never giving up, makes him a popular character. The name McDull actually has a story itself. When Mrs Mak was going to give birth to McDull, she saw a magical plastic basin (pronounced roughly as "dull" in Cantonese) flying over her head. Believing it a sign from the gods, she named her son as "Dull". (This paragraph is taken from <http://en.wikipedia.org/wiki/McDull> )
 
@@ -20,7 +20,7 @@ McDull is a male pig who can be distinguished by a birthmark on his right eye. H
 
 This section is usually an introduction of a module's pinout. You can take a reference to the wiki of [LCD4884 Shield For Arduino (SKU:DFR0092)](http://www.dfrobot.com/wiki/index.php?title=LCD4884_Shield_Fro_Arduino_(SKU:DFR0092))
 
-Here is a "sample"(The image is exported from Inkspace): ![McDull's Kindergarden](image/KindergardenNew.png "wikilink")
+Here is a "sample"(The image is exported from Inkspace): ![McDull's Kindergarden](image/kindergardennew.png "wikilink")
 
 You can also make a table in the wiki's page to introduce the functions of the pins rather than draw the table in the Inkscape.
 
@@ -108,7 +108,7 @@ Example:
 
 You can take a reference to this website: <http://www.mediawiki.org/wiki/Help:Links>. This website can help you add links in a wiki page.
 
-This image shows how to add links of some important documents to the wiki page: ![Image_Example2: Format of adding links](image/LinkFormat.jpg "wikilink")
+This image shows how to add links of some important documents to the wiki page: ![Image_Example2: Format of adding links](image/linkformat.jpg "wikilink")
 
 **Connection**
 --------------
@@ -225,8 +225,8 @@ e.g.:DFRobot's Community is a good place to find great projects!
 "Go Shopping Section" usually has a standard format:
 
 e.g.
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Light Sensor (SKU:SEN0097)](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=531)
-![Image_Example3: Format of Go Shopping](image/GoShoppingFormat1.jpg "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [light sensor (sku:sen0097)](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=531)
+![Image_Example3: Format of Go Shopping](image/goshoppingformat1.jpg "wikilink")
 
 **Category**
 ------------
@@ -237,4 +237,4 @@ e.g.
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: WikiPage](/category:_WikiPage "wikilink")
 
-![Image_Example4: Format of Category](image/CategoryFormat1.png "wikilink")
+![Image_Example4: Format of Category](image/categoryformat1.png "wikilink")

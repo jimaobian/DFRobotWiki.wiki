@@ -1,5 +1,5 @@
 
-![center](image/XboardV1.jpg "wikilink")
+![center](image/xboardv1.jpg "wikilink")
 
 XBoard(Arduino Compatible)
 --------------------------
@@ -184,9 +184,9 @@ void loop()
 Difference between V1, V1.1, V2
 -------------------------------
 
-![ Version Difference Chart](image/Xb0ard.jpg "wikilink")
+![ Version Difference Chart](image/xb0ard.jpg "wikilink")
 
 `   `
-![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` Shopping `[`XBoard` `(Arduino` `Compatible)`](http://www.dfrobot.com/index.php?route=product/product&filter_name=xboard&product_id=494)
+![`image:nextredirectltr.pngGo`](image/nextredirectltr.png "wikilink")` shopping `[`xboard` `(arduino` `compatible)`](http://www.dfrobot.com/index.php?route=product/product&filter_name=xboard&product_id=494)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink")

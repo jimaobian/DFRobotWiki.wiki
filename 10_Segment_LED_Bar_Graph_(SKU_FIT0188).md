@@ -1,5 +1,5 @@
 
-![ 10 Segment LED Bar Graph](image/10LEDBarGraph.jpg "wikilink")
+![ 10 Segment LED Bar Graph](image/10ledbargraph.jpg "wikilink")
 
 Introduction
 ------------
@@ -32,7 +32,7 @@ These 10 segment bar graph LEDs have many uses. With a compact footprint, and a 
 Connection Diagram
 ------------------
 
-![ 10 Segment LED Bar Graph Connection](image/FIT0188_Connection.png "wikilink")
+![ 10 Segment LED Bar Graph Connection](image/fit0188_connection.png "wikilink")
 
 Please note that the connection diagram shows the pins connected in reverse order for the sake of clarity. When you run the sample code included here you might notice a reverse order sequence. If you wish to wire the LEDs in the correct order you should wire:
 Arduino D2 to PIN1
@@ -100,5 +100,5 @@ void display(int sat){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [10 Segment LED Bar Graph (SKU:FIT0188)](http://www.dfrobot.com/index.php?route=product/product&filter_name=fit0188&product_id=636)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [10 segment led bar graph (sku:fit0188)](http://www.dfrobot.com/index.php?route=product/product&filter_name=fit0188&product_id=636)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: FIT Series](/category:_FIT_Series "wikilink") [category: Components](/category:_Components "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink")

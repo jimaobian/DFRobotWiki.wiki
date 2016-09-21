@@ -3,7 +3,7 @@
 Introduction
 ------------
 
-![alt=Dreamer Nano-A Nano sized Arduino Leonardo](image/DreamerNano.jpg "wikilink")
+![alt=Dreamer Nano-A Nano sized Arduino Leonardo](image/dreamernano.jpg "wikilink")
 
 The Dreamer Nano V4.0 is a surface mount breadboard embedded version of the ATMEGA 32U4 with integrated Micro USB. It has everything that Leonardo has (electrically).Physically, it is just missing power jack to save space.
 
@@ -50,7 +50,7 @@ There are a couple of other pins on the board:
 -   AREF. Reference voltage for the analog inputs. Used with analogReference().
 -   Reset. Bring this line LOW to reset the microcontroller. Typically used to add a reset button to shields which block the one on the board.
 
-![<File:Nano> drawing.png](image/Nano_drawing.png "wikilink")
+![<File:Nano> drawing.png](image/nano_drawing.png "wikilink")
 
 
 Programming

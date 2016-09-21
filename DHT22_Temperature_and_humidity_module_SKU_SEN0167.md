@@ -14,7 +14,7 @@ It can measure the environment temperature and humidity to meet the high demand.
 
 Caution: DHT22 digital temperature and humidity sensor is designed for analog sensor interfaces.The analog port will be used as the digital which will not occupy the original digital port of the Arduino.The lines of the sensor which can transform the analog function to digital that can be use on digital port.
 
-Attention: The line of the DHT22 sensor module is analog--digital ![LINE pinout](image/LINE.png "wikilink")
+Attention: The line of the DHT22 sensor module is analog--digital ![LINE pinout](image/line.png "wikilink")
 
 Specifications
 --------------

@@ -1,5 +1,5 @@
 
-![Bright LED Module SKU: DFR0438](image/DFR0438.jpg "wikilink")
+![Bright LED Module SKU: DFR0438](image/dfr0438.jpg "wikilink")
 
 Introduction
 ------------
@@ -17,7 +17,7 @@ Board Overview
 --------------
 
 
-![450px](image/Bright_LED_Module_DFR0438_Pin_def.png "wikilink")
+![450px](image/bright_led_module_dfr0438_pin_def.png "wikilink")
 
 Tutorial
 --------
@@ -35,7 +35,7 @@ Tutorial
 
 
 
-![600px](image/Bright_LED_Module_DFR0438_wiring_UNO.png "wikilink")
+![600px](image/bright_led_module_dfr0438_wiring_uno.png "wikilink")
 
 ### Sample Code
 
@@ -77,4 +77,4 @@ More Documents
 -   [3528 LED datasheet](https://github.com/leffhub/Storage4Share/raw/master/DFR0438%20%203528CWD-19(1210%20white).pdf)
 -   [SVG file (Github, right click to save SVG pic)](https://github.com/leffhub/Storage4Share/blob/master/DFR0438%20wiring.svg)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") Shopping from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1511&search=DFR0438&description=true#.V7arqfmqqAx) or [**DFRobot Distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1511&search=dfr0438&description=true#.v7arqfmqqax) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

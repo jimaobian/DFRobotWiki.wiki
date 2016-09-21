@@ -1,5 +1,5 @@
 
-![DFRduino Nano IO Shield (SKU: DFR0012)](image/DFR0012_Arduino_Nano_IO_Shield.jpg "wikilink")
+![DFRduino Nano IO Shield (SKU: DFR0012)](image/dfr0012_arduino_nano_io_shield.jpg "wikilink")
 Introduction
 ------------
 
@@ -9,7 +9,7 @@ The Arduino Nano I/O Shield acts as a expansion board for the Arduino Nano and D
 Diagram
 -------
 
-![DFRduino Nano IO Shield V1.1](image/DFR0012_DFRduino_nano_shield_pinout.jpg "wikilink")
+![DFRduino Nano IO Shield V1.1](image/dfr0012_dfrduino_nano_shield_pinout.jpg "wikilink")
 
 1.  APC/Bluetooth module serial jumper caps: When you make a program with Nano which is using Atmega328 chip, please remove the wireless device, or remove "TX" and "RX" jumper caps
 2.  Nano Switch: The Nano shield is compatible with our Nano V3 and Nano V4. Since the difference the IIC interface, we add a switch on the shield, you could select the right board with the right IIC pins
@@ -36,6 +36,6 @@ Document
 
 -   [Arduino Nano I/O Shield V1.1 Schematic](https://github.com/Arduinolibrary/DFRobot_Nano_shield/raw/master/Nano%20Expansion%20V1.1.pdf)
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") Shopping [Arduino Nano IO Shield (SKU: DFR0012)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0012&category_id=0&description=1&model=1&product_id=68)
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [arduino nano io shield (sku: dfr0012)](http://www.dfrobot.com/index.php?route=product/product&keyword=DFR0012&category_id=0&description=1&model=1&product_id=68)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Shields](/category:_Shields "wikilink")

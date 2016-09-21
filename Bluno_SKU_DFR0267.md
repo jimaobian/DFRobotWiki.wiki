@@ -1,5 +1,5 @@
 
-![ Bluno_DFR0267](image/BLUNO_side.JPG "wikilink")
+![ Bluno_DFR0267](image/bluno_side.jpg "wikilink")
 
 Introduction
 ------------
@@ -62,16 +62,16 @@ Specification
 Board Overview
 --------------
 
-![center](image/BLUNO_detail.png "wikilink")
+![center](image/bluno_detail.png "wikilink")
 
 Bluno Basic Demo
 ----------------
 
 This section is focused on the basic function of Bluno. You can easily develop your own Android application based on this Demo.
 
-![ Bluno Basic Demo with library for Android](image/Bluno_android_simple_demo.png "wikilink")
+![ Bluno Basic Demo with library for Android](image/bluno_android_simple_demo.png "wikilink")
 
-![ Bluno Basic Demo with library for IOS](image/Ios_bluno_test.PNG "wikilink")
+![ Bluno Basic Demo with library for IOS](image/ios_bluno_test.png "wikilink")
 {|style="width:50%;background-color:\#F9E3B8;" |
 
 ### Tools needed
@@ -208,7 +208,7 @@ This step is only for the early versions of this board 1.6 and previous firmware
 
 3.Open the disk and delete the "\*.bin" file. After that USB flash drive will automatically reboot and be remounted.
 
-![Bluno Firmware update](image/BLUNO_update.PNG "wikilink")
+![Bluno Firmware update](image/bluno_update.png "wikilink")
 
 4.Unpack UBL2SBL.bin ([this link](https://raw.githubusercontent.com/DFRobot/BlunoBasicDemo/master/BLE%20Firmware/UBL2SBL.zip)) patch into the Bluno flash drive.
 
@@ -259,7 +259,7 @@ Configure the BLE through AT command
 
 6. If the AT Command Mode is successfully Entered , you will receive "Enter AT Mode"（⑤） from it.
 
-![Fig1: +++ enter the AT CMD Mode](image/BlunoATCommandEnter.png "wikilink")
+![Fig1: +++ enter the AT CMD Mode](image/blunoatcommandenter.png "wikilink")
 
 7. Select the "Both NL & CR"(①) and 115200 baud（②） in the two pull-down menu
 
@@ -267,7 +267,7 @@ Configure the BLE through AT command
 
 9. If the BLE is successfully configured , you will receive "OK"（⑤） from it.
 
-![Fig1: enter the AT command，remember selectting the Both NL & CR](image/BlunoATcommand.png "wikilink")
+![Fig1: enter the AT command，remember selectting the Both NL & CR](image/blunoatcommand.png "wikilink")
 
 10. If received "ERROR CMD" instead, try sending it again or you should check whether the command is correct or not.
 
@@ -287,7 +287,7 @@ Configure the BLE through AT command
 
 4. Open the Serial monitor (on the upper right of the IDE windows)
 
-![Fig1: Coolterm setting](image/BLUNO_arduino_at_setting.png "wikilink")
+![Fig1: Coolterm setting](image/bluno_arduino_at_setting.png "wikilink")
 
 5. Select the "Both NL & CR"(①) and 115200 baud（②） in the two pull-down menu
 
@@ -727,7 +727,7 @@ More
     -   [BLUNO Accessory shield Demo](http://www.dfrobot.com/index.php?route=DFblog/blog&id=56)
 -   [IoT Application developed by Thomas Jay using our Bluno, source code on Github.](https://github.com/ThomasJay)
 
-![link=<http://www.dfrobot.com/>](image/DFshopping_car1.png "wikilink") BUY from [**DFRobot Store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1044) or [**DFRobot Distributor** List](http://www.dfrobot.com/index.php?route=information/distributorslogo)
+![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1044) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")
 
