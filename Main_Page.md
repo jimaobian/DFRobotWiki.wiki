@@ -4,7 +4,7 @@ If you know what you are looking for please type it into the search field on the
 
 -   [Browse by SKU](_Category:Product_Manual "wikilink")
 
-\* [Browse by Category](Browse_by_Category "wikilink"$5)
+\* [Browse by Category](Browse_by_Category "wikilink")
 
 
 Assembly Guide

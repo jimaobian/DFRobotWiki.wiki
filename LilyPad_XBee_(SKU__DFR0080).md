@@ -4,7 +4,7 @@
 Introduction
 ------------
 
-The LilyPad [XBee](XBee "wikilink"$5) a sew-in wearable radio created by Rob Faludi and Kate Hartman. It can be paired with [LilyPad](LilyPad "wikilink"$5) wearable sensors, custom built sensors and a variety of output devices to create a complete wireless wearable system.
+The LilyPad [XBee](XBee "wikilink") a sew-in wearable radio created by Rob Faludi and Kate Hartman. It can be paired with [LilyPad](LilyPad "wikilink") wearable sensors, custom built sensors and a variety of output devices to create a complete wireless wearable system.
 
 Specifications
 --------------

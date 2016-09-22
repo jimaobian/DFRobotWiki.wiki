@@ -344,7 +344,7 @@ void loop(void)
 
 ### PLL Control Mode
 
-The Romeo also support PLL[Phase locked loop](Phase_locked_loop "wikilink"$5) control mode.
+The Romeo also support PLL[Phase locked loop](Phase_locked_loop "wikilink") control mode.
 
 ![Pll Mode Jumper Configuration](image/romeo_pll.jpg "wikilink")
 

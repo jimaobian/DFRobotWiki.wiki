@@ -10,7 +10,7 @@ Specification
 -   Power Supply:5V
 -   Interface:Digital
 -   Modulate Frequency:38Khz
--   Module interface socket:[JST PH2.0](JST_PH2.0 "wikilink"$5)
+-   Module interface socket:[JST PH2.0](JST_PH2.0 "wikilink")
 
 Wiring Diagram
 --------------

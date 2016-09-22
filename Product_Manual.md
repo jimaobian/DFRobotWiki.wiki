@@ -1,6 +1,6 @@
 
 
-[DFR Series](DFR_Series "wikilink"$5)
+[DFR Series](DFR_Series "wikilink")
 ------------------------------------
 
 -   [DFRduino Duemilanove 328 (SKU:DFR0001)](DFRduino_Duemilanove_328_(SKU_DFR0001) "wikilink")
@@ -149,7 +149,7 @@
 -   [IR Thermometer Sensor-MLX90614 SKU:SEN0206](IR_Thermometer_Sensor-MLX90614_SKU_SEN0206 "wikilink")
 
 
-[SEN Series](SEN_Series "wikilink"$5)
+[SEN Series](SEN_Series "wikilink")
 ------------------------------------
 
 -   [URM37 V3.2 Ultrasonic Sensor (SKU:SEN0001)](URM37_V3.2_Ultrasonic_Sensor_(SKU_SEN0001) "wikilink")
@@ -191,7 +191,7 @@
 -   [pH meter V1.1_SKU:SEN0161](pH_meter_V1.1_SKU_SEN0161 "wikilink")
 -   [Adjustable Infrared Sensor Switch SKU:SEN0164](Adjustable_Infrared_Sensor_Switch_SKU_SEN0164 "wikilink")
 -   [Triple Axis Accelerometer BMA220(Tiny)_SKU:SEN0168](Triple_Axis_Accelerometer_BMA220(Tiny)_SKU_SEN0168 "wikilink")
--   [Positioning ir camera](Positioning_ir_camera "wikilink"$5)
+-   [Positioning ir camera](Positioning_ir_camera "wikilink")
 -   [Wind Speed Sensor Voltage Type(0-5V) SKU:SEN0170](Wind_Speed_Sensor_Voltage_Type(0-5V)_SKU_SEN0170 "wikilink")
 -   [PIR Motion Sensor V1.0 SKU:SEN0171](PIR_Motion_Sensor_V1.0_SKU_SEN0171 "wikilink")
 -   [LX1972 ambient light sensor SKU:SEN0172](LX1972_ambient_light_sensor_SKU_SEN0172 "wikilink")
@@ -202,11 +202,11 @@
 -   [Hall sensor SKU:SEN0185](Hall_sensor_SKU_SEN0185 "wikilink")
 
 
-[DRI Series ](DRI_Series_ "wikilink"$5)
+[DRI Series ](DRI_Series_ "wikilink")
 --------------------------------------
 
 -   [Arduino Motor Shield (L293) (SKU: DRI0001)](Arduino_Motor_Shield_(L293)_(SKU__DRI0001) "wikilink")
--   [MD1.3 2A Dual Motor Controller SKU_DRI0002](MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002 "wikilink"$5)
+-   [MD1.3 2A Dual Motor Controller SKU_DRI0002](MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002 "wikilink")
 -   [Sabertooth Dual 10A DC Motor Driver (SKU: DRI0003)](Sabertooth_Dual_10A_DC_Motor_Driver_(SKU__DRI0003) "wikilink")
 -   [Sabertooth Dual 25A DC Motor Driver (SKU: DRI0004)](Sabertooth_Dual_25A_DC_Motor_Driver_(SKU__DRI0004) "wikilink")
 -   [Arduino Motor Shield (L298N) (SKU:DRI0009)](Arduino_Motor_Shield_(L298N)_(SKU_DRI0009) "wikilink")
@@ -218,7 +218,7 @@
 -   [TMC260 Stepper Motor Driver Shield SKU:DRI0035](TMC260_Stepper_Motor_Driver_Shield_SKU_DRI0035 "wikilink")
 
 
-[TEL Series ](TEL_Series_ "wikilink"$5)
+[TEL Series ](TEL_Series_ "wikilink")
 --------------------------------------
 
 -   [Bluetooth Adapter (SKU:TEL0002)](Bluetooth_Adapter_(SKU_TEL0002) "wikilink")
@@ -235,7 +235,7 @@
 -   [BLUETOOH BEE (SKU:TEL0023)](BLUETOOH_BEE_(SKU_TEL0023) "wikilink")
 -   [USB-TTL Converter (SKU:TEL0024)](USB-TTL_Converter_(SKU_TEL0024) "wikilink")
 -   [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](DF-BluetoothV3_Bluetooth_module_(SKU_TEL0026) "wikilink")
--   [DF-BluetoothV2 Bluetooth module](DF-BluetoothV2_Bluetooth_module "wikilink"$5) Discontinued
+-   [DF-BluetoothV2 Bluetooth module](DF-BluetoothV2_Bluetooth_module "wikilink") Discontinued
 -   [APC802 Radio Data Module (SKU:TEL0030)](APC802_Radio_Data_Module_(SKU_TEL0030) "wikilink")
 -   [Wireless Programming Module For Arduino (SKU:TEL0037)](Wireless_Programming_Module_For_Arduino_(SKU_TEL0037) "wikilink")
 -   [DFRduino GPS Shield-LEA-5H (SKU:TEL0044)](DFRduino_GPS_Shield-LEA-5H_(SKU_TEL0044) "wikilink")
@@ -253,7 +253,7 @@
 -   [GPS Module With Enclosure (SKU:TEL0094)](GPS_Module_With_Enclosure_(SKU_TEL0094) "wikilink")
 
 
-[FIT Series](FIT_Series "wikilink"$5)
+[FIT Series](FIT_Series "wikilink")
 ------------------------------------
 
 -   [Micro DC Geared Motor with Back Shaft (SKU:FIT00016)](Micro_DC_Geared_Motor_with_Back_Shaft_(SKU_FIT00016) "wikilink")
@@ -271,11 +271,11 @@
 -   [RP5 sensor mounting plate (SKU:FIT0058)](RP5_sensor_mounting_plate_(SKU_FIT0058) "wikilink")
 -   [12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](12V_DC_Motor_251rpm_w/Encoder_(SKU__FIT0186) "wikilink")
 -   [Laser Photoelectric Switch (SKU: FIT0319)](Laser_Photoelectric_Switch_(SKU__FIT0319) "wikilink")
--   [Encoder Adapter_FIT0324](Encoder_Adapter_FIT0324 "wikilink"$5)
--   [Button Cell Battery Holder_FIT0337](Button_Cell_Battery_Holder_FIT0337 "wikilink"$5)
+-   [Encoder Adapter_FIT0324](Encoder_Adapter_FIT0324 "wikilink")
+-   [Button Cell Battery Holder_FIT0337](Button_Cell_Battery_Holder_FIT0337 "wikilink")
 
 
-[ROB Series ](ROB_Series_ "wikilink"$5)
+[ROB Series ](ROB_Series_ "wikilink")
 --------------------------------------
 
 -   [4WD Outdoor Mobile Platform (SKU:ROB0001)](4WD_Outdoor_Mobile_Platform_(SKU_ROB0001) "wikilink")
@@ -307,7 +307,7 @@
 -   [Devastator Tank Mobile Platform (Metal DC Gear Motor) SKU:ROB0128](Devastator_Tank_Mobile_Platform_(Metal_DC_Gear_Motor)_SKU_ROB0128 "wikilink")
 
 
-[SER Series](SER_Series "wikilink"$5)
+[SER Series](SER_Series "wikilink")
 ------------------------------------
 
 -   [Hitec HS311 Standard Servo (SKU:SER0001)](Hitec_HS311_Standard_Servo_(SKU_SER0001) "wikilink")
@@ -318,10 +318,10 @@
 -   [DFR15 Metal Gear Servo (15kg) (SKU:SER0019)](DFR15_Metal_Gear_Servo_(15kg)_(SKU_SER0019) "wikilink")
 -   [DF05BB Standard Servo (SKU:SER0020)](DF05BB_Standard_Servo_(SKU_SER0020) "wikilink")
 -   [CDS5500 Robot Servo (SKU:SER0026)](CDS5500_Robot_Servo_(SKU_SER0026) "wikilink")
--   [Arduino Shield](Arduino_Shield "wikilink"$5)
+-   [Arduino Shield](Arduino_Shield "wikilink")
 
 
-[TOY Series](TOY_Series "wikilink"$5)
+[TOY Series](TOY_Series "wikilink")
 ------------------------------------
 
 -   [DFRduino Player V2 (SKU:TOY0008)](DFRduino_Player_V2_(SKU_TOY0008) "wikilink")
@@ -335,7 +335,7 @@
 -   [OLED 2828 color display module(.NET Gadgeteer Compatible) (SKU:TOY0005)](OLED_2828_color_display_module(.NET_Gadgeteer_Compatible)_(SKU_TOY0005) "wikilink")
 
 
-[KIT Series](KIT_Series "wikilink"$5)
+[KIT Series](KIT_Series "wikilink")
 ------------------------------------
 
 -   [Laser Keyboard Kit (SKU:KIT0030)](Laser_Keyboard_Kit_(SKU_KIT0030) "wikilink")
@@ -347,14 +347,14 @@
 -   [Breadboard Plugin Components Pack_SKU:KIT0098](Breadboard_Plugin_Components_Pack_SKU_KIT0098 "wikilink")
 
 
-[User Manual](User_Manual "wikilink"$5)
+[User Manual](User_Manual "wikilink")
 --------------------------------------
 
--   [Virtual Servo Controller](Virtual_Servo_Controller "wikilink"$5)
+-   [Virtual Servo Controller](Virtual_Servo_Controller "wikilink")
 
 
-[Selector Guide](Selector_Guide "wikilink"$5)
+[Selector Guide](Selector_Guide "wikilink")
 --------------------------------------------
 
--   [Selector Guide of Ambient Light Sensor](Selector_Guide_of_Ambient_Light_Sensor "wikilink"$5)
+-   [Selector Guide of Ambient Light Sensor](Selector_Guide_of_Ambient_Light_Sensor "wikilink")
 

@@ -125,7 +125,7 @@ void loop(){
 #### Serial communication
 
 **Default baudrate: 9600**
-Please do some settings as [\#Recommended settings](#Recommended_settings "wikilink"$5) before connection.If have trouble sending Ctrl+Z, please refers to [\#Ways to send Ctrl +Z in Coolterm](#Ways_to_send_Ctrl_+Z_in_Coolterm "wikilink"$5) ![Serial monitor](image/tel0051_gsm_coolterm_test.png‎ "wikilink")
+Please do some settings as [\#Recommended settings](#Recommended_settings "wikilink") before connection.If have trouble sending Ctrl+Z, please refers to [\#Ways to send Ctrl +Z in Coolterm](#Ways_to_send_Ctrl_+Z_in_Coolterm "wikilink") ![Serial monitor](image/tel0051_gsm_coolterm_test.png‎ "wikilink")
 
 #### GSM module signal strength test
 

@@ -563,7 +563,7 @@ FAQ
 | **Q 5**. Is it possible to flash Bluno firmware to a new CC2540 chip? I want to make my board with a totally new CC2540 and Atmega328. |
 
 
-**A:** Yes, we have made the method public. Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5)
+**A:** Yes, we have made the method public. Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 
 |                                               |
 |-----------------------------------------------|
@@ -610,7 +610,7 @@ FAQ
     -   Please read Q1 (above), Step1&2.
 
 6.  Bootloader lost or other possible reason
-    -   You can get a replacement if it's in warranty. Or you can also try to fix it by yourself. [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5)
+    -   You can get a replacement if it's in warranty. Or you can also try to fix it by yourself. [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 
 |                                                                                                                                 |
 |---------------------------------------------------------------------------------------------------------------------------------|
@@ -653,7 +653,7 @@ FAQ
 | **Q13. Computer stopped recognizing the Bluno/ unknown device in Device manager**. e.g. I have been using it for the past two days and was previously successful at programming and running simple projects with the Bluno. However, yesterday my computer stopped recognizing the Bluno. When plugged in the orange "on" LED turns on and the green "L" LED blinks three times. The orange LED stays on indicating it has power. The computer (Surface Pro 3, Windows 10) does not recognize the device in any COM Ports and it is not seen as an unknown device. |
 
 
-'''A. ''' The bootloader was lost. If you can get a [**CC debugger**](http://www.ti.com/tool/cc-debugger), you could follow [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5) to fix that. Read here, [Common Arduino Operation Notes. ---&gt; No.1](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869#p8624) for the possible reason and how to avoid it.
+'''A. ''' The bootloader was lost. If you can get a [**CC debugger**](http://www.ti.com/tool/cc-debugger), you could follow [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink") to fix that. Read here, [Common Arduino Operation Notes. ---&gt; No.1](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869#p8624) for the possible reason and how to avoid it.
 
 |                                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------|
@@ -721,7 +721,7 @@ More
 
 **Others**
 
--   [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5)
+-   [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 -   [Bluno Schematic](http://www.dfrobot.com/image/data/DFR0267/Bluno%20Sch.pdf)
 -   Here is a short youtube video about iPhone and Bluno Mega connection: [**Demonstration video**](https://www.youtube.com/watch?v=4QQMJEy0VJg&feature=youtu.be)
     -   [BLUNO Accessory shield Demo](http://www.dfrobot.com/index.php?route=DFblog/blog&id=56)

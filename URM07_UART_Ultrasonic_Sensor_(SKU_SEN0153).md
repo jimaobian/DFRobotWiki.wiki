@@ -77,7 +77,7 @@ Default Address: 0x11
 Communication protocol
 ----------------------
 
-See detailed [PB00003-DFRobot UART protocol V1.0](PB00003-DFRobot_UART_protocol_V1.0 "wikilink"$5), the module supports the following commands (not included in the command is not supported ):
+See detailed [PB00003-DFRobot UART protocol V1.0](PB00003-DFRobot_UART_protocol_V1.0 "wikilink"), the module supports the following commands (not included in the command is not supported ):
 
 | align = "center" | Command Word | align = "center" | Function                         | align = "center" | Notes                   |
 |---------------------------------|-----------------------------------------------------|--------------------------------------------|

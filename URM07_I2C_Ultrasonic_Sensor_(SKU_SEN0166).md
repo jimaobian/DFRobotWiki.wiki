@@ -70,7 +70,7 @@ Beam Pattern
 Communication Protocol
 ======================
 
-See detailed[PB00005-DFRobot I2C protocol V1.0](PB00005-DFRobot_I2C_protocol_V1.0 "wikilink"$5).
+See detailed[PB00005-DFRobot I2C protocol V1.0](PB00005-DFRobot_I2C_protocol_V1.0 "wikilink").
 
 Register define
 ---------------

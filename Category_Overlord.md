@@ -3,46 +3,46 @@
 Materials
 ---------
 
-### [PLA](PLA "wikilink"$5)
+### [PLA](PLA "wikilink")
 
-### [ABS](ABS "wikilink"$5)
+### [ABS](ABS "wikilink")
 
 
 Hardware
 --------
 
-### [Nozzle](Nozzle "wikilink"$5)
+### [Nozzle](Nozzle "wikilink")
 
-### [Size](Size "wikilink"$5)
+### [Size](Size "wikilink")
 
-### [Mainboard](Mainboard "wikilink"$5)
+### [Mainboard](Mainboard "wikilink")
 
-### [Delta structure](Delta_structure "wikilink"$5)
+### [Delta structure](Delta_structure "wikilink")
 
-### [Extruder](Extruder "wikilink"$5)
+### [Extruder](Extruder "wikilink")
 
 
 Software
 --------
 
-### [Cura](Cura "wikilink"$5)
+### [Cura](Cura "wikilink")
 
-### [Slic3r](Slic3r "wikilink"$5)
+### [Slic3r](Slic3r "wikilink")
 
 
 Troubleshooting
 ---------------
 
-### [Nozzle Blockage](Nozzle_Blockage "wikilink"$5)
+### [Nozzle Blockage](Nozzle_Blockage "wikilink")
 
-### [Calibration issues](Calibration_issues "wikilink"$5)
+### [Calibration issues](Calibration_issues "wikilink")
 
-### [Heater/Thermidor replacement](Heater/Thermidor_replacement "wikilink"$5)
+### [Heater/Thermidor replacement](Heater/Thermidor_replacement "wikilink")
 
 
 Printer functions
 -----------------
 
-### [Autocalibration](Autocalibration "wikilink"$5)
+### [Autocalibration](Autocalibration "wikilink")
 
-### [Set custom material settings](Set_custom_material_settings "wikilink"$5)
+### [Set custom material settings](Set_custom_material_settings "wikilink")

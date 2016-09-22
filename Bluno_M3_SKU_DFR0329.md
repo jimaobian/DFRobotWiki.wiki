@@ -72,7 +72,7 @@ The Bluno M3 is different to previous Bluno boards as it is based on a 32bit ARM
 \*UART: There are 5 UARTs on the board. UART1 is corresponds to the Board RX1 and TX1, and it is also connected with the Bluetooth communicating port.
 
 **4. Bluno M3 Reference**
-This section introduces basic information, methods of application, function interfaces and uses. e.g. GPIO, PWM, UART, SPI, I2C, etc. For the further information, please check <u><big><big>[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink"$5)</big></big></u>
+This section introduces basic information, methods of application, function interfaces and uses. e.g. GPIO, PWM, UART, SPI, I2C, etc. For the further information, please check <u><big><big>[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink")</big></big></u>
 
 QuickStart
 ----------
@@ -198,14 +198,14 @@ FAQ
 | '''Q6. '''How to use CC debugger to flash the CC2540? |
 
 
-'''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink"$5)
+'''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 
 {|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
 
 More
 ----
 
-[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink"$5)
+[Bluno M3 Reference Manual](Bluno_M3_Reference_Manual "wikilink")
 \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Bluno M3 Resource\] (OneDriver)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1369&search=dfr0329&description=true#.vsk2ivmf6uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
