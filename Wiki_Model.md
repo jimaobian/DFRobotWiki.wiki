@@ -72,10 +72,10 @@ Here is an "example" to illustrate how to build up a wiki page of a product:
 3.  PinOut Section [\#PinOut](#PinOut "wikilink")
     -   You can use Inkscape to mark some important pins of a board and tell the clients what functions these pins have or which pins are occupied for special use. (Also, you can make the marks on a photo in-kind.)
 
-4.  Application & UserGuide Section [\#How to use the Module/Shield](#How_to_use_the_Module/Shield "wikilink")
+4.  Application & UserGuide Section [\#How to use the Module/Shield](Shield "wikilink")
     -   It is important to give the users a clear and concise guide to get start with the products.You can write a simple user guide and display some screenshots to tell the users which steps they should take and it will be nice to tell the users which extra software or shields they need to use if they want to fullfill some functions of the products.
 
-5.  Necessary Documents/Related Products Section [\#Necessary Documents/Related Products](#Necessary_Documents/Related_Products "wikilink")
+5.  Necessary Documents/Related Products Section [\#Necessary Documents/Related Products](Related_Products "wikilink")
     -   Related links and utility materials will be provided to the users in this part.
     -   You can take a reference to this website: <http://www.mediawiki.org/wiki/Help:Links>
     -   This website can help you add links in a wiki page.

@@ -37,7 +37,7 @@ Troubleshooting
 
 ### [Calibration issues](Calibration_issues "wikilink")
 
-### [Heater/Thermidor replacement](Heater/Thermidor_replacement "wikilink")
+### [Heater/Thermidor replacement](Thermidor_replacement "wikilink")
 
 
 Printer functions

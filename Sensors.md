@@ -38,7 +38,7 @@
 -   [DFRobot Tilt Sensor (SKU:DFR0028)](DFRobot_Tilt_Sensor_(SKU_DFR0028) "wikilink")
 -   [5DOF Inertia measuring module (SKU:SEN0023)](5DOF_Inertia_measuring_module_(SKU_SEN0023) "wikilink")
 -   [300 degrees single-axis gyroscope LISY300AL (SKU:SEN0028)](300_degrees_single-axis_gyroscope_LISY300AL_(SKU_SEN0028) "wikilink")
--   [Gyro Breakout Board - IDG500 Dual 500°/s (SKU:SEN0031)](Gyro_Breakout_Board_-_IDG500_Dual_500°/s_(SKU_SEN0031) "wikilink")
+-   [Gyro Breakout Board - IDG500 Dual 500°/s (SKU:SEN0031)](s_(SKU_SEN0031) "wikilink")
 -   [Triple Axis Accelerometer Breakout - ADXL345 (SKU:SEN0032)](Triple_Axis_Accelerometer_Breakout_-_ADXL345_(SKU_SEN0032) "wikilink")
 -   [9 Degrees of Freedom - Razor IMU (SKU:SEN0073)](9_Degrees_of_Freedom_-_Razor_IMU_(SKU_SEN0073) "wikilink")
 -   [Tri-Axis Gyro Breakout-SD740 (SKU: SEN0095)](Tri-Axis_Gyro_Breakout-SD740_(SKU__SEN0095) "wikilink")

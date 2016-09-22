@@ -26,7 +26,7 @@ Specifications
 DC Motor Specification
 ----------------------
 
--   Model: Faulhaber 2342L012 [<http://www.specamotor.com/en/Faulhaber/motors/2342-012CR/datasheet_motor.html> DataSheet](/http://www.specamotor.com/en/Faulhaber/motors/2342-012CR/datasheet_motor.html_DataSheet "wikilink")
+-   Model: Faulhaber 2342L012 [<http://www.specamotor.com/en/Faulhaber/motors/2342-012CR/datasheet_motor.html> DataSheet](http://www.specamotor.com/en/Faulhaber/motors/2342-012CR/datasheet_motor.html_DataSheet "wikilink")
 -   Working voltage: 12V
 -   No load speed:8100RPM
 -   RPM :120RPM

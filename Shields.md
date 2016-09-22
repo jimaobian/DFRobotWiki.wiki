@@ -3,7 +3,7 @@
 -   [Arduino Input Shield (SKU: DFR0008)](Arduino_Input_Shield_(SKU__DFR0008) "wikilink")
 -   [Arduino LCD KeyPad Shield (SKU: DFR0009)](Arduino_LCD_KeyPad_Shield_(SKU__DFR0009) "wikilink")
 -   [Arduino Nano IO Shield (SKU: DFR0012)](Arduino_Nano_IO_Shield_(SKU__DFR0012) "wikilink")
--   [Arduino I/O Expansion Shield (SKU: DFR0014)](Arduino_I/O_Expansion_Shield_(SKU__DFR0014) "wikilink")
+-   [Arduino I/O Expansion Shield (SKU: DFR0014)](O_Expansion_Shield_(SKU__DFR0014) "wikilink")
 -   [Xbee Shield For Arduino (no Xbee) (SKU:DFR0015)](Xbee_Shield_For_Arduino_(no_Xbee)_(SKU_DFR0015) "wikilink")
 -   [Mega Prototyping Shield For Arduino Mega (SKU: DFR0016)](Mega_Prototyping_Shield_For_Arduino_Mega_(SKU__DFR0016) "wikilink")
 -   [Prototyping Shield For Arduino (SKU: DFR0019)](Prototyping_Shield_For_Arduino_(SKU__DFR0019) "wikilink")

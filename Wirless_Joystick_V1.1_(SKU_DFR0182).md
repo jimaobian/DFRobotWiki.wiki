@@ -113,5 +113,5 @@ void printData(){
 }
 ```
 
-![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [<http://www.dfrobot.com/index.php?route=product/product&product_id=651> wirless joystick v1.1 (sku:dfr0182)](/http://www.dfrobot.com/index.php?route=product/product&product_id=651_wirless_joystick_v1.1_(SKU:DFR0182) "wikilink")
+![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [<http://www.dfrobot.com/index.php?route=product/product&product_id=651> wirless joystick v1.1 (sku:dfr0182)](http://www.dfrobot.com/index.php?route=product/product&product_id=651_wirless_joystick_v1.1_(SKU:DFR0182) "wikilink")
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: DFR Series](/category:_DFR_Series "wikilink") [category: Wireless](/category:_Wireless "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") [category: DFRobot](/category:_DFRobot "wikilink")

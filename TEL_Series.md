@@ -15,5 +15,5 @@
 -   [BLUETOOH BEE (SKU:TEL0023)](BLUETOOH_BEE_(SKU_TEL0023) "wikilink")
 -   [USB-TTL Converter (SKU:TEL0024)](USB-TTL_Converter_(SKU_TEL0024) "wikilink")
 -   [DF-BluetoothV3 Bluetooth module (SKU:TEL0026)](DF-BluetoothV3_Bluetooth_module_(SKU_TEL0026) "wikilink")
--   [Multi USB/RS232/RS485/TTL Converter (SKU:TEL0070)](Multi_USB/RS232/RS485/TTL_Converter_(SKU_TEL0070) "wikilink")
+-   [Multi USB/RS232/RS485/TTL Converter (SKU:TEL0070)](TTL_Converter_(SKU_TEL0070) "wikilink")
 

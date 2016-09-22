@@ -19,7 +19,7 @@
 -   [Aluminum Multi-Purpose Servo Bracket (SKU:FIT0038)](Aluminum_Multi-Purpose_Servo_Bracket_(SKU_FIT0038) "wikilink")
 -   [A short U-bracket (SKU:FIT0039)](A_short_U-bracket_(SKU_FIT0039) "wikilink")
 -   [Long U-bracket (SKU:FIT0040)](Long_U-bracket_(SKU_FIT0040) "wikilink")
--   [DF05BB Tilt/Pan Kit (SKU:FIT0045)](DF05BB_Tilt/Pan_Kit_(SKU_FIT0045) "wikilink")
+-   [DF05BB Tilt/Pan Kit (SKU:FIT0045)](Pan_Kit_(SKU_FIT0045) "wikilink")
 
 <!-- -->
 
@@ -29,8 +29,8 @@
 
 -   [Triple Output LED RGB (SKU:FIT0095)](Triple_Output_LED_RGB_(SKU_FIT0095) "wikilink")
 -   [Immersible pump & Water tube (SKU: FIT0200)](Immersible_pump_&_Water_tube_(SKU__FIT0200) "wikilink")
--   [12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](12V_DC_Motor_251rpm_w/Encoder_(SKU__FIT0186) "wikilink")
+-   [12V DC Motor 251rpm w/Encoder (SKU: FIT0186)](Encoder_(SKU__FIT0186) "wikilink")
 -   [Digital Temperature and Humidity sensor (With Stainless Steel Probe) (SKU: FIT0320)](Digital_Temperature_and_Humidity_sensor_(With_Stainless_Steel_Probe)_(SKU__FIT0320) "wikilink")
--   [7" Diagonal-1280x800IPS HDMI/CGA/AV Display (SKU: FIT236)](7"_Diagonal-1280x800IPS_HDMI/CGA/AV_Display_(SKU__FIT236) "wikilink")
+-   [7" Diagonal-1280x800IPS HDMI/CGA/AV Display (SKU: FIT236)](AV_Display_(SKU__FIT236) "wikilink")
 -   [2.7" OLED 12864 display module_SKU: FIT0328](2.7"_OLED_12864_display_module_SKU__FIT0328 "wikilink")
--   [Digital RGB LED Weatherproof Strip 60LED/m\*3m_SKU: FIT0352](Digital_RGB_LED_Weatherproof_Strip_60LED/m*3m_SKU__FIT0352 "wikilink")
+-   [Digital RGB LED Weatherproof Strip 60LED/m\*3m_SKU: FIT0352](m*3m_SKU__FIT0352 "wikilink")

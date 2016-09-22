@@ -91,7 +91,7 @@ The usage of the software is very simple: ensure that there is no other software
 
 ### Othere Setting address in EEPROM
 
-Here, we are talking about the meaning of the data in EEPROM several addresses.(For more details, can be found in the [<https://www.dfrobot.com/wiki/index.php?title=URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)>===Serial_control_protocol Serial control protocol](/https://www.dfrobot.com/wiki/index.php?title=URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)===Serial_control_protocol_Serial_control_protocol "wikilink") part)
+Here, we are talking about the meaning of the data in EEPROM several addresses.(For more details, can be found in the [<https://www.dfrobot.com/wiki/index.php?title=URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)>===Serial_control_protocol Serial control protocol](https://www.dfrobot.com/wiki/index.php?title=URM37_V3.2_Ultrasonic_Sensor_(SKU:SEN0001)===Serial_control_protocol_Serial_control_protocol "wikilink") part)
 
 |             |                                                                                                                               |
 |:-----------:|:-----------------------------------------------------------------------------------------------------------------------------:|
@@ -286,7 +286,7 @@ Arduino send the distance information to the computer through serial.
 
 #### Serial Passive Mode
 
-In this mode, actually, as long as you wire the module TX & RX with the MCU, just as we did in the [<https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software> test on software](/https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software_test_on_software "wikilink"),you are using this mode.By serial, you have all authority to access to the sensor such as: ultrasonic distance measurement, temperature measurement, the distance changes, automatic measurement intervals set, serial port set(RS232 or TTL, reboot to take effect).
+In this mode, actually, as long as you wire the module TX & RX with the MCU, just as we did in the [<https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software> test on software](https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software_test_on_software "wikilink"),you are using this mode.By serial, you have all authority to access to the sensor such as: ultrasonic distance measurement, temperature measurement, the distance changes, automatic measurement intervals set, serial port set(RS232 or TTL, reboot to take effect).
 e.g.
 
 1.  Read the temperature data command： 0x11 0x00 0x00 0x11
@@ -294,7 +294,7 @@ e.g.
 3.  Read EEPROM data command： 0x33 0x00 0x00 0x33
 4.  Write EEPROM data command： 0x44 0x02 0x00 0x46
 
-Download the code below to your uno board(if you use the leonardo,please modify the code for the serial problem, help on arduino.cc ), then wire the TX/RX,5V,GND.Follow [<https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software> test on software](/https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software_test_on_software "wikilink").Here,we use the sensor to read the tempreture.
+Download the code below to your uno board(if you use the leonardo,please modify the code for the serial problem, help on arduino.cc ), then wire the TX/RX,5V,GND.Follow [<https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software> test on software](https://www.dfrobot.com/wiki/index.php?title=URM37_V4.0_Ultrasonic_Sensor_(SKU:SEN0001)#2_Test_on_Software_test_on_software "wikilink").Here,we use the sensor to read the tempreture.
 **Demo Code**
 
 ``` cpp

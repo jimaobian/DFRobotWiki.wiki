@@ -7,10 +7,10 @@ This Wiki page attempts to briefly introduce how to use your Xbee module, keep i
 Required Hardware
 -----------------
 
--   [Xbee Adapter](/http://www.dfrobot.com/index.php "wikilink")
+-   [Xbee Adapter](http://www.dfrobot.com/index.php "wikilink")
     -   Mini USB cable
--   [Xbee](/http://www.dfrobot.com/index.php "wikilink")
--   [IO expansion board](/http://www.dfrobot.com/index.php "wikilink")
+-   [Xbee](http://www.dfrobot.com/index.php "wikilink")
+-   [IO expansion board](http://www.dfrobot.com/index.php "wikilink")
 
 Connection Diagram
 ------------------

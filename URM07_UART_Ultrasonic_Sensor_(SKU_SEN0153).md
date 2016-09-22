@@ -98,7 +98,7 @@ URM module and the control module is connected via supporting cable or DuPont ca
 
 ![ individual connections](image/urm_uart_con.png "wikilink")
 
-Note : If you need to adjust the sequence of the supporting cable , refer to [<http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html> line sequence adjustment method ](/http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html_line_sequence_adjustment_method_ "wikilink")
+Note : If you need to adjust the sequence of the supporting cable , refer to [<http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html> line sequence adjustment method ](http://www.dfrobot.com/community/trick-for-changing-sensor-cable-pin-mapping.html_line_sequence_adjustment_method_ "wikilink")
 
 ### Cascade
 
