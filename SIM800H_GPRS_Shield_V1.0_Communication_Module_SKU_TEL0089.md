@@ -75,9 +75,9 @@ Tutorials AT Mode
 ------------
 
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **Note: It needs external power supply (6-12V) for the higher power consumption as the GSM mode.**
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: **Note: It needs external power supply (6-12V) for the higher power consumption as the GSM mode.**
 
-|}
+
 
 ===How to enter into AT mode ?=== **1 Preparation**
 
@@ -96,7 +96,7 @@ Tutorials AT Mode
 
 1.  Upload the sketch below.
 
-:{|style="400px;" |style="padding: 5px;"|
+
 
 ``` cpp
 
@@ -113,7 +113,7 @@ void loop() {
 }
 ```
 
-|}
+
 
 3 Ready to go
 
@@ -216,7 +216,7 @@ Download the library:
 -   [SIM800H Arduino Library](https://github.com/Arduinolibrary/DFRobot_SIM800H_GSM_Shield/raw/master/sim800%20library.zip)
 -   [SIM800H Hardware Library](https://github.com/Arduinolibrary/DFRobot_SIM800H_GSM_Shield/raw/master/hardware.zip)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: SIM800H Hardware Library
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: SIM800H Hardware Library
 
 Due to the incoming serial data is too large, the original Arduino serial cache buffer needs to be changed to be larger, there are two ways:'''
 
@@ -228,7 +228,7 @@ Due to the incoming serial data is too large, the original Arduino serial cache 
     -   If your Arduino IDE is below 1.5.5 version, open the **HardwareSerial.cpp** file in the **Arduino\\hardware\\arduino\\cores\\arduino**, change **\# define SERIAL_BUFFER_SIZE 64** to **\# define SERIAL_BUFFER_SIZE 140**;
     -   If the version is 1.5.5 or later, open **HardwareSerial.h** file and do the same modifications.
 
-|}
+
 
 ![center](image/warning_yellow.png "stylewikilink") **NOTE**: Not compatible with Arduino IDE1.6.\*, Recommand Arduino IDE 1.0.6. 
 

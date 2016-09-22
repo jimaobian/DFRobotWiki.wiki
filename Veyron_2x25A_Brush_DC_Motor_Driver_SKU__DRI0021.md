@@ -285,7 +285,7 @@ Upload the“B_RunMotor” Once you upload the example, the motor will run in th
 Instruction
 ===========
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: [How to send these commands to Veyron? Read on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2134&p=9709#p9709) 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: [How to send these commands to Veyron? Read on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2134&p=9709#p9709)
 
 This version's instruction set system, a total of 44 instructions, does not distinguish between uppercase and lowercase, all instructions, whether were sent or returned, there will be "Enter + line feed (\\r\\n)" as a command terminator. All system parameters can be grouped into the Immediate variable parameter and non-immediate parameters, these parameters will be saved (EEPROM) when return in response to "read drive configuration parameters" command even if off power, the remaining parameters will lost (RAM).
 
@@ -585,5 +585,10 @@ FAQ
 3.  Only one green LED for UART is ON which means you are in UART mode.
 4.  Wiring between the Adapter and Veyron
 
-::{| style="width:700px; height:200px; text-align:center;" |-style="background-color:\#63B7CE; " | **Adapeter** || **Veyron** ||**Note** |- |style="text-align:center;"| 5V || 5V ||If Veyron has been powered by B+ & B-, this is not needed any more. |- style="background-color:\#B7DDE8; " |style="text-align:center;"| GND || GND|| |- |style="text-align:center;"| Tx || Rx|| |- style="background-color:\#B7DDE8;" |style="text-align:center;"| Rx || Tx ||Some adapter should be connected in: TX-TX, RX-RX |}
-
+|                  |                |                                                                     |
+|------------------|----------------|---------------------------------------------------------------------|
+| \*\*Adapeter\*\* | \*\*Veyron\*\* | -   -   Note\*\*                                                    |
+| 5V               | 5V             | If Veyron has been powered by B+ & B-, this is not needed any more. |
+| GND              | GND            |                                                                     |
+| Tx               | Rx             |                                                                     |
+| Rx               | Tx             | Some adapter should be connected in: TX-TX, RX-RX                   |

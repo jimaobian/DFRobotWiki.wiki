@@ -72,21 +72,21 @@ This section is focused on the basic function of Bluno. You can easily develop y
 ![ Bluno Basic Demo with library for Android](image/bluno_android_simple_demo.png "wikilink")
 
 ![ Bluno Basic Demo with library for IOS](image/ios_bluno_test.png "wikilink")
-{|style="width:50%;background-color:\#F9E3B8;" |
+
 
 ### Tools needed
 
-|}
+
 
 -   [Bluno](http://www.dfrobot.com/index.php?route=product/product&product_id=1044#.UoyIUpH7k8M) x1
 -   Android 4.3+ Devices Or IOS Devices x1
 -   [Micro USB cable](http://www.dfrobot.com/index.php?route=product/product&filter_name=micro%20usb&product_id=770#.UoyJ0pH7k8M) x1
 
-{|style="width:50%;background-color:\#F9E3B8;" |
+
 
 ### Steps
 
-|}
+
 
 ''' 1. If you stuck in any of the following process, [Go to Trouble Shooting section for help.](https://www.dfrobot.com/wiki/index.php?title=Bluno_SKU:DFR0267#Trouble_Shooting) '''
 
@@ -94,7 +94,7 @@ This section is focused on the basic function of Bluno. You can easily develop y
 
 3. Copy the source code below and paste it into Arduino IDE. (This Sketch only do one thing that replies the same message received from Serial port)
 
-:{|style="width:50%" |
+
 
 ``` cpp
 void setup() {
@@ -109,11 +109,11 @@ void loop() {
 }
 ```
 
-|} 4. Select the "Arduino Uno" as the target board in Menu-&gt;Tools-&gt;Board and its serial port.
+ 4. Select the "Arduino Uno" as the target board in Menu-&gt;Tools-&gt;Board and its serial port.
 
 5. Upload the Sketch.
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the Bluno was connected, i.e. the LINK led is ON, then it will fail to upload any sketch since the Serial port was occupied by the BLE. Please unlink the connection. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the Bluno was connected, i.e. the LINK led is ON, then it will fail to upload any sketch since the Serial port was occupied by the BLE. Please unlink the connection.
 
 
 **For Android**
@@ -163,11 +163,18 @@ In this section, we will learn how to Upload the sketch on air via BLE.
 
 4.For the CENTRAL device, sending the following AT command :
 
-:{| class="wikitable" |Input : AT+SETTING=DEFCENTRAL<CR+LF> |Answer(Return):OK |- |Input : AT+BLUNODEBUG=OFF<CR+LF> |Answer(Return):OK |}
+|                                      |                   |
+|--------------------------------------|-------------------|
+| Input : AT+SETTING=DEFCENTRAL<CR+LF> | Answer(Return):OK |
+| Input : AT+BLUNODEBUG=OFF<CR+LF>     | Answer(Return):OK |
 
 5.For the PERIPHERAL one, sending the following AT command :
 
-:{| class="wikitable" |Input : AT+SETTING=DEFPERIPHERAL<CR+LF> |Answer(Return):OK |- |Input : AT+BLUNODEBUG=OFF<CR+LF> |Answer(Return):OK |}
+|                                         |                   |
+|-----------------------------------------|-------------------|
+| Input : AT+SETTING=DEFPERIPHERAL<CR+LF> | Answer(Return):OK |
+| Input : AT+BLUNODEBUG=OFF<CR+LF>        | Answer(Return):OK |
+
 
 6. "AT+BLUNODEBUG=OFF" will make Wireless Programming more stable. However in this mode, you can not monitor the Serial port through USB on PC.
 
@@ -179,7 +186,7 @@ In this section, we will learn how to Upload the sketch on air via BLE.
 
 10. Click Upload, and sketch will be successfully uploaded to the PERIPHERAL device.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|
+
 
 
 **NOTE:**
@@ -189,7 +196,7 @@ In this section, we will learn how to Upload the sketch on air via BLE.
     -   CENTRAL -&gt; PERIPHERAL 2KB/s
     -   PERIPHERAL -&gt; CENTRAL 4KB/s
 
-|}
+
 
 Update BLE Firmware on Bluno（AT+VERSION to check the version）
 ---------------------------------------------------------------
@@ -239,11 +246,11 @@ The software is very simple to use.
 Configure the BLE through AT command
 ------------------------------------
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Version 1.8 or later
 
-|}
+
 
 **The AT Mode Switch becomes useless at Firmware version V1.8 or later.**
 
@@ -273,11 +280,11 @@ Configure the BLE through AT command
 
 11. ''' USE “AT+EXIT” to exit AT Mode '''
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Version 1.7 or before
 
-|}
+
 
 1. Turn the on-board switch to "AT" and AT command mode will be entered.
 
@@ -299,11 +306,11 @@ Configure the BLE through AT command
 
 9. **Turn the switch to "NORM", entering the normal mode**
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### AT Command List
 
-|}
+
 ![center](image/warning_yellow.png "stylewikilink")**NOTE**: **<CR+LF>** means Carriage-Return and Line-Feed, which is the same meaning with "Both NL & CR" in Arduino Serial monitor, do not include the string "<CR+LF>" itself.
 
 **1. "AT+FSM" change the working mode**
@@ -317,7 +324,12 @@ Configure the BLE through AT command
 
 **1\*. "AT+KEY" to simulate pressing some buttons** in HID mode, [read FAQ 16 below](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#FAQ) for **How to use HID mode**.
 
-:{| class="wikitable" |AT+KEY=keyValue0<CR+LF> |To simulate one button was pressed |- |AT+KEY=keyValue0+keyValue1<CR+LF> |To simulate two buttons was pressed |- |AT+KEY=keyValue0+keyValue1+keyValue2<CR+LF> |To simulate three buttons was pressed |}
+|                                             |                                       |
+|---------------------------------------------|---------------------------------------|
+| AT+KEY=keyValue0<CR+LF>                     | To simulate one button was pressed    |
+| AT+KEY=keyValue0+keyValue1<CR+LF>           | To simulate two buttons was pressed   |
+| AT+KEY=keyValue0+keyValue1+keyValue2<CR+LF> | To simulate three buttons was pressed |
+
 **2. "AT+ROLE" change the CENTRAL-PERIPHERAL configuration**
 
 |                                 |                                                                          |

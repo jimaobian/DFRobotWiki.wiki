@@ -6,11 +6,11 @@ Introduction
 
 You will learn how to active a new CC2540 chip through this wiki. This is quite useful for users who use DFRobot BLE products but get the bootloader lost unexpectedly，i.e. You cannot find the device on your computer when you connected them by a USB cable. Or if you want to make a Bluno all by yourself, this can be a really helpful part in the whole process. And we use DFRobot Bluno Mega2560 as an example in this usage, other products could be flashed in the same method.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 **This can NOT be used for commercial purpose!** If you are interested in our products or want to customize it, please contact us.
 
-|}
+
 
 Requirements
 ------------

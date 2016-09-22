@@ -56,7 +56,6 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
 
 ### Requirements
 
-:{|
 
 -   Hardware
     -   APC220 module x2
@@ -71,17 +70,16 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
     -   Arduino IDE 1.0.6 [Click to Download Arduino IDE](https://www.arduino.cc/en/Main/Software)
     -   Serial Assistant: \[<https://www.baidu.com/link?url=lytaKUlmZ0YQFaJl-P0lkGSfEweGGP1VJOXUbaWeRSvLUJRajXXAqbpTnfb3wSJLrlCTdFt0rnQdHGbIsQSPLBglALg-VGVNUUMloC-U8xa&wd>=&eqid=ef9fad6e0000280f0000000255d6edf1 Click to download Serial debugging assistant\]
 
-|}
 
-::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 5px;"|**NOTE**:
+**NOTE**:
 
 -   The Arduino board here we use is Romeo (Leonardo), which uses **Serial1** instead of **Serial** in the code, if you use another Arduino, e.g. Uno, Mega, Bluno.., please rewrite the **Serial1.println()** to **Serial.println()**.
 
-<!-- -->
+
 
 -   Arduino IDE 1.6.5 cannot display the message at all, we recommend using Arduino 1.0.6 serial monitor or an alternative serial monitor
 
-|}
+
 
 ### Set APC220
 
@@ -105,14 +103,24 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
 
 ![center](image/apc220runapcstart.png "wikilink")
 
-::![center](image/warning_yellow.png "stylewikilink")**NOTE**: The software will recognize the APC220 module and open the serial port COM8 automatically once opened. If it fails, please try to revise the COM port in the device manager to **COM1** and restart the software. 
+::![center](image/warning_yellow.png "stylewikilink")**NOTE**: The software will recognize the APC220 module and open the serial port COM8 automatically once opened. If it fails, please try to revise the COM port in the device manager to **COM1** and restart the software.
 
 
 5 Configure RF-magic as in the red square frame below (default setting) , and click **Write W** to write your setting, then click **Read R** to read the parameters you've set.
 
 image:APC220 parameter_setting10.png|Configuration image:APC220 parameter_setting20.png|Write and Read setting
 
-:{|class="wikitable" style="margin: auto;width:600px; height:250px;" |- |style="background-color:\#78CDF8" align="center"|**Parameter** |style="background-color:\#78CDF8" align="center"|**Range** |style="background-color:\#78CDF8" align="center"|**Default** |- |align="left"|RF frequency |align="center"|Resolution 1KHz，Accuracy ±100Hz |align="center"|434MHz |- |align="left"|RF TRx Rate |align="center"|1200，2400，4800，9600，19200bps |align="center"|9600bps |- |align="left"|RF Power |align="center"|0-9 |align="center"|9 |- |align="left"|Series Rate |align="center"|1200，2400，4800，9600，19200，38400，57600bps |align="center"|9600bps |- |align="left"|NET ID |align="center"|0-65535（16 bit） |align="center"|12345 |- |align="left"|NODE ID |align="center"|123456789012 |align="center"| |- |align="left"|Series Patity |align="center"|Disable，Odd Patity，Even Patity |align="center"|Disable |}
+|                       |                                                |                     |
+|:---------------------:|:----------------------------------------------:|:-------------------:|
+| -   -   Parameter\*\* |                -   -   Range\*\*               | -   -   Default\*\* |
+|      RF frequency     |        Resolution 1KHz，Accuracy ±100Hz        |        434MHz       |
+|      RF TRx Rate      |        1200，2400，4800，9600，19200bps        |       9600bps       |
+|        RF Power       |                       0-9                      |          9          |
+|      Series Rate      | 1200，2400，4800，9600，19200，38400，57600bps |       9600bps       |
+|         NET ID        |                0-65535（16 bit）               |        12345        |
+|        NODE ID        |                  123456789012                  |                     |
+|     Series Patity     |        Disable，Odd Patity，Even Patity        |       Disable       |
+
 
 
 6 Set the other APC220 module again in the same way, with the same parameter setting.
@@ -127,9 +135,9 @@ image:APC220assemble.jpg|One on computer to **receive** “Hello” image:APC220
 
 2 Upload the code below to Arduino ( **Leonardo** here we use).
 
-::![center](image/warning_yellow.png "stylewikilink")**NOTE**: Please revise the **Serial1** to **Serial** if your Arduino board is Uno, Bluno, Mega etc. 
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: Please revise the **Serial1** to **Serial** if your Arduino board is Uno, Bluno, Mega etc.
 
-::{|
+
 
 ``` cpp
 //The sketch is tested on: Romeo v2 (Leonardo)
@@ -145,7 +153,7 @@ void loop()
 }
 ```
 
-|}
+
 
 
 3 Open **COM8** by Serial Assistant or on the Arduino IDE serial monitor (Note Arduino IDE 1.6.5 works abnormally). You will see "Hello" appear on your screen every second.
@@ -179,7 +187,7 @@ FAQ
 
 **A:** The one with Yellow color but not Black is the old version, but the lastest driver should be compatible. Anyway, you could try [this driver](https://github.com/leffhub/Storage4Share/raw/master/CP210x_VCP_Win2K_XP_S2K3.zip) instead.
 
-![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 More
 ----

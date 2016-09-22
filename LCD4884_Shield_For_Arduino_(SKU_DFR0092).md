@@ -6,9 +6,9 @@ Introduction
 
 This LCD4884 Shield provides a 84x48 display. If your project needs more display capability, this LCD shield can help meet your needs. It is able to display in English, Chinese and even images. It also integrates a 5 DOF joystick. The shield has 6 Digital IO and 5 Analog IO on its face for easy prototyping.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
-The LCD4884 is NOT compatible with Arudino IDE 1.6 since deprecated conversion, compatible with 1.0, 1.5. |}
+The LCD4884 is NOT compatible with Arudino IDE 1.6 since deprecated conversion, compatible with 1.0, 1.5. 
 
 [Shield diagram](http://www.shieldlist.org/dfrobot/lcd4884)
 

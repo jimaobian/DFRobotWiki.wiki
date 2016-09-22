@@ -62,11 +62,11 @@ Open Arduino IDE, select "Tools" in the menu bar, click "Board" to open the boar
 In the pop-up window of the board manager find "Intel Curie Boards by Intel version...", at the bottom left, select the latest version of the "select version", and click on install. When it is installed successfully you will see the following image.
 ![center](image/dfr0453_curie插件.png "wikilink")
 After the successful installation of Intel Curie Boards of plug-in and driver package, you should find Intel Curie in the "Board" menu. You may now program for all based Curie development board.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Curie Nano Example Program
 
-|} Once you have successfully installed the development environment, programming the Curie Nano the same as using an Arduino. The following is a brief tutorial:
+ Once you have successfully installed the development environment, programming the Curie Nano the same as using an Arduino. The following is a brief tutorial:
 \*Open Arduino IDE and connect the Curie Nano using a MicroUSB cable. The system should automatically install Arduino 101 drivers and identify Curie Nano COM port at the bottom right of the window.
 ![center](image/dfr0453_com口.png "wikilink")
 \*Open the famous "Blink" Example program. Under "Board" select Arduino 101. Under "port" select the corresponding COM port. Finally click "upload" to upload the sample program.
@@ -78,11 +78,11 @@ After the successful installation of Intel Curie Boards of plug-in and driver pa
 ` `**`Click` `to` `view:`[`Curie` `Nano(Arduino/Genuino` `101)Bluetooth,` `Accelerometer` `+` `Gyroscope,` `and` `Real-Time` `Clock` `Libraries`](https://www.arduino.cc/en/Guide/Arduino101#toc3)**
 
 **Click to view：[Curie Nano Advanced Tutorial(Step Count,Shock detection and Heart Rate Monitor,etc.)](https://www.arduino.cc/en/Guide/Arduino101#toc8)**
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Curie Nano Project Development
 
-|} The Curie Nano is designed to be compatible with Arduino 101. **Use a 3.7V lithium battery-power to use the Batt interface** Curie is ideal for small prototype projects, such as wearables, IoT Bluetooth sensor nodes and robotics projects'''.
+ The Curie Nano is designed to be compatible with Arduino 101. **Use a 3.7V lithium battery-power to use the Batt interface** Curie is ideal for small prototype projects, such as wearables, IoT Bluetooth sensor nodes and robotics projects'''.
 
 |                                |
 |--------------------------------|

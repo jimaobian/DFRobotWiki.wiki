@@ -32,8 +32,21 @@ PinOut
 ------
 
 ![RS232 Shield (SKU:DFR0259)](image/rs232_-_en.png "wikilink")
-{|border="1" cellspacing="0" align="center" cellpanding="5" width="500px" |- |align="center" colspan=2|DB9母头接口定义 |- |align="center" |pin 2 |align="center"|TXD |- |align="center"|pin 3 |align="center"|RXD |- |align="center"|pin 5 |align="center"|GND |}
-{|border="1" cellspacing="0" align="center" cellpanding="5" width="500px" |- |align="center" colspan=2|Operation/programming mode switch |- |align="center" style="width:80px"|OFF |align="center"|download the program for the Arduino controller |- |align="center" style="width:80px"|ON |align="center"|convert the UART to the RS232 |- |}
+
+|                 |     |
+|:---------------:|-----|
+| DB9母头接口定义 |     |
+|      pin 2      | TXD |
+|      pin 3      | RXD |
+|      pin 5      | GND |
+
+
+|                                   |                                                 |
+|:---------------------------------:|-------------------------------------------------|
+| Operation/programming mode switch |                                                 |
+|                OFF                | download the program for the Arduino controller |
+|                 ON                | convert the UART to the RS232                   |
+
 
 Tutorial
 --------

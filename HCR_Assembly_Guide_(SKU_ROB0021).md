@@ -24,7 +24,11 @@
 ![center](image/hcr_assembly_guides23.png "wikilink")
 ![center](image/hcr_assembly_guides24.png "wikilink")
 ![center](image/hcr_assembly_guides25.png "wikilink")
-{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" !Date !Version !Comments |- |align="center"|2009 08 18 |align="center"|1.0 |align="center"|First Release |}
+
+| Date       | Version | Comments      |
+|------------|---------|---------------|
+| 2009 08 18 | 1.0     | First Release |
+
 If you have any questions, please e-mail：service@dfrobot.com
 
 [category: Assembly Guide](/category:_Assembly_Guide "wikilink") [category: ROB Series](/category:_ROB_Series "wikilink") [category: Robots-kits](/category:_Robots-kits "wikilink")

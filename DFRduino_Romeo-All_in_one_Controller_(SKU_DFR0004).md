@@ -236,6 +236,7 @@ Connect four motor wires to Motor Terminal. And apply power through motor power 
 
 ### Pin Allocation
 
+* PWM Mode
 | Pin       | Function                  |
 |-----------|---------------------------|
 | Digital 4 | Motor 1 Direction control |
@@ -243,7 +244,13 @@ Connect four motor wires to Motor Terminal. And apply power through motor power 
 | Digital 6 | Motor 2 PWM control       |
 | Digital 7 | Motor 2 Direction control |
 
-{|border="1" |+ "PLL Mode" !style="background:\#7dc2f5"|Pin !style="background:\#7dc2f5"|Function |- |align="center"|Digital 4 |align="center"|Motor 1 Enable control |- |align="center"|Digital 5 |align="center"|Motor 1 Direction control |- |align="center"|Digital 6 |align="center"|Motor 2 Direction control |- |align="center"|Digital 7 |align="center"|Motor 2 Enable control |}
+* PLL Mode
+| Pin       | Function                  |
+|-----------|---------------------------|
+| Digital 4 | Motor 1 Enable control    |
+| Digital 5 | Motor 1 Direction control |
+| Digital 6 | Motor 2 Direction control |
+| Digital 7 | Motor 2 Enable control    |
 
 ### PWM Control Mode
 

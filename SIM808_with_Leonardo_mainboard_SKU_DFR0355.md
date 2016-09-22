@@ -53,30 +53,31 @@ Board Overview
 
 ![border](image/dfr0355pinoutoverall.png "wikilink")
 
-![center](image/warning_yellow.png "stylewikilink") Arduino standard digital pins 
+![center](image/warning_yellow.png "stylewikilink") Arduino standard digital pins
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;"|![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|**\*12 Battery Usage:**
+
+![center](image/warning_yellow.png "wikilink") **\*12 Battery Usage:**
 
 -   If you attached a 3.7V Li-Battery as power supply, remember to **remove the Jumper from NO-BAT** (Num.12) or it will reduce the battery's life.
 -   Even USB connection, please remove the jumper cap.
 -   If you don't connect USB port or VIN power supply, make sure the jumper connected.
 
-|}
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **\*9 BOOT**
+
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: **\*9 BOOT**
 
 -   “Boot” is the power switch, short-press to startup and long-press 3s to shutdown the device.
 
-|}
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **\*Arduino D12 pin**
+
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: **\*Arduino D12 pin**
 
 -   Arduino D12 pin has been connected to the module power switch. You can set the pin HIGH/LOW to turn the SIM808 module ON/OFF in code.
 -   The D12 pin will become inactive if the board is powered through a VIN pin by a 7-23V DC power supply, and SIM808 will auto startup in this case.
 
-|}
 
-:![center](image/warning_yellow.png "stylewikilink")**NOTE**: **\*17 MIC jack** The MIC jack shares the same traces as the onboard MIC, so if you insert an external microphone, MIC (16) will become inactive. 
+
+:![center](image/warning_yellow.png "stylewikilink")**NOTE**: **\*17 MIC jack** The MIC jack shares the same traces as the onboard MIC, so if you insert an external microphone, MIC (16) will become inactive.
 
 ## About JP2
 
@@ -131,12 +132,19 @@ The user can control the SIM808 module to enter or exit sleep mode (AT+CSCLK=1) 
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **NOTE**: The user must shut off the power supply of GPS, and then the AT commands about the power saving mode can be executed correctly, and current consumption will be lower. |
 
-## Function Mode 
+## Function Mode
 
 
 There are three functionality modes, which are set by the AT command AT+CFUN=\\<fun>. The command provides the choice of the functionality levels \\<fun>=0, 1, 4.
 
-:{| style="width:650px; height:150px; text-align: center; " align="center" |+Current consumption of function modes |-style="background-color:\#63B7CE;" |**level**||**Description**||**Current consumption(uA)** |- | AT+CFUN=0 || minimum functionality. || 869.5 |- style="background-color:\#B7DDE8; " | AT+CFUN=1|| full functionality (default). || 1400 |- | AT+CFUN=4|| flight mode (disable RF function). || 922.5 |}
+* Current consumption of function modes
+
+|               |                                    |                                     |
+|---------------|------------------------------------|-------------------------------------|
+| \*\*level\*\* | \*\*Description\*\*                | -   -   Current consumption(uA)\*\* |
+| AT+CFUN=0     | minimum functionality.             | 869.5                               |
+| AT+CFUN=1     | full functionality (default).      | 1400                                |
+| AT+CFUN=4     | flight mode (disable RF function). | 922.5                               |
 
 Minimum functionality mode minimizes the current consumption to the lowest level. If SIM808 is set to minimum functionality by AT+CFUN=0, the RF function and SIM card function will be disabled. In this case, the serial port is still accessible, but all AT commands correlated with RF function and SIM card function will not be accessible.
 
@@ -177,14 +185,10 @@ Interfacing with SIM808 via USB port/AT Commands
 
 In this section we will do some basic tasks on the board via AT commands. More AT command can be found at the end of the page @ More&gt; Document&gt; AT commands.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Note</strong>: SIM808 mainboard is using Arduino Leonardo. This microcontroller has two serial ports. Serial0 (Serial) is used to communicated with USB port; Serial1 is used to communicated with SIM808 GSM module.<br />
-Since USB port does not directly connect to the SIM808 port. We need upload a debug code to setup the communication</p></td>
-</tr>
-</tbody>
-</table>
+<table><td>
+**Note**: SIM808 mainboard is using Arduino Leonardo. This microcontroller has two serial ports. Serial0 (Serial) is used to communicated with USB port; Serial1 is used to communicated with SIM808 GSM module.  
+Since USB port does not directly connect to the SIM808 port. We need upload a debug code to setup the communication
+</td></table>
 
 ![DFR0355 communication mechanism](image/dfr0355_communication.png "wikilink")
 
@@ -215,28 +219,21 @@ void loop() {
 
 #### Requirements
 
-:{| |- style="background-color:\#63B7CE; height:40px; " align="center" |**Hardware**||**Software**||**Optional:**
-
-|- style="vertical-align:top; background-color:\#E6F4F8;" |
-
+##### Hardware
 -   SIM808 with Leonardo mainboard x1
 -   GSM & GPS Antennas (Included) x1
 -   External power supply (7-23V, DC) x1
 -   SIM card (GSM/GPRS) x1
 -   [Micro USB Cable](http://www.dfrobot.com/index.php?route=product/product&product_id=1076&search=Micro+USB+Cable+&description=true) x1
 
-|
-
+##### Software
 -   [Coolterm](http://download.cnet.com/CoolTerm/3000-2383_4-10915882.html) or [**DF Serial Debugger** by Lisper](https://github.com/leffhub/DFRobotSIM808_Leonardo_mainboard/raw/master/Software/DF%20Serial%20Debugger.exe), we use the second one in the wiki.
 -   Arduino IDE V1.5.\* [Click to Download Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-|
-
+##### Optional
 -   [3.7V Lithium Battery](http://www.dfrobot.com/index.php?route=product/product&product_id=437&search=3.7&description=true) x1
 -   [Smartphone Headset to PC Adapter](http://www.dfrobot.com/index.php?route=product/product&product_id=1297&search=FIT0418&description=true#.Vk1X1lqSBIs) x1
 -   Earphone x1
-
-|}
 
 ![Shown as Leonardo in Device manager](image/dfr0355_in_device_manager.png "wikilink")
 
@@ -256,7 +253,9 @@ void loop() {
 4.  BOOT SIM808 by pressing the BOOT white button for 2 seconds if the NET indicator LED is OFF.
 5.  Upload the Debugging Code above to Leonardo.
 
-:{|align="center" |![Install the SIM card](image/dfr0355_install_sim.jpg "wikilink") |![power supply & usb connection & boot](image/dfr0355_power_usb.jpg "wikilink") |}
+|                                                                       |                                                                                     |
+|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| !\[Install the SIM card\](image/dfr0355\_install\_sim.jpg “wikilink”) | !\[power supply & usb connection & boot\](image/dfr0355\_power\_usb.jpg “wikilink”) |
 
 ### Make a Call
 
@@ -286,7 +285,7 @@ Please choose the board and serial port for the main board, then open your Ardui
 
 We recommend using **DF Serial Debugger** because when you are going to send the message, you have to send 0x1A in HEX. The DF Serial Debugger can send data in HEX while the Arduino IDE can't.
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX.
 
 ![Received the message](image/dfr0355_phone_receive_sms.png "wikilink")
 
@@ -310,7 +309,7 @@ Open **DF Serial Debugger** and copy the settings according to the image below. 
 
 ![border](image/dfr0355_read_sms.png "wikilink")
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**.
 
 ### TCP Communication
 
@@ -325,7 +324,7 @@ In order to do this you may first need to know how to get an available site's IP
 
 Once you are able to do this you can continue:
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX.
 
 1.  Send **AT+CIPSTART="TCP","115.239.211.112","80"**, and you receive **OK**. After a while, you should see **CONNECT OK**. If it failed to connect, try a more common website, or powercycle the SIM808 module to reboot
 2.  Send **AT+CIPSEND** to get the permission to send data to the site
@@ -347,27 +346,27 @@ The module should then start displaying GPS location data.
 
 ![image: DFR0355 gps at command.png](image/dfr0355_gps_at_command.png "wikilink")
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands.
 
-:{|style="background-color:\#F4FDFF;color:\#4F9DBF;" |style="padding: 10px;"| **Read**: The raw GPS data from the serial is in the form: DDmm.mmmmm.
+**Read**: The raw GPS data from the serial is in the form: DDmm.mmmmm.
 
 -   e.g. If the raw information is: 5320.12345, then it is: 53 degress and 20.12345 minutes. In order to convert to decimal coordinates you need to divide the minutes by 60. i.e. 20.12345/60 = 0.33539. So the decimal result is 53.33539. [Forum reading, attached source code that prints google maps friendly coordinates for SIM908 module.](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1528&p=7729#p7693)
 
-|}
+
 
 Drive SIM808 via Library
 ------------------------
 
 ![Library should be in the Arduino **installation folder**](image/sim808_dfr0355_lib_place.png "wikilink") [download the sim808 library](https://github.com/leffhub/dfrobotsim808_leonardo_mainboard/raw/master/library/sim808.zip) and install it to **arduino-1.5.\*\\libraries** instead of Documents\\Arduino\\Library!
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 1.  You have to use Arduino V1.5.\*;
 2.  The library should be placed at **Arduino-1.5.\*\\libraries**, the Arduino Installation directory.
 3.  The SIM808 module initialization part has been completed in the library, it doesn't require the user to initialize the module
 4.  In the **debugDF.h** file under the \\SIM808\\src folder, modifing the relevant macro definitions can print a debugging message via USB port
 
-|}
+
 
 :![](image/dfr0355_library_in_arduino.png "wikilink") open arduino v1.5.\*, and you will find the sample sketch in the examples menu, upload it according to your needs, and please note that we will use **Newline** and a baudrate of **9600** in this section .
 
@@ -389,12 +388,12 @@ Drive SIM808 via Library
 
 ![border](image/dfr0355_notice_call_failed.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 -   Make sure you have prepared everything ready to go, i.e. the NET led is flashing properly, please check the [chapter](https://www.dfrobot.com/wiki/index.php?title=SIM808_with_Leonardo_mainboard_SKU:DFR0355#Ready_To_Go) above.
 -   The first time you open the serial monitor after uploading the sketch, the SIM808 module would reboot automatically whether the previous NET state is ON or OFF, and after about 1 minute, the **Not connected** message will disappear. If not, you can press BOOT button on board to BOOT it manually.
 
-|}
+
 
 **Function Explanation:**
 
@@ -476,7 +475,7 @@ FAQ
 
 '''A. ''' Welcome! It is designed for BT feature of SIM800 module as you said. However, the newest chip SIM800 is not stable when using BT, the firmware would become defective or even lost. So it is not available on this module so far. If you need use bluetooth, we suggest to buy BT module or better BLE module, [Bluno](http://www.dfrobot.com/index.php?route=product/product&product_id=1044&search=bluno&description=true) is one of the popular BLE cards, you can have a look.
 
-![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
+![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/)
 
 More
 ----
@@ -494,4 +493,3 @@ More
     -   [Ubidots, A cloud service to capture and make sense of sensor data ...](http://ubidots.com/)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1448&sort=p.date_added&order=desc#.v5g3o_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
-

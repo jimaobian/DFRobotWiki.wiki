@@ -151,7 +151,37 @@ Command 94 gets returns two bytes (high byte first) from the most recent ranging
 Command 95 gets the status byte. Bit 0 is the "Lock" bit. it is low (0) after power up, after the "Unlock" command is executed and after the module exits sleep mode. It goes high after 6 rangings have been completed with at least 30cm of free space in front of the sonar. See [Advanced Mode](Advanced_Mode "wikilink") for more details.
 Command 96 is used to place the SRF01 in a low power sleep mode. See [Sleep Mode](Sleep_Mode "wikilink") for more details.
 Commands 98 & 99 are used to enable/disable Advanced Mode.
-{|border="1" cellspacing="1" align="center" width="100%" !colspan="2"|Command !rowspan="2"|Address 0 Access !rowspan="2"|Action |- |align="center"|**Decimal** |align="center"|**Hex** |- |align="center"|80 |align="center"|0x50 |align="center"|Yes |Real Ranging Mode - Result in inches |- |align="center"|81 |align="center"|0x51 |align="center"|Yes |Real Ranging Mode - Result in centimeters |- |align="center"| |align="center"| |align="center"| |align="center"| |- |align="center"|83 |align="center"|0x53 |align="center"|No |Real Ranging Mode - Result in inches, automatically Tx range back to controller as soon as ranging is complete. |- |align="center"|84 |align="center"|0x54 |align="center"|No |Real Ranging Mode - Result in centimeters, automatically Tx range back to controller as soon as ranging is complete. |- |align="center"| |align="center"| |align="center"| |align="center"| |- |align="center"|86 |align="center"|0x56 |align="center"|Yes |Fake Ranging Mode - Result in inches |- |align="center"|87 |align="center"|0x57 |align="center"|Yes |Fake Ranging Mode - Result in centimeters |- |align="center"| |align="center"| |align="center"| |align="center"| |- |align="center"|89 |align="center"|0x59 |align="center"|No |Fake Ranging Mode - Result in inches, automatically Tx range back to controller as soon as ranging is complete. |- |align="center"|90 |align="center"|0x5A |align="center"|Yes |Fake Ranging Mode - Result in centimeters, automatically Tx range back to controller as soon as ranging is complete. |- |align="center"| |align="center"| |align="center"| |align="center"| |- |align="center"|92 |align="center"|0x5C |align="center"|Yes |Transmit an 8 cycle 40khz burst - no ranging takes place |- |align="center"|93 |align="center"|0x5D |align="center"|No |Get software version - sends a single byte back to the controller |- |align="center"|94 |align="center"|0x5E |align="center"|No |Get Range, returns two bytes (high byte first) from the most recent ranging. |- |align="center"|95 |align="center"|0x5F |align="center"|No |Get Status, returns a single byte. Bit 0 indicates "Transducer locked", Bit 1 indicates "Advanced Mode" |- |align="center"|96 |align="center"|0x60 |align="center"|Yes |Sleep, shuts down the SRF01 so that it uses very low power (55uA). |- |align="center"|97 |align="center"|0x61 |align="center"|Yes |Unlock. Causes the SRF01 to release and re-acquire its "Transducer lock". Used by our factory test routines. |- |align="center"|98 |align="center"|0x62 |align="center"|Yes |Set Advanced Mode (Factory default) - When locked, SRF01 will range down to zero. |- |align="center"|99 |align="center"|0x63 |align="center"|Yes |Clear Advanced Mode - SRF01 will range down to approx. 12cm/5in, |- |align="center"|100 |align="center"|0x64 |align="center"|Yes |Changes the baud rate to 19200 |- |align="center"|101 |align="center"|0x65 |align="center"|Yes |Changes the baud rate to 38400 |- |align="center"| |align="center"| |align="center"| |align="center"| |- |align="center"|160 |align="center"|0xA0 |align="center"|No |1st in sequence to change I2C address |- |align="center"|165 |align="center"|0xA5 |align="center"|No |3rd in sequence to change I2C address |- |align="center"|170 |align="center"|0xAA |align="center"|No |2nd in sequence to change I2C address |}
+
+| Command (Decimal) | Command (Hex) | Address 0 Access | Action                                   |
+| ---------------- | ------------ | ---------------- | ---------------------------------------- |
+| 80               | 0x50         | Yes              | Real Ranging Mode - Result in inches     |
+| 81               | 0x51         | Yes              | Real Ranging Mode - Result in centimeters |
+|                  |              |                  |                                          |
+| 83               | 0x53         | No               | Real Ranging Mode - Result in inches, automatically Tx range back to controller as soon as ranging is complete. |
+| 84               | 0x54         | No               | Real Ranging Mode - Result in centimeters, automatically Tx range back to controller as soon as ranging is complete. |
+|                  |              |                  |                                          |
+| 86               | 0x56         | Yes              | Fake Ranging Mode - Result in inches     |
+| 87               | 0x57         | Yes              | Fake Ranging Mode - Result in centimeters |
+|                  |              |                  |                                          |
+| 89               | 0x59         | No               | Fake Ranging Mode - Result in inches, automatically Tx range back to controller as soon as ranging is complete. |
+| 90               | 0x5A         | Yes              | Fake Ranging Mode - Result in centimeters, automatically Tx range back to controller as soon as ranging is complete. |
+|                  |              |                  |                                          |
+| 92               | 0x5C         | Yes              | Transmit an 8 cycle 40khz burst - no ranging takes place |
+| 93               | 0x5D         | No               | Get software version - sends a single byte back to the controller |
+| 94               | 0x5E         | No               | Get Range, returns two bytes (high byte first) from the most recent ranging. |
+| 95               | 0x5F         | No               | Get Status, returns a single byte. Bit 0 indicates "Transducer locked", Bit 1 indicates "Advanced Mode" |
+| 96               | 0x60         | Yes              | Sleep, shuts down the SRF01 so that it uses very low power (55uA). |
+| 97               | 0x61         | Yes              | Unlock. Causes the SRF01 to release and re-acquire its "Transducer lock". Used by our factory test routines. |
+| 98               | 0x62         | Yes              | Set Advanced Mode (Factory default) - When locked, SRF01 will range down to zero. |
+| 99               | 0x63         | Yes              | Clear Advanced Mode - SRF01 will range down to approx. 12cm/5in, |
+| 100              | 0x64         | Yes              | Changes the baud rate to 19200           |
+| 101              | 0x65         | Yes              | Changes the baud rate to 38400           |
+|                  |              |                  |                                          |
+| 160              | 0xA0         | No               | 1st in sequence to change I2C address    |
+| 165              | 0xA5         | No               | 3rd in sequence to change I2C address    |
+| 170              | 0xAA         | No               | 2nd in sequence to change I2C address    |
+
+
 None of the commands which return data can use address 0. That would mean SRF01's trying to transmit data at the same time, and is prevented.
 Most commands which do not return data are allowed to use address 0. Exceptions are address change commands.
 The advantage of allowing address 0 access is that by sending a ranging command such as 0x51 (81 decimal), all SRF01s will start ranging at the same time. After 70mS, you can then get the results from each SRF01 at its own address.
@@ -160,7 +190,27 @@ The advantage of allowing address 0 access is that by sending a ranging command 
 
 The Led gives a brief flash during the "ping" whilst ranging. If the transducer has not locked, the Led is on with a brief flash off. If the transducer is locked, the Led is off with a brief flash on.
 If you power up the SRF01 without sending any commands, it will flash its address out on the LED. One long flash followed by a number of shorter flashes indicating its address. The flashing is terminated immediately on sending a command sequence to the SRF01.
-{|border="1" cellspacing="1" align="center" width="80%" !colspan="2"|Address !rowspan="2"|Long Flash !rowspan="2"|Short flashes |- |align="center"|**Decimal** |align="center"|**Hex** |- |align="center"|1 |align="center"|01 |align="center"|1 |align="center"|0 |- |align="center"|2 |align="center"|02 |align="center"|1 |align="center"|1 |- |align="center"|3 |align="center"|03 |align="center"|1 |align="center"|2 |- |align="center"|4 |align="center"|04 |align="center"|1 |align="center"|3 |- |align="center"|5 |align="center"|05 |align="center"|1 |align="center"|4 |- |align="center"|6 |align="center"|06 |align="center"|1 |align="center"|5 |- |align="center"|7 |align="center"|07 |align="center"|1 |align="center"|6 |- |align="center"|8 |align="center"|08 |align="center"|1 |align="center"|7 |- |align="center"|8 |align="center"|08 |align="center"|1 |align="center"|7 |- |align="center"|9 |align="center"|09 |align="center"|1 |align="center"|8 |- |align="center"|10 |align="center"|0A |align="center"|1 |align="center"|9 |- |align="center"|11 |align="center"|0B |align="center"|1 |align="center"|10 |- |align="center"|12 |align="center"|0C |align="center"|1 |align="center"|11 |- |align="center"|13 |align="center"|0D |align="center"|1 |align="center"|12 |- |align="center"|14 |align="center"|0E |align="center"|1 |align="center"|13 |- |align="center"|15 |align="center"|0F |align="center"|1 |align="center"|14 |- |align="center"|16 |align="center"|10 |align="center"|1 |align="center"|15 |}
+
+| Address (Decimal) | Address (Hex) | Long Flash | Short flashes |
+|-------------------|---------------|------------|---------------|
+| 1                 | 01            | 1          | 0             |
+| 2                 | 02            | 1          | 1             |
+| 3                 | 03            | 1          | 2             |
+| 4                 | 04            | 1          | 3             |
+| 5                 | 05            | 1          | 4             |
+| 6                 | 06            | 1          | 5             |
+| 7                 | 07            | 1          | 6             |
+| 8                 | 08            | 1          | 7             |
+| 8                 | 08            | 1          | 7             |
+| 9                 | 09            | 1          | 8             |
+| 10                | 0A            | 1          | 9             |
+| 11                | 0B            | 1          | 10            |
+| 12                | 0C            | 1          | 11            |
+| 13                | 0D            | 1          | 12            |
+| 14                | 0E            | 1          | 13            |
+| 15                | 0F            | 1          | 14            |
+| 16                | 10            | 1          | 15            |
+
 
 Changing the SRF01 Address
 --------------------------

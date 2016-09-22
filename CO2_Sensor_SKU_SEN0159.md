@@ -206,7 +206,7 @@ FAQ
 
 **e.g.** if you got 2.754V, then ZERO_POINT_VOLTAGE = 2.754/8.5 = 0.324.
 
-::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+:![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 -   It is not a good idea to use a Voltage Meter on pin 1 and pin 2 on the back of the sensor. It seems working, but actually, since CO2 sensor has a large built-in resistance, generic voltage metre can not work well in this case.
     -   **Pin Definition**
@@ -215,7 +215,7 @@ FAQ
         3.  Vin: 6V
 -   When the sensor is in heating process, please wait untill it can output stable readings and test.
 
-|}
+
 
 |                                                                                                                                         |
 |-----------------------------------------------------------------------------------------------------------------------------------------|

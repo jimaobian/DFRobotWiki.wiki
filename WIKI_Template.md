@@ -26,14 +26,20 @@ Specification
 Board Overview
 --------------
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: Simple module like analog/digital sensor needs no table for explanation. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Simple module like analog/digital sensor needs no table for explanation.
 
 
 ![500px](image/name_dfrxxxx_sample1.png "wikilink")
 
-:{| style="width:500px; height:300px; " |-style="background-color:\#D8F6FF;"
-
-|style="text-align:center;" |**Num**||**Label**||**Description** |- |style="text-align:center;" | 1 || x || y |- style="background-color:\#F3FCFF; " |style="text-align:center;" | 2 || || |- |style="text-align:center;" | 3 || || |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 4 || || 　 |- |style="text-align:center;" | 5 || || |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 6 || || |}
+|             |               |                         |
+|-------------|---------------|-------------------------|
+| \*\*Num\*\* | \*\*Label\*\* | -   -   Description\*\* |
+| 1           | x             | y                       |
+| 2           |               |                         |
+| 3           |               |                         |
+| 4           |               | 　                      |
+| 5           |               |                         |
+| 6           |               |                         |
 
 
 Tutorial
@@ -88,11 +94,10 @@ FAQ
 
 '''A. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 
 More
 ----
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from \[link **dfrobot store**\] or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
-

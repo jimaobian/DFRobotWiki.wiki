@@ -72,7 +72,7 @@ In this section, we'll teach you how to control HCR platform with sample code, u
 
 Control HCR via iPhone “[GoBLE](https://itunes.apple.com/us/app/goble-bluetooth-4.0-controller/id950937437?mt=8)” APP. Supports all direction transitional motion and rotation control.
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 
     #include "PID_v1.h"
@@ -355,13 +355,13 @@ Control HCR via iPhone “[GoBLE](https://itunes.apple.com/us/app/goble-bluetoot
       else  duration3--;
     }
 
-|}
+
 
 ### HCR_Obstacle_Aviodance
 
 Control HCR via iPhone “GoBLE” APP. Supports all direction transitional motion and rotation control. Also add all-direction obstacle avoidance.
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 
     #include "PID_v1.h"
@@ -708,14 +708,14 @@ Control HCR via iPhone “GoBLE” APP. Supports all direction transitional moti
             return 2076.0 / (value - 11.0);
     }
 
-|}
+
 
 ### HCR_Serial_Control_with_PID
 
 Control HCR via serial port. Supports all direction transitional motion and rotation control.
 Note: Bluno series microcontrollers support wireless programming and serial debugging. For more information and tutorial, [go to link](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#Wireless_Programming_via_BLE)
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 
     #include "PID_v1.h"
@@ -967,7 +967,7 @@ Note: Bluno series microcontrollers support wireless programming and serial debu
       else  duration3--;
     }
 
-|}
+
 
 FAQ
 ---

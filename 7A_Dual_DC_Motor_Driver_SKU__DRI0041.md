@@ -34,21 +34,38 @@ Board Overview
 
 ![500px](image/dfr0041_overall.png "wikilink")
 
-:{| style="width:500px; height:440px; " |-style="background-color:\#D8F6FF;"
+|             |               |                                      |
+|-------------|---------------|--------------------------------------|
+| \*\*Num\*\* | \*\*Label\*\* | -   -   Description\*\*              |
+| 1           | 9 - 24V       | Power Supply, +                      |
+| 2           | PGND          | Power Supply, GND                    |
+| 3           | OUT1          | Motor1\_+                            |
+| 4           | OUT2          | Motor1\_- 　                         |
+| 5           | OUT3          | Motor2\_+                            |
+| 6           | OUT4          | Motor2\_-                            |
+| 7           | ENA           | Motor1 PWM                           |
+| 8           | IN1           | Motor1 control signal                |
+| 9           | IN2           | Motor1 control signal                |
+| 10          | ENB           | Motor2 PWM                           |
+| 11          | IN3           | Motor2 control signal                |
+| 12          | IN4           | Motor2 control signal                |
+| 13          | +5V           | Voltage Reference Input, +5V OR 3.3V |
 
-|style="text-align:center;" |**Num**||**Label**||**Description** |- |style="text-align:center;" | 1 || 9 - 24V|| Power Supply, + |- style="background-color:\#F3FCFF; " |style="text-align:center;" | 2 || PGND || Power Supply, GND |- |style="text-align:center;" | 3 || OUT1|| Motor1_+ |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 4 || OUT2|| Motor1_- 　 |- |style="text-align:center;" | 5 || OUT3|| Motor2_+ |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 6 || OUT4|| Motor2_- |- |style="text-align:center;" | 7 || ENA|| Motor1 PWM |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 8 || IN1|| Motor1 control signal |- |style="text-align:center;" | 9 || IN2|| Motor1 control signal |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 10 || ENB|| Motor2 PWM |- |style="text-align:center;" | 11 || IN3|| Motor2 control signal |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 12 || IN4|| Motor2 control signal |- |style="text-align:center;" | 13 || +5V||
-
-Voltage Reference Input, +5V OR 3.3V
-
-|}
 
 **Control Method**
 
 ------------------------------------------------------------------------
 
-:{| style="width:500px; height:260px; " |-style="background-color:\#D8F6FF;"
+|             |             |                  |                               |
+|-------------|-------------|------------------|-------------------------------|
+| \*\*IN1\*\* | \*\*IN2\*\* | \*\*ENA/ ENB\*\* | -   -   Motor1/2 Behavior\*\* |
+| 0           | 0           | x                | Stop (brake)                  |
+| 1           | 1           | x                | Vacant                        |
+| 1           | 0           | 1                | Forward 100%                  |
+| 0           | 1           | 1                | Reverse 100%                  |
+| 1           | 0           | PWM              | Forward at PWM speed          |
+| 0           | 1           | PWM              | Reverse at PWM speed          |
 
-|style="text-align:center;"|**IN1**||**IN2** ||**ENA/ ENB**||**Motor1/2 Behavior** |- |style="text-align:center;"| 0 || 0 || x || Stop (brake) |- style="background-color:\#F3FCFF; " |style="text-align:center;"| 1 || 1 || x || Vacant |- |style="text-align:center;"| 1 || 0 || 1 || Forward 100% |- style="background-color:\#F3FCFF;" |style="text-align:center;"| 0 || 1 || 1 || Reverse 100% |- |style="text-align:center;"| 1 || 0 || PWM || Forward at PWM speed |- style="background-color:\#F3FCFF;" |style="text-align:center;"| 0 || 1 || PWM || Reverse at PWM speed |}
 
 
 **In this table**
@@ -59,7 +76,7 @@ Voltage Reference Input, +5V OR 3.3V
 -   "x": Any TTL, and it is default TTL_Low while no PWM signal.
 -   "ENA/ ENB": PWM speed setting
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Note**:
+![center](image/warning_yellow.png "stylewikilink")**Note**:
 
 1.  **IN1 & IN2**
     -   To protect your motor, before switching the motor steering direction, make sure firstly to BRAKE motor by setting **IN1 - 0 & IN2 - 0**, especially when the PWM was set as 100%, full speed. And the suggestion time to brake is &gt;0.1S, depending on your motor.
@@ -67,7 +84,7 @@ Voltage Reference Input, +5V OR 3.3V
 2.  **+5V**
     -   When the microcontroller operation voltage is 5V/3.3V, then please connect the reference voltage 5V/ 3.3V from the microcontroller. Or you will fail to control motors.
 
-|}
+
 
 Tutorial
 --------
@@ -209,10 +226,9 @@ FAQ
 
 '''A. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 More
 ----
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=desc#.v7alabh96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
-

@@ -63,12 +63,12 @@ More
 -   Documents\*
     -   [Schematic](http://www.dfrobot.com/image/data/DFR0265/IO%20Expansion%20Shield%20V7%20SCH.pdf)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Schematic Note**: The lables on the shield are different within the schematic more or less, but you can pay attention to these items to help you understand it better:
+![center](image/warning_yellow.png "stylewikilink")**Schematic Note**: The lables on the shield are different within the schematic more or less, but you can pay attention to these items to help you understand it better:
 
 -   SERVO_PWR - PWR_VIN
 -   PWR_IN - Vin
 
-|}
+
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1009#.ui0468ywceo) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

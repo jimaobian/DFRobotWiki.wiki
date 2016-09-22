@@ -31,13 +31,13 @@ Tutorial
 
 :![border](image/fit0212_connection.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 Please keep the container empty or keep the liquid level lower than the sensor installation place **before** supply power EVERY TIME.
 
-This sensor has a power-on zero calibration. It will detect liquid level Zero position once it gains the power supply. |}
+This sensor has a power-on zero calibration. It will detect liquid level Zero position once it gains the power supply.
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: The sponge is to make it flexible to use most of the glue or a doble sided tape on the sponge to stick it to the non-metal container, if your container is too thick (over 8mm), you can remove the sponge and use a proper glue/ tape to fix it on the container. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The sponge is to make it flexible to use most of the glue or a doble sided tape on the sponge to stick it to the non-metal container, if your container is too thick (over 8mm), you can remove the sponge and use a proper glue/ tape to fix it on the container.
 
 ### Sample Code
 

@@ -48,7 +48,7 @@ Precautions
 
 -   Electrode when in use, the ceramic sand core and liquid outlet rubber ring should be removed, in order to make salt bridge solution to maintain a certain velocity.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **Differences between the probes, SEN0161 and SEN0169**
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: **Differences between the probes, SEN0161 and SEN0169**
 
 Their usages/ specifications are almost the same. The differences locates at
 
@@ -67,7 +67,7 @@ Their usages/ specifications are almost the same. The differences locates at
 
 -   **Strongly Acid and Alkali**: SEN0169 are preferred for strongly acid and alkali test. And if your testing range is usually within pH6~8, then SEN0161 is capable for that.
 
-|}
+
 
 pH Electrode Characteristics
 ----------------------------
@@ -87,25 +87,25 @@ Usage
 
 ![450px](image/ph_meter_connection1_(1).png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 1.  Before you insert the pH probe into one solution from another, or after you finish using the sensor, you must wash the pH electrode with pure water everytime (distilled water is the best)!
 2.  The closer **power supply** to +5.00V, the more accurate pH readings you could get.
 3.  You have to immerse the pH probe into stationary solution instead of the running one to get relative stable pH readings.
     -   How long should it be under the solution? It depends on the pH value, the closer to neutral solution (pH = 7.00), the longer it will take. As we tested in water pH = 6.0, the blue one costs 6 minutes, and in standard Acid/ Alkali (4.00/ 10.00) solutions, it only needs 10 seconds.
 
-|}
+
 
 ===Method 1. Software Calibration=== The software calibration is easier than the next part - Hardware Calibration through the Potentiometer. Because it writes the calibration values into Arduino's EEPROM, so you can calibrate once for all if you won't replace your Arduino. It uses mathematical method that to draw a line using two points, i.e. using the Acid standard solution, pH = 4.00 and alkaline pH = 10.00 or 9.18 to draw the linear relation between the voltage and the pH value.
 
 ![For NOTE 3. Arduino sample sketch "**EEPROM Clear**"](image/arduino_clear_eeprom.png "wikilink")
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 1.  During the calibration (from step 4 to step 7), **power outage** should be avoided, or you will have to start over from step 4.
 2.  Software Calibration has nothing to do with the **potentiometer** on the adapter. Especially after you finished the calibration, you should never adjust the potentiometer, or you should start over. Moreover, considering the mechanical vibration might interfere the potentiometer value, you could seal it by Hot Melt Adhesive.
 3.  If you want to try Hardware Calibration, you'd better reset the EEPROM setting by uploading the Arduino IDE sample sketch "**EEPROM Clear**" as shown as the right hand picture.
 
-|}
+
 
 
 **Steps**
@@ -138,7 +138,7 @@ Usage
 
 ------------------------------------------------------------------------
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 
@@ -387,7 +387,7 @@ void readCharacteristicValues()
 }
 ```
 
-|}
+
 
 ### Method 2. Hardware Calibration through potentiometer
 
@@ -405,7 +405,7 @@ If you've taken the Method 1. Software Calibration, you can ignore this part.
 
 ------------------------------------------------------------------------
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 
@@ -494,7 +494,7 @@ double avergearray(int* arr, int number){
 }
 ```
 
-|}
+
 
 FAQ
 ---

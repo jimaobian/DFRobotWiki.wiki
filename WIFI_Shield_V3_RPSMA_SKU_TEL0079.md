@@ -1,9 +1,9 @@
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 This wiki has been stopped updated. Please check [WIFI Shield V3 PCB Antenna SKU:TEL0078](WIFI_Shield_V3_PCB_Antenna_SKU_TEL0078 "wikilink") for the latest one.
 
-|}
+
 
 ![](image/tel0079_wifi_shield_v3_rpsma_photo.jpg "wikilink")
 

@@ -68,7 +68,7 @@ GND or cathode, motor moves backward.</p></td>
 </tbody>
 </table>
 
-|}
+
 
 Tutorial
 --------
@@ -98,11 +98,11 @@ After the hardware, the module is connected with the UNO in the following diagra
 
 ![500px](image/fit0441-connect.png "wikilink")
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Sample Code
 
-|}
+
 
 1.  Open the Arduino IDE and copy the following code to the IDE. Select your board's serial port and the board type (e.g. Arduino UNO) and upload the sample code.
 2.  Open the Serial monitor.

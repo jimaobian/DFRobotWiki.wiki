@@ -24,11 +24,12 @@ The **laser photoelectric switch** is a photoelectric switch that is composed of
 -   Size: 65\*M18 (mm)
 -   Length of cable: about 120cm
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:5px;" |-style="vertical-align:top;" |![50px](image/warning_eyehazardous.png "wikilink") |style="float:left; margin-left: 10px;"|
+
+![50px](image/warning_eyehazardous.png "wikilink")
 
 Class 3R are usually up to 5 mW and involve a small risk of eye damage within the time of the blink reflex. Staring into such a beam for several seconds is likely to cause damage to a spot on the retina.
 
-|}
+
 
 Connection Diagram
 ------------------

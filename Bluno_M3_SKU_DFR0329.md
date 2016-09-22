@@ -34,11 +34,11 @@ Specification
     -   Serial5 54(Rx5) & 53(Tx5)
 -   Dimensions: 68mm x 31mm
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 The STM32 is a 3.3V processor. Do NOT use any 5V sensor/module with it in case of burning it!
 
-|}
+
 
 Board Overview
 --------------
@@ -89,7 +89,7 @@ In this section, we will guide you how to use Bluno M3 step by step.
 
 Download Bluno M3 Arduino IDE —— \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Arduino IDE 1.5.5 (M3 Version) from OneDrive\]
 
-![center](image/warning_yellow.png "stylewikilink") This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3. 
+![center](image/warning_yellow.png "stylewikilink") This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3.
 
 **2. Install Software**
 
@@ -137,21 +137,19 @@ Bluno M3 is a derivative of the Bluno microcontroller, as a result it inherits w
 [Bluno Wiki Page](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267)
 
 Some recommendations:
-{|style="width:40%; " |- style="background-color:\#78CDF8; height:40px; " |**Port**||**Bluno M3**
 
-|- style="vertical-align:top;" |
-
+**Port**
 -   PC&lt;——&gt;Bluno M3
 -   Bluno&lt;——&gt;Bluno M3
 -   Arduino&lt;——&gt;Bluno M3
 
-|
 
+**Bluno M3**
 -   USB BLE Link &lt;——&gt;Bluno M3
 -   Direct-connect &lt;——&gt;Bluno M3
 -   BLE Link &lt;——&gt;Bluno M3
 
-|}
+
 
 **Just configure one PERIPHERAL, the another CENTRAL. They will automatically connect.**
 
@@ -200,7 +198,7 @@ FAQ
 
 '''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 
-![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 More
 ----
@@ -209,4 +207,3 @@ More
 \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Bluno M3 Resource\] (OneDriver)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1369&search=dfr0329&description=true#.vsk2ivmf6uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
-

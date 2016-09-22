@@ -70,7 +70,10 @@ For example, to set IO3 and IO4 as servo mode, the bit table is as the following
 
 I/O status = 0x18
 
-:{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" |- |align="center"|IO7 |align="center"|IO6 |align="center"|IO5 |align="center"|IO4 |align="center"|IO3 |align="center"|IO2 |align="center"|IO1 |align="center"|IO0 |- |align="center"|0 |align="center"|0 |align="center"|0 |align="center"|1 |align="center"|1 |align="center"|0 |align="center"|0 |align="center"|0 |}
+|     |     |     |     |     |     |     |     |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| IO7 | IO6 | IO5 | IO4 | IO3 | IO2 | IO1 | IO0 |
+|  0  |  0  |  0  |  1  |  1  |  0  |  0  |  0  |
 :And the I/O status byte is 00011000 = 0x18.
 
 
@@ -130,10 +133,16 @@ To set IO 1,2,9 as output, the rest IO as input.
 
 I/O status L =0x06
 
-:{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" |- |align="center"|IO7 |align="center"|IO6 |align="center"|IO5 |align="center"|IO4 |align="center"|IO3 |align="center"|IO2 |align="center"|IO1 |align="center"|IO0 |- |align="center"|0 |align="center"|0 |align="center"|0 |align="center"|0 |align="center"|0 |align="center"|1 |align="center"|1 |align="center"|0 |}
+|     |     |     |     |     |     |     |     |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| IO7 | IO6 | IO5 | IO4 | IO3 | IO2 | IO1 | IO0 |
+|  0  |  0  |  0  |  0  |  0  |  1  |  1  |  0  |
 :I/O status H =0x02
 
-:{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" |- |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|IO10 |align="center"|IO9 |align="center"|IO8 |- |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|N/A |align="center"|0 |align="center"|1 |align="center"|0 |}
+|     |     |     |     |     |      |     |     |
+|:---:|:---:|:---:|:---:|:---:|:----:|:---:|:---:|
+| N/A | N/A | N/A | N/A | N/A | IO10 | IO9 | IO8 |
+| N/A | N/A | N/A | N/A | N/A |   0  |  1  |  0  |
 :Send:
 
 

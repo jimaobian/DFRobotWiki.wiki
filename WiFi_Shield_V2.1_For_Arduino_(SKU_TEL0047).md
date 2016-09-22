@@ -63,10 +63,20 @@ However, before making it work, you need to configure the wifi as any standard w
 ### jumper configurations
 
 The Wifi shield has 2 sets of jumpers and one switch.
-{|border="1" |+ Jumper settings !style="background:\#7dc2f5"|Pin !style="background:\#7dc2f5"|Function |- |align="center"|USB |align="center"|wifi configuration (AT mode) |- |align="center"|WIFI |align="center"|Arduino to wifi communication |- |align="center"|NONE |align="center"|shield disable. Allows Arduino programming |- |}
-{|border="1" |+ switch settings !style="background:\#7dc2f5"|setting !style="background:\#7dc2f5"|Function |- |align="center"|RUN |align="center"|wifi configuration (AT mode) |- |align="center"|PROG |align="center"|Arduino to wifi communication |-
 
-|}
+* Jumper settings
+| Pin  | Function                                   |
+|------|--------------------------------------------|
+| USB  | wifi configuration (AT mode)               |
+| WIFI | Arduino to wifi communication              |
+| NONE | shield disable. Allows Arduino programming |
+
+* switch settings
+| setting | Function                      |
+|---------|-------------------------------|
+| RUN     | wifi configuration (AT mode)  |
+| PROG    | Arduino to wifi communication |
+
 ## AT Mode Configuration
 
 
@@ -80,9 +90,28 @@ Step 2:
 Please change the com port value to your Arduino's com port. You can check this in the Arduino's IDE.
 ## AT Commands
  The following AT commands are a quick review of the essentials needed to get your Wifi Shield connected to your network with a UDP server running on port 4000. This is not meant to be an all encompassing tutorial. If you would like to make a more complex setup please refer to the WizFi datasheet provided in the documents section of this wiki for a complete list of AT commands and their description.
-{|border="1" cellspacing="0" align="center" cellpadding="5" width="600px" |+ AT Commands !style="background:\#7dc2f5"|Command !style="background:\#7dc2f5"|Function |- |align="left"|AT |align="left"|ENTER AT MODE |- |align="left"|AT+WD |align="left"|DISASSOCIATE FROM PREVIOUS CONNECTION |- |align="left"|AT+WWPA=AP_PASSWORD |align="left"|SET WIRELESS PASSWORD. FOR MORE SECURITY OPTIONS PLEASE SEE Pg28 OF [WizFi DATASHEET V101](http://www.dfrobot.com/image/data/TEL0047/WizFi210%20datasheet%20V101.pdf) |- |align="left"|AT+NDHCP=1 |align="left"|ENABLE DHCP SETTINGS. AUTO-ASSIGN IP ADDRESS. YOU MIGHT WANT TO DISABLE THIS OPTION "0" AND SET YOUR OWN IP ADDRESS. SEE WIZFI DATASHEET FOR MORE DETIALS. |- |align="left"|AT+WA=YOURSSID |align="left"|DEFINE ROUTER'S "SSID" |- |align="left"|AT+NSTAT=? |align="left"|CURRENT WIRELESS AND NETWORK CONFIG. **NOTE: Write down the reported IP address. you will need it later** |- |align="left"|AT+WSTATUS |align="left"|ADAPTER REPORTS THE CURRENT NETWORK CONFIG TO SERIAL HOST |- |align="left"|AT+DNSLOOKUP=google.com |align="left"|TEST YOUR CONNECTION TO THE INTERNET. IF SUCCSESSFUL IT WILL RETURN GOOGLE'S IP ADDRESS |- |align="left"|AT+NSTCP=5000 |align="left"|SET TCP SERVER AT PORT 5000 |- |align="left"|AT+NSUDP=4000 |align="left"|SET UDP SERVER AT PORT 4000 |- |align="left"|AT+CID=? |align="left"|RETURNS THE CURRENT CID CONFIGURATION |- |align="left"|ATC1 |align="left"|SET TO AUTOCONNECT AT RESTART |- |align="left"|AT&W0 |align="left"|SAVE SETTINGS TO PROFILE "0" |- |align="left"|ATA |align="left"|CONNECT |-
 
-|}
+* AT Commands
+
+
+ | Command                 | Function                                                                                                                                                                |
+ |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+ | AT                      | ENTER AT MODE                                                                                                                                                           |
+ | AT+WD                   | DISASSOCIATE FROM PREVIOUS CONNECTION                                                                                                                                   |
+ | AT+WWPA=AP\_PASSWORD    | SET WIRELESS PASSWORD. FOR MORE SECURITY OPTIONS PLEASE SEE Pg28 OF \[WizFi DATASHEET V101\](http://www.dfrobot.com/image/data/TEL0047/WizFi210%20datasheet%20V101.pdf) |
+ | AT+NDHCP=1              | ENABLE DHCP SETTINGS. AUTO-ASSIGN IP ADDRESS. YOU MIGHT WANT TO DISABLE THIS OPTION “0” AND SET YOUR OWN IP ADDRESS. SEE WIZFI DATASHEET FOR MORE DETIALS.              |
+ | AT+WA=YOURSSID          | DEFINE ROUTER'S “SSID”                                                                                                                                                  |
+ | AT+NSTAT=?              | CURRENT WIRELESS AND NETWORK CONFIG. \*\*NOTE: Write down the reported IP address. you will need it later\*\*                                                           |
+ | AT+WSTATUS              | ADAPTER REPORTS THE CURRENT NETWORK CONFIG TO SERIAL HOST                                                                                                               |
+ | AT+DNSLOOKUP=google.com | TEST YOUR CONNECTION TO THE INTERNET. IF SUCCSESSFUL IT WILL RETURN GOOGLE'S IP ADDRESS                                                                                 |
+ | AT+NSTCP=5000           | SET TCP SERVER AT PORT 5000                                                                                                                                             |
+ | AT+NSUDP=4000           | SET UDP SERVER AT PORT 4000                                                                                                                                             |
+ | AT+CID=?                | RETURNS THE CURRENT CID CONFIGURATION                                                                                                                                   |
+ | ATC1                    | SET TO AUTOCONNECT AT RESTART                                                                                                                                           |
+ | AT&W0                   | SAVE SETTINGS TO PROFILE “0”                                                                                                                                            |
+ | ATA                     | CONNECT                                                                                                                                                                 |
+
+
 ## Test Code
 
 

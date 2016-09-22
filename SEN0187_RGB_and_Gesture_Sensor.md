@@ -54,13 +54,20 @@ We will use a simple example to teach you how to use the gesture Sensor. Our goa
 
 ![center](image/sen0187-connect.png "wikilink")
 
-{|border="1" |- |align="center" |**Sensor Pin** |align="center" |**UNO Pin** |- |align="center"| VCC |align="center"| 5V |- |align="center"| GND |align="center"| GND |- |align="center"| SCL |align="center"| SCL |- |align="center"| SDA |align="center"| SDA |- |align="center"| INT |align="center"| 2 |- |}
+|                        |                     |
+|:----------------------:|:-------------------:|
+| -   -   Sensor Pin\*\* | -   -   UNO Pin\*\* |
+|           VCC          |          5V         |
+|           GND          |         GND         |
+|           SCL          |         SCL         |
+|           SDA          |         SDA         |
+|           INT          |          2          |
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### How to use
 
-|} In this section, we will use a simple experiment to teach you how to use our gesture sensor. Our goal is to get the sensor detect the gesture UP, DOWN, left and right. Here we begin.
+ In this section, we will use a simple experiment to teach you how to use our gesture sensor. Our goal is to get the sensor detect the gesture UP, DOWN, left and right. Here we begin.
 
 #### Codes download
 
@@ -69,11 +76,11 @@ We will use a simple example to teach you how to use the gesture Sensor. Our goa
 [Click to download library files](https://github.com/Arduinolibrary/DFRobot_RGB_and_gesture_sensor/raw/master/SparkFun_APDS9960.zip)
 [Arduino Library Installation Tutorial](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 Next, we need to open the ARDUINO IDE, and copy the following simple code to the IDE window. Then select the right serial port and board (Arduino UNO). Wave your hand in front of the sensor, see what happen on the serial port.
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 #### Sample Code
 
-|}
+
 
 ``` cpp
 #include <Wire.h>
@@ -156,11 +163,11 @@ void handleGesture() {
 }
 ```
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Other functions
 
-|}
+
 
 This sensor not only support gesture recognition, but also the range, ambient light and RGB color detecting. The specific examples can be found in the library **EXAMPLES** folder. so you can also develop other application according to your requirement.
 
@@ -172,7 +179,7 @@ Protocol/Library Explanation
 Trouble Shooting
 ----------------
 
-![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
+![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/)
 
 More
 ----
@@ -181,4 +188,3 @@ More
 [APDS9960 DataSheet](https://github.com/CainZ/RGB-and--Gesture-Sensor/blob/master/apds9960%20datasheet.pdf)
 [Arduino library](https://github.com/Arduinolibrary/DFRobot_RGB_and_gesture_sensor/)
 ![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.VkAPzvmqqAw>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1361&search=sen0187&description=true#.vkapzvmqqaw) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
-

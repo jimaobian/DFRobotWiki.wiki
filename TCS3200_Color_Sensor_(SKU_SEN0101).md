@@ -47,7 +47,18 @@ Tutorial
 ### Connection Diagram
 
 ![The TCS3200 Color Sensor](image/g3771.png "wikilink")
-{|border="0" cellspacing="0" align="center" cellpadding="5" width="500px" |- |style="background-color:\#78CDF8" align="center" colspan=2|**Wiring instructions** |- |align="center"|VCC——5V |align="center"|GND——GND |- |align="center"|S0——D3 |align="center"|S1——D4 |- |align="center"|S2——D5 |align="center"|S3——D6 |- |align="center"|OUT——D2 |- |}
+
+|                                 |
+|---------------------------------|
+| -   -   Wiring instructions\*\* |
+| VCC——5V                         |
+| GND——GND                        |
+| S0——D3                          |
+| S1——D4                          |
+| S2——D5                          |
+| S3——D6                          |
+| OUT——D2                         |
+
 
 ### S0,S1,S2,S3
 

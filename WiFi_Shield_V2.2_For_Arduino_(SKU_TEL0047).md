@@ -24,9 +24,9 @@ The shield uses WizFi210which is a low power-consuming WIFI module which is appl
 -   Chip working voltage: 3.3V
 -   Dimensions(except Antenna): 59 x 54 mm
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Power supply and I/O working voltage is 5V.
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: Power supply and I/O working voltage is 5V.
 
-Although the chip WizFi210 working voltage is 3.3V, we have made it compatible with 5V instead to get it work with most Arduino card. You can check its [schmatic](http://www.dfrobot.com/image/data/TEL0047/Wifi%20Shield%20V2.2%20Sch.pdf) for more details. |}
+Although the chip WizFi210 working voltage is 3.3V, we have made it compatible with 5V instead to get it work with most Arduino card. You can check its [schmatic](http://www.dfrobot.com/image/data/TEL0047/Wifi%20Shield%20V2.2%20Sch.pdf) for more details. 
 
 Pinout Diagram
 --------------

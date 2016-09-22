@@ -70,11 +70,11 @@ XSP consists of 3 parts, you could use them according to your application.
 | align=“center” | FTDI: | align="left” | -    | align="left” | VCC  | align="left” | -    | align="left” |
 | align=“center” | ISP:  | align="left” | MISO | align="left” | VCC  | align="left” | SCK  | align="left” |
 
-:{|style="background-color:\#78CDF8;color:\#000000;" |**Note**：
+**Note**：
 
 -   DTR signal － If be enabled, high level default. When you open the serial port, it will output a 50ms low pulse, which could trigger MCU reset even if there is no 100nf capacitance connecting to MCU reset pin.
 
-|}
+
 
 ### Adaptor
 
@@ -82,7 +82,7 @@ FTDI to XBee interface, ISP bonding pad reserved
 
 ![adaptor](image/dfr0360_adaptor.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink")**Note**： FTDI doesn't include CTS signal, it is not used in Arduino. 
+:![center](image/warning_yellow.png "stylewikilink")**Note**： FTDI doesn't include CTS signal, it is not used in Arduino.
 
 ### Cable
 
@@ -92,13 +92,13 @@ Connect Programmer, Adapter, eClip .etc. ![Cable](image/dfr0360_cable.png "wikil
 Configuration
 -------------
 
-:{|style="background-color:\#78CDF8;color:\#000000;" |**Note**： You could config XSP function through serial port. Since it doesn't need to config its parameter frequently, we did following constraint to improve its work efficiency.
+**Note**： You could config XSP function through serial port. Since it doesn't need to config its parameter frequently, we did following constraint to improve its work efficiency.
 
 1.  After each time you open the serial port, you only could make once configuration.
 2.  After you open the serial port, you can enter Configuration mode only if you input "NL/CR" before input any other characters. If you input other character, it will go into Work mode.
 3.  If you want to enter Configuration mode again, you need to close and open serial port again.
 
-|}
+
 
 XSP could be configured by any COM debug tool. We will using Arduino IDE as our example.
 

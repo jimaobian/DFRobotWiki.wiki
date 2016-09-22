@@ -22,11 +22,11 @@ Specification
 Tutorial
 --------
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Requirements
 
-|}
+
 
 -   **Hardware**
     -   UNO x1
@@ -35,18 +35,18 @@ Tutorial
 -   **Software**
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Connection Diagram
 
-|}
+
 ![Ambient Light Sensor Diagram](image/sen0193-line.png "wikilink")
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Calibration Code
 
-|}
+
 
     void setup() {
       Serial.begin(9600); // open serial port, set the baud rate as 9600 bps
@@ -71,12 +71,12 @@ Tutorial
 1.  Take a cup of water and insert the probe into it no further than the red line in the diagram
 2.  Record the sensor value when the probe is exposed to the water as "Value 2". This is the boundary value of moist soil “Humidity: 100%RH”
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |
+![center](image/warning_yellow.png "wikilink") |
 
 -   The components on this board are NOT waterproof, do not expose to moisture further than the red line. (If you want to protect components from the elements, try using a length of wide heat shrink tubing around the upper-section of the board.)
 -   There is an inverse ratio between the sensor output value and soil moisture.
 
-|}
+
 
 #### Section Settings
 

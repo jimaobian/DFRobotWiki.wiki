@@ -22,8 +22,15 @@ Part List
 Basic Kit
 ---------
 
-The following parts are included with the basic platform kit:
-{| class="wikitable" cellpadding="2" width="800px" style="text-align: center;margin: 1em auto 1em auto;border=10;" ! scope="col"| Product Code || Name || Unit || Port || Port Type |- | ROB0003 || 4WD Mobile Platform (Arduino Controller Supported) || 1 || / || / |- |rowspan="2" | DFR0225 || rowspan="2" | Romeo-All in one Controller ||rowspan="2" | 1 || 20 || digital |- | 12 || Analog |- | SER0020 || DF05BB Standard Servo (5kg) || 1 || 1 || digital |- | DFR0107 || IR Kit For Arduino || 1 || 1 || digital |- | FIT0063 || 10 sets M3 \* 10 hexagonal standoffs mounting kit || 1 || / || / |}
+| Product Code | Name                                                | Unit | Port | Port Type |
+|--------------|-----------------------------------------------------|------|------|-----------|
+| ROB0003      | 4WD Mobile Platform (Arduino Controller Supported)  | 1    | /    | /         |
+| DFR0225      | Romeo-All in one Controller                         | 1    | 20   | digital   |
+| DFR0225      | Romeo-All in one Controller                         | 1    | 12   | analog    |
+| SER0020      | DF05BB Standard Servo (5kg)                         | 1    | 1    | digital   |
+| DFR0107      | IR Kit For Arduino                                  | 1    | 1    | digital   |
+| FIT0063      | 10 sets M3 \\\* 10 hexagonal standoffs mounting kit | 1    | /    | /         |
+
 
 **Upgrade Components**
 ----------------------
@@ -570,4 +577,3 @@ void loop(void)
     else stop();
 }
 ```
-

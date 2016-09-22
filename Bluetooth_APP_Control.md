@@ -40,7 +40,10 @@ Now let’s test if the controller can successfully receive signal from your iPh
 :A dialogue as it is shown in the picture below would pop up. Firstly, the baud rate of serial port shall be set to be **115200** as it is shown in the red circle below.
 ![center](image/goble_ide3.png "wikilink")
 :Now you can take out your iPhone, and randomly swipe the virtual joystick or click the button on the screen. If nothing else, you will see the corresponding value on the Serial Monitor. And joystick value on the Serial Monitor will be changed when you swipe the virtual joystick on the screen. You will find that the value increase when joystick swipe up, or the value decrease when the joystick swipe down. Did you find that? Button ID means which button you are clicking.
-{|border="0" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center"|![left](image/goblescreen5.png "wikilink") |align="center"|![right](image/goble_ide4.png "wikilink") |- |align="center"|![left](image/goblescreen6.png "wikilink") |align="center"|![right](image/goble_ide6.png "wikilink") |}
+|                                              |                                              |
+|:--------------------------------------------:|:--------------------------------------------:|
+| !\[left\](image/goblescreen5.png “wikilink”) | !\[right\](image/goble\_ide4.png “wikilink”) |
+| !\[left\](image/goblescreen6.png “wikilink”) | !\[right\](image/goble\_ide6.png “wikilink”) |
 
 '''Upload the Code for Remote Control '''
 -----------------------------------------
@@ -109,16 +112,15 @@ buttonState\[SWITCH_UP\] = Goble.readSwitchUp();
 `   buttonState[SWITCH_START]  = Goble.readSwitchStart();`
 
 All contents above are used to load the information about the state of the buttons. Layout of the buttons is as follows.
-{|border="1" cellspacing="0" align="center" cellpadding="5" width="700px" |-
 
-|align="right"|SWITCH_UP -- 1
+SWITCH_UP -- 1
 SWITCH_RIGHT -- 2
 SWITCH_DOWN -- 3
 SWITCH_LEFT -- 4
 SWITCH_SELECT -- 5
 SWITCH_START -- 6
-|align="center"|![400px](image/goblescreen8.png "wikilink")
-|}
+![400px](image/goblescreen8.png "wikilink")
+
 We need to process all the data read before we starting using them.
 The value read on the Joystick shall be mapped to the rotational speed of the wheels of our robot. Thus, rotational speed of the wheels turns out to be between -255 and 255. 。
 

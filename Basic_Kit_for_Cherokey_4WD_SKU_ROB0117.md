@@ -34,7 +34,18 @@ Connections
 
 After mounting the RoMeo BLE on the Cherokey PCB, connect the logic pins using F-F jumper wires. The diagram below shows the motors and logic connections that need to be made. The necessary connections are conveniently listed on the Cherokey PCB.
 Also connect the Cherokey PCB to +5v and GND on your microcontroller so that it can be powered from the same source.
-{| style="width:100px; height:100px; " align = "left" |-style="background-color:\#63B7CE;" align = "left" |style="text-align:left;"|**RoMeo BLE**||**Cherokey PCB** |- |style="text-align:left;"|RX||RX |- style="background-color:\#B7DDE8; " |style="text-align:left;"|TX||TX |- |style="text-align:left;"|D4||D4 |- style="background-color:\#B7DDE8;" |style="text-align:left;"|D5||D5 |- |style="text-align:left;"|D6||D6 |- style="background-color:\#B7DDE8;" |style="text-align:left;"|D7||D7 |- |style="text-align:left;"|5v||5v |- style="background-color:\#B7DDE8;" |style="text-align:left;"|GND||GND |}
+|                   |                          |
+|-------------------|--------------------------|
+| \*\*RoMeo BLE\*\* | -   -   Cherokey PCB\*\* |
+| RX                | RX                       |
+| TX                | TX                       |
+| D4                | D4                       |
+| D5                | D5                       |
+| D6                | D6                       |
+| D7                | D7                       |
+| 5v                | 5v                       |
+| GND               | GND                      |
+
 ![RoMeo BLE/Cherokey PCB Connections](image/cherokey_romeoble.png "wikilink")
 
 #### Motor Terminals
@@ -65,10 +76,10 @@ Under COM settings, select the microcontrollers COM port (the COM port will vary
     int speedPin_M2 = 6;     //M2 Speed Control
     int directionPin_M1 = 4;     //M1 Direction Control
     int directionPin_M2 = 7;     //M1 Direction Control
-    
+
     void setup(){
     }
-    
+
     void loop(){
         carAdvance(100,100);
         delay(1000);
@@ -79,28 +90,28 @@ Under COM settings, select the microcontrollers COM port (the COM port will vary
         carTurnRight(250,250);
         delay(1000);
     }
-    
+
     void carStop(){                 //  Motor Stop
       digitalWrite(speedPin_M2,0);
       digitalWrite(directionPin_M1,LOW);
       digitalWrite(speedPin_M1,0);
       digitalWrite(directionPin_M2,LOW);
     }
-    
+
     void carBack(int leftSpeed,int rightSpeed){         //Move backward
       analogWrite (speedPin_M2,leftSpeed);              //PWM Speed Control
       digitalWrite(directionPin_M1,HIGH);
       analogWrite (speedPin_M1,rightSpeed);
       digitalWrite(directionPin_M2,HIGH);
     }
-    
+
     void carAdvance(int leftSpeed,int rightSpeed){       //Move forward
       analogWrite (speedPin_M2,leftSpeed);
       digitalWrite(directionPin_M1,LOW);
       analogWrite (speedPin_M1,rightSpeed);
       digitalWrite(directionPin_M2,LOW);
     }
-    
+
     void carTurnLeft(int leftSpeed,int rightSpeed){      //Turn Left
       analogWrite (speedPin_M2,leftSpeed);
       digitalWrite(directionPin_M1,LOW);
@@ -147,20 +158,20 @@ Upload the following code as before:
      # Version:    1.1
      # Product:    Cherokey 4WD Mobile Platform
      # SKU:        ROB0102/ROB0117
-    
+
      # Description:
      # Drive 2 motors with this Cherokey 4WD Mobile Platform
      # Connect D4,D5,D6,D7,GND to UNO digital 4,5,6,7,GND
-    
+
     */
     //Motor Definitions
     int E1 = 5;     //M1 Speed Control
     int E2 = 6;     //M2 Speed Control
     int M1 = 4;     //M1 Direction Control
     int M2 = 7;     //M2 Direction Control
-    
+
     //DIRECTIONS
-    
+
     //STOP
     void stop(void)
     {
@@ -169,7 +180,7 @@ Upload the following code as before:
       digitalWrite(E2, 0);
       digitalWrite(M2, LOW);
     }
-    
+
     //ADVANCE
     void advance(char a, char b)
     {
@@ -178,7 +189,7 @@ Upload the following code as before:
       analogWrite (E2, b);
       digitalWrite(M2, HIGH);
     }
-    
+
     //MOVE BACKWARDS
     void back_off (char a, char b)
     {
@@ -197,7 +208,7 @@ Upload the following code as before:
       analogWrite (E2, b);
       digitalWrite(M2, HIGH);
     }
-    
+
     //TURN RIGHT
     void turn_R (char a, char b)
     {
@@ -206,7 +217,7 @@ Upload the following code as before:
       analogWrite (E2, b);
       digitalWrite(M2, LOW);
     }
-    
+
     void setup(void) {
       int i;
       for (i = 4; i <= 7; i++)
@@ -216,7 +227,7 @@ Upload the following code as before:
       digitalWrite(E1, LOW);
       digitalWrite(E2, LOW);
     }
-    
+
     void loop(void) {
       if (Serial.available()) {
         char val = Serial.read();
@@ -331,7 +342,14 @@ For this section, it is recommended you remove the microcontroller from the Cher
 
 ![center](image/cherokey_romeoble6.png "wikilink")
 
-{| style="width:300px; height:100px; " align = "left" |-style="background-color:\#63B7CE;" align = "left" |style="text-align:left;"|**RoMeo BLE**||**URM Sensor** |- |style="text-align:left;"|D3||Echo (URM V4.0)/PWM (URM v3.2) |- style="background-color:\#B7DDE8; " |style="text-align:left;"|D10||Comp/Trig |- |style="text-align:left;"|+5v||+5v |- style="background-color:\#B7DDE8; " |style="text-align:left;"|GND||GND |}
+|                   |                                |
+|-------------------|--------------------------------|
+| \*\*RoMeo BLE\*\* | -   -   URM Sensor\*\*         |
+| D3                | Echo (URM V4.0)/PWM (URM v3.2) |
+| D10               | Comp/Trig                      |
+| +5v               | +5v                            |
+| GND               | GND                            |
+
 The servo connects to digital pin 9. It will need power and ground connections as well. You can simply connect it to the row of male header pins on the microcontroller at digital pin 9. Make sure your power, ground and signal connections are the correct way around or it will not work! +5v is red, GND is black and signal is green.
 
 |                                          |
@@ -342,7 +360,7 @@ The servo connects to digital pin 9. It will need power and ground connections a
 
 For this code to work you will need to install the [Metro library](http://www.dfrobot.com.cn/images/upload/File/20141031110246wu4065.rar).
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: Please uncomment several lines to monitor the sensor value on your computer. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Please uncomment several lines to monitor the sensor value on your computer.
 
 Codes are commented out and the code won't print the sensor data to serial port.
 
@@ -456,15 +474,15 @@ Finally, we will install this software on the microcontroller so that it will mo
     Sonar Dodge
     ***************************************************
     This example uses a URM sensor to drive the robot and avoid obstacles
-    
+
     Updated 2015-12-31
     By Matt
-    
+
     GNU Lesser General Public License.
     See <http://www.gnu.org/licenses/> for details.
     All above must be included in any redistribution
     ****************************************************/
-    
+
     /***********Notice and Troubleshooting***************
     For help and info visit the wiki page for this product:
     http://www.dfrobot.com/wiki/index.php?title=Basic_Kit_for_Cherokey_4WD_SKU:ROB0117
@@ -472,42 +490,42 @@ Finally, we will install this software on the microcontroller so that it will mo
     ****************************************************/
     #include <Servo.h>
     #include <Metro.h>
-    
+
     Metro measureDistance = Metro(50);
     Metro sweepServo = Metro(20);
-    
+
     int speedPin_M1 = 5;     //M1 Speed Control
     int speedPin_M2 = 6;     //M2 Speed Control
     int directionPin_M1 = 4;     //M1 Direction Control
     int directionPin_M2 = 7;     //M2 Direction Control
     unsigned long actualDistance = 0;
-    
+
     Servo myservo;  // create servo object to control a servo
     int pos = 60;
     int sweepFlag = 1;
-    
+
     int URPWM = 3; // PWM Output 0－25000US，Every 50US represent 1cmk
     int URTRIG = 10; // PWM trigger pin
     uint8_t EnPwmCmd[4] = {0x44, 0x02, 0xbb, 0x01}; // distance measure command
-    
+
     void setup(){                                 // Serial initialization
       myservo.attach(9);
       Serial.begin(9600);                         // Sets the baud rate to 9600
       SensorSetup();
       delay(1000);
     }
-    
+
     void loop() {
       if (measureDistance.check() == 1) {
         actualDistance = MeasureDistance();
     //    Serial.println(actualDistance);
     //    delay(100);
       }
-    
+
       if (sweepServo.check() == 1) {
         servoSweep();
       }
-    
+
       if (actualDistance <= 30) {             //alter this value to change sensor's sensitivity
         myservo.write(90);
         if (pos >= 90) {
@@ -531,7 +549,7 @@ Finally, we will install this software on the microcontroller so that it will mo
         delay(300);
       }
     }
-    
+
     void SensorSetup() {
       pinMode(URTRIG, OUTPUT);                    // A low pull on pin COMP/TRIG
       digitalWrite(URTRIG, HIGH);                 // Set to HIGH
@@ -540,7 +558,7 @@ Finally, we will install this software on the microcontroller so that it will mo
         Serial.write(EnPwmCmd[i]);
       }
     }
-    
+
     int MeasureDistance() { // a low pull on pin COMP/TRIG  triggering a sensor reading
       digitalWrite(URTRIG, LOW);
       digitalWrite(URTRIG, HIGH);               // reading Pin PWM will output pulses
@@ -552,28 +570,28 @@ Finally, we will install this software on the microcontroller so that it will mo
       }
       return distance;
     }
-    
+
     void carStop() {                //  Motor Stop
       digitalWrite(speedPin_M2, 0);
       digitalWrite(directionPin_M1, LOW);
       digitalWrite(speedPin_M1, 0);
       digitalWrite(directionPin_M2, LOW);
     }
-    
+
     void carBack(int leftSpeed, int rightSpeed) {       //Move backward
       analogWrite (speedPin_M2, leftSpeed);             //PWM Speed Control
       digitalWrite(directionPin_M1, LOW);              //set LOW to reverse or HIGH to advance
       analogWrite (speedPin_M1, rightSpeed);
       digitalWrite(directionPin_M2, LOW);
     }
-    
+
     void carAdvance(int leftSpeed, int rightSpeed) {     //Move forward
       analogWrite (speedPin_M2, leftSpeed);
       digitalWrite(directionPin_M1, HIGH);
       analogWrite (speedPin_M1, rightSpeed);
       digitalWrite(directionPin_M2, HIGH);
     }
-    
+
     void carTurnLeft(int leftSpeed, int rightSpeed) {           //Turn Left
       analogWrite (speedPin_M2, leftSpeed);
       digitalWrite(directionPin_M1, LOW);
@@ -586,7 +604,7 @@ Finally, we will install this software on the microcontroller so that it will mo
       analogWrite (speedPin_M1, rightSpeed);
       digitalWrite(directionPin_M2, LOW);
     }
-    
+
     void servoSweep() {
       if (sweepFlag) {
         if (pos >= 60 && pos <= 120) {

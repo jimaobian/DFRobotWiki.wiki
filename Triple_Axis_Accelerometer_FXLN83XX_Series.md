@@ -44,11 +44,11 @@ Tutorial
 
 In this section, we will teach you how to read the correct accelerated velocity. (Sample: SEN0178)
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Preparation
 
-|}
+
 
 -   **Hardware**
     -   DFRduino UNO R3 x1
@@ -137,11 +137,11 @@ Upload the sample code, we will get the perfect acceleration velocity.
 |-----------------------------------------------------------------------------------|
 | Note: In order to get the accurate data, we need do the calibration on each axis. |
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Arduino Sample Code
 
-|} Open Arduino IDE, copy the sample code to IDE window, click "Upload".
+ Open Arduino IDE, copy the sample code to IDE window, click "Upload".
 
     float X=0.774;  //replace your value
     float gx=0.237; //replace your value
@@ -197,4 +197,3 @@ More
 
 ![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1358&search=sen0178&description=true#.vqdqzxwf6uk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
-|}

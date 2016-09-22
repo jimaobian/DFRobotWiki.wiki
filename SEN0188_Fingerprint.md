@@ -7,7 +7,7 @@ Introduction
 This is an Arduino compatible fingerprint module. With the high speed DSP processor, it could also work with other serial device, like MSP430, 51, AVR, PIC, STM32, ARM and FPGA device. This fingerprint module could work alone without any principal computer or any PC software. It could store 1000 fingerprint. Support fingerprint entry, intelligent image processing, fingerprint comparison and fingerprint search mode. It also has a high sensitivity to both wet and dry fingerprint recognition.
 This module could be widely used in security field, such as license management .etc. It can also be used to replace the IC card, password, hardware switch in your application.
 
-:![center](image/warning_yellow.png "stylewikilink")Sorry for the inconvenience first, we found this wiki library should be a fork of Adafruit fingerprint's one, the download link will be removed until we fix this wiki 
+:![center](image/warning_yellow.png "stylewikilink")Sorry for the inconvenience first, we found this wiki library should be a fork of Adafruit fingerprint's one, the download link will be removed until we fix this wiki
 
 Specification
 -------------
@@ -37,12 +37,8 @@ Specification
 Board Overview
 --------------
 
-{| style="width:100%" ! style="width: 20%;" | ! style="width: 80%;" | |- | style="padding: 5px;"align="left"|
-
 
 ![left](image/sen0188-line.png "wikilink")
-
-| style="padding: 5px;"align="left"|
 
 |           |          |                                                     |
 |:---------:|:--------:|:---------------------------------------------------:|
@@ -53,9 +49,9 @@ Board Overview
 |     4     |    VIN   |            Power input (cable color: red)           |
 |     5     |   SOUT   |     Induction signal output (cable color:yellow)    |
 |     6     |  VTOUCH  |   Touch induction power input (cable color: blue)   |
-||
 
-|}
+
+
 
 Tutorial
 --------
@@ -79,13 +75,19 @@ This tutorial will teach you how to use the fingerprint module to input and read
 
 ![center](image/sen0188-connected.png "wikilink")
 
-{|border="1" |- |align="center" |**Fingerprint Pin** |align="center" |**UNO Pin** |- |align="center"| VIN |align="center"| 5V |- |align="center"| TD |align="center"| 2 (Software Serial RX) |- |align="center"| RD |align="center"| 3 (Software Serial TX) |- |align="center"| GND |align="center"| GND |- |}
+|                             |                        |
+|:---------------------------:|:----------------------:|
+| -   -   Fingerprint Pin\*\* |   -   -   UNO Pin\*\*  |
+|             VIN             |           5V           |
+|              TD             | 2 (Software Serial RX) |
+|              RD             | 3 (Software Serial TX) |
+|             GND             |           GND          |
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### How to use
 
-|}
+
 
 #### Input Fingerprint Data
 
@@ -180,7 +182,7 @@ After you finish seting its parameter and make sure the connection is right, you
 Trouble shooting
 ----------------
 
-:![center](image/warning_yellow.png "stylewikilink")Any question and more cool project your want to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
+:![center](image/warning_yellow.png "stylewikilink")Any question and more cool project your want to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/)
 
 More
 ----

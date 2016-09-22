@@ -121,12 +121,16 @@ None
 
 Command:
 
-|                                 |         |        |     |     |
-|---------------------------------|:-------:|:------:|:---:|:---:|
-| align="center" colspan=2|Header | Address | Length | Cmd | SUM |
-| 55                              |    aa   |   ADD  |  0  |  02 |
+|         |                        |         |        |     |     |
+|--------|------------------------|:-------:|:------:|:---:|:---:|
+| Header1|Header2 | Address | Length | Cmd | SUM |
+| 55                 |    aa   |   ADD  |  0  |  02 |SUM
 
-{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" |- |align="center" colspan=2|Header |align="center"|Address |align="center"|Length |align="center"|Cmd |align="center"|High Byte |align="center"|Low Byte |align="center"|SUM |- |align="center"|55 |align="center"|aa |align="center"|ADD |align="center"|2 |align="center"|02 |align="center"|H |align="center"|L |align="center"|SUM |}
+|          |          |         |        |     |           |          |     |
+|:--------:|:--------:|:-------:|:------:|:---:|:---------:|:--------:|:---:|
+| Header 1 | Header 2 | Address | Length | Cmd | High Byte | Low Byte | SUM |
+|    55    |    aa    |   ADD   |    2   |  02 |     H     |     L    | SUM |
+
 PS: The command will return the measured distance value. The value consists of two bytes. If the measurment is out of range or unsucessful, the return data will be “0xFF(H) 0xFF(L)”.
 
 **Example:**
@@ -148,12 +152,18 @@ Return:
 
 Command:
 
-|                                 |         |        |     |     |
-|---------------------------------|:-------:|:------:|:---:|:---:|
-| align="center" colspan=2|Header | Address | Length | Cmd | SUM |
-| 55                              |    aa   |   ADD  |  0  |  03 |
+|               |                  |         |        |     |     |
+|---------------|------------------|:-------:|:------:|:---:|:---:|
+| Header1       | Header2 | Address | Length | Cmd | SUM |
+| 55            |    aa   |   ADD  |  0      |  03 |SUM |
 
-{|border="1" cellspacing="0" align="left" cellpadding="5" width="400px" |- |align="center" colspan=2|Header |align="center"|Address |align="center"|Length |align="center"|Cmd |align="center"|High Byte |align="center"|Low Byte |align="center"|SUM |- |align="center"|55 |align="center"|aa |align="center"|ADD |align="center"|2 |align="center"|03 |align="center"|H |align="center"|L |align="center"|SUM |}
+|         |         |         |        |     |           |          |     |
+|:-------:|:-------:|:-------:|:------:|:---:|:---------:|:--------:|:---:|
+| Header1 | Header2 | Address | Length | Cmd | High Byte | Low Byte | SUM |
+|    55   |    aa   |   ADD   |    2   |  03 |     H     |     L    | SUM |
+
+
+
 PS: The command will return the temperature reading. The return temperature reading is using Celsius scale. If the temperature is above 0 Celsius, the first four bits of High will be all 0. If the temperature is below 0 Celsius, the first four bits of High will be all 1. The last 4 bits of High together with the Low bits stands for 12bits temperature. The resolution is 0.1. When the reading is invalid, it returns 0xFF 0xFF
 
 **Example:**

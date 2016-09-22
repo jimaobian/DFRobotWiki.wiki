@@ -246,26 +246,26 @@ Tutorial
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
     -   [CAN-BUS Shield v2.0 Library](https://github.com/DFRobot/CAN_BUS/raw/master/mcp_can.zip) [About Library installation.](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Basic CAN BUS Receiving and sending function (receiving: polling mode)
 
-|} In this section we will demonstrate basic CAN BUS receiving and sending functions. Receiving uses polling mode. You can accept any ID standard data frame or extended frame. The transmitting node sends a standard data frame which ID is 0x06 per 100ms.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+ In this section we will demonstrate basic CAN BUS receiving and sending functions. Receiving uses polling mode. You can accept any ID standard data frame or extended frame. The transmitting node sends a standard data frame which ID is 0x06 per 100ms.
+
 
 #### Connection Diagram
 
-|} ![center](image/dfr0370-two.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+ ![center](image/dfr0370-two.png "wikilink")
+
 
 #### Sample Code
 
-|}
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
+
 
 ##### Receiver Code
 
-|}
+
 
 ``` cpp
 /******************************************************************************
@@ -320,11 +320,11 @@ void loop()
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Sender code
 
-|}
+
 
 ``` cpp
  // demo: CAN-BUS Shield, send data
@@ -369,11 +369,11 @@ void loop()
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|} Receiver: output in the serial port
+ Receiver: output in the serial port
 ![center](image/dfr0370-5-1.png "wikilink")
 
 |                                                                          |
@@ -381,21 +381,21 @@ void loop()
 | ### Basic CAN BUS Receiving and sending function(receive:interrupt mode) |
 
 In this section we will test basic CAN BUS receiving and sending functions in this experiment, but will only receive data by interrupt mode.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} ![center](image/dfr0370-two.png "wikilink")
+ ![center](image/dfr0370-two.png "wikilink")
 
 |                  |
 |------------------|
 | #### Sample Code |
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Receiver Code
 
-|}
+
 
 ``` cpp
 /***********************************************************
@@ -474,11 +474,11 @@ In this section we will test basic CAN BUS receiving and sending functions in th
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Sender code
 
-|}
+
 
 ``` cpp
   // demo: CAN-BUS Shield, send data
@@ -523,11 +523,11 @@ In this section we will test basic CAN BUS receiving and sending functions in th
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|} Receiver: output in the serial port
+ Receiver: output in the serial port
 ![center](image/dfr0370-5-1.png "wikilink")
 
 |                                                                           |
@@ -535,22 +535,22 @@ In this section we will test basic CAN BUS receiving and sending functions in th
 | ### Accecpted to specify the data frame of the ID(receive:interrupt mode) |
 
 This test is to specify the data frame of the ID when the CAN module is initialized. Data is received using interrupt mode.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} ![center](image/dfr0370-two.png "wikilink")
+ ![center](image/dfr0370-two.png "wikilink")
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample Code
 
-|}
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
+
 
 ##### Receiver Code
 
-|}
+
 
 ``` cpp
 /**************************************************************************************************************
@@ -639,11 +639,11 @@ This test is to specify the data frame of the ID when the CAN module is initiali
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Sender code
 
-|}
+
 
 ``` cpp
  /***************************************************************
@@ -692,11 +692,11 @@ This test is to specify the data frame of the ID when the CAN module is initiali
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|} Receiver: output in the serial port
+ Receiver: output in the serial port
 ![center](image/dfr0370-5-3.png "wikilink")
 The received data frame has no data from ID 0x06,0x00,0x01 or 0x02 which not matched with the ID which is set by Data acceptance filter. This shows that the filter can be a single job, or a few filters working at the same time, or all of the filters working at the same time. When all filters are not in use then can receive any data.
 
@@ -708,22 +708,22 @@ This tests all three modules on the network and the data transceiver situation. 
 Node 1 is used only as a receiving node, which can receive data frame which ID is 0x04, 0x05,0x07,0x08 and 0x09.
 Node 2 is used only to receive data frames form ID 0x09 and only send data form ID 0x08 which data frame is “node 2”.
 Node 3 only receives data frames form ID 0x08 and only send data form ID 0x09 which data frame is “node 3”.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} ![center](image/dfr0370-three.png "wikilink")
+ ![center](image/dfr0370-three.png "wikilink")
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample Code
 
-|}
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
+
 
 ##### Node 1 Code
 
-|}
+
 
 ``` cpp
 /**************************************************************************************************************
@@ -812,11 +812,11 @@ Node 3 only receives data frames form ID 0x08 and only send data form ID 0x09 wh
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Node 2 code
 
-|}
+
 
 ``` cpp
 #include <SPI.h>
@@ -988,11 +988,11 @@ Node 3 only receives data frames form ID 0x08 and only send data form ID 0x09 wh
    }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|} Output in the each serial port
+ Output in the each serial port
 ![center](image/dfr0370-5-4.png "wikilink")
 COM10 is running Node 3 code, which only receives the ID 0x08 data frame. COM12 is running Node 2 code, which only receives the ID 0x09 data frame. COM21 is running Node 1 code, which receives the ID 0x09 and 0x08 data frame.
 
@@ -1001,21 +1001,21 @@ COM10 is running Node 3 code, which only receives the ID 0x08 data frame. COM12 
 | ### SD CARD Read and Write |
 
 The purpose of this experimental is receiving node receives the ten data from the sending node.And then put it into the SD card.Finally read it from SD card out and print it out through the serial port.
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} ![center](image/dfr0370-two.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+ ![center](image/dfr0370-two.png "wikilink")
+
 
 #### Sample Code
 
-|}
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
+
 
 ##### Receiver Code
 
-|}
+
 
 ``` cpp
  /**************************************************************************************************************
@@ -1148,11 +1148,11 @@ void loop()
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ##### Sender Code
 
-|}
+
 
 ``` cpp
  // demo: CAN-BUS Shield, send data
@@ -1197,11 +1197,11 @@ void loop()
   }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|} Receiver: output in the serial port
+ Receiver: output in the serial port
 ![center](image/dfr0370-5-5.png "wikilink")
 Experimental phenomenon analysis: the receiving node receives the data frame from ID 0x60, and deposits it in a file named Node0x60.text file. Then it closes the file. Finally, it opens the file, and reads the data and prints it through the serial port.
 

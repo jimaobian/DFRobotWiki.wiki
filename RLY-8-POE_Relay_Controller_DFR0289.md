@@ -14,7 +14,7 @@ This product can be achieved through a wide area network or LAN control relay mo
 
 This product can be used in ordinary power adapter as power supply, but also through the POE as power supply switch to direct power and networking.So you can only need to connect a cable connected to the device, you can achieve power supply and network control functions.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| **PoE compatiblity issue:**
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| **PoE compatiblity issue:**
 
 We have passed the test on PoE Switches as
 
@@ -26,7 +26,7 @@ However, as reported by our customer, the PoE feature failed on these PoE switch
 -   TP-LINK TL-SG3424P 24-Port Gigabit L2 Managed PoE Switch
 -   100-POE4 Industrial Midspan Power Injector
 
-|}
+
 
 Specification
 -------------
@@ -59,11 +59,11 @@ This tutorial will teach you how to configure and use RLY-8-POE Relay Controller
 -   **Software**
     -   updata computer software & usb driver [Click to Download](https://github.com/nxcosa/RLY-8-Relay-Controller)
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 ### Connection Diagram
 
-|} We have two ways for the connection, one is through the cable, the other is through the USB, of course, you can use them the same time.
+ We have two ways for the connection, one is through the cable, the other is through the USB, of course, you can use them the same time.
 
 ![800px](image/dfr0289-con1.png "wikilink")
 
@@ -71,11 +71,11 @@ This tutorial will teach you how to configure and use RLY-8-POE Relay Controller
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **NOTE**:If you choose directly connect to the computer. Then the computer have to be set to a fixed IP, you can set computer's IP as 192.168.1.8, netmask 255.255.255.0, gateway 192.168.1.1 |
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 ### PC Control POE Relay
 
-|}
+
 
 #### Open the Software
 
@@ -110,11 +110,11 @@ RLY-8 is using STM32 MCU, please install the driver first!
 
 On the device has a Reset button, Keep holding, when the lights began to flash,Has been bright, said the resumption of factory success.
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 ### Reasult
 
-|}
+
 ![600px](image/rly-8-reasult.png "wikilink")
 ![600px](image/rly-8-reasult1.jpg "wikilink")
 
@@ -123,7 +123,7 @@ FAQ
 
 There is no question about this product yet, if you have any problem or suggestions, you are welcome to email to us or post on our Forum! Thank you!
 
-![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email to **techsupport@dfrobot.com** 
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email to **techsupport@dfrobot.com**
 
 More
 ----
@@ -133,4 +133,3 @@ More
 -   [Relay-8 Github](https://github.com/nxcosa/RLY-8-Relay-Controller)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1218&search=dfr0289&description=true) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
-

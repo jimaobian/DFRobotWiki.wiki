@@ -38,7 +38,15 @@ Tutorial
 ### Connection diagram
 
 ![Connection Diagram for Arduino UNO](image/dfr0151_conn.png "wikilink")
-{|border="0" cellspacing="0" align="center" cellpadding="5" width="600px" |- |style="background-color:\#78CDF8" align="center" colspan=2|**Wiring instruction** |- |align="center"| GND——GND |align="center"| VCC——5V |- |align="center"| SDA——A4 |align="center"| SCL——A5 |- |align="center"| DS——D2 |align="center"| |- |}
+
+|                                |
+|:------------------------------:|
+| -   -   Wiring instruction\*\* |
+|            GND——GND            |
+|             VCC——5V            |
+|             SDA——A4            |
+|             SCL——A5            |
+|             DS——D2             |
 
 ### Sample Code
 

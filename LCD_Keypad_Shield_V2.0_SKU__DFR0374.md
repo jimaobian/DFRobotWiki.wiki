@@ -28,7 +28,7 @@ Layout
 
 |                                                         |                                        |
 |---------------------------------------------------------|----------------------------------------|
-| ![800px](image/dfr0374-pic.png "wikilink") | :{|style="width:100%; height:300px; "  |
+| ![800px](image/dfr0374-pic.png "wikilink") |   |
 | Pin                                                     | Function                               |
 | ANALOG A0                                               | BUTTON (SELECT, UP, RIGHT, DOWN，LEFT) |
 | DIGITAL 4                                               | DB4                                    |
@@ -39,7 +39,7 @@ Layout
 | DIGITAL 9                                               | ENABLE                                 |
 | DIGITAL 10                                              | Backlight Control                      |
 
-|}
+
 
 Tutorial
 --------

@@ -101,7 +101,14 @@ GPS with LCD Module Sample
 
 ![](image/tel0094_gps_test.jpg "wikilink")
 
-{|border="1" cellspacing="0" align="center" cellpanding="5" width="300px" |- |style="heighth:20px;width:40px;text-align:center"|**GPS** |style="heighth:20px;width:40px;text-align:center"|**Arduino** |- |align="center"|VCC |align="center"|VCC |- |align="center"|GND |align="center"|GND |- |align="center"|RX |align="center"|TX |- |align="center"|TX |align="center"|RX |}
+|                 |                     |
+|-----------------|---------------------|
+| -   -   GPS\*\* | -   -   Arduino\*\* |
+| VCC             | VCC                 |
+| GND             | GND                 |
+| RX              | TX                  |
+| TX              | RX                  |
+
 
 ### Sample code
 

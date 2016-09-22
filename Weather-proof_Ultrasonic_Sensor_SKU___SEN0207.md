@@ -66,11 +66,11 @@ A short ultrasonic pulse is transmitted at the time 0, reflected by an object. T
 
 ![center](image/sen0207-connect.png "wikilink")
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Sample Code
 
-|}
+
 
 ``` cpp
 #define ECHOPIN 2// Pin to receive echo pulse

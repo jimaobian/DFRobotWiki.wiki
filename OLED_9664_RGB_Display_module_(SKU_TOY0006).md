@@ -25,9 +25,18 @@ Connecting Digram
 -----------------
 
 ![center](image/toy0006_dia.jpg "wikilink")
-{|border="1" |- |align="center"|OLED 9664 module |align="center"|Arduino Uno |- |align="center"|3.3V |align="center"|3.3V |- |align="center"|5V |align="center"|5V |- |align="center"|G |align="center"|GND |- |align="center"|RST |align="center"|D6 |- |align="center"|SCK |align="center"|D13 |- |align="center"|SI |align="center"|D11 |- |align="center"|CS |align="center"|D10 |- |align="center"|DC |align="center"|D7
 
-|}
+|                  |             |
+|:----------------:|:-----------:|
+| OLED 9664 module | Arduino Uno |
+|       3.3V       |     3.3V    |
+|        5V        |      5V     |
+|         G        |     GND     |
+|        RST       |      D6     |
+|        SCK       |     D13     |
+|        SI        |     D11     |
+|        CS        |     D10     |
+|        DC        |      D7     |
 
 Sample Code
 -----------

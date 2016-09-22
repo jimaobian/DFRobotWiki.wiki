@@ -90,14 +90,14 @@ Board Overview
 </tbody>
 </table>
 
-{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| Note:
+![center](image/warning_yellow.png "wikilink") Note:
 \***3. Programmable Switch**:
 Set the switch to "PROG" when you upload a program
 Set the switch to "RUN", when you use the hardware serial port
 
 -   **5. xBee TX & RX**: The silk-screen shows the xBee RX & TX pins, which connect to the Arduino TX & RX ones. It means if you define D2 as Arduino_RX in the code, you should connect to D2 to xBee_TX on the shield. The same goes for Arduino_TX.
 
-|}
+
 
 Tutorial
 --------
@@ -122,9 +122,9 @@ In this Tutorial, we will use two [BLE Link](http://www.dfrobot.com/index.php?ro
     -   Compile the [source code](https://github.com/DFRobot/BlunoBasicDemo/tree/master/IOS/BlunoBasicDemo) into your Apple device
 
 ![center](image/dfr0210-blelink.jpg "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
 
-=== Bee1 &lt;==&gt; Hardware Serial Port; Bee2 &lt;==&gt; Software Serial Port === |}
+
+=== Bee1 &lt;==&gt; Hardware Serial Port; Bee2 &lt;==&gt; Software Serial Port ===
 
 |                         |
 |-------------------------|
@@ -132,11 +132,11 @@ In this Tutorial, we will use two [BLE Link](http://www.dfrobot.com/index.php?ro
 
 If you need Bee1 working with the hardware serial port, and Bee2 working with the software serial port, you can change the jumpers and switches like so:
 ![center](image/dfr0210-con1.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample Code
 
-|}
+
 
 ``` cpp
 /*
@@ -169,11 +169,11 @@ void loop()
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|}
+
 
 `image:DFR0210-APP1.jpg`
 `image:DFR0210-APP.jpg`
@@ -182,11 +182,11 @@ void loop()
 |------------------------------------------------------------------------------------|
 | === Bee2 &lt;==&gt; Hardware Serial Port; Bee1 &lt;==&gt; Software Serial Port === |
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} If you need Bee1 working with the software serial port, and Bee2 working with the hardware serial port, you can change the jumpers and switches like so:
+ If you need Bee1 working with the software serial port, and Bee2 working with the hardware serial port, you can change the jumpers and switches like so:
 ![center](image/dfr0210-con.png "wikilink")
 
 |                  |
@@ -224,11 +224,11 @@ void loop()
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|}
+
 
 `image:DFR0210-APP2.jpg`
 `image:DFR0210-APP3.jpg`
@@ -237,18 +237,18 @@ void loop()
 |--------------------------------------------------------------------|
 | === Bees &lt;==&gt; Using The Hardware Serial Port Alternately === |
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} If you need both BLE LINK modules working with the hardware serial port alternately, you can change the jumpers and switches like so:
+ If you need both BLE LINK modules working with the hardware serial port alternately, you can change the jumpers and switches like so:
 (You can select a pin from digital 4-12 as the xBee Enable pin to make them work. The following example uses "D4".
 ![center](image/dfr0210-con2.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample Code
 
-|}
+
 
 ``` cpp
 /*
@@ -279,11 +279,11 @@ void loop()
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Result
 
-|}
+
 
 `image:DFR0210-APP1.jpg`
 `image:DFR0210-APP3.jpg`
@@ -302,7 +302,7 @@ FAQ
 
 There are no questions about this product yet. If you have any problems or suggestions, you are welcome to email us or post on the DFRobot forum!
 
-![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email techsupport@dfrobot.com 
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email techsupport@dfrobot.com
 
 More
 ----
@@ -310,4 +310,3 @@ More
 [schematic](https://github.com/Arduinolibrary/DFRobot_Bees_shield/raw/master/Bees%20shield%20V1.3%20sch.pdf)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1393&search=dfr0210&description=true#.vsk8gpmf6uk) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
-

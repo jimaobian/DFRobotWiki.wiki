@@ -51,7 +51,6 @@ Applying the Module Pin Jumpers(J10-J12) will allocate Pin 3,4,5 for driving the
 
 2. **Switches**
 
-::{|
 
 -   **Switch S1:** Comm/ Prog
 
@@ -63,9 +62,9 @@ TEL0051 Module directly connects with PC through USB port/ Module communicates w
 
 -   **Switch UART Select (S3 we call it in this wiki):** Connect the module driver pins to Arduino D3,4,5
 
-Enable GPS or GSM function. You can also use them both at the same time, just leaving the switch in the middle and use code to enable GPS/ GSM alternatively. |}
+Enable GPS or GSM function. You can also use them both at the same time, just leaving the switch in the middle and use code to enable GPS/ GSM alternatively.
 
-::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Version difference from V1 to V3
+:![center](image/warning_yellow.png "stylewikilink")**NOTE**: Version difference from V1 to V3
 
 -   **GSM high-gain antenna** has been removed
 
@@ -73,7 +72,7 @@ Enable GPS or GSM function. You can also use them both at the same time, just le
 
 -   **GPS/GSM UART selection** has been replaced by a Three-position Switch: UART Select. And "Take off the jumper caps" do the same function as "slid the switch in the middle".
 
-|}
+
 
 
 3. **LED**
@@ -96,7 +95,13 @@ Enable GPS or GSM function. You can also use them both at the same time, just le
 
 **Network LED**: It will turn on when network is ready.
 
-:::{| |**State** |**SIM908 behavior** |- |Off | SIM908 is not running |- |64ms On/ 800ms Off | SIM908 not registered the network |- |64ms On/ 3,000ms Off | SIM908 registered to the network |- |64ms On/ 300ms Off | PPS GPRS communication is established |}
+|                      |                                       |
+|----------------------|---------------------------------------|
+| -   -   State\*\*    | -   -   SIM908 behavior\*\*           |
+| Off                  | SIM908 is not running                 |
+| 64ms On/ 800ms Off   | SIM908 not registered the network     |
+| 64ms On/ 3,000ms Off | SIM908 registered to the network      |
+| 64ms On/ 300ms Off   | PPS GPRS communication is established |
 
 Tutorial
 --------
@@ -146,11 +151,11 @@ The module will occupy the serial port if you switch **S1** to **Comm**, so once
 7.  If the STAT & NET LED turned off, please hit the button **RST** to reboot the module.
 8.  After the STAT LED is on, and some RDY(ready) notices printed on your screen, then you could send AT commands to use the module.
 
-::{|style="width:100%; " align="center" |
+
 
 image:TEL0051 9600&CF AT command in coolterm1.png|**CoolTerm** Serial command setting："9600" image:TEL0051 9600&CF AT command in coolterm2.png|**CoolTerm** Serial command setting "CR+LF" or "CR" image:TEL0051 9600&CF AT command.png|**Arduino IDE** Serial command setting: "9600" & "Both NL&CR" (or "Carriage Return")
 
-|}
+
 
 **3. About GSM mode & GPS mode Selection**
 
@@ -159,29 +164,32 @@ image:TEL0051 9600&CF AT command in coolterm1.png|**CoolTerm** Serial command se
 
 Except using UART selection jumper caps(old version)/ the switch(latest version), alternatively, you could also switch GSM and GPS function with the IO pins, but please **remove the jumper caps** connected for hardware UART selection(old version)/ **set the switch in middle**(latest version) in this case.
 
-:{|style="width:100%" ! style="width: 50%;" align="center"|Enable GPS mode & disable GSM mode ! style="width: 50%;" align="center"|Enable GSM mode & disable GPS mode |- | style="padding: 5px;"|
+
+
+* Enable GPS mode & disable GSM mode
 
 ``` cpp
 digitalWrite(4,LOW);//Enable GPS mode
 digitalWrite(3,HIGH);//Disable GSM mode
 ```
 
-| style="padding: 5px;"|
+
+* Enable GSM mode & disable GPS mode
 
 ``` cpp
 digitalWrite(3,LOW);//Enable GSM mode
 digitalWrite(4,HIGH);//Disable GPS mode
 ```
 
-|}
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: You could control GPS through the GSM AT commands, without requiring to enable both independently. This way you can let the GPS enabled while using GSM network. Thus not triggering a GPS reset. 
+
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: You could control GPS through the GSM AT commands, without requiring to enable both independently. This way you can let the GPS enabled while using GSM network. Thus not triggering a GPS reset.
 
 ### Drive the module via USB port (AT command)
 
 #### How to drive the GPS Mode via USB port
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: You have to take the module outdoor to get valid GPS data. If you are only to test its AT command, you can stay inside. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: You have to take the module outdoor to get valid GPS data. If you are only to test its AT command, you can stay inside.
 
 **Steps:**
 
@@ -233,11 +241,11 @@ digitalWrite(4,HIGH);//Disable GPS mode
 
 image:USBgps.jpg|Corresponding answers to AT commands in GPS session image:TEL0051_GPS_USB_module.png‎|Serial monitor in GPS mode via USB port
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: What is the meaning of GPS data received? Please refer to [Location Mapping (GPRMC)](http://www.sanav.com/gps_tracking/webtrac-4/maps/MapLocationGPRMC.aspx), you could also go to [FAQ&gt;Q2](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_(SKU:TEL0051)#FAQ) for more info. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: What is the meaning of GPS data received? Please refer to [Location Mapping (GPRMC)](http://www.sanav.com/gps_tracking/webtrac-4/maps/MapLocationGPRMC.aspx), you could also go to [FAQ&gt;Q2](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_(SKU:TEL0051)#FAQ) for more info.
 
 #### How to Send a message
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you test GSM function using AT command** (including **[Make a call](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_%28SKU:TEL0051%29#How_to_Make_a_phone_call)** or other function related to GSM). You have to upload the code below to enable **GSM**. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you test GSM function using AT command** (including **[Make a call](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_%28SKU:TEL0051%29#How_to_Make_a_phone_call)** or other function related to GSM). You have to upload the code below to enable **GSM**.
 
 **Steps:**
 
@@ -330,7 +338,7 @@ This method can be used with other Serial softwares, e.g. [**DF Serial Debugger*
 
 #### How to Send a message
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you upload the sketch to the Arduino board, please turn the S2 switch to the Arduino side(left side), or you will not be able to register to the network**. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you upload the sketch to the Arduino board, please turn the S2 switch to the Arduino side(left side), or you will not be able to register to the network**.
 
 ``` cpp
 // Product name: GPS/GPRS/GSM Module V3.0
@@ -652,7 +660,7 @@ To reboot the module (light up the State&Net LED), you can hit the button_Reset 
 
 **A.** Hi, you are right that to modify the Serial into Serial1 for Leonardo using the sample sketches. But for to AT mode, it is very similar to this board, [SIM808 with Leonardo mainboard SKU:DFR0355](SIM808_with_Leonardo_mainboard_SKU_DFR0355 "wikilink"), i.e. you have to use the code below (For GPS debug) for AT command debugging, also the switches should be set as: S1: Comm; S2: Arduino; S3 should set as the same as above tutorial. One more note is the external power should be added as Leonardo costs more power even in GPS feature test.
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 void setup() {
@@ -686,7 +694,7 @@ void loop() {
 }
 ```
 
-|}
+
 
 |                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------|

@@ -12,13 +12,13 @@ What's more, we also developed the App for the Bluno (both Android and IOS), and
 
 In short, you can use Bluno with any Bluetooth 4.0 compatible devices and enjoy features such as wireless transmission, master and slave settings, wireless burning, and even establishing a Bluetooth HID connection with the PC between devices.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 Note: Version difference, **Nano, 328** but not Uno.
 
 It is for the two batches of <u>**2015.09.21** or **2015.10.08**</u> which you can notice the date on the lable of the Nano's package, if you bought one or more in those, please choose the **Board** in the menu bar of Arduino IDE as **Nano, 328** instead of Uno.
 
-|}
+
 
 Specification
 -------------

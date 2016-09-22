@@ -37,16 +37,16 @@ Tutorial
 -   **Software**
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} This module's pin alignments allow it to stack directly on top of an Arduino UNO or similar microcontroller
-{|style="width: 95%;background-color:\#FFEFCF;" |
+ This module's pin alignments allow it to stack directly on top of an Arduino UNO or similar microcontroller
+
 
 #### Sample Code
 
-|}
+
 
 Please install the following libraries for this code to function.
 
@@ -116,12 +116,19 @@ void loop() {
 }
 ```
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Result
 
-|} The sample code is a simple clock for the module. Using the input buttons the time can be adjusted. Key functions are as follows:
-{|border="1" !style="background:\#7dc2f5" align="center"|button !style="background:\#7dc2f5" align="center"|function |- |align="center"|down |align="center"|The first digital tube +1 |- |align="center"|left |align="center"|The sencond digital tube +1 |- |align="center"|up |align="center"|The third digital tube +1 |- |align="center"|right |align="center"|The fourth digital tube +1 |- |align="center"|select |align="center"|adjusting brightness |}
+ The sample code is a simple clock for the module. Using the input buttons the time can be adjusted. Key functions are as follows:
+
+| button |           function          |
+|:------:|:---------------------------:|
+|  down  |  The first digital tube +1  |
+|  left  | The sencond digital tube +1 |
+|   up   |  The third digital tube +1  |
+|  right |  The fourth digital tube +1 |
+| select |     adjusting brightness    |
 
 More
 ----
@@ -130,4 +137,3 @@ More
 -   [Schematic](https://github.com/Arduinolibrary/DFRobot_LED_Keypad_Shield/raw/master/LED%20Keypad%20shield%20V1.0.pdf)
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1407&sort=p.date_added&order=desc#.v5g5x_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
-

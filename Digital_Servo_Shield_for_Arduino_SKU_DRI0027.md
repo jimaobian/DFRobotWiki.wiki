@@ -52,7 +52,6 @@ Connection Diagram
 Sample Code
 -----------
 
-:{|style="width:50%; " |- |
 
 ``` cpp
 /*
@@ -153,7 +152,7 @@ void controlServo(char val) {
 }
 ```
 
-|}
+
 
 ![Send command after uploading.](image/dri0027_serial_monitor_command.png "wikilink")
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shop from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=958#.uaqpx0awfn4) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)

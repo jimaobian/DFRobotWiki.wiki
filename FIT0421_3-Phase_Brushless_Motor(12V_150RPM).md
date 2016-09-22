@@ -75,11 +75,11 @@ After the hardware, the module is connected with the UNO in the following diagra
 
 ![500px](image/fit0421-connect.png "wikilink")
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Sample Code
 
-|} After the hardware connection has been finished, we'll do the software part.
+ After the hardware connection has been finished, we'll do the software part.
 Open your Arduino IDE, copy the following code to the IDE window. Then select the right serial port and the board (UNO) and click the download button.
 **Done!**
 

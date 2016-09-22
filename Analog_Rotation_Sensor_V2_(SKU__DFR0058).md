@@ -41,16 +41,16 @@ In this tutorial we rotate the Analog Rotation Sensor V2 to output the analog vo
 -   **Software**
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|} ![Analog Rotation Sensor V2 connection diagram](image/dfr0058_connection.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+ ![Analog Rotation Sensor V2 connection diagram](image/dfr0058_connection.png "wikilink")
+
 
 #### Sample Code
 
-|}
+
 
 ``` cpp
 const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to

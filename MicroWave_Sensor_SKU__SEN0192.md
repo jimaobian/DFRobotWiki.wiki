@@ -98,19 +98,19 @@ Tutorial
 -   **Software**
     -   Arduino IDE V1.6.5 [Click to Download Arduino IDE from Arduino®](https://www.arduino.cc/en/Main/Software)
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection Diagram
 
-|}
+
 ![center](image/sen0192-con.png "wikilink")
 ![center](image/warning_yellow.png "stylewikilink") Align the antenna surface towards the area you need to detect 
 ![center](image/warning_yellow.png "stylewikilink") **Note**: The sensor can be adjusted continuously within the range of 2-16m. Turn the potentiometer in the direction of MIN and the detection range decreases. Turn the potentiometer in the opposite direction and the detection range increases. 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample Code
 
-|} Please download [MsTimer2 library](https://github.com/nxcosa/MicroWave/) first. Here is tutorial about [Library installation.](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
+ Please download [MsTimer2 library](https://github.com/nxcosa/MicroWave/) first. Here is tutorial about [Library installation.](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
 ``` cpp
 #include <MsTimer2.h>           //Timer interrupt function library

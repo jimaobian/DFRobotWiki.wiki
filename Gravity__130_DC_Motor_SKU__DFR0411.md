@@ -19,11 +19,11 @@ Tutorial
 
 We will use Arduino to control module speed.
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 #### Preparation
 
-|}
+
 
 -   **Hardware**
     -   [DFRduino UNO R3](http://www.dfrobot.com/index.php?route=product/product&product_id=838&search=uno&description=true#.Vt-KRPmqqAw) x1
@@ -32,18 +32,18 @@ We will use Arduino to control module speed.
 -   **Software**
     -   Arduino IDE Version 1.6.5 [Download Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Connection
 
-|}
+
 
 ![connection diagram](image/dfr0411_connection.png "wikilink")
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 #### Sample code
 
-|} Copy the sample code, and paste it in the Arduino IDE
+ Copy the sample code, and paste it in the Arduino IDE
 
 |                                                                  |
 |------------------------------------------------------------------|

@@ -56,7 +56,7 @@ Connection
                                                  | Pin 6          | RESET           | Reset                                     |
                                                  | Pin 7/ 8       | NC              | NUll                                      |  |
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|
+
 
 
 **NOTE**:
@@ -66,7 +66,7 @@ Connection
     -   SET = 0, the module enters a low-power standby mode.
 -   RESET: leave it empty is OK.
 
-|}
+
 
 Tutorial
 --------
@@ -84,9 +84,9 @@ If you have no IO expansion shield, you can follow the wiring diagram to do wiri
 ## Sample Code
 
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: This code can only be verified in ArduinoIDE 1.6.x or above. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: This code can only be verified in ArduinoIDE 1.6.x or above.
 
-:{|style="width:80%; " |- |
+
 
 ``` cpp
 
@@ -191,7 +191,7 @@ int transmitPM10(unsigned char *thebuf)
 
 ```
 
-|}
+
 
 ### Result
 

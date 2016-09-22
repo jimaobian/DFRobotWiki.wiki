@@ -174,11 +174,11 @@ long readVref()
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
 | ![center](image/warning_yellow.png "wikilink") | the probe of the ac transformer can only clamp one ac wire at a time. <b>It cannot be clamped two at the same time!</b> |
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Sample Code with LiquidCrystal
 
-|}
+
 
 ``` cpp
 /***************************************************

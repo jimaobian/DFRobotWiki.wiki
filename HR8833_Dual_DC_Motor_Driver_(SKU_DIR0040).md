@@ -54,7 +54,13 @@ Tutorial
 
 ## Wiring diagram
  ![Arduino Connection](image/800px-dri0040_arduino_connection.png "wikilink")
-{|border="1" cellspacing="0" align="center" cellpadding="5" width="500px" |- !style="background:\#7dc2f5"|channel logic input !style="background:\#7dc2f5"|digital port |- |align="center"|IA1 |align="center"|10 |- |align="center"|IA2 |align="center"|12 |- |align="center"|IB1 |align="center"|11 |- |align="center"|IB2 |align="center"|13 |}
+ | channel logic input | digital port |
+ |---------------------|--------------|
+ | IA1                 | 10           |
+ | IA2                 | 12           |
+ | IB1                 | 11           |
+ | IB2                 | 13           |
+
 
 ### Sample code
 

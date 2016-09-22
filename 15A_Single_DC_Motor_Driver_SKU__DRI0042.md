@@ -38,21 +38,34 @@ Board Overview
 
 ![500px](image/dri0042_overall.png "wikilink")
 
-:{| style="width:500px; height:440px; " |-style="background-color:\#D8F6FF;"
+|             |               |                                                                                                                 |
+|-------------|---------------|-----------------------------------------------------------------------------------------------------------------|
+| \*\*Num\*\* | \*\*Label\*\* | -   -   Description\*\*                                                                                         |
+| 1           | 9 - 36V       | Power Supply, +                                                                                                 |
+| 2           | PGND          | Power Supply, GND/ -                                                                                            |
+| 3           | 5VO           | 5V Output, you can use this power to feed Arduino through Arduino's 5V port, NOT Vin which requires 7-12V input |
+| 4           | PWM           | Speed control signal input 　                                                                                   |
+| 5           | IN1           | Motor steering control signal input 1, \*\*Note1\*\*                                                            |
+| 6           | IN2           | Motor steering control signal input 2                                                                           |
+| 7           | COM           | GND                                                                                                             |
+| 8           | OUT2          | Motor\_+                                                                                                        |
+| 9           | OUT1          | Motor\_-                                                                                                        |
 
-|style="text-align:center;" |**Num**||**Label**||**Description** |- |style="text-align:center;" | 1 || 9 - 36V|| Power Supply, + |- style="background-color:\#F3FCFF; " |style="text-align:center;" | 2 || PGND || Power Supply, GND/ - |- |style="text-align:center;" | 3 || 5VO ||
-
-5V Output, you can use this power to feed Arduino through Arduino's 5V port, NOT Vin which requires 7-12V input
-
-|- style="background-color:\#F3FCFF;" |style="text-align:center;" | 4 || PWM || Speed control signal input 　 |- |style="text-align:center;" | 5 || IN1 || Motor steering control signal input 1, **Note1** |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 6 || IN2 || Motor steering control signal input 2 |- |style="text-align:center;" | 7 || COM || GND |- style="background-color:\#F3FCFF;" |style="text-align:center;" | 8 || OUT2 || Motor_+ |- |style="text-align:center;" | 9 || OUT1 || Motor_- |}
 
 **Control Method**
 
 ------------------------------------------------------------------------
 
-:{| style="width:500px; height:260px; " |-style="background-color:\#D8F6FF;"
+|             |             |             |                                       |
+|-------------|-------------|-------------|---------------------------------------|
+| \*\*IN1\*\* | \*\*IN2\*\* | \*\*PWM\*\* | -   -   OUT1, OUT2 Motor Behavior\*\* |
+| 0           | 0           | x           | Stop                                  |
+| 1           | 1           | x           | Vacant                                |
+| 1           | 0           | 1           | Forward 100%                          |
+| 0           | 1           | 1           | Reverse 100%                          |
+| 1           | 0           | PWM         | Forward at PWM speed                  |
+| 0           | 1           | PWM         | Reverse at PWM speed                  |
 
-|style="text-align:center;"|**IN1**||**IN2** ||**PWM**||**OUT1, OUT2 Motor Behavior** |- |style="text-align:center;"| 0 || 0 || x || Stop |- style="background-color:\#F3FCFF; " |style="text-align:center;"| 1 || 1 || x || Vacant |- |style="text-align:center;"| 1 || 0 || 1 || Forward 100% |- style="background-color:\#F3FCFF;" |style="text-align:center;"| 0 || 1 || 1 || Reverse 100% |- |style="text-align:center;"| 1 || 0 || PWM || Forward at PWM speed |- style="background-color:\#F3FCFF;" |style="text-align:center;"| 0 || 1 || PWM || Reverse at PWM speed |}
 
 
 **In this table**
@@ -62,9 +75,9 @@ Board Overview
 -   "PWM": PWM speed setting
 -   "x": Any TTL, and it is default TTL_Low while no PWM signal.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Note1**: IN1 & IN2
+![center](image/warning_yellow.png "stylewikilink")**Note1**: IN1 & IN2
 
-To protect your motor, before switching the motor steering direction, make sure firstly to BRAKE motor by setting **IN1 - 0 & IN2 - 0**, especially when the PWM was set as 100%, full speed. And the suggestion time to brake is &gt;0.1S, depending on your motor. |}
+To protect your motor, before switching the motor steering direction, make sure firstly to BRAKE motor by setting **IN1 - 0 & IN2 - 0**, especially when the PWM was set as 100%, full speed. And the suggestion time to brake is &gt;0.1S, depending on your motor. 
 
 Tutorial
 --------
@@ -92,9 +105,9 @@ This tutorial will cover how to use PWM to control a motor using the shield.
 
 
 ![650px](image/dri0042_conection_with_mc.png "wikilink")
+![back view, conductive layer](image/dri0042_conductive_layer_backside.png "wikilink")
 
-:{|style="padding:10px; " |-style="vertical-align:top;" |![left](image/warning_yellow.png "wikilink") |style="background-color:\#f2dede; color:\#b84442; padding: 5px; "|![back view, conductive layer](image/dri0042_conductive_layer_backside.png "wikilink")
-
+![left](image/warning_yellow.png "wikilink")
 -   **Facility Safety and the Personal Safety:**
     1.  Please add a fuse@20A between the Power source and the module (9-36V).
     2.  The **5VO** port is for 5V output for other module, can NOT be used as Power_In.
@@ -105,7 +118,7 @@ This tutorial will cover how to use PWM to control a motor using the shield.
     1.  The module needs a cooling system once your motor runs over 15 amps, like [Electronics Blower Fan](http://www.dfrobot.com/index.php?route=product/product&product_id=793&search=cooling&description=true), [Heatsink](http://www.dfrobot.com/index.php?route=product/search&search=Heatsink%20&category_id=48&description=true), etc.
     2.  The [backside](http://www.dfrobot.com/wiki/images/b/b1/DRI0042_conductive_layer_backside.png) of the driver, as right-hand picture shows, that its conducting layer can be very wide, so you should take some measurements to ensure it won't **short-circuit**, like applying 1mm layer conductive epoxy or any other similar materials.
 
-|}
+
 
 **Important: Pluggable Connector**
 
@@ -178,10 +191,9 @@ FAQ
 
 '''A. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 More
 ----
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1512&sort=p.date_added&order=desc#.v7alabh96uk) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
-

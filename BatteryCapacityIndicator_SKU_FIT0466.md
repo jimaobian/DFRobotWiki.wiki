@@ -54,11 +54,11 @@ This tutorial will describe you how to use the Battery Capacity Indicator.
 
 ![center](image/fit0466-connet.png "wikilink")
 
-{|style="width: 95%;background-color:\#FFEFCF;" |
+
 
 ### Sample Code
 
-|} [Battery Capacity Indicator libraries](https://raw.githubusercontent.com/nxcosa/Battery_Capacity_Indicator/master/FIT0466-Libraries.zip) [About Library installation.](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
+ [Battery Capacity Indicator libraries](https://raw.githubusercontent.com/nxcosa/Battery_Capacity_Indicator/master/FIT0466-Libraries.zip) [About Library installation.](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
 ``` cpp
 #include "TM1651.h"

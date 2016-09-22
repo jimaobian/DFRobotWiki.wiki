@@ -63,11 +63,11 @@ You will learn how to check and set the BT module's settings by AT command, and 
 
 <File:bt2.0_atsideswitchTEL0023.png%7C1> <File:bt2.0_putTogetherTEL0023.jpg%7C2> <File:bt2.0_connectedPCTEL0023.jpg%7C3>
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Enter AT mode
 
-|} 1. Launch the Arduino &gt; Choose the port(COM) &gt; Open Serial Monitor; (If the COM port didn't show up correctly, please install the driver for Xbee USB adapter.)
+ 1. Launch the Arduino &gt; Choose the port(COM) &gt; Open Serial Monitor; (If the COM port didn't show up correctly, please install the driver for Xbee USB adapter.)
 
 2. Choose "Both NL & CR ", "38400" &gt; Send "at"/"AT" &gt; Receive OK"";
 
@@ -79,11 +79,11 @@ You will learn how to check and set the BT module's settings by AT command, and 
 
 image:bt2TEL0023 arduinoMonitorSET.png|1 image:bt2TEL0023 arduinoOpen.png|2 image:bt2TEL0023 arduinoMonitorsend.png|3
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Typical AT command
 
-|}
+
 
 -   AT+RESET &gt; OK: It works as power cycle.
 
@@ -126,11 +126,11 @@ image:bt2TEL0023 arduinoMonitorSET.png|1 image:bt2TEL0023 arduinoOpen.png|2 imag
 
 [All AT Commands.](http://www.dfrobot.com/image/data/TEL0026/TEL0026_Datasheet.pdf)
 
-{|style="width: 100%;background-color:\#F9E3B8;" |
+
 
 ### Communicate with other devices
 
-|} Except the Apple devices and BLE module by DFRobot, the Bluetooth Bee are compatible with most computers/ phones with built-in Bluetooth module and other bt modules.
+ Except the Apple devices and BLE module by DFRobot, the Bluetooth Bee are compatible with most computers/ phones with built-in Bluetooth module and other bt modules.
 
 FAQ
 ---

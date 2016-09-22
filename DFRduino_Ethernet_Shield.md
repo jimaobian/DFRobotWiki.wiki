@@ -48,11 +48,11 @@ Tutorial
 |------------------------------|
 | ### Use W5200 as a WebServer |
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 #### Requirements
 
-|}
+
 
 -   **Hardware**
     -   UNO x1
@@ -60,23 +60,23 @@ Tutorial
 -   **Software**
     -   Arduino IDE V1.0.\* [Click to Download Arduino IDE from Arduino.cc](https://www.arduino.cc/en/Main/Software)
 
-![center](image/warning_yellow.png "stylewikilink") **NOTE**: Suggested version: Arduino 1.0.6, other version is not compatible for the SPI library difference. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Suggested version: Arduino 1.0.6, other version is not compatible for the SPI library difference.
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 #### Connection
 
-|} 1. Plug Ethernet Shield/ W5200 on Arduino UNO.
+ 1. Plug Ethernet Shield/ W5200 on Arduino UNO.
 
 2. Connect RJ45 cable to the Ethernet board.
 
 ![center](image/w5200_connection.jpg "wikilink")
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 #### Sample Code
 
-|}
+
 
 1. Download the library for this module and do **NOT** hurry to unzip it to Arduino -&gt; Document -&gt; Arduino -&gt; Library. \[Link: Download Link.\]
 
@@ -100,11 +100,11 @@ IPAddress ip(192,168,0,217);
 
  The IP address should be different from your any device in the same network, or the module would failed to be a webserver since its IP address is conflict with another device. e.g. my computer's IP address is 192.168.0.25, my another pc's IP: 192.168.0.35, then I cannot use 25 and 35 anymore, so I set it as 192.168.0.217.  |
 
-{|style="width: 95%;background-color:\#F8EEDB;" |
+
 
 #### Check If It Works
 
-|}
+
 
 Open your browser, and input your advice IP address.(In this example, it is 192.168.0.217). If you saw 6 groups analog data and it refreshes every 5 seconds, then it works well as a webserver. ![center](image/analog_input.png "wikilink")
 
@@ -118,7 +118,7 @@ FAQ
 
 '''A. '''Use it as the normal one using [Arduino SD library](https://www.arduino.cc/en/Tutorial/ReadWrite) is ok. Note that because the W5100 and SD card share the SPI bus, only one can be active at a time. For more, please check on [Arduino, Arduino Ethernet Shield.](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
 
-![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/).
 
 Documentation
 ------------

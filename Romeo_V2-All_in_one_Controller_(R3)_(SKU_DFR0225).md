@@ -6,14 +6,14 @@ Introduction
 
 RoMeo V2\[R3\]is an All-in-One Arduino compatible microcontroller especially designed for robotics applications from DFRobot. The Romeo benefits from the Arduino open source platform, it is supported by thousands of open source codes, and can easily be expanded with Arduino Shields. The integrated 2 way DC motor driver and Xbee socket allows you to start your project immediatly without the need for an additional motor driver or wirless shield.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|
 
 -   The **analog sensor port pin mapping** on RoMeo v2 is different from the version before. Be careful to wire your sensor or other devices correctly or the wrong power connection would destroy your device.
 -   Please **Turn OFF the Motor Power Switch** when debugging Romeo through USB cable. Or the external power supply(&gt;12V) will destroy your Romeo.
 
-|}
 
-:{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"|
+
+
 
 
 **NOTE**:
@@ -22,7 +22,7 @@ RoMeo V2\[R3\]is an All-in-One Arduino compatible microcontroller especially des
 -   **Serial port** 0 or 1 [Read more from Arduino.cc](https://www.arduino.cc/en/Reference/Serial): Please use Serial**1**.\*\*\*() instead of Serial.\*\*\*() in code to communicate with devices connected to serial interface, i.e. Pin 0/1. e.g. Bluetooth, WiFi module, Xbee etc. Serial.\*\*\*() is for USB debugging on pc serial monitor.
 -   **Analog 0**: If you are going to use the Analog port 0, you have to pay attention to the **switch(s1-s5)**, **turn it OFF** please. There are five buttons connected to A0, if you turn ON the button switch,then the A0 read value would be not the one you want.
 
-|}
+
 
 Specification
 -------------
@@ -138,6 +138,8 @@ int get_key(unsigned int input)
 
 ### Pin Allocation
 
+*PWM Mode
+
 | Pin       | Function                  |
 |-----------|---------------------------|
 | Digital 4 | Motor 1 Direction control |
@@ -145,7 +147,14 @@ int get_key(unsigned int input)
 | Digital 6 | Motor 2 PWM control       |
 | Digital 7 | Motor 2 Direction control |
 
-{|border="1" |+ "PLL Mode" !style="background:\#7dc2f5"|Pin !style="background:\#7dc2f5"|Function |- |align="center"|Digital 4 |align="center"|Motor 1 Enable control |- |align="center"|Digital 5 |align="center"|Motor 1 Direction control |- |align="center"|Digital 6 |align="center"|Motor 2 Direction control |- |align="center"|Digital 7 |align="center"|Motor 2 Enable control |}
+* PLL Mode
+
+| Pin       | Function                  |
+|-----------|---------------------------|
+| Digital 4 | Motor 1 Enable control    |
+| Digital 5 | Motor 1 Direction control |
+| Digital 6 | Motor 2 Direction control |
+| Digital 7 | Motor 2 Enable control    |
 
 ### PWM Control Mode
 

@@ -35,11 +35,11 @@ For more details
 Tutorial
 --------
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Chapter 2: Run! Devastator!
 
-|}
+
 
 In this chapter , we went through the hardware assembling procedure, now it's the time to get it moving! In the following sessions, we will show you how to set up a simple motor driving program step by step.
 
@@ -61,11 +61,11 @@ Read the PDF(tutorial chapter2) for more details
 
 \]'''
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Chapter 3: Expansion Modules
 
-|}
+
 
 In chapter 2, we learned how to control the movement of the Devastator through programing. However, it’s still far from enough for the Devastator to be capable of interacting with people. In the following sessions, we will help you add even more functions to make our robot send feedback to the people nearby.
 
@@ -89,11 +89,11 @@ Read the PDF(tutorial chapter3) for more details
 
 \]'''
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Chapter 4: Build The Devastator To Be An Unmanned Tank
 
-|}
+
 
 in this chapter, we will briefly explain the mechanism of the ultrasonic sensor module and introduce how to make our robot capable of detecting random obstacles by setting up the pan&tilt kit with the ultrasonic sensor module. By the end of this chapter, we should be getting an unmanned tank which is able to detect and avoid obstacles automatically.
 
@@ -107,11 +107,11 @@ Read the PDF(tutorial chapter4) for more details
 
 \]'''
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Chapter 5: Continuation Of The Assembly Process
 
-|}
+
 
 As we mentioned in the introduction, The Intel® Edison microprocessor comes with an Integrated Wi-Fi module which supports wireless control and video streaming. Compare to other functions that we have gone through in pervious chapters, setting up the Wi-Fi function will bring you to an intermediate level of robot control. By setting up the Wi-Fi function, you can not only send commands to your robot through internet or local network, but also receive real time feedback and save it to your computer. In this chapter, we will go through a quick guide to help you set up the Wi-Fi function and use it as a remote controller for your Devastator.
 

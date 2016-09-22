@@ -7,7 +7,7 @@ This motor shield allows Arduino to drive two channel DC motors. It uses a L298N
 
 The Motor shield can be powered directly from Arduino or from external power source. It is strongly encouraged to use external power supply to power the motor shield.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") "wikilink") |style="float:left; margin-left: 10px;"|
+![center](image/warning_yellow.png "wikilink") "wikilink") |style="float:left; margin-left: 10px;"|
 
 **IOREF pin** for Version 1.2:
 
@@ -15,7 +15,7 @@ The board's IOREF pin is connected with pin 5V! So when adding the DRI0009 to th
 
 We are deeply sorry about the mistake! We will revise the design in the next version.
 
-|}
+
 
 Specification
 ------------
@@ -70,6 +70,8 @@ The motors can be powered by external power supply when the motor current exceed
 -   PWM is Pulse Width Modulation signal;
 -   X is any voltage level.                |
 
+* PWM Mode
+
 | Pin       | Function                  |
 | --------- | ------------------------- |
 | Digital 4 | Motor 1 Direction control |
@@ -77,7 +79,14 @@ The motors can be powered by external power supply when the motor current exceed
 | Digital 6 | Motor 2 PWM control       |
 | Digital 7 | Motor 2 Direction control |
 
-{|border="1" |+ "PLL Mode" !style="background:\#7dc2f5"|Pin !style="background:\#7dc2f5"|Function |- |align="center"|Digital 4 |align="center"|Motor 1 Enable control |- |align="center"|Digital 5 |align="center"|Motor 1 Direction control |- |align="center"|Digital 6 |align="center"|Motor 2 Direction control |- |align="center"|Digital 7 |align="center"|Motor 2 Enable control |}
+* PLL Mode
+*
+| Pin       | Function                  |
+|-----------|---------------------------|
+| Digital 4 | Motor 1 Enable control    |
+| Digital 5 | Motor 1 Direction control |
+| Digital 6 | Motor 2 Direction control |
+| Digital 7 | Motor 2 Enable control    |
 
 
 Tutorial

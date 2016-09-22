@@ -113,7 +113,7 @@ Heartrate heartrate(DIGITAL_MODE); ///< ANALOG_MODE or DIGITAL_MODE
 
 ![Open "Serial Plotter"](image/arduino_serial_plotter.png "wikilink")
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 
@@ -145,7 +145,7 @@ void loop() {
 }
 ```
 
-|}
+
 
 
 
@@ -158,7 +158,7 @@ void loop() {
 3.  Upload the code below
 4.  Open the Arduino Serial Plotter (Baud: 9600)
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 
@@ -187,7 +187,7 @@ void loop() {
 }
 ```
 
-|}
+
 
 
 
@@ -200,7 +200,7 @@ void loop() {
 3.  It will display the heart rate and ECG on the LCD(12846) screen.
     -   \[<http://v.youku.com/v_show/id_XMTQyMjc2ODM3Ng>==.html?qq-pf-to=pcqq.c2c Sample video on Youku\]
 
-:{|style="400px;" |style="padding: 5px;"|
+
 
 ``` cpp
 
@@ -302,7 +302,7 @@ void loop() {
 }
 ```
 
-|}
+
 
 FAQ
 ---

@@ -56,12 +56,12 @@
 
 -   Affected by the polarization, we will get some conductivity values jittered when we measure high conductivity solution. The higher the conductivity, the more powerful values jittered.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:
 
 -   **Long-firing Operation**: Sampling test method was used to test the EC value, dont support to immerse into solution for a long time, so please take out the electrode from solution after testing
 -   **Life Span**: In 25 ℃, pure water,PH 6-8, it can work about one year, and just for reference, if put it in turbid, strongly acid and alkali solution, 25℃, the life span would drop to half a year even less time. The life span depends on your using environment.
 
-|}
+
 **STEPS**
 
 ------------------------------------------------------------------------
@@ -281,7 +281,7 @@ Q is the vessel constant. It is a constant and different from each electrode. In
 
 This is how the three equations were calculated out using different EC solutions inbetween 1ms/cm ~ 3ms/cm ~ 10ms/cm ~ 20ms/cm in the sample code
 
-:{|style="400px;" |style="padding: 20px;"|
+
 
 ``` cpp
 
@@ -290,7 +290,7 @@ else if(CoefficientVolatge<=1457)ECcurrent=6.98*CoefficientVolatge-127;  //3ms/c
 else ECcurrent=5.3*CoefficientVolatge+2278;                           //10ms/cm<EC<20ms/cm
 ```
 
-|}
+
 
 
 **Precautions**

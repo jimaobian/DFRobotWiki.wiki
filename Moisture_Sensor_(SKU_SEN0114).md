@@ -31,7 +31,7 @@ Usage
 
 ![Moisture sensor Connection diagram](image/sen0114_dia.png "wikilink")
 
-:{|style="width:50%; " |- |
+
 
 ``` cpp
 /*
@@ -62,7 +62,7 @@ void loop(){
 }
 ```
 
-|}
+
 
 ------------------------------------------------------------------------
 

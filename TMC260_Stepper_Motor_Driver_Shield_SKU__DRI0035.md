@@ -37,7 +37,7 @@
 </p>
 <h2 id="board-overview">Board Overview</h2>
 <p><br />
-{| style=&quot;width:100%&quot; ! style=&quot;width: 40%;&quot; | ! style=&quot;width: 60%;&quot; | |-style=&quot;vertical-align:top;&quot; | style=&quot;padding: 5px;&quot;|<a href="/image:DRI0035_Diaga.png" title="wikilink">700px|left|connect diagram</a> | style=&quot;padding: 10px;&quot;|</p>
+<a href="/image:DRI0035_Diaga.png" title="wikilink">700px|left|connect diagram</a> </p>
 <table>
 <tbody>
 <tr class="odd">
@@ -85,10 +85,11 @@
 </tr>
 </tbody>
 </table>
-<p><br />
-{|style=&quot;width: 100%;background-color:#F9E3B8;&quot; |</p>
+
 <h3 id="sample-code-1">Sample Code</h3>
-<p>|} Please Download Liberty First: <a href="https://raw.githubusercontent.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/master/TMC26XStepper%20Libraries.zip">Download Link</a><br />
+<p>
+
+ Please Download Liberty First: <a href="https://raw.githubusercontent.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/master/TMC26XStepper%20Libraries.zip">Download Link</a><br />
 ### SPI Sample Code You need to give a “sine” a value in SPI mode using function (tmc26XStepper.SPI_setCoilCurrent(200))<br />
 </p>
 <pre class="cpp numberLines"><code>#include &lt;SPI.h&gt;
@@ -111,7 +112,7 @@ void setup() {
     tmc26XStepper.setStallGuardThreshold(4,0);
     Serial.println(&quot;config finished, starting&quot;);
     Serial.println(&quot;started&quot;);
-    
+
       tmc26XStepper.SPI_setSpeed(80);    //Set speed at 80 RPM
       tmc26XStepper.SPI_step(-200);       //set step at -200 steps,  that is to say stepper will turn a circle reverse
       tmc26XStepper.spi_start() ;         //start stepper
@@ -121,12 +122,12 @@ void setup() {
       tmc26XStepper.SPI_step(200);       // set step at 200 steps,  stepper will turn a circle forward
       tmc26XStepper.spi_start() ;
       delay(2000);
-    
+
       tmc26XStepper.SPI_setSpeed(100);   // Set speed at 100 RPM
    tmc26XStepper.SPI_step(-300);       // stepper will turn 1.5 circles reverse
       tmc26XStepper.spi_start() ;
       delay(2000);
-    
+
      tmc26XStepper.SPI_setSpeed(120);   // Set speed at 120 RPM
      tmc26XStepper.SPI_step(400);       // stepper will turn 2 circles forward
      tmc26XStepper.spi_start() ;
@@ -265,13 +266,13 @@ Troubleshooting
 </tr>
 </tbody>
 </table>
-<p>![center](image/warning_yellow.png "stylewikilink") **2.STEP/DIR** 
+<p>![center](image/warning_yellow.png "stylewikilink") **2.STEP/DIR**
 
 
 
 The STEP/DIR interface is enabled by default. On each active edge, the state sampled from the DIR input determines whether to step forward or back. Each step can be a fullstep or a microstep, in which there are 2, 4, 8, 16, 32, 64, 128, or 256 microsteps per fullstep. During microstepping, a step impulse with a low state on DIR increases the microstep counter and a high decreases the counter by an amount controlled by the microstep resolution. An internal table translates the counter value into the sine and cosine values which control the motor current for microstepping.
 
-![center](image/warning_yellow.png "stylewikilink")If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
+![center](image/warning_yellow.png "stylewikilink")If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/)
 
 
 More
@@ -280,7 +281,6 @@ More
 [TMC260 Driver Shield Schematics](https://github.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/blob/master/TMC260%20StepMotor%20Driver%20Schematics.pdf)
 [TMC260 Datasheet](https://github.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/blob/master/TMC260_datasheet.pdf)
 [TMC260 Driver Libraries](https://raw.githubusercontent.com/CainZ/TMC260-Stepper-Motor-Driver-Shield/master/TMC26XStepper%20Libraries.zip)
-|}
+
 
 ![link=<http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=DRI0035&description=true#.Vkazj_mqqAw>](image/dfshopping_car1.png "wikilink") shopping online from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1360&search=dri0035&description=true#.vkazj_mqqaw) or [**dfrobot distributor**](http://www.dfrobot.com/index.php?route=information/distributorslogo).
-

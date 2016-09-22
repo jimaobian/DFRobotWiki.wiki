@@ -43,7 +43,12 @@ Tutorial
 
 UHF RFID MODULE-USB ，the remote RFID tag reader module，transfer immobilize data format to achieve read-write. There are three common data frame format.For example:
 **Command frame** is the data frame for operating the reader, the data transfer from **host to slave**, and the format as follow.
-{|border="1" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center"|PacketType |align="center"|Length |align="center"|Command Code |align="center"|Device Number |align="center"|Command Data |align="center"|... |align="center"|Command Data |align="center"|Command Data |align="center"|Checksum |- |align="center"|0xa0 |align="center"|n+3 |align="center"|1 byte |align="center"|1 byte |align="center"|Byte 1 |align="center"| |align="center"|Byte n-1 |align="center"|Byte n |align="center"|cc |}
+
+|            |        |              |               |              |     |              |              |          |
+|:----------:|:------:|:------------:|:-------------:|:------------:|:---:|:------------:|:------------:|:--------:|
+| PacketType | Length | Command Code | Device Number | Command Data | ... | Command Data | Command Data | Checksum |
+|    0xa0    |   n+3  |    1 byte    |     1 byte    |    Byte 1    |     |   Byte n-1   |    Byte n    |    cc    |
+
 **Packet Type** is a packet type domain, the command frame packet type is fixed at 0xa0;
 **Length** is a packet length domain, representing bytes number of frame after Length;
 **Command** Code is a command code domain;
@@ -173,7 +178,7 @@ void loop()
 }
 ```
 
-##  Sample 2 
+##  Sample 2
  This sample shows that use PC to setting the module. ![Connection diagram](image/line2_ver.2.png "wikilink") in this application, we use serial monitor to help us more convenient to send and receive commands .by reading the tag command ,we can find out that rfid module do the response and return the tag name .then we continue to try using other commands .
 **<Notes:Because> using serial to send command from PC,we need to exchange RX/TX.** ![center](image/tag_read_en.png "wikilink")
 ![image:nextredirectltr.pngGo](image/nextredirectltr.png "wikilink") shopping [uhf rfid module-uart](http://www.dfrobot.com/index.php?route=product/product&product_id=1247&search=tel0082&description=true#.vqx8ixWF6Uk)

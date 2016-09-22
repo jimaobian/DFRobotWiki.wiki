@@ -43,7 +43,7 @@ Tutorial
 
 ![750px](image/heart_rate_sen0213_dia.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: An ECG signal can be quite noisy because of muscle activity. The further sensor pads are from the heart, the more muscle noise you will see. To improve the signal quality, follow these simple tips:
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: An ECG signal can be quite noisy because of muscle activity. The further sensor pads are from the heart, the more muscle noise you will see. To improve the signal quality, follow these simple tips:
 
 -   Keep sensor pads as close to the heart as you can
 -   Make sure the RA and LA sensor pads are on correct sides of the heart
@@ -52,7 +52,7 @@ Tutorial
 -   Prepare and clean the area you plan to stick pads. This will help make a good connection (hair is not a good conductor)
 -   You may have to adjust sensor placement for different individuals
 
-|}
+
 
 ### Sample Code
 

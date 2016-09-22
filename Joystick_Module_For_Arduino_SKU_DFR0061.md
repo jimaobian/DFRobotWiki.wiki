@@ -19,7 +19,15 @@ PinOut
 ------
 
 ![400px](image/g3151_new.png "wikilink")
-{|border="1" |- |style="background-color:\#78CDF8" align="center" colspan=3|**Pin X** |- |align="center"| S——Analog OUT |align="center"| GND——GND |align="center"| VCC——VCC |- |style="background-color:\#78CDF8" align="center" colspan=3|**Pin Y** |- |align="center"| S——Analog OUT |align="center"| GND——GND |align="center"| VCC——VCC |- |style="background-color:\#78CDF8" align="center" colspan=3|**Pin Z** |- |align="center"| DATA——Digital OUT |align="center"| VCC——VCC |align="center"| GND——VCC |- |}
+
+|                   |                   |          |
+|-------------------|-------------------|----------|
+|                   | -   -   Pin X\*\* |          |
+| S——Analog OUT     | GND——GND          | VCC——VCC |
+|                   | -   -   Pin Y\*\* |          |
+| S——Analog OUT     | GND——GND          | VCC——VCC |
+|                   | -   -   Pin Z\*\* |          |
+| DATA——Digital OUT | VCC——VCC          | GND——VCC |
 
 Tutorial
 --------
@@ -27,7 +35,15 @@ Tutorial
 ### Connection Diagram
 
 ![oystick Module For Arduino Diagram](image/dfr0061_new.png "wikilink")
-{|border="1" cellspacing="0" align="center" cellpadding="5" width="500px" |- |align="center" colspan=3|**连线图说明** |- |align="center" colspan=3|**Pin X** |- |align="center"| S——A1 |align="center"| GND——GND |align="center"| VCC——VCC |- |align="center" colspan=3|**Pin Y** |- |align="center"| S——A0 |align="center"| GND——GND |align="center"| VCC——VCC |- |align="center" colspan=3|**Pin Z** |- |align="center"| DATA——D3 |align="center"| VCC——VCC |align="center"| GND——VCC |- |}
+
+|          | -   -   连线图说明\*\*  |          |
+|----------|:----------------------:|----------|
+|          |    -   -   Pin X\*\*   |          |
+| S——A1    |        GND——GND        | VCC——VCC |
+|          |    -   -   Pin Y\*\*   |          |
+| S——A0    |        GND——GND        | VCC——VCC |
+|          |    -   -   Pin Z\*\*   |          |
+| DATA——D3 |        VCC——VCC        | GND——VCC |
 
 ### Sample Code
 

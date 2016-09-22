@@ -26,11 +26,11 @@ Tutorial
 ------------
  This tutorial is going to test DC and AC current. The result of AC current is its effective value, i.e. the same as an Ammeter reading.
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Connection Diagram
 
-|}
+
 
 |                                                      |                                                                                                                                                                                                                                                                    |
 |------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -40,11 +40,11 @@ Tutorial
                                                         |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
                                                         | **DANGER**: This diagram can also be applied to AC current connection. But notice that the module should be **cascaded** on **one** electric wire ( +/- ). But if you connect it to two electric wires in parallel, you will short circuit and lead to danger. |  |
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### DC load
 
-|}
+
 
 |             |
 |-------------|
@@ -121,16 +121,16 @@ After uploading the sample sketch, open the serial monitor, when the current is 
 
 ![Initial current value drops down to 0A](image/sen0098_initial_current0.png "wikilink") 5 As shown above, it can be applied to detect the current value accurately, and output analog voltage signals.
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### AC Load
 
-|}
-{|style="width:100%;background-color:\#F9E3B8;" |
+
+
 
 #### Sketch
 
-|}
+
 
 ``` cpp
 float reading = 0;
@@ -147,11 +147,11 @@ void loop() {
 }
 ```
 
-{|style="width:100%;background-color:\#F9E3B8;" |
+
 
 ### Result of AC current
 
-|}
+
 
 I tested with a lamp @220V~, and got the result shown below: [Read more about the experiment](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1502#p7651).
 
@@ -177,4 +177,4 @@ More
 [ACS758 datasheet](http://www.dfrobot.com/image/data/SEN0098/ACS758%20datasheet.pdf)
 ![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=580&search=sen0098&description=true) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
-[category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") |}
+[category: Product Manual](/category:_Product_Manual "wikilink") [category: SEN Series](/category:_SEN_Series "wikilink") [category: Sensors](/category:_Sensors "wikilink") [category: Source](/category:_Source "wikilink") [category: Diagram](/category:_Diagram "wikilink") 

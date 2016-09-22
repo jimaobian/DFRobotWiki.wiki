@@ -18,7 +18,13 @@ User guides
 ------------
  Two "voltage vs distance" diagrams are enough for using it. Voltage is linear to the inverse of distance. (Distance range is 1m to 5.5m)
 Two reference points:
-{| border=1 | Analog Voltage(V) | Digital value(0-1023) | Distance(cm) |- | 2.5 | 512 | 100 |- | 1.4 | 286 | 500 |}
+
+|                                                          |
+|----------------------------------------------------------|
+| Analog Voltage(V) | Digital value(0-1023) | Distance(cm) |
+| 2.5 | 512 | 100                                          |
+| 1.4 | 286 | 500                                          |
+
 Then, we have a linear equation of digital value and distance.
 (512-sensorValue)/(1/100-1/distance)=(512-286)/(0.01-0.002)
 =&gt; distance=28250/(sensorValue-229.5)
