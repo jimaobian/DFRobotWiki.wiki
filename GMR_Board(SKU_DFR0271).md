@@ -7,7 +7,7 @@ This is a generic mobile robot control board. The GMR board supports up to 3 mic
 
 |                  |                                          |
 | ---------------- | ---------------------------------------- |
-| $1$3 "wikilink") | Note: The lastest version has been compatible with the newest Arduino Nano V3 & V4. |
+|![center](image/warning_yellow.png "wikilink") "wikilink") | Note: The lastest version has been compatible with the newest Arduino Nano V3 & V4. |
 
 
 Specification

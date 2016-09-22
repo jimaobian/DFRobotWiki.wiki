@@ -7,7 +7,7 @@ This motor shield allows Arduino to drive two channel DC motors. It uses a L298N
 
 The Motor shield can be powered directly from Arduino or from external power source. It is strongly encouraged to use external power supply to power the motor shield.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |$1$3 "wikilink") |style="float:left; margin-left: 10px;"|
+:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") "wikilink") |style="float:left; margin-left: 10px;"|
 
 **IOREF pin** for Version 1.2:
 
