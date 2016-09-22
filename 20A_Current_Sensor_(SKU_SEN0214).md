@@ -10,7 +10,7 @@ Introduction
 ------------
 
 This 20A current sensor module is based on Hall effect-based linear current chip, so wide range, easy usage, small size and high accuracy are available. You can use this module to measure direct current or alternating current. In design, we do the high voltage isolation, which ensures the safety in use. The output of this moudle is the analog voltage linear with measured current, and the Gravity 3P interface imporves the usability.
-{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |$1$3 "wikilink") |Long time work with or upon 20A is not recommended. Pay attention to safety when measuring the high voltage! |}
+![center](image/warning_yellow.png "stylewikilink")Long time work with or upon 20A is not recommended. Pay attention to safety when measuring the high voltage! 
 
 
 Specification
@@ -189,7 +189,7 @@ long readVref()
 FAQ
 ---
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 
 More

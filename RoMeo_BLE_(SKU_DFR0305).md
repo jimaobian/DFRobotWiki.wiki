@@ -51,7 +51,7 @@ More detail:
 -   Button S1 to S5 Switch: Enable button functions if switched "ON"(in this case, all buttons are connected to A7).
 -   Motor Power Switch: Enable motor power if switched "ON"
 
-:{|style="width:60%;background-color:\#F2DEDE;color:\#B84442;" |style="padding: 10px;"|**Cautions**: Please turn OFF the **Motor Power Switch**, when you debug the motor with USB port. |}
+:![center](image/warning_yellow.png "stylewikilink")**Cautions**: Please turn OFF the **Motor Power Switch**, when you debug the motor with USB port. 
 
 Before you start
 ----------------
@@ -64,7 +64,7 @@ This is one of the most important steps in getting the RoMeo up and communicatin
 
 **Power from External Power Input:** Connect the ground wire (usually the black wire) from your supply to the screw terminal labeled “GND”, and then connect the positive wire from your supply to the screw terminal labeled “VIN".
 
-:{|style="width:60%;background-color:\#F2DEDE;color:\#B84442;" |style="padding: 10px;"|**Cautions**: Maximum supply voltage cannot exceed the voltage mentioned in Specifications. |}
+:![center](image/warning_yellow.png "stylewikilink")**Cautions**: Maximum supply voltage cannot exceed the voltage mentioned in Specifications. 
 
 #### Software
 

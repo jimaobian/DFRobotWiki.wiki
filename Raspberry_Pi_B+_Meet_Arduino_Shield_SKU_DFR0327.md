@@ -179,7 +179,7 @@ FAQ
 
 '''A. '''Note that the **SPI pins of Leonardo** are **not** connected to any of the digital I/O pins as they are on the Uno, they are only available on the ICSP connector. [From Arduino.cc](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo)
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

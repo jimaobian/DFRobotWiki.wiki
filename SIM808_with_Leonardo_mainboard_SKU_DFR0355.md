@@ -53,13 +53,7 @@ Board Overview
 
 ![border](image/dfr0355pinoutoverall.png "wikilink")
 
-:{|style="width:750px; height:800px; " !style="width:60px; " | |-style="background-color:\#63B7CE; height:40px; " |**Num**||**Label**||**Description** |- |style="text-align:center;"| 1 || RESET|| Reset Leonardo MCU |- style="background-color:\#B7DDE8; " |style="text-align:center;"| 2 || USB|| Connect with PC via Arduino USB port |- |style="text-align:center;"| 3 || Net || SIM808 network indicator
-
--   Quick flashing: Finding Network
--   Slow flashing(every 3 seconds): Registered to the network
--   OFF: SIM808 chip is not powered on(Button: BOOT)
-
-|- style="background-color:\#B7DDE8;" |style="text-align:center;" | 4 || GSM || GSM/GPRS Antenna Connector |- |style="text-align:center;"| 5 || GPS || GPS Antenna Connector |- style="background-color:\#B7DDE8;" |style="text-align:center;"| 6 || RX/TX || Serial Port indicator: Rx: Will flash if data received Tx: Will flash if data sent |- |style="text-align:center;"| 7 || 7-23V || External power supply jack, 7-23V DC |- style="background-color:\#B7DDE8; " |style="text-align:center;"| 8 || BAT || 3.7V li-battery power supply connector [Available here](http://www.dfrobot.com/index.php?route=product/product&product_id=437&search=3.7&description=true) |- |style="text-align:center;"| \*9 || BOOT|| SIM808 Switch: Turn SIM808 module ON/OFF |- style="background-color:\#B7DDE8;" |style="text-align:center;"| 10 || Red jack || Arduino standard power pins |- |style="text-align:center;"| 11 || Blue jack|| Arduino standard analog pins |- style="background-color:\#B7DDE8;" |style="text-align:center;"| \*12 || NO BAT? || Switch for Li-battery power supply |- |style="text-align:center;"| 13 || Headphone jack|| [Suggested Shopping](http://www.dfrobot.com/index.php?route=product/product&product_id=1297&search=FIT0418&description=true#.Vk1X1lqSBIs) |- style="background-color:\#B7DDE8; " |style="text-align:center;"| 14 || JP2|| RI/DTR control pin of SIM808 module, see below for more info |- |style="text-align:center;"| 15 || ICSP|| Arduino ICSP interface |- style="background-color:\#B7DDE8;" |style="text-align:center;"| 16 || MIC || Onboard Microphone |- |style="text-align:center;"| \*17 || MIC jack|| External microphone jack |- style="background-color:\#B7DDE8;" |style="text-align:center;"| 18 || green jack || Arduino standard digital pins |}
+:![center](image/warning_yellow.png "stylewikilink") Arduino standard digital pins 
 
 :{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;"|![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|**\*12 Battery Usage:**
 
@@ -82,7 +76,7 @@ Board Overview
 
 |}
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|**NOTE**: **\*17 MIC jack** The MIC jack shares the same traces as the onboard MIC, so if you insert an external microphone, MIC (16) will become inactive. |}
+:![center](image/warning_yellow.png "stylewikilink")**NOTE**: **\*17 MIC jack** The MIC jack shares the same traces as the onboard MIC, so if you insert an external microphone, MIC (16) will become inactive. 
 
 ## About JP2
 
@@ -292,7 +286,7 @@ Please choose the board and serial port for the main board, then open your Ardui
 
 We recommend using **DF Serial Debugger** because when you are going to send the message, you have to send 0x1A in HEX. The DF Serial Debugger can send data in HEX while the Arduino IDE can't.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
 
 ![Received the message](image/dfr0355_phone_receive_sms.png "wikilink")
 
@@ -316,7 +310,7 @@ Open **DF Serial Debugger** and copy the settings according to the image below. 
 
 ![border](image/dfr0355_read_sms.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. 
 
 ### TCP Communication
 
@@ -331,7 +325,7 @@ In order to do this you may first need to know how to get an available site's IP
 
 Once you are able to do this you can continue:
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
 
 1.  Send **AT+CIPSTART="TCP","115.239.211.112","80"**, and you receive **OK**. After a while, you should see **CONNECT OK**. If it failed to connect, try a more common website, or powercycle the SIM808 module to reboot
 2.  Send **AT+CIPSEND** to get the permission to send data to the site
@@ -353,7 +347,7 @@ The module should then start displaying GPS location data.
 
 ![image: DFR0355 gps at command.png](image/dfr0355_gps_at_command.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. 
 
 :{|style="background-color:\#F4FDFF;color:\#4F9DBF;" |style="padding: 10px;"| **Read**: The raw GPS data from the serial is in the form: DDmm.mmmmm.
 
@@ -482,7 +476,7 @@ FAQ
 
 '''A. ''' Welcome! It is designed for BT feature of SIM800 module as you said. However, the newest chip SIM800 is not stable when using BT, the firmware would become defective or even lost. So it is not available on this module so far. If you need use bluetooth, we suggest to buy BT module or better BLE module, [Bluno](http://www.dfrobot.com/index.php?route=product/product&product_id=1044&search=bluno&description=true) is one of the popular BLE cards, you can have a look.
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 More
 ----

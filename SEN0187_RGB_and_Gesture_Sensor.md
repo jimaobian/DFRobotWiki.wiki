@@ -172,7 +172,7 @@ Protocol/Library Explanation
 Trouble Shooting
 ----------------
 
-{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"|Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 More
 ----

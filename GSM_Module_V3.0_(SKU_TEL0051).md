@@ -175,13 +175,13 @@ digitalWrite(4,HIGH);//Disable GPS mode
 
 |}
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: You could control GPS through the GSM AT commands, without requiring to enable both independently. This way you can let the GPS enabled while using GSM network. Thus not triggering a GPS reset. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: You could control GPS through the GSM AT commands, without requiring to enable both independently. This way you can let the GPS enabled while using GSM network. Thus not triggering a GPS reset. 
 
 ### Drive the module via USB port (AT command)
 
 #### How to drive the GPS Mode via USB port
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: You have to take the module outdoor to get valid GPS data. If you are only to test its AT command, you can stay inside. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: You have to take the module outdoor to get valid GPS data. If you are only to test its AT command, you can stay inside. 
 
 **Steps:**
 
@@ -233,11 +233,11 @@ digitalWrite(4,HIGH);//Disable GPS mode
 
 image:USBgps.jpg|Corresponding answers to AT commands in GPS session image:TEL0051_GPS_USB_module.png‎|Serial monitor in GPS mode via USB port
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: What is the meaning of GPS data received? Please refer to [Location Mapping (GPRMC)](http://www.sanav.com/gps_tracking/webtrac-4/maps/MapLocationGPRMC.aspx), you could also go to [FAQ&gt;Q2](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_(SKU:TEL0051)#FAQ) for more info. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: What is the meaning of GPS data received? Please refer to [Location Mapping (GPRMC)](http://www.sanav.com/gps_tracking/webtrac-4/maps/MapLocationGPRMC.aspx), you could also go to [FAQ&gt;Q2](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_(SKU:TEL0051)#FAQ) for more info. 
 
 #### How to Send a message
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **Before you test GSM function using AT command** (including **[Make a call](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_%28SKU:TEL0051%29#How_to_Make_a_phone_call)** or other function related to GSM). You have to upload the code below to enable **GSM**. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you test GSM function using AT command** (including **[Make a call](http://www.dfrobot.com/wiki/index.php?title=GPS/GPRS/GSM_Module_V3.0_%28SKU:TEL0051%29#How_to_Make_a_phone_call)** or other function related to GSM). You have to upload the code below to enable **GSM**. 
 
 **Steps:**
 
@@ -330,7 +330,7 @@ This method can be used with other Serial softwares, e.g. [**DF Serial Debugger*
 
 #### How to Send a message
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: **Before you upload the sketch to the Arduino board, please turn the S2 switch to the Arduino side(left side), or you will not be able to register to the network**. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: **Before you upload the sketch to the Arduino board, please turn the S2 switch to the Arduino side(left side), or you will not be able to register to the network**. 
 
 ``` cpp
 // Product name: GPS/GPRS/GSM Module V3.0

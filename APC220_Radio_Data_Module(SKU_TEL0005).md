@@ -105,7 +105,7 @@ This tutorial will guide you **how to communicate between your PC and your Ardui
 
 ![center](image/apc220runapcstart.png "wikilink")
 
-::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 5px;"|**NOTE**: The software will recognize the APC220 module and open the serial port COM8 automatically once opened. If it fails, please try to revise the COM port in the device manager to **COM1** and restart the software. |}
+::![center](image/warning_yellow.png "stylewikilink")**NOTE**: The software will recognize the APC220 module and open the serial port COM8 automatically once opened. If it fails, please try to revise the COM port in the device manager to **COM1** and restart the software. 
 
 
 5 Configure RF-magic as in the red square frame below (default setting) , and click **Write W** to write your setting, then click **Read R** to read the parameters you've set.
@@ -127,7 +127,7 @@ image:APC220assemble.jpg|One on computer to **receive** “Hello” image:APC220
 
 2 Upload the code below to Arduino ( **Leonardo** here we use).
 
-::{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 5px;"|**NOTE**: Please revise the **Serial1** to **Serial** if your Arduino board is Uno, Bluno, Mega etc. |}
+::![center](image/warning_yellow.png "stylewikilink")**NOTE**: Please revise the **Serial1** to **Serial** if your Arduino board is Uno, Bluno, Mega etc. 
 
 ::{|
 
@@ -179,7 +179,7 @@ FAQ
 
 **A:** The one with Yellow color but not Black is the old version, but the lastest driver should be compatible. Anyway, you could try [this driver](https://github.com/leffhub/Storage4Share/raw/master/CP210x_VCP_Win2K_XP_S2K3.zip) instead.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

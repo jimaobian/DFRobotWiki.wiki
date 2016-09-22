@@ -6,7 +6,7 @@ Introduction
 
 Ever want to build your own weather station? This weather station kit includess anemometer, wind vaneRain and rain bucket. The serial communication method provides good compatibility and makes it easy to use. Together with other components, this anemometer can be widely used in measureing wind/rain in areas such as engineering, railways, docks, power plants, meteorological, cableway, environment study, agriculture, energy monitoring, health study with corresponding signal output. Also, it is compatible with Arduino device.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Version Update** 2016/3/28: Upgrade the Temperature and Humidity sensor that the range and accuracy were improved. |}
+:![center](image/warning_yellow.png "stylewikilink") **Version Update** 2016/3/28: Upgrade the Temperature and Humidity sensor that the range and accuracy were improved. 
 
 Specification
 -------------
@@ -51,7 +51,7 @@ Data Parser:
 -   h53：humidity,% (00％= 100)
 -   b10020：atmosphere,0.1 hpa
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: The board will make a hardware self-check before it works, it will output “...” when it doesn’t detect the related devices. For example, If the temperature & humidity sensor and barometer are not installed or broken, it will output: '''c000s000g000t...r000p000h..b..... ''' |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The board will make a hardware self-check before it works, it will output “...” when it doesn’t detect the related devices. For example, If the temperature & humidity sensor and barometer are not installed or broken, it will output: '''c000s000g000t...r000p000h..b..... ''' 
 
 Indicator LED
 -------------
@@ -228,7 +228,7 @@ FAQ
 
 **A4.** As the picture shows, the Anemometer was connected to Wind vane module but not to Converter board.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

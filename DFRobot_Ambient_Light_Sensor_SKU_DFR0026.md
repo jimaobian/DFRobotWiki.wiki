@@ -78,7 +78,7 @@ FAQ
 
 '''A2. '''Well, it is only a simple analog sensor that could show you the relationship of the light intensity (within its detect range) and voltage (0-5V). If you want to transfer the voltage to unit in LUX, then well, it requires that you have a commercial Light Intensity Meter [like this](http://www.ebay.com/itm/Light-Intensity-Meter-30-000-Lux-Range-2788-0-Foot-Candle-Parameter-Digital-LCD-/231475450367?hash=item35e50311ff:g:VlIAAOxy7MtRvCDj) that can display LUX info, then you can match the readings to the sensor's analog reading, then you could a map to describe the relationship of voltage and ambient light density.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

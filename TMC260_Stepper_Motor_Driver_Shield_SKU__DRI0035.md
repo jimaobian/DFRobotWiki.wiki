@@ -48,7 +48,7 @@
 <p><br />
 <br />
 <br />
-{|style=&quot;width:90%; height:240px; &quot; |-style=&quot;background-color:#78CDF8; height:40px; &quot; |<strong>Label</strong>||<strong>Name</strong>||<strong>Description</strong> |- | DIR(D4)/1 || DIR || Connect with D4 pin directly |- style=&quot;background-color:#E2F1F9; &quot; | STEP(D5)/2 || STEP || Connect D5 pin directly with a jumper |- | 3 || EN || Enable |- style=&quot;background-color:#E2F1F9;&quot; | 4 || SG || Status value output of motor load detection |- | CS(D9-D6)/5 || CS || Chip Select. You can choose D6, D7, D8 or D9 to be the CS pin in SPI mode |- style=&quot;background-color:#E2F1F9;&quot; | SPI || ICSP || Serial peripheral interface |- style=&quot;background-color:#E2F1F9;&quot; |- | Power Supply || VIN || Voltage in. Voltage range 7~40V DC, 2A max |} |}<br />
+![center](image/warning_yellow.png "stylewikilink")} <br />
 <br />
 <br />
 </p>
@@ -265,25 +265,13 @@ Troubleshooting
 </tr>
 </tbody>
 </table>
-<p>:{|style=&quot;width: 100%;background-color:#E1FDDF;color:#009000;&quot;</p></td>
-<td><p><strong>1.SPI</strong></p></td>
-</tr>
-</tbody>
-</table>
-
-
-
-The SPI (Serial Peripheral Interface) is a bit-serial interface synchronous to a bus clock. For every bit sent from the bus master to the bus slave, another bit is sent simultaneously from the slave to the master. Communication between an SPI master and the TMC260 or TMC261 slave always consists of sending one 20-bit command word and receiving one 20-bit status word.
-
-The SPI command rate typically corresponds to the microstep rate at low velocities. At high velocities, the rate may be limited by CPU bandwidth to 10-100 thousand commands per second, so the application may need to change to fullstep resolution.
-
-:{|style="width: 100%;background-color:\#E1FDDF;color:\#009000;" |style="padding: 5px;"| **2.STEP/DIR** |}
+<p>:![center](image/warning_yellow.png "stylewikilink") **2.STEP/DIR** 
 
 
 
 The STEP/DIR interface is enabled by default. On each active edge, the state sampled from the DIR input determines whether to step forward or back. Each step can be a fullstep or a microstep, in which there are 2, 4, 8, 16, 32, 64, 128, or 256 microsteps per fullstep. During microstepping, a step impulse with a low state on DIR increases the microstep counter and a high decreases the counter by an amount controlled by the microstep resolution. An internal table translates the counter value into the sine and cosine values which control the motor current for microstepping.
 
-{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"|If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink")If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 
 More

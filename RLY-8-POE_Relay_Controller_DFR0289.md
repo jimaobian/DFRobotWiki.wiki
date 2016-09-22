@@ -123,7 +123,7 @@ FAQ
 
 There is no question about this product yet, if you have any problem or suggestions, you are welcome to email to us or post on our Forum! Thank you!
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email to **techsupport@dfrobot.com** |}
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) or email to **techsupport@dfrobot.com** 
 
 More
 ----

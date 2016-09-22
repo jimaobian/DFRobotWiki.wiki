@@ -85,7 +85,7 @@ FAQ
 
 '''A. ''' The range of Spectral Bandwidth of the sensor is: 760nm to 1100nm, so it would detect any light whose Spectral Bandwidth is within 760-1100nm. After test, we found it can be effected not only by flame, but also by **infrared radiation** (Analog read: 900), **neon lamps** in classrooms (Thanks to Richard) and it can even be effected by phone's flash (Analog read: 50). Generally, in our office, it outputs 0V (analog read: around 10). This can be found in its [datasheet](https://github.com/Arduinolibrary/Source/blob/master/YG1006ataSheet.pdf?raw=true).
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

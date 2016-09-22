@@ -106,7 +106,7 @@ FAQ
 
 '''A. '''You can connect a buzzer with SPK1 or SPK2, and use a function called **playDTMF()**. [Read more on forum](http://www.dfrobot.com/forum/viewtopic.php?f=5&t=1988&p=9049#p9049).
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 
 Documents

@@ -89,7 +89,7 @@ In this section, we will guide you how to use Bluno M3 step by step.
 
 Download Bluno M3 Arduino IDE —— \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Arduino IDE 1.5.5 (M3 Version) from OneDrive\]
 
-:{|style="width:100%;background-color:\#78CDF8;color:\#000103;" |style="padding: 5px;"| This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3. |}
+:![center](image/warning_yellow.png "stylewikilink") This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3. 
 
 **2. Install Software**
 
@@ -200,7 +200,7 @@ FAQ
 
 '''A. '''Please read [How to flash a new CC2540 chip with DFRobot BLE service?](How_to_flash_a_new_CC2540_chip_with_DFRobot_BLE_service? "wikilink")
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

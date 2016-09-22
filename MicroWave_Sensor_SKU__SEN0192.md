@@ -39,25 +39,7 @@ Specification
 Board Overview
 --------------
 
-{|style="width:100%;" |- |
-
-|                                                   |
-|---------------------------------------------------|
-| ![right](image/sen0192-line.png "wikilink") |
-
-|
-
-|               |
-|---------------|
-| |           |
- |-----------|
- |           |
- | **Color** |
- | Green     |
- | Red       |
- | Black     |  |
-
-|} |}
+![center](image/warning_yellow.png "stylewikilink")} 
 Sensor Module Description
 ------------
 
@@ -122,8 +104,8 @@ Tutorial
 
 |}
 ![center](image/sen0192-con.png "wikilink")
-{|style="background-color:\#F2DEDE;color:\#B84442; padding:10px;" |-style="vertical-align:top;align:center" |![center](image/warning_yellow.png "wikilink") | Align the antenna surface towards the area you need to detect |}
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **Note**: The sensor can be adjusted continuously within the range of 2-16m. Turn the potentiometer in the direction of MIN and the detection range decreases. Turn the potentiometer in the opposite direction and the detection range increases. |}
+![center](image/warning_yellow.png "stylewikilink") Align the antenna surface towards the area you need to detect 
+![center](image/warning_yellow.png "stylewikilink") **Note**: The sensor can be adjusted continuously within the range of 2-16m. Turn the potentiometer in the direction of MIN and the detection range decreases. Turn the potentiometer in the opposite direction and the detection range increases. 
 {|style="width: 95%;background-color:\#FFEFCF;" |
 
 #### Sample Code
@@ -185,7 +167,7 @@ FAQ
 
 There are no questions about this product yet. If you have any problems or suggestions, you are welcome to email us or post on the DFRobot forum!
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 More
 ----

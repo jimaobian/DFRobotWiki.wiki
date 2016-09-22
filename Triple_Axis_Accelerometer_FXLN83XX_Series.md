@@ -33,7 +33,7 @@ User Manual
 | SEN0180 | FXLN8371 | ±2g |  ±8g |    High   |
 | SEN0181 | FXLN8372 | ±4g | ±16g |    High   |
 
-{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"| Note: "H" = High resolution, Low range; "L" = Low resolution, High range |}
+![center](image/warning_yellow.png "stylewikilink") Note: "H" = High resolution, Low range; "L" = Low resolution, High range 
 
 There is a sensor table on the back of the PCB, it will show your sensor chip type, measurement range and bandwidth. You could select the measurement range via the range switch.
 
@@ -187,7 +187,7 @@ Trouble Shooting
 
 **A: The theory is totally same. The calibration could be applied on every range.**
 
-{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"|Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink")Any question and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 More
 ----

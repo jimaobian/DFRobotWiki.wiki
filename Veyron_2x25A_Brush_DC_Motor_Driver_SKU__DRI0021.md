@@ -285,7 +285,7 @@ Upload the“B_RunMotor” Once you upload the example, the motor will run in th
 Instruction
 ===========
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: [How to send these commands to Veyron? Read on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2134&p=9709#p9709) |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: [How to send these commands to Veyron? Read on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2134&p=9709#p9709) 
 
 This version's instruction set system, a total of 44 instructions, does not distinguish between uppercase and lowercase, all instructions, whether were sent or returned, there will be "Enter + line feed (\\r\\n)" as a command terminator. All system parameters can be grouped into the Immediate variable parameter and non-immediate parameters, these parameters will be saved (EEPROM) when return in response to "read drive configuration parameters" command even if off power, the remaining parameters will lost (RAM).
 

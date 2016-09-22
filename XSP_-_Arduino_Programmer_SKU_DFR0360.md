@@ -82,7 +82,7 @@ FTDI to XBee interface, ISP bonding pad reserved
 
 ![adaptor](image/dfr0360_adaptor.png "wikilink")
 
-:{|style="background-color:\#78CDF8;color:\#000000;" |**Note**： FTDI doesn't include CTS signal, it is not used in Arduino. |}
+:![center](image/warning_yellow.png "stylewikilink")**Note**： FTDI doesn't include CTS signal, it is not used in Arduino. 
 
 ### Cable
 

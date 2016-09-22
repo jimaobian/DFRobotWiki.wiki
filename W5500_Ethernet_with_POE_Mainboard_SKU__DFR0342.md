@@ -52,7 +52,7 @@ Connect W5500 Reset pins: Connect A-RST pin to D11. (Default: Connected) ![cente
 
 ![Arduino IDE 1.0.X](image/dfr0342_ide_1.0.x.png "wikilink") ![arduino ide 1.5.x](image/dfr0342_ide_1.5.x.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Good news! You can use arduino IDE v1.7 from [Arduino.org](http://www.arduino.org/downloads) which has "Ethernet 2" library, which works with this board. It means you don't have to download any modded libraries. Thank for the Vladimir Akopyan comments. Welcome share your projects and comments on the Disqus. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Good news! You can use arduino IDE v1.7 from [Arduino.org](http://www.arduino.org/downloads) which has "Ethernet 2" library, which works with this board. It means you don't have to download any modded libraries. Thank for the Vladimir Akopyan comments. Welcome share your projects and comments on the Disqus. 
 
 ### Step 3: Pin Definitions
 
@@ -247,7 +247,7 @@ FAQ
 
 '''A. '''Use it as the normal one using [Arduino SD library](https://www.arduino.cc/en/Tutorial/ReadWrite) is ok. Note that because the W5100 and SD card share the SPI bus, only one can be active at a time. For more, please check on [Arduino, Arduino Ethernet Shield.](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

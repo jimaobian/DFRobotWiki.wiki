@@ -206,7 +206,7 @@ Return: OK
 
 Description: Enable the DTMF function
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: More AT command could be refered to AT command manual.''' [Download AT command manual](https://github.com/Arduinolibrary/DFRobot_SIM800H_GSM_Shield/raw/master/SIM800_Series_AT_Command_Manual_V1.07.pdf) |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: More AT command could be refered to AT command manual.''' [Download AT command manual](https://github.com/Arduinolibrary/DFRobot_SIM800H_GSM_Shield/raw/master/SIM800_Series_AT_Command_Manual_V1.07.pdf) 
 
 Tutorials about Library Using
 -----------------------------
@@ -230,7 +230,7 @@ Due to the incoming serial data is too large, the original Arduino serial cache 
 
 |}
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: Not compatible with Arduino IDE1.6.\*, Recommand Arduino IDE 1.0.6. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Not compatible with Arduino IDE1.6.\*, Recommand Arduino IDE 1.0.6. 
 
 **Steps**
 

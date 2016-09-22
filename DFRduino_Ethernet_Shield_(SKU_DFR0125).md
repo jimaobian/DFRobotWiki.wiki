@@ -14,7 +14,7 @@ The ethernet shield connects to an Arduino board using long wire-wrap headers wh
 
 Arduino uses digital pins 10, 11, 12, and 13 (SPI) to communicate with the W5100 on the ethernet shield. These pins cannot be used for general i/o.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: The shield provides a standard RJ45 ethernet jack. The reset button on the shield resets both the W5100 and the Arduino board. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The shield provides a standard RJ45 ethernet jack. The reset button on the shield resets both the W5100 and the Arduino board. 
 
 The shield contains a number of informational LEDs:
 \* PWR: indicates that the board and shield are powered
@@ -45,7 +45,7 @@ FAQ
 
 '''A. '''Use it as the normal one using [Arduino SD library](https://www.arduino.cc/en/Tutorial/ReadWrite) is ok. Note that because the W5100 and SD card share the SPI bus, only one can be active at a time. For more, please check on [Arduino, Arduino Ethernet Shield.](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ------------

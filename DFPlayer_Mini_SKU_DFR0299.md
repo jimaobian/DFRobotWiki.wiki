@@ -127,7 +127,7 @@ We've created an Arduino library for DFPlayer Mini to simplify the method for yo
 Connect the hardware as the picture above shown and play with the sample code.
 Please download [DFPlayer library V2.0](https://github.com/Arduinolibrary/DFRobot_Mini_Player/raw/master/DFPlayer_Mini_mp3.zip).
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If you are going to use the example "DFPlayer_Mini_Test" in the library "DFPlayer library V2.0", please download and install the ["DFRobot_utility" library](https://github.com/DFRobot/DFRobot_utility/archive/master.zip), or you will see compile fail error. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If you are going to use the example "DFPlayer_Mini_Test" in the library "DFPlayer library V2.0", please download and install the ["DFRobot_utility" library](https://github.com/DFRobot/DFRobot_utility/archive/master.zip), or you will see compile fail error. 
 
 [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 
@@ -277,7 +277,7 @@ FAQ
 
 **A:** Shared by one of our user on Forum. [DFplayer Serial Command](http://www.dfrobot.com/forum/viewtopic.php?t=1843#p8501)
 
-{|style="background-color:\#78CDF8;color:\#000000;" |style="padding: 10px;"| For any questions and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink") For any questions and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 ![link=<http://www.dfrobot.com/>](image/shopping_car.png "wikilink") buy from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1121#.u05yx_mswwk) or [**dfrobot distributor** list](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 

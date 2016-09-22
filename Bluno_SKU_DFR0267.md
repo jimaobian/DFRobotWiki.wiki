@@ -113,7 +113,7 @@ void loop() {
 
 5. Upload the Sketch.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If the Bluno was connected, i.e. the LINK led is ON, then it will fail to upload any sketch since the Serial port was occupied by the BLE. Please unlink the connection. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the Bluno was connected, i.e. the LINK led is ON, then it will fail to upload any sketch since the Serial port was occupied by the BLE. Please unlink the connection. 
 
 
 **For Android**
@@ -194,7 +194,7 @@ In this section, we will learn how to Upload the sketch on air via BLE.
 Update BLE Firmware on Bluno（AT+VERSION to check the version）
 ---------------------------------------------------------------
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: The setting will be **reserved** after the update. So if you want to apply Factory Settings, just use the AT command **AT+SETTING=DEFAULT**. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The setting will be **reserved** after the update. So if you want to apply Factory Settings, just use the AT command **AT+SETTING=DEFAULT**.
 
 |                           |
 |---------------------------|
@@ -202,7 +202,7 @@ Update BLE Firmware on Bluno（AT+VERSION to check the version）
 
 This step is only for the early versions of this board 1.6 and previous firmware. For version 1.7 or later. Skip to next section **Version 1.8 or later**.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: This method is only compatible with Windows XP, and Windows 7. Windows 8 and 10 versions might not work with this method. |} 1.Press and hold the Boot button on Bluno and connect computer through USB. After power on, release the button.
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: This method is only compatible with Windows XP, and Windows 7. Windows 8 and 10 versions might not work with this method.  1.Press and hold the Boot button on Bluno and connect computer through USB. After power on, release the button.
 
 2.Computer will recognize the Bluno as an USB flash drive.
 
@@ -304,7 +304,7 @@ Configure the BLE through AT command
 ### AT Command List
 
 |}
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|**NOTE**: **<CR+LF>** means Carriage-Return and Line-Feed, which is the same meaning with "Both NL & CR" in Arduino Serial monitor, do not include the string "<CR+LF>" itself. |}
+![center](image/warning_yellow.png "stylewikilink")**NOTE**: **<CR+LF>** means Carriage-Return and Line-Feed, which is the same meaning with "Both NL & CR" in Arduino Serial monitor, do not include the string "<CR+LF>" itself.
 
 **1. "AT+FSM" change the working mode**
 
@@ -676,7 +676,7 @@ FAQ
 
 '''A. '''There is a [post by Cain](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=238&p=8819&hilit=cain#p1354) showing how to use Bluno as a HID (Human Interface Device). Any questions could be asked there.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: We found a bug that it doesn't work with Android device. But pc with BLE feature and iOS devices are compatible. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: We found a bug that it doesn't work with Android device. But pc with BLE feature and iOS devices are compatible.
 
 |                                                                                                                                                                                          |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

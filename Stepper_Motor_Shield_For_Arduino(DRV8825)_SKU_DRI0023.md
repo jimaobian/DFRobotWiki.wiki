@@ -35,14 +35,10 @@ Pin Out& Diagram
 
 -   The new version expand two enable pins, you can enable/disable the motor driver to save the power consumption, Motor X enable pin for the D8, Motor Y enable pin for the D12, low voltage enable, the following truth table:
 
-:{|style="width:500px; height:250px; "
-
-|-style="background-color:\#D8F6FF;" |style="text-align:center;" | **D8**||style="text-align:center;" |**D12**||style="text-align:center;" |**M1**||style="text-align:center;" |**M2** |- |style="text-align:center;" | Low ||style="text-align:center;" | Low ||style="text-align:center;" | ENABLE||style="text-align:center;" | ENABLE |- style="background-color:\#F3FCFF; " |style="text-align:center;" | High ||style="text-align:center;" | Low ||style="text-align:center;" | DISENABLE||style="text-align:center;" | ENABLE |- |style="text-align:center;" | Low ||style="text-align:center;" | High ||style="text-align:center;" | ENABLE ||style="text-align:center;" | DISENABLE |- style="background-color:\#F3FCFF;" |style="text-align:center;" | High ||style="text-align:center;" | High ||style="text-align:center;" | DISENABLE ||style="text-align:center;" | DISENABLE |}
+:![center](image/warning_yellow.png "stylewikilink") DISENABLE 
 \*Dip switch settings for Microstep resolution:
 
-:{|style="width:500px; height:250px; "
-
-|-style="background-color:\#D8F6FF;" |style="text-align:center;" | **MS1**||style="text-align:center;" |**MS2**||style="text-align:center;" |**MS3**||style="text-align:center;" |**Microstep Resolution** |- |style="text-align:center;" | Low ||style="text-align:center;" | Low ||style="text-align:center;" | Low ||style="text-align:center;" | Full step |- style="background-color:\#F3FCFF; " |style="text-align:center;" | High ||style="text-align:center;" | Low ||style="text-align:center;" | Low ||style="text-align:center;" | Half step |- |style="text-align:center;" | Low ||style="text-align:center;" | High ||style="text-align:center;" | Low ||style="text-align:center;" | 1/4 step |- style="background-color:\#F3FCFF;" |style="text-align:center;" | High ||style="text-align:center;" | High ||style="text-align:center;" | Low ||style="text-align:center;" | 1/8 step |- |style="text-align:center;" | Low ||style="text-align:center;" | Low ||style="text-align:center;" | High ||style="text-align:center;" | 1/16 step |- style="background-color:\#F3FCFF;" |style="text-align:center;" | High ||style="text-align:center;" | Low ||style="text-align:center;" | High ||style="text-align:center;" | 1/32 step |- |style="text-align:center;" | Low ||style="text-align:center;" |High ||style="text-align:center;" | High ||style="text-align:center;" | 1/32 step |- style="background-color:\#F3FCFF;" |style="text-align:center;" | High ||style="text-align:center;" | High ||style="text-align:center;" | High ||style="text-align:center;" | 1/32 step |}
+:![center](image/warning_yellow.png "stylewikilink") 1/32 step 
 \*IO voltage select
 
 -   -   Change the the position of the jumper cap according to your Main board operating voltage.
@@ -99,7 +95,7 @@ void loop()
 }
 ```
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

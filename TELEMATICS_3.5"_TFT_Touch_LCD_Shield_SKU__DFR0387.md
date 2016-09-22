@@ -7,7 +7,7 @@ Introduction
 For beginners to Arduino it can be daunting and risky to wire LCD driver circuits - one wrong connection and your component can be damaged. This LCD expansion board removes all the complications and risks.
 The TELEMATICS 3.5" TFT Touch LCD Shield is an Arduino compatible display designed by DFRobot, with a resolution of 320x480, three serial ports and one IIC interface. It is perfectly compatible with Arduino DUE, Mega1280/2560, and Bluno Mega1280/2560. There is an on-board voltage switch which supports changing the output voltage between 3.3V and 5V to ensure that it won't damage your DUE. In addition, the LCD shield comes with a MicroSD card slot on the back that can be used for data storage up to a maximum of 32GB. We also offer a variety of driver packages to help you implement different features.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") | note: since the operating voltage of due and mega are different, the backlight brightness will change if you replace your arduino platform. please adjust the D8 PWM signal to control the brightness of the backlight |}
+:![center](image/warning_yellow.png "stylewikilink") note: since the operating voltage of due and mega are different, the backlight brightness will change if you replace your arduino platform. please adjust the D8 PWM signal to control the brightness of the backlight 
 
 Specification
 -------------
@@ -33,47 +33,7 @@ Board Overview
 <tbody>
 <tr class="odd">
 <td><p><a href="/image:Lcd.png" title="wikilink">center|thumb|800px</a></p></td>
-<td><p>:{|style=&quot;width:60%; height:300px; &quot;</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Interface</strong></p></td>
-<td><p><strong>Description</strong></p></td>
-</tr>
-<tr class="odd">
-<td><p>IIC Interface</p></td>
-<td><p>IIC (SDA: 20; SCL: 21)</p></td>
-</tr>
-<tr class="even">
-<td><p>Serial1</p></td>
-<td><p>Serial1</p></td>
-</tr>
-<tr class="odd">
-<td><p>Serial2</p></td>
-<td><p>Serial2</p></td>
-</tr>
-<tr class="even">
-<td><p>Serial3</p></td>
-<td><p>Serial3</p></td>
-</tr>
-<tr class="odd">
-<td><p>SD Driving Pins</p></td>
-<td><p>D52-&gt;DATA0<br />
-D50-&gt;CMD<br />
-D52-&gt;CLK<br />
-D53-&gt;CD/DATA3<br />
-</p></td>
-</tr>
-</tbody>
-</table>
-
-:{|style="width:55%;background-color:\#78CDF8;color:\#000000;" |style="padding: 5px;"|
-
-
-**Note**:
-
--   **LCD Driving Pins**: D2, D3, D4, D5, D6, D8, D22~D41, D50~D53
-
-|} |}
+<td><p>:![center](image/warning_yellow.png "stylewikilink")} 
 
 Tutorial
 --------
@@ -288,7 +248,7 @@ void loop(){
 FAQ
 ---
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

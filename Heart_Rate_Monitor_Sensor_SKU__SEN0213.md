@@ -6,7 +6,7 @@ Introduction
 
 The **DFRobot Heart Rate Monitor Sensor** is used to measure the electrical activity of the heart. This electrical activity can be charted as an [ECG](https://en.wikipedia.org/wiki/Electrocardiography) and output as an analog reading. An ECG signal can be extremely noisy so we have included an AD8232 chip on the PCB which will provide a clear signal from the PR and QT Intervals. Using the Arduino IDE "Serial Plotter" feature you are also able to view plotted ECG output on your PC!
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"| **please note: this product is not a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** |}
+:![center](image/warning_yellow.png "stylewikilink") **please note: this product is not a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** 
 
 Specification
 -------------
@@ -88,7 +88,7 @@ delay(5);
 
 ![Sample output of this sensor](image/heart_rate_sen0213_checking.png "wikilink")
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If you found there was a lot of jamming waveforms, they may come from the body's static electricity. Touch something metal to discharge any static electricity. [More read on WikiHow.](http://www.wikihow.com/Remove-Static-Electricity) |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If you found there was a lot of jamming waveforms, they may come from the body's static electricity. Touch something metal to discharge any static electricity. [More read on WikiHow.](http://www.wikihow.com/Remove-Static-Electricity) 
 
 FAQ
 ---
@@ -100,7 +100,7 @@ FAQ
 
 '''A1. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions, advice or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

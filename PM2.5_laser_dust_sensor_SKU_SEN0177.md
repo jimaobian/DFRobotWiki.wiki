@@ -84,7 +84,7 @@ If you have no IO expansion shield, you can follow the wiring diagram to do wiri
 ## Sample Code
 
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: This code can only be verified in ArduinoIDE 1.6.x or above. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: This code can only be verified in ArduinoIDE 1.6.x or above. 
 
 :{|style="width:80%; " |- |
 

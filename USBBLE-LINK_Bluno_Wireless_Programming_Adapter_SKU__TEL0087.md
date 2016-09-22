@@ -88,7 +88,7 @@ FAQ
 
 '''A. ''' Hi, actually, as long as your computer has been installed **Arduino IDE** by a .exe file (not a zip file), the driver for this *USB BLE Link (UNO)* would be installed automatically. [Click here to know more.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=2024&p=9283#p9283)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"|For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink")For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") shopping from [**dfrobot store**](http://www.dfrobot.com/index.php?route=product/product&product_id=1220&search=usb-ble+link&description=true#.v0_glnqec-v) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 [category: Product Manual](/category:_Product_Manual "wikilink") [category: MicroControllers](/category:_MicroControllers "wikilink") [category: Wireless](/category:_Wireless "wikilink")

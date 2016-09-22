@@ -11,7 +11,7 @@ Introduction
 
 This 20A current sensor uses a Hall effect-based linear current IC. It has many advantages like wide range, easy to use, small size, unnecessary to solder, also high accuracy. You can use this module to measure direct current (DC) or alternating current (AC). As to the PCB design, we added the high voltage isolation, which ensures the safety in use. The output of this module is a linear voltage to current input. And the Gravity 3P interface imporves the usability.
 
-:{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;" |$1$3 "wikilink") | **WATCH OUT** for SAFETY when measuring the high voltage! **Long-firing Operation** **Over 20A** (measured current) are not recommended. |}
+:![center](image/warning_yellow.png "stylewikilink") **WATCH OUT** for SAFETY when measuring the high voltage! **Long-firing Operation** **Over 20A** (measured current) are not recommended. 
 
 
 Specification
@@ -185,7 +185,7 @@ float readDCCurrent(int Pin) ,this function is used to measure the DC current. f
 FAQ
 ---
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 
 More

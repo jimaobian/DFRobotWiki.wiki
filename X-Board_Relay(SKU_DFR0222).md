@@ -55,7 +55,7 @@ You will need:
 1.The X-Board Relay module access the Internet line into any router LAN port,
 2.Micro USB cable plugged into the X-Board relay module, and the other end to the computer USB port.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: After uploading the sketch below successfully, you have to open Arduino Serial Monitor to get the card run. This is to ensure the initialization done, you could also delete or comments those three lines of code and add a delay(1000) instead. |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: After uploading the sketch below successfully, you have to open Arduino Serial Monitor to get the card run. This is to ensure the initialization done, you could also delete or comments those three lines of code and add a delay(1000) instead. 
 
 ### Step 2:Download
 

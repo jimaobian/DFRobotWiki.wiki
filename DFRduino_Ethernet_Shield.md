@@ -60,7 +60,7 @@ Tutorial
 -   **Software**
     -   Arduino IDE V1.0.\* [Click to Download Arduino IDE from Arduino.cc](https://www.arduino.cc/en/Main/Software)
 
-{|style="background-color:\#F2FAFC;color:\#000000;" |style="padding: 10px;"| **NOTE**: Suggested version: Arduino 1.0.6, other version is not compatible for the SPI library difference. |}
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Suggested version: Arduino 1.0.6, other version is not compatible for the SPI library difference. 
 
 {|style="width: 95%;background-color:\#F8EEDB;" |
 
@@ -118,7 +118,7 @@ FAQ
 
 '''A. '''Use it as the normal one using [Arduino SD library](https://www.arduino.cc/en/Tutorial/ReadWrite) is ok. Note that because the W5100 and SD card share the SPI bus, only one can be active at a time. For more, please check on [Arduino, Arduino Ethernet Shield.](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 Documentation
 ------------

@@ -80,7 +80,7 @@ void loop()
 }
 ```
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: If you have a multimeter, you can easily read the output voltage through output terminal without the LCD and LCD displaying code. In other words, voltage regulation is independent. Consider it as a normal shield with function of voltage regulation. |}
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: If you have a multimeter, you can easily read the output voltage through output terminal without the LCD and LCD displaying code. In other words, voltage regulation is independent. Consider it as a normal shield with function of voltage regulation. 
 
 ## Result
  LCD will display the output voltage from the Power shield.

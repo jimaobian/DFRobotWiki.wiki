@@ -59,7 +59,7 @@ Tutorial
 #### Work In TCP-Client
 
 This WIFI shield can set up an AP network. You can use your computer or mobile phone or PAD to log in this AP network to set the parameters of this WIFI shield. Compared with other WIFI shileds, AT commands are not need. So it is very easy and convenient to use this WIFI shield.
-{|style="background-color:\#78CDF8;color:\#000000;" |**NOTE**:The AP network set up by this WIFI shiled only allow one device to log in! |} 1.Put this WIFI shield on the Arduino board and connect to your computer with USB cable.The computer can access a wireless network.Then you should upload a program independent of UART, such as Blink. When programming, the switch should be turned to PROGRAMME. When done, it should be turned to USB.
+![center](image/warning_yellow.png "stylewikilink")**NOTE**:The AP network set up by this WIFI shiled only allow one device to log in!  1.Put this WIFI shield on the Arduino board and connect to your computer with USB cable.The computer can access a wireless network.Then you should upload a program independent of UART, such as Blink. When programming, the switch should be turned to PROGRAMME. When done, it should be turned to USB.
 2.Search for wireless network in the computer,and then you should see the network whose name is DFROBOT_WIFI_SHIELD_V3. Connect to it.Then you can log in the AP network by the Internet Explorer.Input 10.10.100.254 in the address bar,then input the user name and the password,you will log in the AP network.This process is similar to log in a router.
 ![center](image/wifiset1_en1.png "wikilink")
 Factory setting of this WIFI shield:
@@ -71,14 +71,14 @@ SSID ：DFROBOT_WIFI_SHIELD_V3
 `Password   ：admin`
 
 3.In the option of Work Mode,please select the mode: AP+STA mode.
-{|style="background-color:\#78CDF8;color:\#000000;" |**Note** :You should click the save button after each setting.If you need other setting,click back button and continue your other settings.Finally restart the shield, the settings will be taken effect. |}
+![center](image/warning_yellow.png "stylewikilink")**Note** :You should click the save button after each setting.If you need other setting,click back button and continue your other settings.Finally restart the shield, the settings will be taken effect. 
 ![center](image/wifiset2_1.png "wikilink")
 4.In the option of STA Setting,click the scan button to search the wireless you want to connect.In this example,I want to connect to DFRobot WIFI.
 ![center](image/wifiset_3_n.png "wikilink")
 5.Then input the wireless password and click the save button.
 ![center](image/wifiset4_n.png "wikilink")
 6.In the option of Other Setting,you should revise the network parameters setting as the following picture.
-{|style="background-color:\#78CDF8;color:\#000000;" |**Note**:The server address should be in the same IP address range of the wireless network!In this example,it is 10.0.1.8 .（It is your computer's IP address, using as TEL0078's Server.） |}
+![center](image/warning_yellow.png "stylewikilink")**Note**:The server address should be in the same IP address range of the wireless network!In this example,it is 10.0.1.8 .（It is your computer's IP address, using as TEL0078's Server.） 
 ![thumb](image/image_13_n.png "wikilink")
 Protocol ：TCP-Client
 
@@ -94,7 +94,7 @@ Protocol ：TCP-Client
 9.Let your computer connect to the wirelss network which has connnected by the WIFI shiled.In this example,I connect to DFRobot WIFI.
 ![center](image/wifiset8_n.png "wikilink")
 10.Open the software USR-TCP232-Test RS232 to Ethernet Convert tester.Choose the PortNum of the arduino COM(you can look up the portnum in the device manager) and click the open button.After that,you should revise the NetSettings.The protocol is TCP Server and the Local host port is the PORT ID we just set.That is 8234.Click the connect button.You will find that data can be received and sended between UART and network port.
-{|style="background-color:\#78CDF8;color:\#000000;" |**Note**:When you use the software USR-TCP232-Test RS232 to Ethernet Convert tester,you'd better close the firewall! |}
+![center](image/warning_yellow.png "stylewikilink")**Note**:When you use the software USR-TCP232-Test RS232 to Ethernet Convert tester,you'd better close the firewall! 
 ![thumb](image/wifiset10.png "wikilink")
 
 #### Working In TCP-Server

@@ -130,7 +130,7 @@ FAQ
 
 There are no questions about this product yet, if you have any problems or suggestions, you are welcome to email us or post on our forum! Thank you!
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"|If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) |}
+![center](image/warning_yellow.png "stylewikilink")If you have any questions or cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 More
 ----

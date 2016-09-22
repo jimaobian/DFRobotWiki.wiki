@@ -188,7 +188,7 @@ FAQ and Troubleshooting
 
 A: Try swapping the + and - of one of the motor wires. This will reverse the direction of one motor.
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| For any questions or comments on this product, please contact us on the [**forum**](http://www.dfrobot.com/forum/) |}
+:![center](image/warning_yellow.png "stylewikilink") For any questions or comments on this product, please contact us on the [**forum**](http://www.dfrobot.com/forum/) 
 
 
 Shopping

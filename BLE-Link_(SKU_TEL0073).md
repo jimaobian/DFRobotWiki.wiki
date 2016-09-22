@@ -149,9 +149,9 @@ FAQ
 
 Otherwise, when it was inserted on an Arduino card(e.g.), it won't respond since the TX&RX was connected with USB's TX&RX (only TX-RX could build a serial way, TX-TX doesn't make any sense).
 
-:{|style="background-color:\#FCF8E3;color:\#8A6D3B;" |style="padding: 10px;"| **NOTE**: All BLE modules made by DFRobot are compatible, so more FAQ could be found in [Bluno wiki&gt;FAQ](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#FAQ). |}
+:![center](image/warning_yellow.png "stylewikilink") **NOTE**: All BLE modules made by DFRobot are compatible, so more FAQ could be found in [Bluno wiki&gt;FAQ](http://www.dfrobot.com/wiki/index.php/Bluno_SKU:DFR0267#FAQ). 
 
-{|style="background-color:\#FCF8E3;color:\#8A6D3B;000;" |style="padding: 10px;"| For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). |}
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 ![link=<http://www.dfrobot.com/>](image/dfshopping_car1.png "wikilink") get it from [**dfrobot store**](http://www.dfrobot.com.cn/index.php?route=product/product&product_id=823) or [**dfrobot distributor**.](http://www.dfrobot.com/index.php?route=information/distributorslogo)
 
