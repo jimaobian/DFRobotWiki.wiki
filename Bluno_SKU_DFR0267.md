@@ -69,10 +69,10 @@ Bluno Basic Demo
 
 This section is focused on the basic function of Bluno. You can easily develop your own Android application based on this Demo.
 
-<div><ul>
+
 ![ Bluno Basic Demo with library for Android](image/bluno_android_simple_demo.png "wikilink")
 ![ Bluno Basic Demo with library for IOS](image/ios_bluno_test.png "wikilink")
-</ul></div>
+
 
 {|style="width:50%;background-color:\#F9E3B8;" |
 
