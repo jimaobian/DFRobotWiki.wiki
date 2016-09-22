@@ -46,7 +46,7 @@ TEL0108_Bluetooth_connection_1.png|Search "Xpecial Audio" TEL0108_Bluetooth_conn
 FAQ
 ---
 
-:![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

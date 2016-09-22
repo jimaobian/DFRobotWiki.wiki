@@ -6,7 +6,7 @@ Introduction
 
 This module brings the benefits of bar code scanning to a variety of OEM devices, it is light, small and low-power. Now kiosks, medical instruments, diagnostic equipment, lottery terminals, vending machines and countless other appliances can all be equipped with the leading-edge scanning technology and reliability. This module is a compact long-range CCD bar code scanning module with high sensitive liner image sensor and build in Auto-sense function, which can be used in your project to decode nearly any kind of 1D(striped) barcode.
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: This wiki is just a very simple guide for you to start to use it. For more info please go to [Document](https://www.dfrobot.com/wiki/index.php?title=Barcode_Reader/Scanner_Module-CCD_Camera_SKU:DFR0314#Documents) Section to download the official documents. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: This wiki is just a very simple guide for you to start to use it. For more info please go to [Document](https://www.dfrobot.com/wiki/index.php?title=Barcode_Reader/Scanner_Module-CCD_Camera_SKU:DFR0314#Documents) Section to download the official documents. 
 
 Specification
 -------------

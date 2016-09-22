@@ -135,7 +135,7 @@ void loop()
 FAQ
 ---
 
-:![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions/advice/cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More Documents
 --------------

@@ -972,7 +972,7 @@ Note: Bluno series microcontrollers support wireless programming and serial debu
 FAQ
 ---
 
-:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

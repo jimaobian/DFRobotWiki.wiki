@@ -29,7 +29,7 @@ Connection Diagram
 
 ![Nixi tube V2.0 Connection diagram](image/dfr0206_v2.0_connection.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The jumper cable can only drive one module regularly. If you have more than 2 Nixie Modules, please use an adapter 5V on the module. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The jumper cable can only drive one module regularly. If you have more than 2 Nixie Modules, please use an adapter 5V on the module. 
 
 Sample Code
 -----------

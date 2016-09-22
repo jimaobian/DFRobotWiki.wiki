@@ -99,7 +99,7 @@ FAQ
 
 There are no questions yet! If you have any questions, please do not hesitate to contact us by QQ or on the forum.
 
-:![center](image/warning_yellow.png "stylewikilink") For more information and fun applications visit [go to the forum](http://www.dfrobot.com.cn/community/forum.php) to view and post! 
+![center](image/warning_yellow.png "stylewikilink") For more information and fun applications visit [go to the forum](http://www.dfrobot.com.cn/community/forum.php) to view and post! 
 
 Resources
 ---------

@@ -342,7 +342,7 @@ The servo connects to digital pin 9. It will need power and ground connections a
 
 For this code to work you will need to install the [Metro library](http://www.dfrobot.com.cn/images/upload/File/20141031110246wu4065.rar).
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Please uncomment several lines to monitor the sensor value on your computer. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Please uncomment several lines to monitor the sensor value on your computer. 
 
 Codes are commented out and the code won't print the sensor data to serial port.
 

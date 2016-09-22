@@ -26,7 +26,7 @@ Specification
 Board Overview
 --------------
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Simple module like analog/digital sensor needs no table for explanation. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Simple module like analog/digital sensor needs no table for explanation. 
 
 
 ![500px](image/name_dfrxxxx_sample1.png "wikilink")
@@ -88,7 +88,7 @@ FAQ
 
 '''A. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-:![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 
 More

@@ -28,7 +28,7 @@ Hardware Features
 -   Firmware upgradable
 -   Embedded BLE for wireless control via iOS App
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Following protocols are simulated: 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Following protocols are simulated: 
 
 -   CAN 500Kbps/11bit
 -   CAN 250Kbps/11bit
@@ -50,7 +50,7 @@ PinOut
 -   USB port
 -   6-pin XH-2.54 socket (Tx/Rx/GND/3.3V/5V/12V)
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The 6-pin XH-2.54 socket provides an interface for serial TTL connection as well as DC power supply of 3 different voltages. A micro-controller board or Arduino can be connected with the emulator and act as the host controller. The source of data may come from rotary switches or real sensors attached to them. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The 6-pin XH-2.54 socket provides an interface for serial TTL connection as well as DC power supply of 3 different voltages. A micro-controller board or Arduino can be connected with the emulator and act as the host controller. The source of data may come from rotary switches or real sensors attached to them. 
 
 
 Software GUI

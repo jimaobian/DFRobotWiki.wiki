@@ -169,7 +169,7 @@ Trouble Shooting
 
 '''A1. '''[An example to test a 40W lamp using this sensor.](http://www.dfrobot.com/forum/viewtopic.php?f=2&t=1502&p=7604&hilit=50A+Current+Sensor#p7604)
 
-:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

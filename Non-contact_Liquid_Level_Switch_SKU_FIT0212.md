@@ -37,7 +37,7 @@ Please keep the container empty or keep the liquid level lower than the sensor i
 
 This sensor has a power-on zero calibration. It will detect liquid level Zero position once it gains the power supply. |}
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The sponge is to make it flexible to use most of the glue or a doble sided tape on the sponge to stick it to the non-metal container, if your container is too thick (over 8mm), you can remove the sponge and use a proper glue/ tape to fix it on the container. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The sponge is to make it flexible to use most of the glue or a doble sided tape on the sponge to stick it to the non-metal container, if your container is too thick (over 8mm), you can remove the sponge and use a proper glue/ tape to fix it on the container. 
 
 ### Sample Code
 

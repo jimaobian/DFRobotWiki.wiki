@@ -8,7 +8,7 @@ The turbidity sensor detects water quality by measuring the levels of turbidity.
 Turbidity sensors are used to measure water quality in rivers and streams, wastewater and effluent measurements, control instrumentation for settling ponds, sediment transport research and laboratory measurements.
 This sensor provides analog and digital signal output modes. The threshold is adjustable when in digital signal mode. You can select the mode according to your MCU.
 
-:![center](image/warning_yellow.png "stylewikilink") note: the top of probe is not waterproof. 
+![center](image/warning_yellow.png "stylewikilink") note: the top of probe is not waterproof. 
 
 Specification
 -------------
@@ -81,7 +81,7 @@ This is a reference chart for the mapping from the output voltage to the NTU acc
 
 ![characteristic curve “Voltage ----Temperature](image/sen0189_sensor_probe.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **Note**: In the diagram, the unit measuring turbidity is shown as NTU, also it is known as JTU (Jackson Turbidity Unit), 1JTU = 1NTU = 1 mg/L. Refer to [Turbidity wikipedia](https://en.wikipedia.org/wiki/Turbidity) 
+![center](image/warning_yellow.png "stylewikilink") **Note**: In the diagram, the unit measuring turbidity is shown as NTU, also it is known as JTU (Jackson Turbidity Unit), 1JTU = 1NTU = 1 mg/L. Refer to [Turbidity wikipedia](https://en.wikipedia.org/wiki/Turbidity) 
 
 FAQ
 ---

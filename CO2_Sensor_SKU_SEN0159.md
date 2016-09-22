@@ -32,7 +32,7 @@ Tutorial
 
 ![CO2 Sensor Diagram](image/sen0159_en_new.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: An external power supply <u>7~12V@&gt;500mA</u> is necessary to feed **Arduino card** to heat the CO2 Sensor to ensure the CO2 sensor could get enough heating power (3.3V - 6V @ &gt;500mA). Or it won't work properly! The external power is not showed in the diagram. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: An external power supply <u>7~12V@&gt;500mA</u> is necessary to feed **Arduino card** to heat the CO2 Sensor to ensure the CO2 sensor could get enough heating power (3.3V - 6V @ &gt;500mA). Or it won't work properly! The external power is not showed in the diagram. 
 
 ### Sample code
 

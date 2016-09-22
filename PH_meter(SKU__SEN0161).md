@@ -77,7 +77,7 @@ The output of pH electrode is Millivolts, and the pH value of the relationship i
 
 ![border](image/ph-mv.jpg "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: It is normal that if your reading is much different with the table since you are not reading from the electrode directly but from the voltage adapter, it has converted the original voltage (-5V ~ +5V) to Arduino compatible voltage, i.e. 0 ~ 5V. [See the discussion on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1845#p9333) 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: It is normal that if your reading is much different with the table since you are not reading from the electrode directly but from the voltage adapter, it has converted the original voltage (-5V ~ +5V) to Arduino compatible voltage, i.e. 0 ~ 5V. [See the discussion on Forum.](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1845#p9333) 
 
 Usage
 -----
@@ -530,7 +530,7 @@ FAQ
 
 '''A. '''Yes, it can be used on any device as long as it could give 5V power supply and accept 5V analog signal, but as the Rasp pi is only compatible with 3.3V sensor, so an expansion shield is suggested to use with (please make sure which kind of Pi you use)
 
-:![center](image/warning_yellow.png "stylewikilink") For any questions and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
+![center](image/warning_yellow.png "stylewikilink") For any questions and more cool ideas to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/) 
 
 Documents
 ---------

@@ -6,7 +6,7 @@ Introduction
 
 The **DFRobot Heart Rate Sensor** is used to measure the Heart Rate by testing the [Oxygen saturation (medicine), read on Wikipedia](https://en.wikipedia.org/wiki/Oxygen_saturation_(medicine)). And we design it with two working mode: Digital/ Analog, hence that you could switch it for your project easily.
 
-:![center](image/warning_yellow.png "stylewikilink") **please note: this product is not a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** 
+![center](image/warning_yellow.png "stylewikilink") **please note: this product is not a medical device and is not intended to be used as such or as an accessory to such nor diagnose or treat any conditions.** 
 
 Specification
 -------------
@@ -23,7 +23,7 @@ Board Overview
 
 ![border](image/sen0203_overall.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The switch is to set the working mode, it will change the signal type to be Digital or Analog. If it was NOT set as consistent as the code or wiring, i.e. the switch was set as "A", but you write your code as digitalRead and(or) you wire the module onto Arduino digital pin, in this case, you will fail to get any readings, vice versa. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The switch is to set the working mode, it will change the signal type to be Digital or Analog. If it was NOT set as consistent as the code or wiring, i.e. the switch was set as "A", but you write your code as digitalRead and(or) you wire the module onto Arduino digital pin, in this case, you will fail to get any readings, vice versa. 
 
 Tutorial
 --------
@@ -93,7 +93,7 @@ It is the same steps as above except the code should be written as **Digital**.
 Heartrate heartrate(DIGITAL_MODE); ///< ANALOG_MODE or DIGITAL_MODE
 ```
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: In this section, we are still using Arduino-A1 as digital read pin, it is allowable. Should you want to use digital pins like D2-D13, except to define the digital pin, specify the pinMode as INPUT, you will have to modify the .cpp file as it was written by analogRead as so on. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: In this section, we are still using Arduino-A1 as digital read pin, it is allowable. Should you want to use digital pins like D2-D13, except to define the digital pin, specify the pinMode as INPUT, you will have to modify the .cpp file as it was written by analogRead as so on. 
 
 **Expected results:**
 
@@ -314,7 +314,7 @@ FAQ
 
 '''A. '''Click [the topic link](http://www.dfrobot.com/forum/viewtopic.php?f=8&t=1869&p=8624#p8624) on DFRobot Forum.
 
-:![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any questions, advice or cool ideas to share, please visit the [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

@@ -265,7 +265,7 @@ Troubleshooting
 </tr>
 </tbody>
 </table>
-<p>:![center](image/warning_yellow.png "stylewikilink") **2.STEP/DIR** 
+<p>![center](image/warning_yellow.png "stylewikilink") **2.STEP/DIR** 
 
 
 

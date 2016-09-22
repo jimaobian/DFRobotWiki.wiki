@@ -89,7 +89,7 @@ In this section, we will guide you how to use Bluno M3 step by step.
 
 Download Bluno M3 Arduino IDE —— \[<https://onedrive.live.com/redir?resid=7B63697962CC93EA!133&authkey>=!AEO3Nnxvjvxcmtk&ithint=folder%2cpdf Arduino IDE 1.5.5 (M3 Version) from OneDrive\]
 
-:![center](image/warning_yellow.png "stylewikilink") This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3. 
+![center](image/warning_yellow.png "stylewikilink") This is a custom version based on Arduino IDE 1.5.5 where we have redefined the interface functions. Please note that because of this, other versions are not compatible with Bluno M3. 
 
 **2. Install Software**
 

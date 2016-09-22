@@ -53,7 +53,7 @@ Board Overview
 
 ![border](image/dfr0355pinoutoverall.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") Arduino standard digital pins 
+![center](image/warning_yellow.png "stylewikilink") Arduino standard digital pins 
 
 :{|style="background-color:\#F2DEDE; color:\#B84442; padding:10px;" |-style="vertical-align:top;"|![center](image/warning_yellow.png "wikilink") |style="float:left; margin-left: 10px;"|**\*12 Battery Usage:**
 
@@ -286,7 +286,7 @@ Please choose the board and serial port for the main board, then open your Ardui
 
 We recommend using **DF Serial Debugger** because when you are going to send the message, you have to send 0x1A in HEX. The DF Serial Debugger can send data in HEX while the Arduino IDE can't.
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
 
 ![Received the message](image/dfr0355_phone_receive_sms.png "wikilink")
 
@@ -310,7 +310,7 @@ Open **DF Serial Debugger** and copy the settings according to the image below. 
 
 ![border](image/dfr0355_read_sms.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: If the text is unreadable, please set the message in TEXT by **AT+CMGF=1**. 
 
 ### TCP Communication
 
@@ -325,7 +325,7 @@ In order to do this you may first need to know how to get an available site's IP
 
 Once you are able to do this you can continue:
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: Do NOT tick the checkbox **hex** until Step 4 which is to send 0x1A in HEX. 
 
 1.  Send **AT+CIPSTART="TCP","115.239.211.112","80"**, and you receive **OK**. After a while, you should see **CONNECT OK**. If it failed to connect, try a more common website, or powercycle the SIM808 module to reboot
 2.  Send **AT+CIPSEND** to get the permission to send data to the site
@@ -347,7 +347,7 @@ The module should then start displaying GPS location data.
 
 ![image: DFR0355 gps at command.png](image/dfr0355_gps_at_command.png "wikilink")
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: To get GPS position data, the module should be placed outside. Here, we did the it inside in order to demonstrate the AT commands. 
 
 :{|style="background-color:\#F4FDFF;color:\#4F9DBF;" |style="padding: 10px;"| **Read**: The raw GPS data from the serial is in the form: DDmm.mmmmm.
 

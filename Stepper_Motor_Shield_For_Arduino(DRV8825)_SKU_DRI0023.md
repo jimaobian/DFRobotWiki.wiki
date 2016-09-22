@@ -35,10 +35,10 @@ Pin Out& Diagram
 
 -   The new version expand two enable pins, you can enable/disable the motor driver to save the power consumption, Motor X enable pin for the D8, Motor Y enable pin for the D12, low voltage enable, the following truth table:
 
-:![center](image/warning_yellow.png "stylewikilink") DISENABLE 
+![center](image/warning_yellow.png "stylewikilink") DISENABLE 
 \*Dip switch settings for Microstep resolution:
 
-:![center](image/warning_yellow.png "stylewikilink") 1/32 step 
+![center](image/warning_yellow.png "stylewikilink") 1/32 step 
 \*IO voltage select
 
 -   -   Change the the position of the jumper cap according to your Main board operating voltage.
@@ -95,7 +95,7 @@ void loop()
 }
 ```
 
-:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

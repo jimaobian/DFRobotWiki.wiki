@@ -127,7 +127,7 @@ We've created an Arduino library for DFPlayer Mini to simplify the method for yo
 Connect the hardware as the picture above shown and play with the sample code.
 Please download [DFPlayer library V2.0](https://github.com/Arduinolibrary/DFRobot_Mini_Player/raw/master/DFPlayer_Mini_mp3.zip).
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: If you are going to use the example "DFPlayer_Mini_Test" in the library "DFPlayer library V2.0", please download and install the ["DFRobot_utility" library](https://github.com/DFRobot/DFRobot_utility/archive/master.zip), or you will see compile fail error. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: If you are going to use the example "DFPlayer_Mini_Test" in the library "DFPlayer library V2.0", please download and install the ["DFRobot_utility" library](https://github.com/DFRobot/DFRobot_utility/archive/master.zip), or you will see compile fail error. 
 
 [Library installation](https://www.arduino.cc/en/Guide/Libraries#.UxU8mdzF9H0)
 

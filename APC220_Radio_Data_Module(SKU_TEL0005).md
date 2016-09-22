@@ -179,7 +179,7 @@ FAQ
 
 **A:** The one with Yellow color but not Black is the old version, but the lastest driver should be compatible. Anyway, you could try [this driver](https://github.com/leffhub/Storage4Share/raw/master/CP210x_VCP_Win2K_XP_S2K3.zip) instead.
 
-:![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
+![center](image/warning_yellow.png "stylewikilink") For any question/advice/cool idea to share, please visit [**DFRobot Forum**](http://www.dfrobot.com/forum/). 
 
 More
 ----

@@ -397,7 +397,7 @@ Now here we go, we'll tell you how to replace vortex system voice with your own 
 2.  Connect Vortex to your computer via USB port. and it will appear a new flash disk.
 3.  Rename your voice or your song file, and put them in the disk.
 
-:![center](image/warning_yellow.png "stylewikilink") **NOTE**: The MP3 chip recognizes the file by the modified time, not its name, so you will need to rank the file again! Just cut all file outside, and move them in the disk in order. 
+![center](image/warning_yellow.png "stylewikilink") **NOTE**: The MP3 chip recognizes the file by the modified time, not its name, so you will need to rank the file again! Just cut all file outside, and move them in the disk in order. 
 
 ``` cpp
 
