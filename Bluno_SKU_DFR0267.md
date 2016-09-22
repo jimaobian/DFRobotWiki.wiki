@@ -71,10 +71,10 @@ This section is focused on the basic function of Bluno. You can easily develop y
 
 <div><ul>
 ![ Bluno Basic Demo with library for Android](image/bluno_android_simple_demo.png "wikilink")
-
 ![ Bluno Basic Demo with library for IOS](image/ios_bluno_test.png "wikilink")
-{|style="width:50%;background-color:\#F9E3B8;" |
 </ul></div>
+
+{|style="width:50%;background-color:\#F9E3B8;" |
 
 ### Tools needed
 
