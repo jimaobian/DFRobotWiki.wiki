@@ -1,5 +1,6 @@
+[![](image/bluno_side.jpg "wikilink")](https://www.dfrobot.com)
 
-![[Bluno_DFR0267](https://www.dfrobot.com)](image/bluno_side.jpg "wikilink")
+
 
 Introduction
 ------------
